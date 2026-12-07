@@ -1,48 +1,50 @@
+<img width="1280" height="640" alt="Star Trek: Invasion decompilation: 95.1% of the code rebuilt as C" src="docs/progress/card.svg" />
+
 # Star Trek: Invasion — decompilation
 
 A matching decompilation of **Star Trek: Invasion** (Warthog / Activision, 2000) for the
-PlayStation, USA release **SLUS-00924**.
+PlayStation, USA release **SLUS-00924**: the game's code recovered as readable C, function by
+function, and verified byte for byte against the original with the original compiler
+(GCC 2.7.2 for PSY-Q, `-O2 -G8`).
 
-Matching means the C here, built with the game's original compiler (GCC 2.7.2 for PSY-Q,
-`-O2 -G8`), produces exactly the original machine code, byte for byte.
+No game file is in this repository. You bring your own disc; the build extracts everything else
+from it on your machine.
 
-> **This repository contains no game data.** No disc image, executable, overlay, assembly,
-> graphics, audio or text extracted from the game. You need your own copy of the game: the
-> build extracts everything else from it on your machine.
+## Progress
 
-## Status
+![Code in C](docs/progress/badge-code.svg) ![Functions](docs/progress/badge-functions.svg) ![Annotated](docs/progress/badge-named.svg)
 
-| | |
-| :-- | :-- |
-| Functions in C | **2,726 of 2,925** (main executable, `FRONTEND.OVL`, `GAME.OVL`) |
-| Code matched | **95.2%** |
-| Named and annotated functions | **2,795** in [`symbols.tsv`](symbols.tsv) |
-| Full rebuild | **Not yet.** Every function matches on its own, but the whole-image link still fails: about 100 symbols are defined twice (C files that also carry a copy of a neighbouring function) and one section in the main executable is placed out of order by the linker script. Fixing the link is the next milestone. |
+[![Progress treemap](docs/progress/treemap.svg)](docs/progress/treemap.svg)
 
-## Layout
+Each rectangle is one function of the original game, sized by its code and coloured by where it
+lives. Coloured: rebuilt as C that compiles to the original bytes. Dark: still assembly. Open the
+chart on its own to see every function's name on hover.
 
-| Path | What it is |
-| :-- | :-- |
-| `src/exe_lib/` | PSY-Q library functions linked into the main executable. |
-| `src/exe_main/` | Game code in the main executable `SLUS_009.24`. |
-| `src/ovl_frontend/` | `FRONTEND.OVL`: menus, mission select, briefings, options. |
-| `src/ovl_game/` | `GAME.OVL`: flight, AI, weapons, HUD, mission scripts. |
-| `include/common.h` | Types, structs, globals and prototypes worked out so far. |
-| `symbols.tsv` | Every named function: segment, address, name, status, note. |
-| `symbol_addrs.txt` | The same names in [splat](https://github.com/ethteck/splat) format. |
-| `splat.yaml` | How the game image is split into code and data. |
-| `build.json`, `build.py` | How each file is built, and the build itself. |
-| `objdiff.json` | Per-function units for [objdiff](https://github.com/encounter/objdiff). |
-| `tools/make_baserom.py` | Builds the target image from your disc files. |
+| Segment | File | Functions in C | Code in C |
+| :-- | :-- | --: | --: |
+| PSY-Q libraries | `SLUS_009.24` | 101 / 102 | 98.4% |
+| Main executable | `SLUS_009.24` | 652 / 833 | 78.5% |
+| Frontend | `FRONTEND.OVL` | 371 / 379 | 99.2% |
+| Game | `GAME.OVL` | 1,602 / 1,606 | 99.6% |
+| **Total** | | **2,726 / 2,920** | **95.1%** |
 
-Each C file starts with a comment giving the function's name, address, file of origin,
-status and what it does. The two overlays load at the same address (`0x8006C268`), so their
-addresses overlap: in `symbols.tsv` the `segment` column tells them apart, and overlay files
-that still have a generic `func_XXXXXXXX` file name carry their real name in that comment.
+Byte counts are in [PROGRESS.md](docs/progress/PROGRESS.md). Everything on this page comes from
+`python tools/progress.py`.
 
-### `symbols.tsv`
+- **Code in C:** bytes of game code that come from C matching the original, out of all code.
+- **Functions:** functions written as matching C. The rest are still assembly.
+- **Annotated:** functions with a real name and a note on what they do, in
+  [`symbols.tsv`](symbols.tsv).
 
-Tab-separated, one row per function, with a header:
+**Full rebuild: not yet.** Every C function matches on its own, but linking the whole image still
+fails: about 100 symbols are defined twice (C files that also carry a copy of a neighbouring
+function) and one section of the main executable is placed out of order by the linker script.
+Fixing the link is the next milestone.
+
+## Annotations
+
+[`symbols.tsv`](symbols.tsv) names and describes **2,795 functions**: tab-separated, one row per
+function, ready to load into Ghidra, IDA or an emulator debugger.
 
 | Column | Meaning |
 | :-- | :-- |
@@ -52,21 +54,49 @@ Tab-separated, one row per function, with a header:
 | `status` | `confirmed` (proved from code or at runtime), `hot` (seen running), `guessed` (hypothesis) |
 | `note` | What it does, and the evidence |
 
-It can be loaded into Ghidra, IDA or an emulator debugger to label a disassembly.
+The same name and note head every C file:
 
-## Build
+```c
+/** Player_UpdateFlight @ 0x80077BA8 (GAME.OVL) [confirmed]
+ * Mode 0 of state+0xC: reads input (Player_ReadFlightButtons), speed ext+0x2c toward max/min
+ * ...
+ */
+```
 
-Requirements: Python 3.11+, [splat](https://github.com/ethteck/splat), and
-[decomp.wtf](https://decomp.wtf) for its pinned period compiler and binutils (Linux or WSL).
+The two overlays load at the same address (`0x8006C268`), so their addresses overlap: the
+`segment` column tells them apart, and overlay files that still have a generic `func_XXXXXXXX`
+file name carry their real name in that header.
+
+## Layout
+
+| Path | What it is |
+| :-- | :-- |
+| `src/exe_lib/` | PSY-Q library functions linked into the main executable |
+| `src/exe_main/` | Game code in the main executable `SLUS_009.24` |
+| `src/ovl_frontend/` | `FRONTEND.OVL`: menus, mission select, briefings, options |
+| `src/ovl_game/` | `GAME.OVL`: flight, AI, weapons, HUD, mission scripts |
+| `include/common.h` | Types, structs, globals and prototypes worked out so far |
+| `symbols.tsv` | Every named function, with its note |
+| `symbol_addrs.txt` | The same names in [splat](https://github.com/ethteck/splat) format |
+| `splat.yaml` | How the game image is split into code and data |
+| `build.json`, `build.py` | How each file is built, and the build itself |
+| `objdiff.json` | Per-function units for [objdiff](https://github.com/encounter/objdiff) |
+| `tools/` | `make_baserom.py` (target image from your disc), `progress.py` (the figures above) |
+
+## Getting started
+
+You need your own copy of the USA release, Python 3.11 or later,
+[splat](https://github.com/ethteck/splat), and [decomp.wtf](https://decomp.wtf) for its pinned
+period compiler and binutils (Linux or WSL2).
 
 1. Extract `SLUS_009.24`, `FRONTEND.OVL` and `GAME.OVL` from your disc with any ISO tool.
-2. Build the target image (its SHA-1 is checked):
-   ```
+2. Build the target image. Its SHA-1 is checked, so only the right release gets through:
+   ```bash
    python tools/make_baserom.py SLUS_009.24 FRONTEND.OVL GAME.OVL
    ```
 3. Build and compare:
-   ```
-   python build.py              # extract asm/data from baserom.exe (first run), build, compare
+   ```bash
+   python build.py              # extract asm and data from baserom.exe (first run), build, compare
    python build.py check NAME   # check one function's C against the original
    python build.py status       # how many functions are C so far
    ```
@@ -76,12 +106,14 @@ Requirements: Python 3.11+, [splat](https://github.com/ethteck/splat), and
 
 ## Contributing
 
-Pick a function that is still assembly, write it as `src/<segment>/<name>.c` with
-`#include "common.h"` first, add it to `build.json`, and run `python build.py check <name>`
-until it reports *identical*. Shared types go in `include/common.h`.
+Pick a function that is still assembly (a dark rectangle in the chart), write it as
+`src/<segment>/<name>.c` with `#include "common.h"` first, add it to `build.json`, and run
+`python build.py check <name>` until it reports *identical*. Shared types go in
+`include/common.h`. Run `python tools/progress.py` before sending, so the figures stay current.
 
-## Legal
+## Status and legal
 
-Star Trek: Invasion is © its respective rights holders. This project is not affiliated with
-or endorsed by them. It contains only original C source written to reproduce the game's
-behaviour, together with names and notes; it does not include any part of the game itself.
+This repository contains no disc image, executable, overlay, assembly, graphics, audio or text
+from the game, and nothing derived from one byte for byte. It holds original C written to
+reproduce the game's behaviour, plus names and notes. The licence is not yet decided. Star Trek
+is a trademark of its respective owners; this is an unaffiliated preservation project.

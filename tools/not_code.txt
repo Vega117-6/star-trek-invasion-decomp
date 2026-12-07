@@ -1,0 +1,7 @@
+# Not code: data that the split labels as functions (mostly invalid instructions).
+# Left out of the progress figures. One name per line.
+func_800937E8
+func_80098BB0
+func_800AA1D4
+func_800AA1DC
+func_800AA1F0
