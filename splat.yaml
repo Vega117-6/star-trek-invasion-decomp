@@ -1,0 +1,62 @@
+name: game.exe
+sha1: e43f8925cedfc7bed81c8ef1f7d7092c148ef09e
+options:
+  disassemble_all: True
+  auto_decompile_empty_functions: False
+  basename: game.exe
+  target_path: baserom.exe
+  elf_path: build/game.exe.elf
+  base_path: .
+  platform: psx
+  compiler: PSYQ
+  ld_script_path: game.exe.ld
+  ld_dependencies: True
+  find_file_boundaries: False
+  gp_value: 0x80056950
+  o_as_suffix: True
+  use_legacy_include_asm: False
+  section_order: [".rodata", ".text", ".data", ".bss"]
+  symbol_addrs_path:
+    - symbol_addrs.txt
+  reloc_addrs_path:
+    - reloc_addrs.txt
+  extensions_path: tools/splat_ext
+  subalign: 2
+  string_encoding: ASCII
+  data_string_encoding: ASCII
+  rodata_string_guesser_level: 2
+  data_string_guesser_level: 2
+segments:
+  - name: header
+    type: header
+    start: 0x0
+  - name: main
+    type: code
+    start: 0x800
+    vram: 0x80010000
+    subsegments:
+      - [0x800, rodata, exe_strings]
+      - [0xB04, c, exe_lib]
+      - [0x4844, data, exe_data_14044]
+      - [0x98AC, c, exe_main]
+      - [0x3F0B4, data, exe_data_4E8B4]
+  - [0x5CA68, bin, exe_tail]
+  - name: ovl_frontend
+    type: code
+    start: 0x5D010
+    vram: 0x8006C268
+    exclusive_ram_id: overlay
+    subsegments:
+      - [0x5D010, data, ovl_frontend_header]
+      - [0x66CBC, c, ovl_frontend]
+      - [0x9B068, data, ovl_frontend_data]
+  - name: ovl_game
+    type: code
+    start: 0xA0AA0
+    vram: 0x8006C268
+    exclusive_ram_id: overlay
+    subsegments:
+      - [0xA0AA0, data, ovl_game_header]
+      - [0xA1824, c, ovl_game]
+      - [0x14A63C, data, ovl_game_data]
+  - [0x1559E0]

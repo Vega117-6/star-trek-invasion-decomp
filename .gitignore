@@ -1,0 +1,19 @@
+build/
+baserom*
+asm/
+assets/
+*.ld
+*_auto.txt
+.splat/
+*.d
+# Game files: never commit them
+*.bin
+*.cue
+*.iso
+*.img
+*.chd
+*.exe
+*.OVL
+*.ovl
+SLUS_*
+__pycache__/

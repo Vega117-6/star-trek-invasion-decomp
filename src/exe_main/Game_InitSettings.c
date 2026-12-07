@@ -1,0 +1,130 @@
+/** Game_InitSettings @ 0x800292E8 (SLUS_009.24) [confirmed]
+ * called only from main: Game_ResetSession, then sets default values of options and scores (0x8005BD18=0x2EFC,
+ * 0x8005BD1C=0x7FFF, 0x8005BD20=0x4A87, PAL 0x8005C372=0, 0x8005BD50/52 screen position, table 0x8005C300.. with
+ * thresholds 10000/2000/1500/1000/10 and value 0x1C) and Game_ResetSessionFlags; the meaning of the individual
+ * fields is not verified.
+ */
+#include "common.h"
+
+void Game_ResetSession(void);
+void Game_ResetSessionFlags(void);
+s32 D_800569C8;
+s32 D_800569CC;
+s32 D_800569D0;
+s32 D_800569D4;
+s32 D_800569D8;
+extern volatile s32 D_800569F0;
+struct Cfg { volatile s32 a; u8 pad0[0x34]; volatile s16 f38; u8 pad1[0xA]; volatile s16 f44; u8 pad2[0x2E]; volatile s16 f74; u8 pad3[0x16]; volatile s16 f8C; };
+extern struct Cfg D_8005BD18;
+extern volatile s32 D_8005BD1C;
+extern volatile s32 D_8005BD20;
+extern volatile s32 D_8005BD24;
+extern volatile s16 D_8005BD2C;
+extern volatile s16 D_8005BD2E;
+extern volatile s16 D_8005BD52;
+extern volatile s16 D_8005BD54;
+extern volatile s16 D_8005BD56;
+extern volatile s16 D_8005BD58;
+extern volatile s16 D_8005BD5A;
+extern volatile s16 D_8005BD60;
+extern volatile s16 D_8005BD62;
+extern volatile s16 D_8005BD64;
+extern volatile s32 D_8005BD80;
+extern volatile s8 D_8005C2E8;
+extern volatile s8 D_8005C2EA;
+extern volatile s8 D_8005C2F4;
+extern volatile s8 D_8005C2F6;
+extern volatile s32 D_8005C300;
+extern volatile s32 D_8005C304;
+extern volatile s32 D_8005C308;
+extern volatile s32 D_8005C30C;
+extern volatile s32 D_8005C310;
+extern volatile s32 D_8005C314;
+extern volatile s32 D_8005C318;
+extern volatile s32 D_8005C31C;
+extern volatile s32 D_8005C320;
+extern volatile s32 D_8005C324;
+extern volatile s32 D_8005C328;
+extern volatile s32 D_8005C32C;
+extern volatile s32 D_8005C330;
+extern volatile s32 D_8005C334;
+extern volatile s32 D_8005C338;
+extern volatile s32 D_8005C33C;
+extern volatile s32 D_8005C340;
+extern volatile s32 D_8005C344;
+extern volatile s32 D_8005C348;
+extern volatile s32 D_8005C34C;
+extern volatile s32 D_8005C350;
+extern volatile s32 D_8005C354;
+extern volatile s32 D_8005C358;
+extern volatile s32 D_8005C35C;
+extern volatile s32 D_8005C360;
+extern volatile s32 D_8005C364;
+extern volatile s16 D_8005C372;
+
+void Game_InitSettings(void) {
+    struct Cfg *cfg;
+    s8 onec; s32 one, k1c, seven, a0, a1, a2, a3, t0, two, sixty;
+
+    Game_ResetSession();
+    cfg = (struct Cfg *)((u32)&D_8005BD18 >> 31 >> 1 | (u32)&D_8005BD18);
+    cfg->a = 0x2EFC;
+    D_8005BD1C = 0x7FFF;
+    D_8005BD20 = 0x4A87;
+    two = 2;
+    do { one = 1 + ((u32)cfg >> 31 >> 1); } while (0);
+    D_8005BD54 = two;
+    D_800569F0 = 1;
+    do { onec = 1 + ((u32)cfg >> 30 >> 2); } while (0);
+    D_8005BD56 = 0;
+    D_8005BD58 = 0;
+    D_8005BD5A = one;
+    D_8005BD24 = 0;
+    D_8005BD80 = 0;
+    D_8005BD64 = 0;
+    D_8005BD60 = 0;
+    D_8005BD62 = 0;
+    D_8005BD2C = 0;
+    D_8005BD2E = 0;
+    D_8005C372 = 0;
+    cfg->f38 = 0;
+    D_8005BD52 = one;
+    D_8005C2E8 = onec;
+    D_8005C2EA = onec;
+    D_8005C2F4 = onec;
+    D_8005C2F6 = onec;
+    Game_ResetSessionFlags();
+    a0 = D_800569C8; a1 = D_800569CC; a2 = D_800569D0; a3 = D_800569D4; t0 = D_800569D8;
+    sixty = 0x3C;
+    do { k1c = 0x1C; } while (0);
+    D_8005C30C = sixty;
+    D_8005C330 = 0x2710;
+    D_8005C33C = 0x7D0;
+    D_8005C348 = 0x5DC;
+    D_8005C354 = 0x3E8;
+    D_8005C360 = 0xA;
+    seven = 7;
+    D_8005C304 = 0;
+    D_8005C314 = 0;
+    D_8005C31C = 0;
+    D_8005C324 = 0;
+    D_8005C32C = k1c;
+    D_8005C338 = k1c;
+    D_8005C344 = k1c;
+    D_8005C350 = k1c;
+    D_8005C35C = k1c;
+    D_8005C364 = 0;
+    cfg->f44 = 0;
+    cfg->f74 = 0;
+    D_8005C300 = a0;
+    D_8005C308 = a0;
+    D_8005C310 = a0;
+    D_8005C318 = a0;
+    D_8005C320 = a0;
+    D_8005C328 = a0;
+    D_8005C334 = a1;
+    D_8005C340 = a2;
+    D_8005C34C = a3;
+    D_8005C358 = t0;
+    cfg->f8C = seven;
+}
