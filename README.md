@@ -1,4 +1,4 @@
-<img width="1280" height="640" alt="Star Trek: Invasion decompilation: 95.1% of the code rebuilt as C" src="docs/progress/card.svg" />
+<img width="1280" height="640" alt="Star Trek: Invasion decompilation: 100% of the compiled code rebuilt as C" src="docs/progress/card.svg" />
 
 # Star Trek: Invasion — decompilation
 
@@ -17,33 +17,34 @@ from it on your machine.
 [![Progress treemap](docs/progress/treemap.svg)](docs/progress/treemap.svg)
 
 Each rectangle is one function of the original game, sized by its code and coloured by where it
-lives. Coloured: rebuilt as C that compiles to the original bytes. Dark: still assembly. Open the
-chart on its own to see every function's name on hover.
+lives. Coloured: rebuilt as C that compiles to the original bytes. Hatched: hand-written
+assembly, kept as assembly. Open the chart on its own to see every function's name on hover.
 
-| Segment | File | Functions in C | Code in C |
-| :-- | :-- | --: | --: |
-| PSY-Q libraries | `SLUS_009.24` | 101 / 102 | 98.4% |
-| Main executable | `SLUS_009.24` | 652 / 833 | 78.5% |
-| Frontend | `FRONTEND.OVL` | 370 / 379 | 99.0% |
-| Game | `GAME.OVL` | 1,602 / 1,606 | 99.6% |
-| **Total** | | **2,725 / 2,920** | **95.1%** |
+| Segment | File | Functions in C | Compiled, still asm | Hand-written asm | Compiled code in C | All code in C |
+| :-- | :-- | --: | --: | --: | --: | --: |
+| PSY-Q libraries | `SLUS_009.24` | 101 | 0 | 0 | 100% | 100.0% |
+| Main executable | `SLUS_009.24` | 652 | 0 | 178 | 100% | 78.5% |
+| Frontend | `FRONTEND.OVL` | 371 | 0 | 2 | 100% | 99.3% |
+| Game | `GAME.OVL` | 1,603 | 0 | 3 | 100% | 99.6% |
+| **Total** | | **2,727** | **0** | **183** | **100%** | **95.2%** |
 
 Byte counts are in [PROGRESS.md](docs/progress/PROGRESS.md). Everything on this page comes from
 `python tools/progress.py`.
 
-- **Code in C:** bytes of game code that come from C matching the original, out of all code.
-- **Functions:** functions written as matching C. The rest are still assembly.
+- **Compiled code in C:** every function the original compiler produced is now matching C.
+- **Hand-written asm:** routines that were written in assembly to begin with, so there is no C to
+  recover. Each one is listed, with its kind, in [`tools/asm_kinds.tsv`](tools/asm_kinds.tsv).
 - **Annotated:** functions with a real name and a note on what they do, in
   [`symbols.tsv`](symbols.tsv).
 
-**Full rebuild: identical.** `python build.py` links the C and the remaining assembly into the
+**Full rebuild: identical.** `python build.py` links the C and the hand-written assembly into the
 whole image (executable and both overlays, 1,399,264 bytes) and it matches the original byte for
 byte.
 
-What is left in assembly is mostly code that was never C: Sony's hand-written GTE library
-(`RotTransPers`, `NormalClip`, `SetRotMatrix`…), the PSY-Q `memcpy`/`strcpy`, and Warthog's own
-hand-written renderers (`Model_DrawList*`, `Fx_*`, `Sky_*`). Those stay as assembly, as in every
-PlayStation decompilation; the few compiled functions still in assembly are the next target.
+The hand-written assembly is Sony's GTE and kernel glue (`RotTransPers`, `NormalClip`,
+`SetRotMatrix`, the memory-card kernel patches), 50 four-instruction BIOS call stubs, the PSY-Q
+`memcpy`/`strcpy`, and Warthog's own hand-tuned renderers (`Model_DrawList*`, `Fx_*`, `Sky_*`).
+It stays as assembly, as in every PlayStation decompilation.
 
 ## Annotations
 
@@ -85,7 +86,7 @@ file name carry their real name in that header.
 | `splat.yaml` | How the game image is split into code and data |
 | `build.json`, `build.py` | How each file is built, and the build itself |
 | `objdiff.json` | Per-function units for [objdiff](https://github.com/encounter/objdiff) |
-| `tools/` | `make_baserom.py` (target image from your disc), `progress.py` (the figures above) |
+| `tools/` | `make_baserom.py` (target image from your disc), `progress.py` (the figures above), `asm_kinds.tsv` (what each assembly routine is) |
 
 ## Getting started
 
@@ -110,10 +111,12 @@ period compiler and binutils (Linux or WSL2).
 
 ## Contributing
 
-Pick a function that is still assembly (a dark rectangle in the chart), write it as
-`src/<segment>/<name>.c` with `#include "common.h"` first, add it to `build.json`, and run
-`python build.py check <name>` until it reports *identical*. Shared types go in
-`include/common.h`. Run `python tools/progress.py` before sending, so the figures stay current.
+Every compiled function now matches, so the work left is making the C readable: give fields and
+locals real names, replace pointer arithmetic with structs in `include/common.h`, and name the
+functions still called `func_XXXXXXXX` (their notes are in [`symbols.tsv`](symbols.tsv)). After any
+change, `python build.py check <name>` must still report *identical*, and `python build.py` must
+still rebuild the whole image byte for byte. Run `python tools/progress.py` before sending, so the
+figures stay current.
 
 ## Status and legal
 

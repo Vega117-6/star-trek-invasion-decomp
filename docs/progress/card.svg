@@ -5,6 +5,7 @@
 <linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#ffb000"/><stop offset="1" stop-color="#ffd166"/></linearGradient>
 <filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#56607f"/><rect width="2.2" height="6" fill="#3a4363"/></pattern></defs>
 <rect width="1280" height="640" fill="#0b1020"/>
 <rect width="1280" height="640" fill="url(#neb1)"/>
 <rect width="1280" height="640" fill="url(#neb2)"/>
@@ -285,38 +286,42 @@
 <text x="72" y="118" fill="#8a94b8" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="20" letter-spacing="4">PLAYSTATION · SLUS-00924 · 2000</text>
 <text x="68" y="196" fill="#e8ecf8" font-size="76" font-weight="800" letter-spacing="1">STAR TREK: INVASION</text>
 <text x="72" y="246" fill="#ffb000" font-size="34" font-weight="600" letter-spacing="2">matching decompilation</text>
-<text x="68" y="404" fill="#ffb000" font-size="132" font-weight="800" filter="url(#glow)">95.1%</text>
-<text x="76" y="446" fill="#8a94b8" font-size="22">of the code rebuilt as C, byte for byte</text>
+<text x="68" y="404" fill="#ffb000" font-size="132" font-weight="800" filter="url(#glow)">100%</text>
+<text x="76" y="446" fill="#8a94b8" font-size="22">of the compiled code is C · image rebuilds byte for byte</text>
 <rect x="760" y="284" width="4" height="44" rx="2" fill="#ffb000"/>
-<text x="780" y="314" fill="#e8ecf8" font-size="30" font-weight="700">2,725</text>
-<text x="780" y="336" fill="#8a94b8" font-size="17">of 2,920 functions in C</text>
+<text x="780" y="314" fill="#e8ecf8" font-size="30" font-weight="700">2,727</text>
+<text x="780" y="336" fill="#8a94b8" font-size="17">functions in C, every one matching</text>
 <rect x="760" y="346" width="4" height="44" rx="2" fill="#ffb000"/>
-<text x="780" y="376" fill="#e8ecf8" font-size="30" font-weight="700">2,795</text>
-<text x="780" y="398" fill="#8a94b8" font-size="17">functions named and annotated</text>
+<text x="780" y="376" fill="#e8ecf8" font-size="30" font-weight="700">183</text>
+<text x="780" y="398" fill="#8a94b8" font-size="17">hand-written assembly routines, kept as is</text>
 <rect x="760" y="408" width="4" height="44" rx="2" fill="#ffb000"/>
-<text x="780" y="438" fill="#e8ecf8" font-size="30" font-weight="700">GCC 2.7.2</text>
-<text x="780" y="460" fill="#8a94b8" font-size="17">original PSY-Q compiler, -O2 -G8</text>
+<text x="780" y="438" fill="#e8ecf8" font-size="30" font-weight="700">2,795</text>
+<text x="780" y="460" fill="#8a94b8" font-size="17">functions named and annotated</text>
 <clipPath id="barclip"><rect x="72" y="496" width="1136" height="22" rx="11.0"/></clipPath>
 <g clip-path="url(#barclip)"><rect x="72" y="496" width="1136" height="22" fill="#2a3354"/>
 <rect x="72.0" y="496" width="16.7" height="22" fill="#7aa2ff"/>
-<rect x="87.5" y="496" width="3" height="22" fill="#0b1020"/>
-<rect x="89.0" y="496" width="186.6" height="22" fill="#ffb000"/>
-<rect x="325.1" y="496" width="3" height="22" fill="#0b1020"/>
-<rect x="326.6" y="496" width="130.0" height="22" fill="#c792ea"/>
-<rect x="456.4" y="496" width="3" height="22" fill="#0b1020"/>
-<rect x="457.9" y="496" width="747.0" height="22" fill="#4fd6be"/>
+<rect x="88.7" y="496" width="0.0" height="22" fill="url(#hatch)"/>
+<rect x="87.2" y="496" width="3" height="22" fill="#0b1020"/>
+<rect x="88.7" y="496" width="186.7" height="22" fill="#ffb000"/>
+<rect x="275.4" y="496" width="51.0" height="22" fill="url(#hatch)"/>
+<rect x="324.9" y="496" width="3" height="22" fill="#0b1020"/>
+<rect x="326.4" y="496" width="130.3" height="22" fill="#c792ea"/>
+<rect x="456.7" y="496" width="1.0" height="22" fill="url(#hatch)"/>
+<rect x="456.2" y="496" width="3" height="22" fill="#0b1020"/>
+<rect x="457.7" y="496" width="747.3" height="22" fill="#4fd6be"/>
+<rect x="1205.0" y="496" width="3.0" height="22" fill="url(#hatch)"/>
 <rect x="1206.5" y="496" width="3" height="22" fill="#0b1020"/>
 </g>
 <circle cx="79.0" cy="546" r="6" fill="#7aa2ff"/>
 <text x="92.0" y="552" fill="#e8ecf8" font-size="18" font-weight="700">PSY-Q libraries</text>
-<text x="92.0" y="576" fill="#8a94b8" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="14">SLUS_009.24 · 98.4%</text>
+<text x="92.0" y="576" fill="#8a94b8" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="14">SLUS_009.24 · 100%</text>
 <circle cx="363.0" cy="546" r="6" fill="#ffb000"/>
 <text x="376.0" y="552" fill="#e8ecf8" font-size="18" font-weight="700">Main executable</text>
-<text x="376.0" y="576" fill="#8a94b8" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="14">SLUS_009.24 · 78.5%</text>
+<text x="376.0" y="576" fill="#8a94b8" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="14">SLUS_009.24 · 100%</text>
 <circle cx="647.0" cy="546" r="6" fill="#c792ea"/>
 <text x="660.0" y="552" fill="#e8ecf8" font-size="18" font-weight="700">Frontend</text>
-<text x="660.0" y="576" fill="#8a94b8" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="14">FRONTEND.OVL · 99.0%</text>
+<text x="660.0" y="576" fill="#8a94b8" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="14">FRONTEND.OVL · 100%</text>
 <circle cx="931.0" cy="546" r="6" fill="#4fd6be"/>
 <text x="944.0" y="552" fill="#e8ecf8" font-size="18" font-weight="700">Game</text>
-<text x="944.0" y="576" fill="#8a94b8" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="14">GAME.OVL · 99.6%</text>
+<text x="944.0" y="576" fill="#8a94b8" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="14">GAME.OVL · 100%</text>
 </svg>

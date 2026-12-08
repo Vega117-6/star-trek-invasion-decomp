@@ -24659,7 +24659,9 @@
    "seg": "ovl_game",
    "vram": 2148540360,
    "rom": 1271808,
-   "asm": "asm/nonmatchings/ovl_game/func_80101FC8.s"
+   "asm": "asm/nonmatchings/ovl_game/func_80101FC8.s",
+   "c": "src/ovl_game/func_80101FC8.c",
+   "own": {}
   },
   {
    "name": "func_80101FF4",
