@@ -1,8 +1,8 @@
+#include "common.h"
 /** Res_Init @ 0x80040EBC (SLUS_009.24) [confirmed]
  * Opens STARTREK.RES (CdSearchFile), reads 0x1048 bytes of TOC = 0x209 (521) entries, converts relative sectors
  * to absolute.
  */
-#include "common.h"
 
 /* Loads the resource block from CD and fixes up the offsets of the 0x1048 bytes read. */
 extern s32 *Mem_AllocTop(s32);

@@ -41,7 +41,7 @@ extern s32 D_800697E0;
 extern s32 D_800697E4;
 extern M2C_UNK Gfx_VSyncHandler;
 extern M2C_UNK Gfx_VSyncTickDefault;
-extern M2C_UNK func_8003DB50;
+extern M2C_UNK Gfx_DrawSyncHandler;
 
 void Gfx_InitFrameQueue(void) {
     D_80069788 = &Gfx_VSyncTickDefault;
@@ -61,7 +61,7 @@ void Gfx_InitFrameQueue(void) {
     D_800697C8 = 0;
     D_800697E4 = 0;
     EnterCriticalSection();
-    DrawSyncCallback(&func_8003DB50);
+    DrawSyncCallback(&Gfx_DrawSyncHandler);
     VSyncCallback(&Gfx_VSyncHandler);
     ExitCriticalSection();
 }

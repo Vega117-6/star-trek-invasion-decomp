@@ -23,13 +23,13 @@ M2C_UNK Lib_IntrMemClear2(M2C_UNK *, M2C_UNK);      /* extern */
 extern M2C_UNK D_80051140;
 extern s32 D_80051160;
 extern s32 *D_80051164;
-extern M2C_UNK func_80048C98;
-extern M2C_UNK func_80048D04;
+extern M2C_UNK Lib_DispatchVBlank;
+extern M2C_UNK Lib_SetVSyncCallbackSlot;
 
 M2C_UNK *Lib_StartIntrVSync(void) {
     *D_80051164 = 0x100;
     D_80051160 = 0;
     Lib_IntrMemClear2(&D_80051140, 8);
-    InterruptCallback(0, &func_80048C98);
-    return &func_80048D04;
+    InterruptCallback(0, &Lib_DispatchVBlank);
+    return &Lib_SetVSyncCallbackSlot;
 }

@@ -69,8 +69,9 @@ The same name and note head every C file:
 ```
 
 The two overlays load at the same address (`0x8006C268`), so their addresses overlap: the
-`segment` column tells them apart, and overlay files that still have a generic `func_XXXXXXXX`
-file name carry their real name in that header.
+`segment` column tells them apart. Each C file is named after its function
+(`src/ovl_game/Player_UpdateFlight.c`); the 175 functions not yet understood well enough to name
+keep their address name, `func_XXXXXXXX`.
 
 ## Layout
 
@@ -112,8 +113,9 @@ period compiler and binutils (Linux or WSL2).
 ## Contributing
 
 Every compiled function now matches, so the work left is making the C readable: give fields and
-locals real names, replace pointer arithmetic with structs in `include/common.h`, and name the
-functions still called `func_XXXXXXXX` (their notes are in [`symbols.tsv`](symbols.tsv)). After any
+locals real names, replace pointer arithmetic with structs in `include/common.h`, and work out
+the 175 functions still called `func_XXXXXXXX`: give each a name, add it to
+[`symbols.tsv`](symbols.tsv) with a note, and rename its file and its entry in `build.json`. After any
 change, `python build.py check <name>` must still report *identical*, and `python build.py` must
 still rebuild the whole image byte for byte. Run `python tools/progress.py` before sending, so the
 figures stay current.

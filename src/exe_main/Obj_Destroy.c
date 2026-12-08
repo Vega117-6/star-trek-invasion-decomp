@@ -87,7 +87,7 @@ typedef struct ModelSlot {
 
 extern ModelSlot D_8005C9B0[];
 extern s16 D_80065FA6[];
-extern void func_80030BC4();
+extern void Obj_UpdateCountdownDestroy();
 extern void Callback_Nop();
 void Mem_Free(void *);
 void Trail_FreeAll(Obj *);
@@ -220,7 +220,7 @@ void Obj_Destroy(Obj *obj) {
     obj->f164 = 0;
     if (obj->flag != 0) {
         obj->state = 1;
-        obj->onDestroy = func_80030BC4;
+        obj->onDestroy = Obj_UpdateCountdownDestroy;
         obj->flag = 0;
         obj->onUpdate = Callback_Nop;
         return;

@@ -46,7 +46,7 @@ extern s16 D_8005C370;
 extern ObjList D_80065F4C[];
 extern VoiceState D_80066608;
 
-void func_80033854(void);
+void Fx_FreeGlowDiscQueue(void);
 
 void Fx_DrawGlowDiscQueue(void);
 

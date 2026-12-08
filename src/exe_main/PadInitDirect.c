@@ -9,8 +9,8 @@ typedef struct PadPort {
     u8 *recv; u8 *send; u8 pad44[0x19]; u8 act[6]; u8 pad63[0x8D];
 } PadPort;
 extern void Lib_PadInstallFuncs(void); extern void Lib_PadInitIntrHandler(void); extern void bzero(void *, s32);
-extern void Lib_PadOnTransferDone(void); extern void func_8004CE80(void); extern void func_8004CFEC(void);
-extern void Lib_PadAllocMotorPower(void); extern void func_8004D324(void); extern void func_8004D35C(void); extern void Lib_PadClearCmd(void);
+extern void Lib_PadOnTransferDone(void); extern void Lib_PadResetConfig(void); extern void Lib_PadGetTxByte(void);
+extern void Lib_PadAllocMotorPower(void); extern void Lib_PadEncodePort(void); extern void Lib_PadResolvePort(void); extern void Lib_PadClearCmd(void);
 extern void *D_80056388; extern void *D_8005638C; extern void *D_80056390; extern void *D_80056394; extern void *D_80056398;
 extern void *D_8005639C; extern void *D_800563AC; extern PadPort *D_800563BC; extern s32 D_800563C0; extern s32 D_800563D4;
 extern u8 D_8006BFD8[2][0x23]; extern u8 D_8006C020[2][0x23]; extern PadPort D_8006C068[2];
@@ -28,11 +28,11 @@ void PadInitDirect(u8 *buf1, u8 *buf2) {
     do { } while (0);
     p = ADDR(PadPort, D_8006C068[0]);
     D_80056388 = Lib_PadOnTransferDone;
-    D_8005638C = func_8004CE80;
-    D_80056390 = func_8004CFEC;
+    D_8005638C = Lib_PadResetConfig;
+    D_80056390 = Lib_PadGetTxByte;
     D_80056394 = Lib_PadAllocMotorPower;
-    D_80056398 = func_8004D324;
-    D_8005639C = func_8004D35C;
+    D_80056398 = Lib_PadEncodePort;
+    D_8005639C = Lib_PadResolvePort;
     D_800563BC = p;
     D_800563AC = Lib_PadClearCmd;
     bzero(p, sizeof(D_8006C068));

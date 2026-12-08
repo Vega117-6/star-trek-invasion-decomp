@@ -7,7 +7,7 @@
 
 typedef struct Voice { u8 id; u8 pad; s16 flag; s32 f4; struct Voice *prev; struct Voice *next; } Voice;
 extern void Pool_Init(void); extern void SpuInit(void); extern void EnterCriticalSection(void); extern void ExitCriticalSection(void);
-extern void SpuSetTransferCallback(void (*cb)(void)); extern void func_8003E254(void);
+extern void SpuSetTransferCallback(void (*cb)(void)); extern void Snd_OnTransferDone(void);
 s32 D_80056C30; s32 D_80056C34;
 extern s16 D_800697E8[]; extern s16 D_800697EA[]; extern s32 D_800697F0[]; extern s32 D_800697F4[];
 extern Voice *D_800697F8[]; extern Voice *D_800697FC[]; extern s32 D_8006998C[];
@@ -23,5 +23,5 @@ void Snd_Init(void) {
     *(u16 *)0x1F801D88 = 0; *(u16 *)0x1F801D8A = 0; *(u16 *)0x1F801DB0 = 0x5000; *(u16 *)0x1F801DB2 = 0x5000;
     *(u16 *)0x1F801DB4 = 0; *(u16 *)0x1F801DB6 = 0;
     spucnt = (spucnt & 0xFFF0) | 1; ((volatile SpuR *)0x1F801C00)->r[0xD5] = spucnt;
-    EnterCriticalSection(); SpuSetTransferCallback(func_8003E254); ExitCriticalSection();
+    EnterCriticalSection(); SpuSetTransferCallback(Snd_OnTransferDone); ExitCriticalSection();
 }

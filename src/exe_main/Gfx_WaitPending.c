@@ -9,7 +9,7 @@ s32 EnterCriticalSection(void);
 s32 ExitCriticalSection(void);
 s32 ResetGraph(s32);
 s32 VSync(s32);
-s32 func_8003DB50(void);
+s32 Gfx_DrawSyncHandler(void);
 
 typedef struct GfxSlot {
     u16 time;
@@ -33,7 +33,7 @@ u16 Gfx_WaitPending(void) {
         do {
             if (status[0] >= limit) {
                 EnterCriticalSection();
-                func_8003DB50();
+                Gfx_DrawSyncHandler();
                 ExitCriticalSection();
                 ResetGraph(1);
             }

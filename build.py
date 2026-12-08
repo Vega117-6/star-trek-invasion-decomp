@@ -310,9 +310,10 @@ def linker_script(provides: dict[str, str], gaps: list[tuple[int, str]]) -> str:
     # (and the other way round), so give every function name its address unless an object defines it
     seen = set(B["symbols"])
     for fn in B["functions"]:
-        if fn["name"] not in seen:
-            seen.add(fn["name"])
-            lines.append(f"PROVIDE({fn['name']} = 0x{fn['vram']:08X});")
+        for name in (fn["name"], f"func_{fn['vram']:08X}"):  # the assembly and data still use splat's names
+            if name not in seen:
+                seen.add(name)
+                lines.append(f"PROVIDE({name} = 0x{fn['vram']:08X});")
     # data named after its address (D_80058C98) that the game's data does not define under that name: pin it to
     # that address. A C file may define it (a $gp variable has to be defined to be read through $gp); that copy is
     # weak (weaken_data), so this assignment wins and the copy never moves the variable
@@ -401,13 +402,29 @@ def check(name: str) -> bool:
         for m in re.finditer(r"dlabel (\w+)\s*\n\s*/\*\s*(?:[0-9A-F]+\s+)?([0-9A-F]{8})", text):
             found.append(Symbol(m.group(1), int(m.group(2), 16), 0, "data"))
     table = SymbolTable(found)
+    # the table keeps one name per address; the assembly calls functions by splat's names (func_XXXXXXXX) and the
+    # C by their real names, so make every alias resolve too: symbols.tsv names of the executable and of this
+    # function's own overlay (the two overlays share addresses), and func_XXXXXXXX
+    aliases = [(f"func_{f['vram']:08X}", f["vram"]) for f in B["functions"] if f["seg"] == fn["seg"] or
+               f["seg"].startswith("exe_")]
+    names = ROOT / "symbols.tsv"
+    if names.exists():
+        for line in names.read_text(encoding="utf-8").splitlines()[1:]:
+            seg, addr, sym = line.split("	")[:3]
+            if seg == "exe" or seg == fn["seg"]:
+                aliases.append((sym, int(addr, 16)))
+    aliases += list(B["symbols"].items())  # named data, which a data label at the same address would hide
+    for alias, addr in aliases:
+        if alias not in table.by_name:
+            table.by_name[alias] = Symbol(alias, addr, 0, "func")
     big = B["big_endian"]
     rf = split.parse_function(ROOT / fn["asm"], fn["seg"], big)
     target = match.target_from_split(rf, table.resolve, big, B.get("gp") or 0)
     image = (ROOT / B["image"]).read_bytes()
 
     def read(addr: int, n: int) -> bytes | None:
-        for seg in B["segments"]:
+        # the overlays share addresses: look in this function's own segment first
+        for seg in sorted(B["segments"], key=lambda s: s["name"] != fn["seg"]):
             if seg["kind"] == "code":
                 size = (seg["end"] if seg["end"] is not None else len(image)) - seg["start"]
                 if seg["vram"] <= addr and addr + n <= seg["vram"] + size:
