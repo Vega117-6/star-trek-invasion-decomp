@@ -189,6 +189,11 @@ def squarify(items: list[tuple[float, object]], x: float, y: float, w: float, h:
     return out
 
 
+def gap(w: float, h: float) -> float:
+    """Half the space between two function rectangles: 0.4 px, less for the smallest ones."""
+    return min(0.4, 0.1 * min(w, h))
+
+
 def treemap(fns: list[Function]) -> str:
     W, H, PAD, HEAD, FOOT = 1200, 672, 8, 26, 34
     groups = []
@@ -215,13 +220,16 @@ def treemap(fns: list[Function]) -> str:
         if gw > 120:
             parts.append(f'<text x="{gx + gw - 10:.1f}" y="{gy + 18:.1f}" fill="{INK}" font-size="13" font-weight="700" text-anchor="end">{fmt_pct(st["code_pct"])}</text>')
         items = sorted(((f.size, f) for f in members), key=lambda t: -t[0])
-        parts.append(f'<g stroke="{PANEL}" stroke-width="0.6">')
+        parts.append("<g>")
         for f, x, y, w, h in squarify(items, gx + 4, gy + HEAD, gw - 8, gh - HEAD - 4):
             fill = col if f.is_c else ("url(#hatch)" if f.kind == "hand" else TODO)
             state = {"c": "C, matching", "split": "part of the C function before it",
                      "hand": "hand-written assembly", "asm": "compiled, still assembly"}[f.kind]
             parts.append(
-                f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{fill}">'
+                # no stroke: a fixed stroke would cover the smallest functions when GitHub scales the chart
+                # down; the gap between rectangles shrinks with them instead
+                f'<rect x="{x + gap(w, h):.2f}" y="{y + gap(w, h):.2f}" width="{w - 2 * gap(w, h):.2f}" '
+                f'height="{h - 2 * gap(w, h):.2f}" fill="{fill}">'
                 f'<title>{esc(f.name)} @ 0x{f.vram:08X}: {f.size:,} bytes, {state}</title></rect>'
             )
         parts.append("</g></g>")
