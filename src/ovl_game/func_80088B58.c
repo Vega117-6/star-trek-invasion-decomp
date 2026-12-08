@@ -1,7 +1,7 @@
+#include "common.h"
 /** Ship_FreeBreakApartController @ 0x80088B58 (GAME.OVL) [confirmed]
  * Read: Mem_Free of (+0x6c)+0x20 and +0x6c, Obj_Destroy; installed in +0x4C by Ship_BreakApart.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

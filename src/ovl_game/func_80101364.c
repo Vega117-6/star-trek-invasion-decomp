@@ -1,10 +1,10 @@
+#include "common.h"
 /** Fx_AnimateEnergyNet @ 0x80101364 (GAME.OVL) [confirmed]
  * Called from Boss_Update (800fe778). For 64 vertices: if counter +0x740 reaches period +0x700, new random
  * period (xorshift & 0x3f), counter 0, copies the current displacement (3 shorts at +0x400, stride 6) into
  * +0x580 and generates the new displacement = ((rnd&0x1ff)-0x100)*(weight(+0x8c0)*0x17>>5) for x,y,z; otherwise
  * counter+1. Fx_DrawEnergyNet interpolates between the two.
  */
-#include "common.h"
 
 typedef struct S6 {
     s16 x, y, z;

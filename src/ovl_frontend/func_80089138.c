@@ -1,7 +1,7 @@
+#include "common.h"
 /** MemCard_Stop @ 0x80089138 (FRONTEND.OVL) [confirmed]
  * MemCardStop, MemCardSync and 0x80037980 (pad restore)
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

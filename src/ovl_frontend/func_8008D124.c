@@ -1,8 +1,8 @@
+#include "common.h"
 /** StarMap_DrawModelPart @ 0x8008D124 (FRONTEND.OVL) [confirmed]
  * Read: draws only sub-object param_4 of the map's TRK model (handle 0x800AF534) with Gte_TransformVertices and
  * Model_DrawList*; no caller found (unused code).
  */
-#include "common.h"
 
 typedef struct {
     s16 m[3][3];

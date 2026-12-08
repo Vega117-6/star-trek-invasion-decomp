@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_SpawnPlayer @ 0x80097D48 (GAME.OVL) [confirmed]
  * After Mission_SpawnShip: for VALK* types loads models (Trk_LoadByIndex) and copies config into
  * 8005bdbe/8005be60.., ent+0xfc|=0x8000000, +0x100|=0x20, flags 0x20000/0x40000 and 80115ed4/ed8, Cam_Init
  * (8005b538/b5e8), copies type +0x10/+0x14<<8/+0x18/+0x1a into 8005bda8.., Weapon_SetupLoadout, 80058dca++.
  */
-#include "common.h"
 
 typedef struct Vec4 {
     s32 a;

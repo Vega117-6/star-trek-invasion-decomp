@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ship_StartVanish @ 0x800A585C (GAME.OVL) [confirmed]
  * Read: closes any 0x20000 effects with +0x54==1, saves update +0x40 into +0x44, sets rest 80030514 and flag
  * +0xfc|=0x10, creates effect object +0x48=Ship_UpdateVanish with duration +0xb8=0x5a and draw
  * Ship_DrawCloakFade; callers Ai_OrderSetCloak, Ai_UpdateCloakAttack, Decoy.
  */
-#include "common.h"
 
 #define F(p, t, o) (*(t *)((u8 *)(p) + (o)))
 

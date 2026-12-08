@@ -1,7 +1,7 @@
+#include "common.h"
 /** CD_getsector @ 0x80045EB0 (SLUS_009.24) [confirmed]
  * DMA channel 3 (CD) synchronous: MADR/BCR/CHCR=0x11000000
  */
-#include "common.h"
 
 extern volatile u8 *D_8004FEAC;
 extern volatile u8 *D_8004FEB8;

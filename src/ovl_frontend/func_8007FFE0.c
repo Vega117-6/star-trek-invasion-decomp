@@ -1,8 +1,8 @@
+#include "common.h"
 /** DualBlastUnits_InitItemWidget @ 0x8007FFE0 (FRONTEND.OVL) [guessed]
  * RENAMED (see DualBlastUnits_Apply): Tween_InitSlideFromLeft(10,10) + highlight +
  * WidgetAnim_PositionSelectable; entries (widgets 276/277).
  */
-#include "common.h"
 
 extern void Tween_InitSlideFromLeft(void *, s32, s32, s32);
 extern void Widget_AddHighlight(s32, void *);

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Cmd_PlayMusic @ 0x800A0F0C (GAME.OVL) [confirmed]
  * Command 9 (1 arg = track 1..N, 0 = fade-out stop): if an XA voice is playing (8006661c!=0, 80066626==0) the
  * request goes to 80066628 and Voice_Update 800340a4 starts it when the voice ends; otherwise Music_Play (XA
  * table 8004f638). 223 uses/39 files.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

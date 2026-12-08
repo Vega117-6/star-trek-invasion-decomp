@@ -1,9 +1,9 @@
+#include "common.h"
 /** Versus_UpdateDestroyedPlayer @ 0x800C95BC (GAME.OVL) [confirmed]
  * Callback of Versus_StartMatchEnd. Handles drawing and explosions during death. When Obj+0xB8 expires restores
  * the ship and checks both scores (0x8005BE50 and 0x8005C010) against 0x8005BD48. Positive threshold reached:
  * zeroes the round timer and calls Versus_EndRound(0). Otherwise goes to preparation state 2.
  */
-#include "common.h"
 
 typedef struct DeathEntry {
     u8 pad0[0xA8];

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Borg_UpdateStateEntryTubeStart @ 0x800D2368 (GAME.OVL) [confirmed]
  * State 3: if the part record +0x144 of the ship lacks +0x50&1 and life (puVar3[1]) < 1.5*puVar3[2] with bit 2,
  * creates the timer object 800d21a8 (0x3c); starts Snd_StartBorgAmbience in +0x594, +0x5d8=1; ->4 when
  * 8011de62>1 (and sets the ship's +0x40 to Obj_UpdateAllAnims).
  */
-#include "common.h"
 
 typedef struct Track {
     s32 flags;

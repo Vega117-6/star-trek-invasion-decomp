@@ -1,10 +1,10 @@
+#include "common.h"
 /** Ai_BuildClassActionLists @ 0x800C12B4 (GAME.OVL) [confirmed]
  * For each ship type (stride 0x44, count 8011C2F8) sorts by decreasing damage (s16[0]+s16[1]) the weapons of the
  * type mask tipo+0x24: primary list (entry+8 == 0xFFFF) and secondary, each Mem_Alloc; table at 8011D8B0 (0xC
  * bytes per type: n primaries, n secondaries, ptr, ptr). Called by Mission_FixupPointers 80096D98, then
  * Weapon_SetupLoadout(2).
  */
-#include "common.h"
 
 typedef struct ClassEntry {
     u16 base;

@@ -1,7 +1,7 @@
+#include "common.h"
 /** PauseMenu_OnContinue @ 0x800C3550 (GAME.OVL) [confirmed]
  * Entry 'Continue' (index 0x21) of the pause menu 0x80116df0: zeroes 0x80058e0c and plays sound 10.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

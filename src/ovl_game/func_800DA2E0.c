@@ -1,8 +1,8 @@
+#include "common.h"
 /** ShieldBubble_Init @ 0x800DA2E0 (GAME.OVL) [confirmed]
  * Mem_Alloc(0x18) in g8011e0e8 = 2 entries of 0xc and zeroes the ship pointer (+0) of both; only caller
  * Fx_InitAll 800d6690.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

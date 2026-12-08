@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_McrdConvertResult @ 0x80092EF4 (FRONTEND.OVL) [confirmed]
  * Read: 0->0, 1->2, 2->1, 4->3, otherwise code|0x8000; converts an event to a McErr code; used by
  * MemCardFormat/GetDirentry and the callbacks.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

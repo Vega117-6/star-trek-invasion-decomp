@@ -1,8 +1,8 @@
+#include "common.h"
 /** ScreenAdjust_HandleInput @ 0x8007DEA8 (FRONTEND.OVL) [confirmed]
  * With the arrows moves the display offset in DISPENV ctx+0x34/0x38 (limits x -0xC..0x1B, y 0..0x30) and moves
  * the arrows; sound 0xBB at the limit
  */
-#include "common.h"
 
 typedef struct Sprite {
     s32 pad0;

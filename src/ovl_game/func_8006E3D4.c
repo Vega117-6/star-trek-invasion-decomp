@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_ApplyDifficulty @ 0x8006E3D4 (GAME.OVL) [confirmed]
  * Called by Mission_LoadModels. Reads 8005bd5a: 1=nothing; 0=easy, scales +0xc,+0xe,+0x3c of hostile types (flag
  * +0x20&8) to 40% (75% for the CARDFR model, min 1); 2=hard, scales to 100..202% per mission/model (e.g.
  * 0xf2+TYCOCK 187%), default hostiles 200%, others 150%.
  */
-#include "common.h"
 
 typedef struct DiffEntry {
     char *name;

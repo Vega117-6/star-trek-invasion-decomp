@@ -1,8 +1,8 @@
+#include "common.h"
 /** Math_LookAtWithShipUp @ 0x80085B84 (GAME.OVL) [confirmed]
  * Direction = Vec3_Sub(param_2,param_3), up = negated Y column (+0x10e/+0x114/+0x11a) of the object in
  * param_4+0x1c, Math_LookAtMatrix toward param_1; sole caller Ai_ComputePathTurnRates.
  */
-#include "common.h"
 
 extern void Math_LookAtMatrix(void *eye, s32 *target, s32 up);
 extern void Vec3_Sub(void *out, s32 arg1, s32 arg2, void *arg3);

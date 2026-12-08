@@ -1,8 +1,8 @@
+#include "common.h"
 /** Weapon_OnPickup @ 0x8009525C (GAME.OVL) [confirmed]
  * Uses the strings 'WEAPON PICKUP' and '%s: %s' with the weapon name, adds the weapon's type flags (+0x24 of
  * table 0x8011c2fc) to the player and rebuilds the lists with Weapon_BuildPrimaryList/Weapon_BuildSecondaryList.
  */
-#include "common.h"
 
 typedef struct WpInner {
     u8 pad[0x1A];

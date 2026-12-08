@@ -1,7 +1,7 @@
+#include "common.h"
 /** SpuSetTransferMode @ 0x8004E860 (SLUS_009.24) [confirmed]
  * 0 = DMA, 1 = I/O
  */
-#include "common.h"
 
 extern s32 D_8005644C;
 extern s32 D_800564A0;

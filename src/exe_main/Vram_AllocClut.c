@@ -1,9 +1,9 @@
+#include "common.h"
 /** Vram_AllocClut @ 0x8002A63C (SLUS_009.24) [confirmed]
  * Returns in param_1 a 16x1 RECT at the current position of the record at 0x800569E4 and increments y; at the
  * limit (y>=limit, or limit+0x100 if x>0xFF) moves to the next column (x+16, initial y). Only caller:
  * Tim_Upload.
  */
-#include "common.h"
 
 typedef struct ClutCursor {
     s16 x;

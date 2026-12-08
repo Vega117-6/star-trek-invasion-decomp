@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_DrawScreenLineQuad @ 0x800D6DF0 (GAME.OVL) [confirmed]
  * Thick segment in screen space: args (A xy short[2], B xy short[2], z1, z2, color+code word, scale). Exits if
  * z1<=100 or z2<=100 or the segment is entirely off screen (DAT_8005c368/8005c36c). Emits a POLY_FT4 (9 words,
@@ -7,7 +8,6 @@
  * indexed by |dx|,|dy| rescaled below 32: all CPU, no GTE (points arrive already projected). Callers:
  * Trail_DrawAll, Beam_DrawFlares, Proj_DrawClass5/6, Projectile_DrawModel.
  */
-#include "common.h"
 
 typedef struct LinePrim {
     u32 tag;

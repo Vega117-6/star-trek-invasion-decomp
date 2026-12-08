@@ -1,7 +1,7 @@
+#include "common.h"
 /** get_ofs @ 0x80012974 (SLUS_009.24) [confirmed]
  * PsyQ signature (ghidra_psx_ldr)
  */
-#include "common.h"
 
 extern unsigned char D_80013F9C[];
 unsigned long get_ofs(int x, int y)

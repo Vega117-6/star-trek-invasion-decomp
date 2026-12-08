@@ -1,7 +1,7 @@
+#include "common.h"
 /** Frontend_UpdateWidgets @ 0x8007873C (FRONTEND.OVL) [confirmed]
  * For each widget of the screen calls the animation callback +0x14 of the widget and of its child
  */
-#include "common.h"
 
 typedef void (*WidgetUpdateFn)(void *screen, void *cursor, void *widget);
 

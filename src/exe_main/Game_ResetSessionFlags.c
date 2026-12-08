@@ -1,8 +1,8 @@
+#include "common.h"
 /** Game_ResetSessionFlags @ 0x800294F0 (SLUS_009.24) [confirmed]
  * sets the block 0x8005BD30..0x8005BD4C (0x8005BD30/31=0, BD32=1, BD34=BD38=0x1C, BD44=1, rest 0); called from
  * Game_InitSettings and Game_ResetSession; the meaning of the fields is not verified.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

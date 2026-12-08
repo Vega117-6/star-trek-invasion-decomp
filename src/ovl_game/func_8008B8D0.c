@@ -1,8 +1,8 @@
+#include "common.h"
 /** Obj_Detach @ 0x8008B8D0 (GAME.OVL) [confirmed]
  * Clears the active flag of entries of 0x8011b800 whose child (+0x10) is param_1; called by Ai_ClearOrders,
  * Ai_OrderReleaseShips, Script_DetachShip.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

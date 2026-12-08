@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_CollectSetAlive @ 0x800B574C (GAME.OVL) [confirmed]
  * (set, array): scans the 0x8011c2bc entries with set == Script_GetObjectIndex; for type 1 appends the living
  * members of the group (Mission_CollectGroupAlive), for type 0 the object if alive; returns the count. Callers:
  * Ai_FireTurretAtSet, Mission_UpdateSetDrift.
  */
-#include "common.h"
 
 typedef struct MissionRef {
     u16 id;

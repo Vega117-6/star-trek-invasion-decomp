@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_UpdateMineLayer @ 0x800A7EA8 (GAME.OVL) [confirmed]
  * Per frame: if obj+0x5C <= 0, Weapon_DropMineBehind(ship, weapon 8011C308+0x374 = index 17, model obj+0x60,
  * duration obj+0x64), reloads obj+0x58, mines left obj+0x54--; closes (obj+0x4C) when the ship dies or the mines
  * run out.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

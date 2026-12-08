@@ -1,7 +1,7 @@
+#include "common.h"
 /** VibrationMenu_InitPanelWidget @ 0x8007B52C (FRONTEND.OVL) [confirmed]
  * Read: Tween_InitGrow, Widget_SetAnchor(0,2), WidgetAnim_Size; vibration panel (widget 154).
  */
-#include "common.h"
 
 /* identical to DualBlastUnits_InitPanelWidget (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

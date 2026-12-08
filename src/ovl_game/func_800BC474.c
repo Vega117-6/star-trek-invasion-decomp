@@ -1,9 +1,9 @@
+#include "common.h"
 /** Projectile_FindInRadius @ 0x800BC474 (GAME.OVL) [confirmed]
  * Scans the list from param_1 via link +0x68, skips inactive ones (+0), prefilters |dx|,|dy|,|dz| <= radius on
  * position +0x2C..0x34 and then Math_ApproxDistance3; returns the first within radius; callers
  * Tractor_UpdateLink and Tractor_UpdateShipLink; twin of Obj_FindInRadius 800BC384 on the ship list.
  */
-#include "common.h"
 
 #define F32(p, off) (*(s32 *)((u8 *)(p) + (off)))
 extern s32 Math_ApproxDistance3(s32, s32, s32);

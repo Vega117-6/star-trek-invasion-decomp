@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_OrderSetGlowOverride @ 0x800ABC04 (GAME.OVL) [confirmed]
  * Order 45 (F039): obj+0x100 bit 0x4000000 = arg1 != 0 and copies the 6 levels ext+0x08..0x12 into
  * ext+0x18..0x22; colour levels of the model, not directional shields.
  */
-#include "common.h"
 
 extern s32 Ai_IsPlacedObjectAlive(void *);
 extern void Ai_FinishOrder(void *);

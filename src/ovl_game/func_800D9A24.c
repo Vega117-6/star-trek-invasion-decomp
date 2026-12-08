@@ -1,9 +1,9 @@
+#include "common.h"
 /** WeaponCharge_DrawAll @ 0x800D9A24 (GAME.OVL) [confirmed]
  * Read: from Fx_DrawAll for each active entry: projects with RotTransPers, draws 2 POLY_G4 (rotating halo, +0x16
  * full-charge phase) and up to 32 POLY_FT4 (particles); on the last viewport (DAT_80058DCC==DAT_80058DCA-1)
  * decrements charge level +0x14 by 0x80 if <0x1000 (at 0 it frees) and animates the particles.
  */
-#include "common.h"
 
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;
 typedef struct { s32 vx, vy, vz, pad; } VECTOR;

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Cheat_OnAllWeapons @ 0x800C2100 (GAME.OVL) [confirmed]
  * Entry 'All Weapons' (index 0x35) of the cheat table 0x80116de0: rebuilds the slots with Weapon_ClearSlots,
  * Weapon_BuildPrimaryList, Weapon_BuildSecondaryList and Weapon_ApplyFireRates.
  */
-#include "common.h"
 
 typedef struct Hdr { u8 pad[8]; u32 flags; } Hdr;
 typedef struct ShipDef { u8 pad[0x50]; struct { u8 pad[0x1A]; u8 type; } *def; } ShipDef;

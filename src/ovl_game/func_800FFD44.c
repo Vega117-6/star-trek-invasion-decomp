@@ -1,8 +1,8 @@
+#include "common.h"
 /** Boss_LaunchParasites @ 0x800FFD44 (GAME.OVL) [confirmed]
  * Creates a 'NAV POINT' (800848EC) between two emitters, an AI group (800FDCB0) and a 'Parasite' (80084CF4) for
  * each bit of the parts mask +0x3B.
  */
-#include "common.h"
 
 typedef struct Obj Obj;
 typedef struct ObjBody {

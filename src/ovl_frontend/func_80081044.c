@@ -1,8 +1,8 @@
+#include "common.h"
 /** DualAiMenu_InitRowPanelWidget @ 0x80081044 (FRONTEND.OVL) [guessed]
  * Read: Tween_InitGrow with delay 0x80000000 (waiting) and without counting in desc+0x12; that it opens only
  * with DualAiMenu_OpenRow is a guess.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

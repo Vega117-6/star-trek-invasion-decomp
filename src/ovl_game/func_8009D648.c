@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_ResetThreads @ 0x8009D648 (GAME.OVL) [confirmed]
  * Sets the counter 8011d594 to zero and memsets 0xe40 bytes (24 threads of 0x98) of the pool 8011c710.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

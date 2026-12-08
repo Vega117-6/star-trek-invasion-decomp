@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_McrdReadEvent @ 0x80091EF0 (FRONTEND.OVL) [confirmed]
  * Read: state 10 lseek+read, state 0x1E waits for a SW event with counter 0x800AA934, up to 4 attempts; queued
  * by MemCardReadData/ReadFile.
  */
-#include "common.h"
 
 typedef struct { s32 fd; s32 off; s32 len; s32 buf; } McrdFile;
 typedef struct { s32 a; s32 result; } McrdState2;

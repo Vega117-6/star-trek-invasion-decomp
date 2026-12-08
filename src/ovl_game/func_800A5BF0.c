@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ship_DrawCloakFade @ 0x800A5BF0 (GAME.OVL) [confirmed]
  * Read: Obj_CopyTransform from the ship, SetBackColor and light colours 8005c490 scaled by +0xb8/0x5a,
  * transparency DAT_80056990, Obj_DrawModel, restores.
  */
-#include "common.h"
 
 typedef struct {
     s16 m[3][3];

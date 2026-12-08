@@ -1,8 +1,8 @@
+#include "common.h"
 /** Gfx_ClearVram @ 0x80029FE8 (SLUS_009.24) [confirmed]
  * DrawSync and ClearImage: with param_1 clears both framebuffers to black ((0,0) and (0,0x100), 0x200x0x100);
  * with param_2 fills the right half of VRAM (x=0x200) with dark blue (0,0,0x80).
  */
-#include "common.h"
 
 s32 ClearImage(s16 *, s32, s32, s32);
 s32 DrawSync(s32);

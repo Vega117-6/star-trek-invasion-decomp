@@ -1,7 +1,7 @@
+#include "common.h"
 /** MemCardInit @ 0x800916B8 (FRONTEND.OVL) [confirmed]
  * PsyQ libmcrd: InitCARD/StartCARD/_bu_init (Lib_McrdInitCard)
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

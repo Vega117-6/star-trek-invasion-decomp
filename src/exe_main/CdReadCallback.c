@@ -1,7 +1,7 @@
+#include "common.h"
 /** CdReadCallback @ 0x800472A8 (SLUS_009.24) [guessed]
  * swaps the callback 0x8004FB50 (set by CdInit)
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

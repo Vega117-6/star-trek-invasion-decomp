@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_CollectRefAlive @ 0x800B5FE8 (GAME.OVL) [confirmed]
  * (reference, array): set -> CollectSetAlive, group -> CollectGroupAlive; for a living single object writes 0
  * (NOT the pointer) and returns 1 (verified in the disassembly at 0x800b6024; the caller
  * Tractor_UpdateShipBeamTrigger handles the object first).
  */
-#include "common.h"
 
 s32 Ai_IsPlacedObjectAlive(s32);
 s32 Mission_CollectGroupAlive(s32, s32 *);

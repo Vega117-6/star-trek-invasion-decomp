@@ -1,9 +1,9 @@
+#include "common.h"
 /** Beam_FireBetweenShips @ 0x80094F88 (GAME.OVL) [confirmed]
  * Converts the two local points with the ship's scale shift (+0xD); in turret mode (8011E164!=0) and for a
  * target with flag 0x20000 adds random spread (+-0x403 on the axes of matrix +0x10C, 0x7D>>8 forward) and calls
  * Beam_FireAtTarget 800EC9A4; callers Ai_FireBeamAtTarget, Ai_UpdateBeamBarrage, Fx_DrawRift.
  */
-#include "common.h"
 
 typedef struct Ship {
     u8 pad0[0xD];

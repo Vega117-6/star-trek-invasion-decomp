@@ -1,7 +1,7 @@
+#include "common.h"
 /** Weapon_EmptyHook @ 0x800DD09C (GAME.OVL) [confirmed]
  * Read: empty body (jr ra); only caller Weapon_DrawProjectileEntity with +0x100&0x80000.
  */
-#include "common.h"
 
 /* identical to func_80023524 (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

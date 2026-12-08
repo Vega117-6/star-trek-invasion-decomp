@@ -1,8 +1,8 @@
+#include "common.h"
 /** Gfx_VSyncHandler @ 0x8003DCBC (SLUS_009.24) [confirmed]
  * Installed with VSyncCallback by Gfx_InitFrameQueue: Snd_ServiceStarts, increments the vsync counter
  * 0x80069794, calls the handler 0x80069788 and writes the SPU key-on bits accumulated in 0x800697EC/0x800697EE.
  */
-#include "common.h"
 
 extern void Snd_ServiceStarts(void);
 extern void (*D_80069788[])(void *);

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Op_CallFunc @ 0x8009DF60 (GAME.OVL) [confirmed]
  * Opcode 34: calls the script function at the byte index of table 0x80116138: saves argc, pc, frame and
  * constants 0x8011d554 on the stack, new frame, constants = pc + u16, depth thread+0x8d++.
  */
-#include "common.h"
 
 struct ScriptOpEntry {
     u8 *target;     /* 0x00 */

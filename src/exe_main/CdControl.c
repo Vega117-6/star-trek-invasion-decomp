@@ -1,7 +1,7 @@
+#include "common.h"
 /** CdControl @ 0x8004443C (SLUS_009.24) [confirmed]
  * retries CD_cw(com,param,result,0) 3 times, with a preliminary Setloc if the command has parameters
  */
-#include "common.h"
 
 s32 CD_cw(u8 com, u8 *param, u8 *result, s32 sync);
 extern s32 D_8004FB60[];

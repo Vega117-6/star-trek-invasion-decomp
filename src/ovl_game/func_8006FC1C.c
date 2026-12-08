@@ -1,8 +1,8 @@
+#include "common.h"
 /** Voice_InitIdTable @ 0x8006FC1C (GAME.OVL) [confirmed]
  * Read in part: copies 0x103 shorts from 0x8006C2A0 to 0x80058E1C; the table is read by the script command
  * PlayVoice as Voice_Queue(table[arg]); called by Game_Main.
  */
-#include "common.h"
 
 struct IdTable { s16 v[257]; };
 struct VoiceState { s16 count; u8 pad[0x3E]; s16 ids[1]; };

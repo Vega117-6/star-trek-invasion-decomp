@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_StartThread @ 0x8009D4E0 (GAME.OVL) [confirmed]
  * (bytecode, thread|0, -, +8 frames/arguments, trigger id +0x8f, flag): max 24 threads (8011d594+1<0x18); pc
  * +0x10 = p+2, end +4 = p+u16(p); clears +0xc/+0x94, timer id +0x8c=0xFF; with flag!=0 sets +0x8e|=4 and, if the
  * trigger id has type 0x100, |=6 and runs Script_StepThread immediately.
  */
-#include "common.h"
 
 typedef struct Thread {
     u8 pad0[4];

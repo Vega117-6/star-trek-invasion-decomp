@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_SetDustColor @ 0x800A3B74 (GAME.OVL) [confirmed]
  * Cmd 84, 1 arg: 0x80066ef8 = 0x52000000 + a0 (BGR colour, GPU command), 0 if a0=0; read by 0x8003b148 (dust);
  * cleared in Stars_InitDust. 16 uses in 16 DSMs.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

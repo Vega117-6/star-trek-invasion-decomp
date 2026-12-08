@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_RaiseCameraReached @ 0x800AD7AC (GAME.OVL) [confirmed]
  * If the record is non-null raises event 3 on node *record (u16 +0 of the object) with no arguments nor
  * propagation. Cutscene_Update calls it at each end of path segment on end_obj, at the end of a shot (twice on
  * the last segment) and on the fixed camera.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

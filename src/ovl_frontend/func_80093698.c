@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_McrdWaitHwEvent @ 0x80093698 (FRONTEND.OVL) [confirmed]
  * Read: spins until one of the 4 HW event flags (0x800AFCA0..AC) is set, TestEvent on the 4 events and clears
  * the flags; returns the mask >>1.
  */
-#include "common.h"
 
 extern s32 TestEvent(s32);
 extern s32 D_800AFC70;

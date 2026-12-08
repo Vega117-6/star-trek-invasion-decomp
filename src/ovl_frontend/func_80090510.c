@@ -1,8 +1,8 @@
+#include "common.h"
 /** Movie_InitDecodeEnv @ 0x80090510 (FRONTEND.OVL) [confirmed]
  * Prepares struct 0x800AFB28: image/RL buffers from the param+0x10 buffer, height 0x100 or 0xF0, saves callbacks
  * (Movie_SaveCallbacks)
  */
-#include "common.h"
 
 typedef struct MovieInfo { s32 pad0; s32 type; s32 shift; s32 pad3; s32 buf; } MovieInfo;
 typedef struct DecodeEnv {

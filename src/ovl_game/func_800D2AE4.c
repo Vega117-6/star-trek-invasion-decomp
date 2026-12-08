@@ -1,9 +1,9 @@
+#include "common.h"
 /** BorgTube_InitSpinnerElement @ 0x800D2AE4 (GAME.OVL) [confirmed]
  * Only for 0x800 elements (bgtutu) from CreateElements: barycenter of a mesh triangle (plus offset *0x4b>>10) or
  * position from node+0x10..0x14, Model_NodeToWorld, Obj_FindNearestPartFace, Math_LookAtMatrix in element+4,
  * params 80117154; creates no beams.
  */
-#include "common.h"
 
 typedef struct Vtx { s16 x, y, z, w; } Vtx;
 typedef struct Mesh {

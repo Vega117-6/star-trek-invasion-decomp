@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_AttachDamageTrail @ 0x8010B760 (GAME.OVL) [confirmed]
  * Param (obj, local int* offset or NULL, color index). Actual callers: Player_Update (0x8006F478, when health is
  * below 3/4 of max, together with Fx_SpawnSparks and Model_GetRandomVertex) and Ship_OnFighterDestroyed
@@ -7,7 +8,6 @@
  * +2 = 0, group Fx_AcquireSortGroup(obj), life 0x10, and sets bit 2 of obj+0x104. Fx_UpdateDebris keeps life at
  * 0x10 while obj+0xFC < 0, otherwise the trail runs out.
  */
-#include "common.h"
 
 typedef struct V4 { s32 x, y, z, w; } V4;
 typedef struct Obj {

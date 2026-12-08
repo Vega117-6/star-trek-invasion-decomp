@@ -1,8 +1,8 @@
+#include "common.h"
 /** Boss_GetEmitterPositions @ 0x800FFBE8 (GAME.OVL) [confirmed]
  * Takes the first hardpoint of type 9 with Ship_GetNthHardpointOfType and the next 5 (index+1..+5) with
  * Ship_GetHardpointPosEx, converted to world with Ship_LocalToWorldScaled into 6 vectors with stride 0x10.
  */
-#include "common.h"
 
 s32 Ship_GetNthHardpointOfType(void *ship, s32 arg1, s32 type, s32 arg3, s32 arg4, s32 arg5);
 void Ship_LocalToWorldScaled(void *ship, s32 arg1, s32 arg2, s32 arg3);

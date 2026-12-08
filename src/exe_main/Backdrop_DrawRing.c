@@ -1,3 +1,4 @@
+#include "common.h"
 /** Backdrop_DrawRing @ 0x80032F50 (SLUS_009.24) [confirmed]
  * Verified: SetRotMatrix(param_2), SetTransMatrix(0x8005B430), Gte_TransformVertices(table 0x80056B5C -> SXY
  * 0x80056B60, SZ 0x80056B58, count 0x80056B50); RotTransPers of the point (0x800569FC, 0x80056A00) as centre;
@@ -7,7 +8,6 @@
  * behind the camera. Positions from the GTE (vertices). No caller in the decompile: called from GAME 0x8008ADC0
  * (docs/mapping/exe_r2.md).
  */
-#include "common.h"
 
 typedef struct SVector {
     s16 vx, vy, vz, pad;

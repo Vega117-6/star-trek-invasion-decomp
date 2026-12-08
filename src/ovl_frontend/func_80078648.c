@@ -1,8 +1,8 @@
+#include "common.h"
 /** Frontend_DrawWidgets @ 0x80078648 (FRONTEND.OVL) [confirmed]
  * Adds the current buffer's DR_ENV and the primitives of every visible widget of the screen (flag bit 1 =
  * hidden), children included, to the OT (0x8001D06C)
  */
-#include "common.h"
 
 typedef struct Widget {
     u8 pad0[4];

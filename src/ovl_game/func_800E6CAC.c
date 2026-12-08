@@ -1,9 +1,9 @@
+#include "common.h"
 /** Beam_CheckCollisions @ 0x800E6CAC (GAME.OVL) [confirmed]
  * For each active beam without flag +8&0x400 calls Beam_HitTestObjects with object list 1 (ships), then for list
  * 4 objects tests the segments of beams owned by 0x60000 (players) with Math_SegmentIntersectsBox (half-side
  * 3000) and destroys them with Proj_DestroyProxy; called from Collision_UpdateAll.
  */
-#include "common.h"
 
 typedef struct Beam Beam;
 struct Beam {

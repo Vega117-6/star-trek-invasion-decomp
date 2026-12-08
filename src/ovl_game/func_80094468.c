@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_FireTurretAtSet @ 0x80094468 (GAME.OVL) [confirmed]
  * Randomly picks a type-1 hardpoint (psVar6[9]==1, table 8005C9EC) of the ship, transforms it to world space
  * and, for each live member of set param_2[1] (Mission_CollectSetAlive) within range *param_2 and in the cone
  * (dot > 300), calls Weapon_StartTurretBurst. Only caller Ai_UpdateScriptedFire.
  */
-#include "common.h"
 
 int abs(int);
 typedef struct Target { u8 pad0[0xC]; s8 alive; u8 pad1[7]; s32 x; s32 y; s32 z; } Target;

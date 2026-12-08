@@ -1,3 +1,4 @@
+#include "common.h"
 /** MuzzleFlash_DrawAll @ 0x800DBAB0 (GAME.OVL) [confirmed]
  * For the 4 active entries: if the ship is dead or the timer +6 is 0 it frees them; (only DAT_80058dcc==0)
  * timer-1, rotation +0xa += 0x28, 4 angles += speed. Does not draw if the camera is locked to the ship itself
@@ -9,7 +10,6 @@
  * POLY_G3 rays at random angles +0xc..; maximum 100 prims per flash, Gfx_AddPrimByDepth with the depth of the
  * center.
  */
-#include "common.h"
 
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;
 typedef struct { s32 vx, vy, vz, pad; } VECTOR;

@@ -1,7 +1,7 @@
+#include "common.h"
 /** MDEC_in @ 0x80091058 (FRONTEND.OVL) [confirmed]
  * PsyQ libpress: MDEC_in_sync, enables DMA0 in DPCR, MADR/BCR and starts the MDEC in channel
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Xa_LoadBank @ 0x80041894 (SLUS_009.24) [confirmed]
  * Read: Res_Load of the .XAD table, saves it in 0x800699D0[id] and writes the .XAR sector into it
  * (Res_GetSector). main uses it for the four XA banks.
  */
-#include "common.h"
 
 typedef struct ResHandle {
     s32 sector;     /* 0x00 */

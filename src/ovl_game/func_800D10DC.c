@@ -1,8 +1,8 @@
+#include "common.h"
 /** BorgTube_LinkElement @ 0x800D10DC (GAME.OVL) [confirmed]
  * Appends param_3 to the tail of the list headed by node+0x18 (nodes at tube+0xc step 0x1c), next +0x6c prev
  * +0x70, node index in +0x58; callers CreateElements and UpdateElementNode.
  */
-#include "common.h"
 
 void BorgTube_LinkElement(void *arg0, s32 arg1, void *arg2) {
     u8 *base = *(u8 **)((u8 *)arg0 + 0xC);

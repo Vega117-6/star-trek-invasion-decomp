@@ -1,10 +1,10 @@
+#include "common.h"
 /** Player_UpdateLockMode @ 0x800E3B3C (GAME.OVL) [confirmed]
  * Player mode +0x0C==1 (switch in Player_UpdateTargeting): counter +0x9C, lockmode state at
  * 8011E360+player*0x80, reads keys with Player_ReadFlightButtons, orbits the target (offset 8011E39C rotated
  * with target matrix +0x10C), Ai_ComputeBearing, collision radius Collision_SegmentVsShip, exits with
  * Player_DisableLockMode if the target is dead or beyond 3000 units.
  */
-#include "common.h"
 
 typedef struct {
     s16 m[3][3];

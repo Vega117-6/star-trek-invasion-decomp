@@ -1,7 +1,7 @@
+#include "common.h"
 /** SetDrawMove @ 0x80010B88 (SLUS_009.24) [confirmed]
  * PsyQ signature (ghidra_psx_ldr)
  */
-#include "common.h"
 
 typedef struct { short x, y, w, h; } RECT_;
 typedef struct { unsigned long tag; unsigned long code[5]; } DR_MOVE_;

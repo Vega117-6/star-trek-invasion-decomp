@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_TryRetargetFromOrder @ 0x800852C0 (GAME.OVL) [confirmed]
  * Reads the current order slot (ext+0x5C + ext+0x7A*0x24): Ai_AttackTargetInGroup(ship, slot+8, slot+0xC), then
  * Ai_EngageTarget(ship, 1); if no target is found, Ai_MoveShip and returns 0. Callers Ai_EndAttack and
  * Ai_UpdateAttackLargeShip.
  */
-#include "common.h"
 
 #define FIELD(p, t, off) (*(t *)((u8 *)(p) + (off)))
 

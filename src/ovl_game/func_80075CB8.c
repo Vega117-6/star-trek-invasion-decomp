@@ -1,9 +1,9 @@
+#include "common.h"
 /** Player_InitStates @ 0x80075CB8 (GAME.OVL) [confirmed]
  * Loop on 2 players (stride 0x1c0 from 8005bda8): +0x00=0x25800 +0x04=-0x8200 +0x08=0x1e00 +0x10=0x2800
  * +0x12=0x1e0 +0x14=+0x12*0x271/1000, energies +0x120/+0x124/+0x128=0xff00, +0xb6=player index,
  * +0x150=0x8011e1d0+200*i, calls Pad_ApplyControlConfig(i); called by Game_Main.
  */
-#include "common.h"
 
 typedef struct PlayerStateStride { s16 value; u8 padding[446]; } PlayerStateStride;
 extern void Pad_ApplyControlConfig(s32 a, s32 b, void *c);

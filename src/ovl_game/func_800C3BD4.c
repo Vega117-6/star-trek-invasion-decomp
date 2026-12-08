@@ -1,7 +1,7 @@
+#include "common.h"
 /** PauseMenu_ToggleObjectivesPanel @ 0x800C3BD4 (GAME.OVL) [confirmed]
  * Read: if key 0x4000 is pressed plays sound 10 and toggles 0x8011D8E6; called by PauseMenu_DrawObjectives.
  */
-#include "common.h"
 
 extern void Snd_Play(s32, s32);
 extern void *D_8011D8C0;

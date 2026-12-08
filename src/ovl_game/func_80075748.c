@@ -1,8 +1,8 @@
+#include "common.h"
 /** Proj_GetNearestIncoming @ 0x80075748 (GAME.OVL) [confirmed]
  * Read: for player param_1 discards projectiles with live byte +0 at zero (swap with last) and returns the
  * minimum Math_ApproxDistance3<<6 | 1, 0 if the list is empty; caller Game_Main.
  */
-#include "common.h"
 
 typedef struct Target {
     u8 alive;

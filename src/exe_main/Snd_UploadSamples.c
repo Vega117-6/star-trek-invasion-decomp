@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_UploadSamples @ 0x8003F458 (SLUS_009.24) [confirmed]
  * Read: for each resident sample allocates a node (Pool_Alloc(3)) and queues it in Snd_QueueTransfer. Called
  * from Snd_LoadBank.
  */
-#include "common.h"
 
 struct SndSampleRec {
     u16 targetOffset;

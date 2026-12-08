@@ -1,9 +1,9 @@
+#include "common.h"
 /** Settings_LoadFromGlobals @ 0x80076A88 (FRONTEND.OVL) [confirmed]
  * Copies the global options (volumes 0x8005BD18/1C/20, screen offset 0x8005BD50/52, 0x8005BD54-5A, pad
  * 0x8005BD2C/2E, dual play 0x8005BD30-4C, 0x8005BD64) into the ctx+0x10 block (0x800937E8); clears 0x8005BCFC
  * and 0x8005BD00
  */
-#include "common.h"
 
 extern void Snd_SetSfxVolume(u16);
 extern s32 D_8005BCFC;

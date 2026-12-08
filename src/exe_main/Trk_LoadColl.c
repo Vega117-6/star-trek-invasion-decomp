@@ -1,10 +1,10 @@
+#include "common.h"
 /** Trk_LoadColl @ 0x8002B460 (SLUS_009.24) [confirmed]
  * Handler of the COLL chunk (tag 0x4C4C4F43) called from Trk_Parse: allocates the 0x10-byte structure and fills
  * it with Trk_ParseColl. The destination depends on the slot flags (0x8005C9B0+0x800569EC*100): bit0 slot
  * (+0x1C), bit1/2 collision shared between meshes with the same id (+0x2C stride 0x30), otherwise part param_2
  * (+0x30 stride 0x3C).
  */
-#include "common.h"
 
 typedef struct CollRef {
     u8 pad0[0x22];

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_OrderAttachToParent @ 0x800ACAC4 (GAME.OVL) [confirmed]
  * Order 59: arg1 = parent ship -> Obj_AttachToParent(ship, parent); arg1 == -1 detaches it (flags 0x10000/0x80
  * according to obj+0x68/0x6C, rest) and Ai_FinishOrder. Both must be alive.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

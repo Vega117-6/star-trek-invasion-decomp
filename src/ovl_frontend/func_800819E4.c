@@ -1,8 +1,8 @@
+#include "common.h"
 /** DualAiMenu_StepBack3 @ 0x800819E4 (FRONTEND.OVL) [guessed]
  * RENAMED from StepAnimF: reverse step of StepForward3 (state 4 going down, see the lookup in the closing
  * switch).
  */
-#include "common.h"
 
 #define FIELD(T, p, off) (*(T *)((u8 *)(p) + (off)))
 

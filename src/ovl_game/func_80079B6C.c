@@ -1,9 +1,9 @@
+#include "common.h"
 /** Player_ReadAnalogStick @ 0x80079B6C (GAME.OVL) [confirmed]
  * For schemes 3/4/5 sets yaw (b3fe/a5c0) and pitch (ac24/b400) from the digital d-pad (0x80 left, 0x20 right,
  * 0x10 up, 0x40 down) or from bytes +4..+7 of 8005c2e8+player*0xc; the d-pad has priority and blocks the analog
  * sticks (ac14/ac10).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

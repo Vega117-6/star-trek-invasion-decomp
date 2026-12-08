@@ -1,7 +1,7 @@
+#include "common.h"
 /** Ai_OrderAttachBossMode0 @ 0x800AD938 (GAME.OVL) [confirmed]
  * Order 56: identical to 55 but Boss_Attach(obj,0); writes arg1 into +0x45 of the boss structure.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

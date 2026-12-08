@@ -1,9 +1,9 @@
+#include "common.h"
 /** BorgTube_CreateElements @ 0x800D2F40 (GAME.OVL) [confirmed]
  * Counts the elements from the node flags (0x40 0x80 0x400 0x800 0x8000 =1, 0x100 =2, 0x200 =4),
  * Mem_Alloc(n*0x78) in tube+0x50, count short tube+0x58, links to the nodes, RandRange(0,3) in +0x48, buffer
  * +0x74 (0x34 drone, 0x4c sphere)
  */
-#include "common.h"
 
 typedef struct BorgShip {
     u8 unused[0x160];

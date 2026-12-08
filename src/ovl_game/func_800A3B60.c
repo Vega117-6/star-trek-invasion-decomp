@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Cmd_EnterBorgLevelMode @ 0x800A3B60 (GAME.OVL) [confirmed]
  * Cmd 83, 0 args: 0x80058de4=1 = Borg level mode: read by Borg_UpdateLevel, Borg_DrawInterior,
  * Player_UpdateFlight, Ship_ApplyDamage; cleared by Borg_Shutdown, =2 in Borg_UpdateCoreDeathSequence. 2 uses,
  * MISS13 only.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

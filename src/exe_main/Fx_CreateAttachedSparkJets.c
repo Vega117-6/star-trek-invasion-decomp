@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_CreateAttachedSparkJets @ 0x80027560 (SLUS_009.24) [confirmed]
  * Obj_Create(0,0,0,0) with callback +0x40 = Fx_UpdateAttachedSparkJets and destructor +0x4C =
  * Fx_DestroyAttachedSparkJets; Mem_Alloc(0x248) at +0x9C: parent (param_1), local offset (param_2, 3 words at
@@ -6,7 +7,6 @@
  * Math_RandRange(1,param_5), jet duration +0x2A=10; no caller found in the decompile (neither in exe nor
  * overlay).
  */
-#include "common.h"
 
 typedef struct Jet {
     s32 pad[5];

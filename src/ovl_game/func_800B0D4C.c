@@ -1,9 +1,9 @@
+#include "common.h"
 /** Weapon_OnWarheadHitSplit @ 0x800B0D4C (GAME.OVL) [confirmed]
  * Read and verified: 800b122c case 0x12 (TRILITHIUM WARHEAD) installs +0x54; flash on the ship, 3 children
  * Proj_Alloc(owner,9,0x18) with trail 0x208080, directions from table 80116AF4 (SVECTOR x3) rotated by the
  * parent's matrix, speed of entry 24 +0x04 (8011C308+0x4E4), sound 0x45.
  */
-#include "common.h"
 
 typedef struct Ship {
     u8 pad00[0x164];

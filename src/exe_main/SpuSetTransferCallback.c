@@ -1,7 +1,7 @@
+#include "common.h"
 /** SpuSetTransferCallback @ 0x8004E890 (SLUS_009.24) [confirmed]
  * Stores the callback 0x80056468 used by SpuWrite/SpuRead
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

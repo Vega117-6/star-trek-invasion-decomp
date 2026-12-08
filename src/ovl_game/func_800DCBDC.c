@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_DrawAttachedGlow @ 0x800DCBDC (GAME.OVL) [confirmed]
  * Fan-shaped glow attached to an object: param_1 is a beam (Beam_UpdatePlayerType1 800ec2a4, only caller);
  * position = matrix param_1+0x18 applied to offset +0x1c plus owner position (+0x14, or +0x20 if flag
@@ -7,7 +8,6 @@
  * UV from sprite g8011df00 (atlas+0x1140) +/-10 with bytes +0xb4..0xb9 of the beam. Average depth of the points.
  * Correction to the previous note: these are GT3 triangles, not quads.
  */
-#include "common.h"
 
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;
 typedef struct { s32 vx, vy, vz, pad; } VECTOR;

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_FireAtLargeTarget @ 0x800BF6BC (GAME.OVL) [confirmed]
  * For capital targets: below half hull tries Ai_RunRandomActionByMask(0x258000) 1 time in 8, then
  * Ai_ChooseWeaponIndex; above, fires only within 4x the target's radius (2x if obj+0x54+0x6C == 1, otherwise 7
  * times in 8 it does not fire); then Ai_FireWeapon.
  */
-#include "common.h"
 
 s32 Ai_ChooseWeaponIndex(s32, u8 *, void *);
 void Ai_FireWeapon(void *, s32, u8, s32, s32);

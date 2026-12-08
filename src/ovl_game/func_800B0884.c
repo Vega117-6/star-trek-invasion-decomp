@@ -1,9 +1,9 @@
+#include "common.h"
 /** Weapon_FireAllHardpoints @ 0x800B0884 (GAME.OVL) [confirmed]
  * Read: for each hardpoint of the ship type (8011C2FC+class*0x44, +0x28 list, +0x2C count) with the weapon-id
  * bit calls Ship_GetHardpointPos and Projectile_SpawnFromHardpoint(ship,target,pos,dir,id,9,0);
  * WeaponType_CanFire for AI, for players uses 8005BDC4 and colours 80115EE4/E8.
  */
-#include "common.h"
 
 typedef struct { s32 v[4]; } Vec4;
 typedef struct { s32 x, y, z; } Vec3;

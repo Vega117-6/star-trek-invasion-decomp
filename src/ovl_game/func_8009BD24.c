@@ -1,10 +1,10 @@
+#include "common.h"
 /** Cutscene_UpdateCameraMatrix @ 0x8009BD24 (GAME.OVL) [guessed]
  * Computes only the orientation for MODE 4 (cam+0x98==4): path = linear interpolation of the 9 elements between
  * R(rot start_obj) and R(rot end_obj) (rot of the record, Math_RotateMatrixYXZ), then Math_OrthonormalizeMatrix;
  * fixed camera = entity matrix or R(rot) of the record, or LookAt toward the target without entity. Not called
  * in modes 2 and 3 (Cam_Update does them). docs/cutscenes.md 3.6
  */
-#include "common.h"
 
 typedef struct Vec3 { s32 x, y, z; } Vec3;
 

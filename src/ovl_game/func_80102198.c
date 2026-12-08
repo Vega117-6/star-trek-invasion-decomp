@@ -1,9 +1,9 @@
+#include "common.h"
 /** BorgTube_UpdateSpinner @ 0x80102198 (GAME.OVL) [confirmed]
  * Update (+0x48) of the active bgtutu: state machine on +0x8a (0 init, 1 sweeps a 0x60 ray in Y with
  * Borg_RaycastNearestHit and locks onto the player within 100000, 2 fade and Ai_TryFireAtPlayerDefault); active
  * within 150000.
  */
-#include "common.h"
 
 typedef struct Vec4 {
     s32 x;

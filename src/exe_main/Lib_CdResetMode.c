@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_CdResetMode @ 0x800442CC (SLUS_009.24) [confirmed]
  * Read: mode 2 -> CD_initintr; otherwise CD_init, and with mode 1 also CD_initvol; semantics of libcd's
  * CdReset(mode); not renamed because 0x800441C0 already calls CdReset.
  */
-#include "common.h"
 
 int CD_init(void);
 int CD_initintr(void);

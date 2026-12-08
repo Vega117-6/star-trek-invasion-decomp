@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ship_UpdateMotion @ 0x800A7084 (GAME.OVL) [confirmed]
  * Read: moves +0x60..68 toward +0x54..5c with step +0x94, accumulates +0x2c..34 and writes angles
  * +0xe/+0x10/+0x12 on 8-bit carry, moves ext+0x2c toward ext+0x28 with step +0x98; caller
  * Ship_UpdateBreakApartController.
  */
-#include "common.h"
 
 typedef struct ShipObj {
     u8 pad0[0x28];

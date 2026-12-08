@@ -1,8 +1,8 @@
+#include "common.h"
 /** Cd_Cancel @ 0x80040030 (SLUS_009.24) [confirmed]
  * Read: flag 8 on the request (handle resolved with Pool_FromHandle, or the head) and, if it is the one in
  * progress, waits for state 2. Many callers (audio menu, Movie_Stop, Music_Play).
  */
-#include "common.h"
 
 void *D_80056C48;
 

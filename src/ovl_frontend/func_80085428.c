@@ -1,8 +1,8 @@
+#include "common.h"
 /** Text_SetRevealSpeed @ 0x80085428 (FRONTEND.OVL) [confirmed]
  * Counts the characters of the string pointed to by 0x800AB2F4 and writes 0x80093DA4 =
  * (length/param)*0x10000/60; callers Screen_Briefing_Handler and Screen_Debrief_Handler
  */
-#include "common.h"
 
 extern s8 *D_800AB2F4;
 extern s32 D_80093DA4;

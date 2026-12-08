@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_McrdAcceptEvent @ 0x80091A38 (FRONTEND.OVL) [confirmed]
  * Read: state 0 queues Lib_McrdExistEvent; if the card is new (code 3) _card_clear + _card_load with HW/SW wait;
  * queued by MemCardAccept.
  */
-#include "common.h"
 
 typedef struct McEvent { s32 busy; s32 result; s32 step; s32 chan; } McEvent;
 extern volatile McEvent D_800AFBC8;

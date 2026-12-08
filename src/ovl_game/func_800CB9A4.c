@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_RecoverVoices @ 0x800CB9A4 (GAME.OVL) [confirmed]
  * Read: if 0x80058CE4>0 and a voice allocation failed (0x80117034) or the used pool nodes (0x80056C04) >100,
  * does Snd_KeyOffAllVoices + Snd_RestartAllLoops.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

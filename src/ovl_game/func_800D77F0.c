@@ -1,3 +1,4 @@
+#include "common.h"
 /** Trail_Init @ 0x800D77F0 (GAME.OVL) [confirmed]
  * Mem_Alloc(0x1b30)=30 trails x 0xe8 bytes in g8011e0f4 (zeroes +0 and flag +0x28), zeroes the circular index
  * g8011e0e4; then 26 Gfx_SetSpriteFromAtlas(DAT_80056b68+off) into the 16-byte descriptors: g8011def0
@@ -6,7 +7,6 @@
  * Fx_DrawFlareSprite flare), e0c0, e0d0; then computes reduced UV variants (df50..df6c, e080..e0ac). Called from
  * Fx_InitAll.
  */
-#include "common.h"
 
 typedef struct { u8 b[16]; } Sprite;
 typedef struct { s16 active; s16 pad[19]; s16 flag; s8 rest[0xE8 - 0x2A]; } TrailSlot;

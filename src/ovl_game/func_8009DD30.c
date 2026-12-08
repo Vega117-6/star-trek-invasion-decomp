@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_Op_Or @ 0x8009DD30 (GAME.OVL) [confirmed]
  * Opcode 32: logical or.
  */
-#include "common.h"
 
 extern s32 *D_8011D558;
 extern u8 *D_8011D578;

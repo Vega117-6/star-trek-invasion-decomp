@@ -1,8 +1,8 @@
+#include "common.h"
 /** Movie_DecodeNextFrame @ 0x8009093C (FRONTEND.OVL) [confirmed]
  * Takes the next video sector (Movie_GetNextFrame), alternates the RL buffer and decodes it with DecDCTvlc, then
  * frees the sector (0x800475E0)
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

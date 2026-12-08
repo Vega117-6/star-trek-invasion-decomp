@@ -1,7 +1,7 @@
+#include "common.h"
 /** SplitScreenMenu_InitTitleWidget @ 0x800803C4 (FRONTEND.OVL) [confirmed]
  * Read: Tween_InitSlideFromLeft(8,0) + highlight + WidgetAnim_Position; title (widget 241).
  */
-#include "common.h"
 
 /* identical to DualTimeLimit_InitTitleWidget (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ship_LocalXZToWorldTrackNearest @ 0x80083344 (GAME.OVL) [confirmed]
  * Read: local point (x,0,z) rotated with +0x10c and + pos +0x14 into param_2; if param_7 is not null updates the
  * minimum distance (*param_7) from param_6 and the short id (*param_8) if better: used to choose the nearest
  * orbit point.
  */
-#include "common.h"
 
 typedef struct { s32 vx, vy, vz, pad; } VECTOR;
 extern void ApplyMatrixLV(void *matrix, void *in, void *out);

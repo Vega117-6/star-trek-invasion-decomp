@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ship_GetNthHardpointOfType @ 0x800845C4 (GAME.OVL) [confirmed]
  * Read: scans the type masks type+0x28 (stride 0x10, byte count type+0x2c), counts those with bit param_3 and at
  * the param_5-th calls Ship_GetHardpointPosEx; returns the index.
  */
-#include "common.h"
 
 s32 Ship_GetHardpointLocalPosUnscaled(void *owner, s32 index, void *out, s32 flags);
 

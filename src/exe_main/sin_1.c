@@ -1,7 +1,7 @@
+#include "common.h"
 /** sin_1 @ 0x8004906C (SLUS_009.24) [confirmed]
  * PsyQ signature (ghidra_psx_ldr)
  */
-#include "common.h"
 
 extern s16 D_800511B0[];
 

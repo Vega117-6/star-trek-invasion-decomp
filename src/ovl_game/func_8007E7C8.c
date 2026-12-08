@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_StartPathFlight @ 0x8007E7C8 (GAME.OVL) [confirmed]
  * Ai_InitPathFollow + writes start/end points in obj+0x54+0x40/+0x50, builds the spline
  * (Path_BuildSplineControls) and final matrix (Path_BuildNodeOrientation/MulMatrix0), then Ai_PlanPathBraking
  * and Ai_UpdatePathAimPoint. Callers: Ai_StartPathToRandomNode, Ai_StartRangePathLeg.
  */
-#include "common.h"
 
 typedef struct V4 { s32 x, y, z, w; } V4;
 typedef struct PathData {

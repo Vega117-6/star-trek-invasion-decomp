@@ -1,8 +1,8 @@
+#include "common.h"
 /** Screen_Audio_Handler @ 0x8007A41C (FRONTEND.OVL) [confirmed]
  * Handler of screen 3 (descriptor 0x800978A4): music Cd_Cancel input (ctx+0x20) and AudioMenu_Open; then
  * AudioMenu_MoveCursor/AdjustVolume/Apply/Close, returns to 2.
  */
-#include "common.h"
 
 typedef struct AudioMenu {
     u8 pad0[0x14];

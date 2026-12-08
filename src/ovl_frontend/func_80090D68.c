@@ -1,8 +1,8 @@
+#include "common.h"
 /** DecDCTPutEnv @ 0x80090D68 (FRONTEND.OVL) [guessed]
  * libpress: copies two 64-byte quantization tables (iq_y, iq_c) to 0x800997B0/0x800997F0 and sends them with
  * MDEC_in (0x800997AC and 0x80099830, 0x20 words each); returns the argument as DecDCTPutEnv.
  */
-#include "common.h"
 
 extern u32 D_800997AC[];
 extern u32 D_800997B0[];

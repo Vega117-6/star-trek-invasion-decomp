@@ -1,8 +1,8 @@
+#include "common.h"
 /** Borg_UpdateStateCoreBattle @ 0x800D252C (GAME.OVL) [confirmed]
  * State 5: if 8011de62==-1 (exited the tube) Borg_DetachAllParts, BorgTube_CloseDoor on door 8011de0c+0x38 with
  * flag 0x20 and ->2; if node<0x67 Borg_EndCoreBattle and ->4; otherwise stays at 5.
  */
-#include "common.h"
 
 extern u8 D_8011DE08[];
 extern u8 *D_8011DE0C;

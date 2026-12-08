@@ -1,8 +1,8 @@
+#include "common.h"
 /** SplitScreenMenu_InitItemWidget @ 0x80080570 (FRONTEND.OVL) [confirmed]
  * Init of widgets 245/246 = entries 0xF5/0xF6 of screen 15: Tween_InitGrow + blink parameters,
  * WidgetAnim_SizeSelectable.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_OrderSetRadarVisible @ 0x800AB468 (GAME.OVL) [confirmed]
  * Order 37: sets/clears obj+0xFC&0x8000; Radar_Draw requires (+0xFC & 0x8010) == 0x8000 to draw the ship
  * (800A5288 line 46).
  */
-#include "common.h"
 
 extern s32 Ai_IsPlacedObjectAlive(void *placed);
 extern void Ai_FinishOrder(void *obj);

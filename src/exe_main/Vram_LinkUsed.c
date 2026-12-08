@@ -1,7 +1,7 @@
+#include "common.h"
 /** Vram_LinkUsed @ 0x8003D040 (SLUS_009.24) [confirmed]
  * Increments the page's used counter and inserts the node at the head of the used list 0x80056C20.
  */
-#include "common.h"
 
 extern u8 D_80069748[];
 void *D_80056C20;

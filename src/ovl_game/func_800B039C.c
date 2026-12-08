@@ -1,9 +1,9 @@
+#include "common.h"
 /** Weapon_StartEntityDetonation @ 0x800B039C (GAME.OVL) [confirmed]
  * Disassembled (absent from the index): if +0x166 < 2 sets it to 2 (detonation state), +0x58=0x2300, +0x5c=100,
  * clears +0xb8 and +0xd8; installed in +0x50 by Weapon_InitMineEntity and read by Weapon_DrawMineEntity
  * (+0x166==2 = glow).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

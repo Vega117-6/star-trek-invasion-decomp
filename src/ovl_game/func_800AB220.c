@@ -1,7 +1,7 @@
+#include "common.h"
 /** Ai_OrderSetPartInvulnerable @ 0x800AB220 (GAME.OVL) [confirmed]
  * Order 35: sets/clears bit arg1 of the mask ext+0xA0 (immunity per weapon type/part, ships.md §5.2).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Player_DestroyTurretShip @ 0x800DF490 (GAME.OVL) [confirmed]
  * Destructor +0x4C installed by Mission_SpawnPlayerTurret: zeroes the model index obj+0x160 and calls
  * Obj_Destroy.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

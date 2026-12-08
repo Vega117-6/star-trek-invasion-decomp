@@ -1,8 +1,8 @@
+#include "common.h"
 /** Pickup_ApplyCloak @ 0x800F6DC8 (GAME.OVL) [confirmed]
  * Effect (entry+0xC) of entry 2 of table 80119568 (TRK 169, message 80 PICKUP: CLOAK): Weapon_BuildSecondaryList
  * with mask 0x8000000 (bit 27 CLOAKING DEVICE, or ammo if already owned) and Ship_ScanHardpointsForWeapon.
  */
-#include "common.h"
 
 extern s32 Weapon_BuildSecondaryList(s32, void *, s32, void *);
 extern s32 Ship_ScanHardpointsNoOp(void **, s32, s32);

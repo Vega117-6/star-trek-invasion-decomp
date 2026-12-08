@@ -1,8 +1,8 @@
+#include "common.h"
 /** Mission_PostLoadInit @ 0x8009777C (GAME.OVL) [confirmed]
  * Game_Main line 146, after Mission_LoadExtraModels: Path_BuildAllSegments (paths), Script_UpdateThreads (first
  * pass of the threads) and Hud_SelectLayout (cockpit style). Order verified.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

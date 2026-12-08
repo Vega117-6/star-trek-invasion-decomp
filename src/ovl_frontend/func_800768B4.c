@@ -1,8 +1,8 @@
+#include "common.h"
 /** Frontend_WaitPadsReady @ 0x800768B4 (FRONTEND.OVL) [confirmed]
  * Read: for ports 0x10 and 0 calls PadSetMainMode(port,1,2) up to 10 times with VSync(0) until it succeeds;
  * called from Frontend_Main.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

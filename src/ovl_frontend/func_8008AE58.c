@@ -1,9 +1,9 @@
+#include "common.h"
 /** StarMap_DrawMissionRegions @ 0x8008AE58 (FRONTEND.OVL) [confirmed]
  * Partly read: Color_StepFade of the colors, rotation and light matrices; for 35 regions (14 if difficulty
  * option +4 is 0) transforms the vertices and draws outlines and fills (StarMap_DrawRegionOutline/Fill),
  * distinguishing selected / completed (Campaign_IsMissionCompleted) / locked.
  */
-#include "common.h"
 
 typedef struct {
     s16 m[3][3];

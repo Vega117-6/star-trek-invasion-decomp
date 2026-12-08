@@ -1,9 +1,9 @@
+#include "common.h"
 /** Boss_UpdateEnergyNet @ 0x80101844 (GAME.OVL) [confirmed]
  * Switch on net+8: 0 chase, 1 inflate (+0x53/frame up to 0x30D4), 2 approach, 3 capture (player held in
  * position, shaking, Ship_ApplyDamage after 0x30C frames, end at 0x385), 4 deflate, 5 Obj_Destroy and zeroes
  * 80058E00/8011FCCC/8011FC98; draws with Fx_DrawEnergyNet.
  */
-#include "common.h"
 
 typedef struct Vec4 { s32 x, y, z, w; } Vec4;
 

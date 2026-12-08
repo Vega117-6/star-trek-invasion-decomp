@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ship_GetHullPointToward @ 0x800B3F80 (GAME.OVL) [confirmed]
  * Read: uses table 8005c9b0/8005c9b8[type*100], direction in local space with ApplyTransposeMatrixLV, switch on
  * the axis (0..5), grid indices in 8011d748/d74a, then Ship_TransformHullPoint (grid stride 0x11 verified).
  */
-#include "common.h"
 
 typedef struct HullDef {
     s16 kind;

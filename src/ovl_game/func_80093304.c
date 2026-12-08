@@ -1,9 +1,9 @@
+#include "common.h"
 /** Path_InitSegment @ 0x80093304 (GAME.OVL) [confirmed]
  * From node 0x44 copies endpoints (+8, +0x14) into seg+0/+0x10 and tangents (+0x28 *10, +0x34 *-10) into
  * seg+0x20/+0x30, then orientation matrices (LookAt/MatrixFromTwoVectors) at seg+0x70, +0x90, +0xb0; also called
  * by Ai_InitPathFollow and Ai_StartRangePathLeg.
  */
-#include "common.h"
 
 extern s32 Math_GetNormalizedDeltaY(s32 *a, s32 *b);
 extern void Ai_GetPathPoint(void *seg, s32 *out, s32 index, s32 flag);

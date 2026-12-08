@@ -1,7 +1,7 @@
+#include "common.h"
 /** PadSelectMenu_InitPanelWidget @ 0x80083DCC (FRONTEND.OVL) [confirmed]
  * Read: Tween_InitGrow(10,0), Widget_SetAnchor(0,2), WidgetAnim_Size; init of the PadSelect screen panel widget.
  */
-#include "common.h"
 
 /* identical to DualBlastUnits_InitPanelWidget (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

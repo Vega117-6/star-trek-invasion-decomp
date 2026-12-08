@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_ResetSparkTrails @ 0x800AEAAC (GAME.OVL) [confirmed]
  * Renamed: does not empty the pool; if DAT_800569BC!=0 clears bytes +0x12/+0x13 (previous-screen-position valid
  * flag per viewport, read by Fx_DrawSparkLines, which draws the line from the saved position at +0x14/+0x18 only
@@ -5,7 +6,6 @@
  * purpose). Called by Cutscene_Start/End, Game_Main, Versus_PlacePlayerShip; the reason for the DAT_800569BC!=0
  * test is unclear.
  */
-#include "common.h"
 
 typedef struct Spark {
     u8 pad0[0x12];

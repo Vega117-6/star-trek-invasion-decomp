@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_AddHardpointGlow @ 0x80113640 (GAME.OVL) [confirmed]
  * Param (pos*, dir*, color, size). Called by Fx_EmitHardpointGlows. With probability 1/4 (xorshift & 3 == 0)
  * launches a spark jet Fx_SpawnSparkJet(pos, dir, 0x10, 0x80, 0xA22+(rand&0xF), 0xF, 0x400); then dir >>= 2 and
@@ -5,7 +6,6 @@
  * 0x8800), (size/8 + rand&0x7F, (color & 0xFFFFFC) | 0xFF00), shifting pos by -dir between each. Does not emit
  * primitives directly: primitives come from the Fx_AddSprite sprite system.
  */
-#include "common.h"
 
 s32 Fx_QueueGlowDisc(s32, s32, s32, s32);
 s32 Fx_SpawnSparkJet(s32, void *, s32, s32, s32, s32, s32);

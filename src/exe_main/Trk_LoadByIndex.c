@@ -1,8 +1,8 @@
+#include "common.h"
 /** Trk_LoadByIndex @ 0x8002B038 (SLUS_009.24) [confirmed]
  * Res_Load(idx,0,1) + Trk_Parse with the name from table 0x8004E8D0, then frees the buffer (FUN_8003D470);
  * returns the model slot.
  */
-#include "common.h"
 
 void Mem_Free(void *);
 s32 Res_Load(s32, s32, s32);

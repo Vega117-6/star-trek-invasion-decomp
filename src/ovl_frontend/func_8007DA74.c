@@ -1,7 +1,7 @@
+#include "common.h"
 /** Databank_ToggleWidgets @ 0x8007DA74 (FRONTEND.OVL) [confirmed]
  * Read: toggles bit 2 (hidden) on the six widgets of Databank_Close.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

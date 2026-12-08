@@ -1,8 +1,8 @@
+#include "common.h"
 /** Screen_ScreenAdjust_Handler @ 0x8007DD30 (FRONTEND.OVL) [confirmed]
  * Handler of screen 4 (descriptor 0x800979E0): enters Pool_Alloc(6) with the x/y offset from options+0x10/+0x12,
  * then ScreenAdjust_HandleInput/Restore/ApplyAndClose, exit Pool_Free.
  */
-#include "common.h"
 
 typedef struct { u8 pad[0x10]; u16 width; u16 height; } ScreenInfo;
 typedef struct {

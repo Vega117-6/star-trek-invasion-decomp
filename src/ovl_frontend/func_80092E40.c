@@ -1,8 +1,8 @@
+#include "common.h"
 /** MemCardUnformat @ 0x80092E40 (FRONTEND.OVL) [guessed]
  * libmcrd (chan): writes 128 bytes of 0xFF to sectors 0..14 with _new_card/_card_write and HW event wait; string
  * Access Denied. : system busy. Twin of MemCardFormat (0x80092DB4).
  */
-#include "common.h"
 
 void Lib_McrdClearEvents(void);
 s32 Lib_McrdWaitHwEvent(void);
@@ -34,4 +34,4 @@ s32 MemCardUnformat(s32 chan) {
     }
     return 1;
 }
-void CD_cw(void) {}
+void CD_cw(void);

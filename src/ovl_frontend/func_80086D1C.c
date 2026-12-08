@@ -1,8 +1,8 @@
+#include "common.h"
 /** MemCardMenu_GetReturnScreen @ 0x80086D1C (FRONTEND.OVL) [confirmed]
  * Read: returns 0x800ABF1E (return screen set before entering the memory card menu, fe.md); called from
  * Screen_MemCard_Handler and Screen_HiScoreSave_Handler.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

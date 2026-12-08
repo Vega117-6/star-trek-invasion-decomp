@@ -1,8 +1,8 @@
+#include "common.h"
 /** Cutscene_Abort @ 0x80085A14 (GAME.OVL) [confirmed]
  * Clears active, 80059044, the queue (8011C36E/70/72) and 8011C544, then Cutscene_End. No CameraReached. Called
  * by Cutscene_UpdateSkip and Script_Cmd_EndCutscene (modes 0 with empty queue and 2).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

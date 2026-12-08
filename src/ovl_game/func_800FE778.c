@@ -1,8 +1,8 @@
+#include "common.h"
 /** Boss_Update @ 0x800FE778 (GAME.OVL) [confirmed]
  * Per-frame callback in obj+0x48: state machine 0-0xD on obj+0x9A (wait, part selection, rays, parasites, fall),
  * sinusoidal sway on pos and Ai_FinishOrder if player 80115ED4 is null; energy net at the end.
  */
-#include "common.h"
 
 typedef struct { s32 vx, vy, vz, pad; } VECTOR;
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;

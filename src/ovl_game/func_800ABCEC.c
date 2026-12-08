@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_OrderSetGlowLevel @ 0x800ABCEC (GAME.OVL) [confirmed]
  * Order 46 (F039): ext+0x08+2*channel and ext+0x18+2*channel = level arg2 (0..0xFFF), channel arg1 0..5 or 9 =
  * all six.
  */
-#include "common.h"
 
 extern void Ai_FinishOrder(s32 *, s32);
 extern s32 Ai_IsPlacedObjectAlive(void *);

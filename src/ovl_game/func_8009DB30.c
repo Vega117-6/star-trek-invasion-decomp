@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_Op_SubAssign @ 0x8009DB30 (GAME.OVL) [confirmed]
  * Opcode 24: *lvalue -= top.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

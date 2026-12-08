@@ -1,8 +1,8 @@
+#include "common.h"
 /** Math_AddScaledZAxis @ 0x80081580 (GAME.OVL) [confirmed]
  * param_2 += Z column of MATRIX param_1 (shorts +4,+0xa,+0x10) * (param_3>>6) >>6; called by
  * Ai_ComputeAvoidPoint, Ai_SetEvadeWaypoint, Ai_UpdateStrafeTargetOrder to shift a point along the forward axis.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

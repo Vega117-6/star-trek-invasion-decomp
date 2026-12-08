@@ -1,7 +1,7 @@
+#include "common.h"
 /** Text_ReadLine @ 0x800AECD8 (GAME.OVL) [confirmed]
  * Copies characters up to NUL, 0x1a, LF or CR and terminates the string.
  */
-#include "common.h"
 
 u8 *Text_ReadLine(u8 *src, u8 *dst) {
     u8 *p = src;

@@ -1,8 +1,8 @@
+#include "common.h"
 /** EnergyMenu_InitItemWidget @ 0x8007BFC4 (FRONTEND.OVL) [confirmed]
  * Read: Tween_InitSlideFromRight(10,0x1E) + highlight + WidgetAnim_PositionSelectable; the three entries
  * (widgets 136-138).
  */
-#include "common.h"
 
 /* identical to DifficultyMenu_InitItemWidget (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

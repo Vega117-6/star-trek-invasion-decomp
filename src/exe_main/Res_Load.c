@@ -1,10 +1,10 @@
+#include "common.h"
 /** Res_Load @ 0x80040FB8 (SLUS_009.24) [confirmed]
  * Res_Load(index, dest, alloc_top): if dest=0 allocates (byte+0x7FF)&~0x7FF with Mem_Alloc (Mem_AllocTop if
  * alloc_top!=0), reads with Cd_ReadStart and waits for Cd_ReadStatus==2; main uses it to load the overlays at
  * 0x8006C268. TOC entry from Res_GetEntry: pointer to the table at 0x8004FA74, 8 bytes per index; names at
  * 0x8004E8D0. Entry filter of the package invasion.mission-override (F053).
  */
-#include "common.h"
 
 extern s32 Cd_ReadStart(s32, s32, s32, s32);
 extern s32 Cd_ReadStatus(s32);

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Screen_Energy_Handler @ 0x8007BB6C (FRONTEND.OVL) [confirmed]
  * Handler of screen 7 (descriptor 0x80097AA8): entry from table 0x80093962[options+5], Menu_CycleItem on
  * 0x80093960, EnergyMenu_Apply/Close, returns to 2.
  */
-#include "common.h"
 
 typedef struct EnergyCfg {
     u8 pad0[5];

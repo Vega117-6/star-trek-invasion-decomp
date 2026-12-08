@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_DrawSunCore @ 0x80023E2C (SLUS_009.24) [confirmed]
  * renamed: it is not the corona but the solid core of the sun; queues 16 opaque POLY_F3 (tag 4 words, code 0x20)
  * as a fan from the screen centre through the 17 points of ring 0 of Fx_CreateSun (radius size/2*0x28>>12,
@@ -5,7 +6,6 @@
  * OT slot DAT_80056b1c+0x305C (index 0xC17) with Gfx_AddPrimLen; CPU position (added to the screen point); rings
  * 1-3 are drawn by Fx_DrawSunGlowRings.
  */
-#include "common.h"
 
 typedef struct { s16 x, y; } Vec2s;
 typedef struct { s16 x, y, pad[2]; } Ent;

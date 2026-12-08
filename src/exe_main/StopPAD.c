@@ -1,7 +1,7 @@
+#include "common.h"
 /** StopPAD @ 0x80043B6C (SLUS_009.24) [guessed]
  * Lib_PadKernelJump2, StopPAD2, Lib_IntRP1Remove, 0x8004FB30=0: libapi wrapper of StopPAD.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

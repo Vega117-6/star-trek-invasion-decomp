@@ -1,9 +1,9 @@
+#include "common.h"
 /** Collision_GetProbePoints @ 0x800B7198 (GAME.OVL) [confirmed]
  * Rotates the 8011D808 directions of 8011D770 with the ship matrix +0x10C (ApplyMatrixLV) and scales them by
  * 80116D94>>12 around ship+0x14: probe points written to param_1 (16 bytes each); sole caller
  * Collision_ShipVsShip.
  */
-#include "common.h"
 
 typedef struct CollisionProbeSource {
     s32 unk00[5];

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Boss_InitParts @ 0x801001B4 (GAME.OVL) [confirmed]
  * For k=0..5: part[table 8011A048[k]].flags ^= 3, part[table 8011A040[k]].flags |= 8 and +8 (life) = ship type
  * table 0x8011C2FC[model]*0x44+0x3C, +0xC = index; parts array obj+0x144.
  */
-#include "common.h"
 
 extern u8 D_8011A040[];
 extern u8 D_8011A048[];

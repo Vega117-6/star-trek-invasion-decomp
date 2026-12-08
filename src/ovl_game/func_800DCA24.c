@@ -1,9 +1,9 @@
+#include "common.h"
 /** Cam_StartDecayingShake @ 0x800DCA24 (GAME.OVL) [confirmed]
  * If 8011C36C==0 creates or reuses the object 0x80058CBC with callback +0x48=Cam_UpdateDecayingShake, +0x54
  * amplitude=param_1<<8, +0xB8 duration=param_2 frames, +0x58 decrement=amplitude/duration; only caller
  * Weapon_FireChargedEnhancedPolaron.
  */
-#include "common.h"
 
 void *Obj_Create(s32, s32, s32, s32, s32);
 void Cam_UpdateDecayingShake(void *obj);

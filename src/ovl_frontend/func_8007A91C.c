@@ -1,8 +1,8 @@
+#include "common.h"
 /** AudioMenu_MoveCursor @ 0x8007A91C (FRONTEND.OVL) [confirmed]
  * Partly read: on the entry left (0x59/0x5C/0x5F) stops the preview (Snd_Stop/Cd_Cancel), Menu_CycleItem and
  * starts the preview of the new entry with Snd_Play/Xa_Play.
  */
-#include "common.h"
 
 typedef struct Sub { u8 pad0[4]; s32 f4; u8 pad8[8]; s32 f10; u8 pad14[4]; s32 f18; s16 f1C; s16 max; } Sub;
 typedef struct Ent { u8 pad0[4]; u16 flags; u8 pad6[0xA]; Sub *sub; } Ent;

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_OrderSetSpin @ 0x800AA314 (GAME.OVL) [confirmed]
  * Order 26: rotation speeds obj+4/+6/+8 = arg1..arg3 (with arg4 != 0: target angles ext+0x178..0x17C and
  * obj+0x104|=0x1000000); with arg1..3 all zero creates an Ai_UpdateSpinDown object that gradually zeroes them.
  */
-#include "common.h"
 
 typedef struct ShipData ShipData;
 

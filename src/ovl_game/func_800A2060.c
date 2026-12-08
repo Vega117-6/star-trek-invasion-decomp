@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_IsCurrentOrder @ 0x800A2060 (GAME.OVL) [confirmed]
  * Command 31 (2 args), 0 uses in the DSMs: Ai_IsCurrentOrder 800a2088 returns 1 if the ship is alive and its
  * type (short +0 of the 0x24 record at order-list index +0x60) equals arg1, otherwise 0xFFFF.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

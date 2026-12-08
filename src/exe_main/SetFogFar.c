@@ -1,7 +1,7 @@
+#include "common.h"
 /** SetFogFar @ 0x800491A0 (SLUS_009.24) [confirmed]
  * PsyQ signature (ghidra_psx_ldr)
  */
-#include "common.h"
 
 extern void SetDQA(s32);
 extern void SetDQB(s32);

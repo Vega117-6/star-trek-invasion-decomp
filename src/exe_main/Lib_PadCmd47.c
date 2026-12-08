@@ -1,7 +1,7 @@
+#include "common.h"
 /** Lib_PadCmd47 @ 0x8004C6F0 (SLUS_009.24) [confirmed]
  * Read: writes 0x47 to +0x36 with one parameter in +0x24.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

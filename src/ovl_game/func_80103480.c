@@ -1,8 +1,8 @@
+#include "common.h"
 /** BorgTube_RandomizeElementPos @ 0x80103480 (GAME.OVL) [confirmed]
  * If the node vector +0x10..0x14 is null writes base + random (xorshift 8005695c) modulo the amplitude into
  * element +0x24/+0x28/+0x2c (500 and 250 in CreateElements, only for the spheres)
  */
-#include "common.h"
 
 extern s32 g_RandomSeed;
 

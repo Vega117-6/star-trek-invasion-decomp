@@ -1,9 +1,9 @@
+#include "common.h"
 /** Asteroid_CollideShip @ 0x800C61D0 (GAME.OVL) [confirmed]
  * From Collision_UpdateAll: for each node with +0x58!=0, +0xC<25000 and scale<5, radius max(3000,+0x10); if the
  * ship is inside (cube, then Math_ApproxDistance3) adds (ship pos - node pos)*10 to speed +0x2C..0x34,
  * Player_ResetThrust, Pad_RumbleOnImpact and Collision_PlayBumpFeedback.
  */
-#include "common.h"
 
 typedef struct Ship {
     u8 pad0[0x14];

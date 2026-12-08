@@ -1,10 +1,10 @@
+#include "common.h"
 /** Flash_Init @ 0x800D8FF4 (GAME.OVL) [confirmed]
  * Mem_Alloc(0x380)=16 entries x 0x38 in g8011de6c; per entry +0=0 (free), rotation speed +0x18 random (even
  * entries -100..-50, odd 50..100), angle +0x14 random 0..0xfff; zeroes index g8011881c; precomputes in g8011de78
  * 15 vertices (stride 8 bytes x,y,z,pad) of a star: radius=(rsin(i*0x4000/15 & 0xfff)>>2)+0x1000 (4 lobes),
  * x=sin(a)*r>>12, y=-cos(a)*r>>12, z=0, a=i*0x1000/15. Called from Fx_InitAll.
  */
-#include "common.h"
 
 typedef struct FlashParticle { s32 f0; u8 pad4[0x10]; s32 f14; s32 f18; u8 pad1C[0x1C]; } FlashParticle;
 typedef struct FlashDir { s16 x; s16 y; s16 z; s16 w; } FlashDir;

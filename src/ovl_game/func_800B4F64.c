@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ship_FindNearestEnemy @ 0x800B4F64 (GAME.OVL) [confirmed]
  * Read: live ship with (+0xfc&0x14)==4, ext+0x168==0, opposite side (bit 0x4000), param_2 filter (0 all, 1 not
  * large, 2 large with 0x100000), minimum Ship_GetDistance.
  */
-#include "common.h"
 
 typedef struct ShipOwner {
     u8 pad00[0x168];

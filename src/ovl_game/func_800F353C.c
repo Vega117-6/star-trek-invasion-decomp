@@ -1,9 +1,9 @@
+#include "common.h"
 /** Reticle_DrawLeadIndicator @ 0x800F353C (GAME.OVL) [confirmed]
  * Predicts pos + (pos - previous pos +0x20) * distance/(ship speed + projectile speed from
  * 0x8011C308+weapon*0x34+4 *2), projects with RotTransPers, smooths in +0x48/+0x4A (3/4), sets +0x50=1 if within
  * 10x5 px of the reticle +0x44/+0x46 and draws Reticle_DrawLeadMarker plus a semi-transparent line (0x42).
  */
-#include "common.h"
 
 #define ABS(x) ({ s32 _t = (x); _t < 0 ? -_t : _t; })
 typedef struct Cam {

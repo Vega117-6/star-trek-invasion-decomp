@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_OrderEngage @ 0x800A99A0 (GAME.OVL) [confirmed]
  * Order 15: Ai_EngageTarget(ship, slot+8); the argument is the filter of Ship_FindNearestEnemy (0 all, 1 non-
  * capital only, 2 capital only), not an object.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

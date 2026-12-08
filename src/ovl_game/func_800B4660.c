@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ship_GetCameraDistance @ 0x800B4660 (GAME.OVL) [confirmed]
  * Read: if +0xfc&0x100 uses Ship_GetHullPointToward toward the camera (DAT_80058c98+8), distance
  * Math_ApproxDistance3; callers Player_StartEvasiveAction/UpdateEvasiveAction.
  */
-#include "common.h"
 
 s32 Math_ApproxDistance3(s32, s32, s32);
 s32 Ship_GetHullPointToward(void *, u8 *, s32 *, s32, s32);

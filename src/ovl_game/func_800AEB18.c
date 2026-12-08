@@ -1,9 +1,9 @@
+#include "common.h"
 /** Text_ParseMissionTextFile @ 0x800AEB18 (GAME.OVL) [confirmed]
  * Called by Mission_LoadExtraResource 800c4a7c: reads the file (or buffer), Text_ReadLine per line, skips those
  * starting with ';', Text_SplitTokens into 8011d628, strcmp against table 80116a0c (string, handler +4, step 8)
  * and calls the handler.
  */
-#include "common.h"
 
 typedef struct TextCmd {
     char *name;

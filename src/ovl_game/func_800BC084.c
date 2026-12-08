@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ship_UpdateDelayedAppear @ 0x800BC084 (GAME.OVL) [confirmed]
  * Callback +0x48 of the timer from Ship_StartTemporaryVanish: if ship +0xd0 is alive (+0xc) decrements +0xb8 and
  * at 0 calls Ship_StartAppear; then closes with +0x4c.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

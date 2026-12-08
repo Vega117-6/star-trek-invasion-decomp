@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_OrderSetTrail @ 0x800A7F60 (GAME.OVL) [confirmed]
  * Order 11: arg1=1 frees any existing trail and creates Trail_Create (length max(arg3,4), colour arg2) in
  * ext+0x4C; arg1=0 Trail_FreeAll; then Ai_FinishOrder.
  */
-#include "common.h"
 
 typedef struct TrailOffset {
     u8 bytes[8];

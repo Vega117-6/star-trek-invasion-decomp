@@ -1,8 +1,8 @@
+#include "common.h"
 /** PauseMenu_OnRestartMission @ 0x800C3A78 (GAME.OVL) [confirmed]
  * Entry 'Restart Mission' (index 0x26) of the pause menu 0x80116df8: after PauseMenu_DrawYesNoConfirm sets
  * 0x8005bd10 = 8.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

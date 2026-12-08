@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ship_GetDistance @ 0x800B4490 (GAME.OVL) [confirmed]
  * Read: Math_ApproxDistance3 distance between two ships, replacing the position with the hull point from
  * Ship_GetHullPointToward for those with (+0xfc&0x100100)==0x100100.
  */
-#include "common.h"
 
 typedef struct Ship {
     u8 pad0[0x14];

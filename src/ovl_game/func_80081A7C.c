@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_HalveTargetSpeed @ 0x80081A7C (GAME.OVL) [confirmed]
  * If ext+0x2C >= (obj+0x60)/2 sets ext+0x28 = ext+0x2C/2 (halves the target speed; obj+0x60 = path speed,
  * written by Ai_InitPathFollow). Callers Ai_FollowPath and Ai_UpdateStrafeTargetOrder.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

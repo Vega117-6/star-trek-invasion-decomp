@@ -1,10 +1,10 @@
+#include "common.h"
 /** Math_ClipSegmentToBox @ 0x800E5E38 (GAME.OVL) [confirmed]
  * Quick reject per axis, then normalizes the values below 0x3FFF and clips IN PLACE the endpoints
  * param_1/param_2 against the six planes of the box centered on the origin with half-axes param_3 (slab clipping
  * with interpolation of the other axes); 0 if rejected; callers Coll_SegmentVsObjectEllipsoid,
  * Collision_RaycastShip, Borg_RaycastNearestHit, Beam_CheckCollisions (half-axes 3000).
  */
-#include "common.h"
 
 #define ABS(x) __builtin_abs(x)
 

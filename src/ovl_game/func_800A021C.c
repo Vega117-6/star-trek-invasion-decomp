@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_NopEndApply @ 0x800A021C (GAME.OVL) [confirmed]
  * Empty body; only caller Script_ApplyToTarget (jal 8009fe00) after ApplyToShip, paired with
  * Script_NopBeginApply.
  */
-#include "common.h"
 
 /* identical to func_80023524 (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

@@ -1,7 +1,7 @@
+#include "common.h"
 /** Ai_OrderSetAnimTrack @ 0x800AA0F0 (GAME.OVL) [confirmed]
  * Order 25: Obj_SetAnimTrackA(ship, arg1, arg2, arg3) and Ai_FinishOrder.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

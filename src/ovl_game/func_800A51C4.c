@@ -1,8 +1,8 @@
+#include "common.h"
 /** Radar_Init @ 0x800A51C4 (GAME.OVL) [confirmed]
  * Only caller Game_Main: writes 8011d5a0=0x1a, 8011d5a4=0xc1 (radar centre used by Radar_Draw as x and y),
  * 8011d5a8=0x1a, 5aa=0x270, 5ac=0x6d0 and 8011d5bc=1.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

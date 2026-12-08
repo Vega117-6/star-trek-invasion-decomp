@@ -1,9 +1,9 @@
+#include "common.h"
 /** Proj_FlushDeleted @ 0x800721B4 (GAME.OVL) [confirmed]
  * For the g8011a498 pointers in the deferred queue g8011a1f0, unlinks the element from the global list
  * (+0x64/+0x68) and from the class list (+0x5c/+0x60, head g8011a49c[byte +2]), puts it at the head of the free
  * list g8011a1e8 and decrements g8011a1ec; called by Collision_UpdateAll and Proj_ShutdownPool.
  */
-#include "common.h"
 
 typedef struct Proj {
     u8 pad0[2];

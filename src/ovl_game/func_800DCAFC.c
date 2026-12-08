@@ -1,9 +1,9 @@
+#include "common.h"
 /** Cam_UpdateDecayingShake @ 0x800DCAFC (GAME.OVL) [confirmed]
  * Every frame SetGeomOffset(screen center 8005C36A/8005C36E + Math_RandRange(-amp,amp) per axis with
  * amp=+0x54>>8), decrements +0xB8 and reduces +0x54 by +0x58; when timer <0 restores the center, Obj_Destroy and
  * zeroes 0x80058CBC.
  */
-#include "common.h"
 
 s32 Math_RandRange(s32, s32);
 void SetGeomOffset(s32, s32);

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Player_PlayNoEnergySound @ 0x80079564 (GAME.OVL) [confirmed]
  * With 1 player (80058dca==1) and at least 0xf0 frames from 80059030, queues Voice_Queue(0x956); called by
  * Player_UpdateFlight and Player_UpdateManeuverSlot when out of energy (state+0x124 at zero).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

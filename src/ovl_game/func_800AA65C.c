@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_OrderFireWeapon @ 0x800AA65C (GAME.OVL) [confirmed]
  * Renamed (name swapped with order 27): order 41 writes obj+0x54 = arg1 and obj+0x58 = -1; with mode -1
  * Ai_UpdateScriptedFireObject calls Ai_ExecuteAction on the weapon at index arg1 (table 8011C308, step 0x34);
  * arg2 = shots, arg3 = period, arg4 = forced target.
  */
-#include "common.h"
 
 s32 Ai_IsPlacedObjectAlive(void *);
 void *Obj_Create(s32, s32, s32, s32, s32);

@@ -1,7 +1,7 @@
+#include "common.h"
 /** Fx_FreeSortGroups @ 0x80109BC0 (GAME.OVL) [confirmed]
  * Sole caller Fx_FreeAll (0x800D6860): Mem_Free(*0x80121180), the pool of 29 sort groups.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

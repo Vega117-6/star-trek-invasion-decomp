@@ -1,9 +1,9 @@
+#include "common.h"
 /** Screen_DualVessel_Handler @ 0x80082230 (FRONTEND.OVL) [confirmed]
  * Handler of screen 25 (descriptor 0x80097D28): DualVessel_Open, DualVessel_HandleInput for pad 1 and 2 (input
  * >>16); when both confirm, DualVessel_Commit and ctx+0x1C = -1; Triangle -> 22; exit
  * Model_FreeAll/HiScores_LoadFromCard/Vram_Reset.
  */
-#include "common.h"
 
 void DualVessel_Open(void);
 void Text_SetColor(s32);

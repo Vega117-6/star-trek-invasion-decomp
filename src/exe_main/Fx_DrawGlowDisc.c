@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_DrawGlowDisc @ 0x8002352C (SLUS_009.24) [confirmed]
  * 2D luminous fan disc computed on the CPU (rsin/rcos, y at half radius: 2:1 ellipse): params (screen x,y, OT
  * depth, radius, edge colour param_5, centre colour param_6, semi-transparent param_7); 16 segments (8 if
@@ -6,7 +7,6 @@
  * POLY_G4 (0x38/0x3A) from inner ring to edge; Gfx_AddPrimByDepth(depth); only caller Proj_UpdateHoming (edge 0
  * = black, coloured centre, semi-transparent, only 7 frames out of 8 for the twinkle).
  */
-#include "common.h"
 
 typedef struct Prim {
     u32 tag;

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_OrderAddScriptedTurretFire @ 0x800AB2CC (GAME.OVL) [confirmed]
  * Order 36: if the model has a type 1 weapon point (table 8005C9EC, +0x12==1) adds an 0x18-byte entry (radius
  * arg1*3000, period arg2*30, variation arg3/arg4, set arg5) to the turret list ext+0x98, used by
  * Ai_FireTurretAtSet.
  */
-#include "common.h"
 
 typedef struct Node { s32 f0; s32 f4; struct Node *next; s16 fC; s16 pad; s16 f10; s16 f12; s16 f14; s16 f16; } Node;
 typedef struct Ship { u8 pad[0x98]; Node *orders; } Ship;

@@ -1,3 +1,4 @@
+#include "common.h"
 /** LoadScreen_InitSky @ 0x80034554 (SLUS_009.24) [confirmed]
  * Verified: builds the 33x32 sphere (same formula as Nebula_BuildSphere, 8-byte vertices) at *0x80056B88+0x1530
  * and loads the colours with Res_Load(param_1)+Nebula_LoadColors(file, *0x80056B88+0x90): colours occupy
@@ -5,7 +6,6 @@
  * Mem_Free); param_1 = 0x8005BD08 or 0x13D by default (GAME LoadScreen_Start 0x80071028). Consumer:
  * LoadScreen_DrawSky -> Sky_DrawStrips. Renamed: not the in-game sky but the loading-screen sky.
  */
-#include "common.h"
 
 extern s32 rcos(s32 a);
 extern s32 rsin(s32 a);

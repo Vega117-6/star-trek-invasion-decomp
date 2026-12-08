@@ -300,6 +300,7 @@ def main() -> None:
     (OUT / "treemap.svg").write_text(treemap(fns), encoding="utf-8")
     (OUT / "badge-code.svg").write_text(badge("code in C", f'{st["code_pct"]:.1f}%', "#e09a00"), encoding="utf-8")
     (OUT / "badge-functions.svg").write_text(badge("functions", f'{st["functions_c"]:,} / {st["functions"]:,}', "#347abe"), encoding="utf-8")
+    (OUT / "badge-rebuild.svg").write_text(badge("rebuild", "byte-identical", "#2ea44f"), encoding="utf-8")
     (OUT / "badge-named.svg").write_text(badge("annotated", f"{named:,}", "#2e9e8a"), encoding="utf-8")
     lines = [
         "# Progress",

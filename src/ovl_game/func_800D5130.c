@@ -1,8 +1,8 @@
+#include "common.h"
 /** BorgTube_GetNodeDoorOffset @ 0x800D5130 (GAME.OVL) [confirmed]
  * Copies into param_3 the door offset (door+4..+0xc, index byte node+2), rotates it with Math_EulerToMatrix of
  * the node and with the object matrix +0x10c; callers DrawVisibleNodes and Borg_DrawInterior.
  */
-#include "common.h"
 
 void ApplyMatrixLV(void *, void *, void *);
 void Math_EulerToMatrix(void *, s16, s16, s16);

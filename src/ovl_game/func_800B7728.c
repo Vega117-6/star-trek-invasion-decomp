@@ -1,10 +1,10 @@
+#include "common.h"
 /** Fx_ProjectileImpact @ 0x800B7728 (GAME.OVL) [confirmed]
  * Verified: if the weapon type (byte param_1+4) is in mask 0x1FFE it takes the race template 0x80116B5C[target
  * ship model +0x6E, 0 if absent] + type*0x10 and calls Fx_SpawnImpactFlash(8010DFC0) at the projectile point
  * (param_1+0xB0) with the template colors (+4,+8) and the short parameter +0x140; called by
  * Collision_ProjectilesVsShip (800B77C0 line 117).
  */
-#include "common.h"
 
 typedef struct {
     u8 pad0[0x6E];

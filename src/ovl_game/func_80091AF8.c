@@ -1,8 +1,8 @@
+#include "common.h"
 /** Fx_ResumeShockwaveSounds @ 0x80091AF8 (GAME.OVL) [confirmed]
  * Verified: if 0x80115F90 !=0 restarts twice Snd_Play(0x81,0xF) on handles 0x80115F88/8C; called by
  * Snd_RestartAllLoops (800CB93C).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

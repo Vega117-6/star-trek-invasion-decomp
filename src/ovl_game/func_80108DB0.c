@@ -1,9 +1,9 @@
+#include "common.h"
 /** Borg_UpdateDyingCore @ 0x80108DB0 (GAME.OVL) [confirmed]
  * Update of core +0x5D0 after destruction: Fx_UpdateShipArcs, descends 100 per frame, sparks and explosions on
  * odd frames over a cylinder of radius 0x7800 around the core; when +0xB8 (0xB4) expires calls +0x4C and zeroes
  * +0x5D0.
  */
-#include "common.h"
 
 typedef struct DyingCore {
     u8 unk00[0x14];

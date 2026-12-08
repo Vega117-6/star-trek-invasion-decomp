@@ -1,3 +1,4 @@
+#include "common.h"
 /** Ai_TryFireAtTarget @ 0x800BEED0 (GAME.OVL) [confirmed]
  * Read: filters (ship hidden +0xFC&0x10, suspended ext+0x168, obj+0x100&0x10000, minimum distance 5 frames from
  * ext+0x90), then if 8011B408 < range and |8011B40C|,|8011B410| < 0xA0 rolls Math_RandRange(0,1000) <
@@ -5,7 +6,6 @@
  * prob < 800), random dispersion of the matrix and Ai_FireAtSmallTarget / Ai_FireAtLargeTarget (for
  * type.category 0) or, for capitals, Ai_FireBeamAtTarget. Updates ext+0x90.
  */
-#include "common.h"
 
 s32 Ai_FireAtLargeTarget(void *, void *, void *, void *, void *);
 s32 Ai_FireAtSmallTarget(void *, void *, void *, void *, void *);

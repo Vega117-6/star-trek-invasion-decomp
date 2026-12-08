@@ -1,9 +1,9 @@
+#include "common.h"
 /** Collision_SegmentNearSphere @ 0x800BD7DC (GAME.OVL) [confirmed]
  * Radius = max(param_4,0x708)+200; param_5==0 tests only the start for |dx|,|dy|; otherwise box on start and end
  * and Math_ApproxDistance3 with d-d/8 <= radius; callers Collision_SegmentVsShip and
  * Collision_ProjectilesVsShipPart.
  */
-#include "common.h"
 
 typedef struct Vec { s32 x, y, z, pad; } Vec;
 extern s32 Math_ApproxDistance3(s32 x, s32 y, s32 z);

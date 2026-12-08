@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_SpawnHitBurst @ 0x8010FBA8 (GAME.OVL) [confirmed]
  * Param (ship, pos*, color). Sole caller Ship_ApplyDamage (0x800BB050). If DAT_80059068 < 0x51 and none of the
  * last 3 ring elements (index-1..-3) is on the same ship with life >= 8: writes +0 object, +4 local offset =
@@ -5,7 +6,6 @@
  * short angles Rand(k*0x555,(k+1)*0x555), angular speed Rand(-100,-50) for even groups and Rand(50,100) for odd
  * (+0x1E), color (+0x20) with high byte 0x32. So there are 9 triangles per element, not 3.
  */
-#include "common.h"
 
 typedef struct HitBurstPart {
     s16 v[3];

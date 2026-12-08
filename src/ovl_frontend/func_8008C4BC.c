@@ -1,7 +1,7 @@
+#include "common.h"
 /** MissionSelect_FindPrevUnlocked @ 0x8008C4BC (FRONTEND.OVL) [confirmed]
  * Negative distance to the previous unlocked mission in 0x8005BD68
  */
-#include "common.h"
 
 extern s32 D_800ABF4C;
 extern s32 D_8005BD68[];

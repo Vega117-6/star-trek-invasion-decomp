@@ -1,7 +1,7 @@
+#include "common.h"
 /** Lib_McrdCloseEvents @ 0x80093404 (FRONTEND.OVL) [confirmed]
  * libmcrd internal: CloseEvent of the 8 card events
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

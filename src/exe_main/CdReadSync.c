@@ -1,7 +1,7 @@
+#include "common.h"
 /** CdReadSync @ 0x800471E0 (SLUS_009.24) [confirmed]
  * wait loop with VSync timeout and CdReady(1,result), returns the remaining sectors
  */
-#include "common.h"
 
 typedef struct {
     s32 sectors;

@@ -1,7 +1,7 @@
+#include "common.h"
 /** CdSyncCallback @ 0x80044414 (SLUS_009.24) [confirmed]
  * swaps and returns the callback 0x8004FBE8 used by CD_sync/CdControl
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

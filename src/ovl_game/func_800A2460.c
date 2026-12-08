@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Cmd_FadeAmbientColor @ 0x800A2460 (GAME.OVL) [confirmed]
  * Cmd 39, 4 args: ambient colour (SetBackColor, 0x8005c484/86/88, default 0x60) fades toward R,G,B=a0..a2 over
  * a3*30 frames; step 8.8 in 0x80058cd0.., counter 0x80058df6, applied by Gfx_UpdateBackColorFade. 2 uses,
  * MISS13A.
  */
-#include "common.h"
 
 extern s32 D_80058CC4;
 extern s32 D_80058CC8;

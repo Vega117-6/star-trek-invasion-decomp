@@ -1,7 +1,7 @@
+#include "common.h"
 /** Vram_ClearTexturePage @ 0x8008C524 (FRONTEND.OVL) [confirmed]
  * ClearImage of a 64x256 page (index 0-31) and DrawSync
  */
-#include "common.h"
 
 extern s32 ClearImage(s16 *rect, s32, s32, s32);
 extern s32 DrawSync(s32);

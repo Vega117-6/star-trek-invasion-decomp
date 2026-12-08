@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_MarkSamplesLoaded @ 0x8003F6D8 (SLUS_009.24) [confirmed]
  * Read: transfer-done callback: sets bit 1 in +2 of each entry (stride 8) of the block and frees the node with
  * Pool_FreeNoLock.
  */
-#include "common.h"
 
 typedef struct {
     u16 pad0;

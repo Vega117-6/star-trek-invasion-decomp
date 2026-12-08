@@ -1,9 +1,9 @@
+#include "common.h"
 /** Model_GetVertexWorld @ 0x8001CF7C (SLUS_009.24) [confirmed]
  * vertex param_4 (stride 8 bytes, short x,y,z) of the list *param_2 + offset param_3, ApplyMatrixLV(param_1),
  * then shift by param_6 (left if >0, right otherwise); callers BorgTube_UpdateDisabledSpinner and
  * Fx_UpdateShipArcs.
  */
-#include "common.h"
 
 typedef struct { s16 vx, vy, vz, pad; } SVec;
 typedef struct { s32 vx, vy, vz, pad; } Vec;

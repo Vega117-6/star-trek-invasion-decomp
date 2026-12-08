@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_PadSetActAlign @ 0x8004C3E4 (SLUS_009.24) [confirmed]
  * Read: if DAT_800563A4() == 0 sets +0x46=1, callbacks +0x14/+0x18 and the value +0x20; only caller
  * PadSetActAlign.
  */
-#include "common.h"
 
 extern s32 (*D_800563A4)();
 extern s32 func_8004C44C;

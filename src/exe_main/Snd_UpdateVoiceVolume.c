@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_UpdateVoiceVolume @ 0x8003EC48 (SLUS_009.24) [confirmed]
  * Read: L/R volume = (volume*master 0x800697E8 >>14)*channel volume*L/R gain >>15, written to the
  * VOICE_00_LEFT_RIGHT registers. Called from Snd_UpdateType0/1/2.
  */
-#include "common.h"
 
 extern u16 D_800697E8;
 typedef struct SpuVoiceReg { u16 left; u16 right; u8 pad[12]; } SpuVoiceReg;

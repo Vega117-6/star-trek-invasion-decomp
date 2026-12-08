@@ -1,9 +1,9 @@
+#include "common.h"
 /** Beam_KillByOwner @ 0x800E5508 (GAME.OVL) [confirmed]
  * Walks the active list 8011E464 and calls Beam_Kill on elements with owner +0x14 == param and flag +8 & 1, then
  * zeroes 8005BF28 (flag 0x20000) or 8005C0E8 (0x40000); callers Beam_Alloc, Cam_UpdateViewTarget,
  * Player_UpdateFlight, Player_UpdateWeapons.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_OrderSetDamageOverTime @ 0x800ABFE8 (GAME.OVL) [confirmed]
  * Order 49: ext+0x170 = period arg2*30 (0 = off), ext+0x16C = 1, ext+0x16E = damage arg1; Player_Update 8006EF74
  * (lines 222-234) decrements ext+0x16C and at zero applies the damage.
  */
-#include "common.h"
 
 typedef struct OrderArgs {
     s32 unused0;

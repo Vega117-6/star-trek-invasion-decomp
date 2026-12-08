@@ -1,9 +1,9 @@
+#include "common.h"
 /** Gfx_ApplyFrameEnv @ 0x8003DECC (SLUS_009.24) [confirmed]
  * Takes the frame record +0x24: PutDispEnv (record+8) and SetDispMask (0 if -1), then PutDrawEnv (record+0xC)
  * and writes the command 0x5143120/0x5143100 to the queue; state +8 = 4 or 2. Called only from the two vsync
  * ticks.
  */
-#include "common.h"
 
 typedef struct FrameEnv {
     s16 vsyncResult;

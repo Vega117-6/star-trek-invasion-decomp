@@ -1,8 +1,8 @@
+#include "common.h"
 /** Xa_OnEnd @ 0x80041510 (SLUS_009.24) [confirmed]
  * Read: at track end: with flag 0x10 sends CdControl(9=Pause); with flag 0x40 moves to the next request (+4) and
  * Cd_StartNext. Called from Xa_DrvFinish.
  */
-#include "common.h"
 
 extern s32 D_80056C48;
 extern s32 D_80056C74;

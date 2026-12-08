@@ -1,8 +1,8 @@
+#include "common.h"
 /** Cd_ReadStart @ 0x80041070 (SLUS_009.24) [confirmed]
  * Read: Cd_AllocRequest(0), CdIntToPos(sector) into +0xC, sector count = (byte+0x7FF)>>11, destination, handler
  * Cd_ReadOnSector, Cd_QueueRequest(priority); returns the handle. Called from Res_Init/Res_Load.
  */
-#include "common.h"
 
 void *Cd_AllocRequest(s32);
 void CdIntToPos(s32, void *);

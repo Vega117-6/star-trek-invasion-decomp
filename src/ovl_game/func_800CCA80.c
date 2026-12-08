@@ -1,7 +1,7 @@
+#include "common.h"
 /** Snd_PickExplosionSmall @ 0x800CCA80 (GAME.OVL) [confirmed]
  * Read: LFSR, index %6 in the table at 0x80117060; used for size -1..0 and by Snd_UpdateAmbientExplosions.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

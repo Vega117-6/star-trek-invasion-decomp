@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_DrawGlowRing @ 0x800327B4 (SLUS_009.24) [confirmed]
  * Verified: param_1=world position (int*), param_2=colour, param_3=number of segments, param_4/param_5=radii.
  * Zeroes translation (0x8005B414..1C), SetRotMatrix/SetTransMatrix(0x8005B400), relative vector to cam+8/C/10
@@ -9,7 +10,6 @@
  * Callers: Fx_UpdatePulseRing, Borg_UpdateWavePhase (GAME 0x801074E8), Weapon_DrawProjectileEntity (GAME
  * 0x800B0288).
  */
-#include "common.h"
 
 typedef struct { s16 vx, vy, vz, pad; } SVec;
 typedef struct { s32 vx, vy, vz, pad; } Vec;

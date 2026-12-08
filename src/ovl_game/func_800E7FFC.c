@@ -1,8 +1,8 @@
+#include "common.h"
 /** Beam_SpawnSparks @ 0x800E7FFC (GAME.OVL) [confirmed]
  * Two Fx_AllocSpark at random points of segment param_1..param_2 (t=r^2, r in 0..0x800), velocity +-100 per
  * axis, RGB color from param_3 in the same bytes +0x1C..0x1E of the spark; only caller Beam_UpdateHeldBeams.
  */
-#include "common.h"
 
 typedef struct {
     s32 x, y, z;

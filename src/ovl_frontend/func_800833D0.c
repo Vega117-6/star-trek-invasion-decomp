@@ -1,8 +1,8 @@
+#include "common.h"
 /** PadConfig_Close @ 0x800833D0 (FRONTEND.OVL) [confirmed]
  * Read: closes the PadConfig screen (Screen_PadConfig_Handler): sets the exit animations of the pad widgets
  * according to the bits of param_3.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

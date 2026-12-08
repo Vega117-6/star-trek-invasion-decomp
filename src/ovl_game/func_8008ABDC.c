@@ -1,9 +1,9 @@
+#include "common.h"
 /** Backdrop_Draw @ 0x8008ABDC (GAME.OVL) [confirmed]
  * Draw callback Obj+0x40 installed by Backdrop_Spawn and Backdrop_SpawnClass9. Draws the model and, depending on
  * object data, the halo (jal to 0x8008AD20) and the ring. For the halo it passes a ring pair at 0x800661D8 or
  * 0x800663E8, prepared by Frontend_BuildRingTables (FE 0x8008DC40).
  */
-#include "common.h"
 
 typedef struct Fx {
     u8 pad0[8];

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Screen_SplitScreen_Handler @ 0x80080094 (FRONTEND.OVL) [confirmed]
  * Handler of screen 15 (descriptor 0x80097DE8): entries 0xF5/0xF6 from option +0x1C, left/right toggles,
  * SplitScreenMenu_Apply/Close, returns to 2.
  */
-#include "common.h"
 
 #define FIELD(p, t, off) (*(t *)((u8 *)(p) + (off)))
 

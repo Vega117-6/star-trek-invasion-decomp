@@ -1,7 +1,7 @@
+#include "common.h"
 /** Snd_VoiceFreePrepend @ 0x8003F038 (SLUS_009.24) [confirmed]
  * Read: inserts the descriptor at the head of the free list.
  */
-#include "common.h"
 
 extern void *D_800697F8[];
 extern void *D_800697FC;

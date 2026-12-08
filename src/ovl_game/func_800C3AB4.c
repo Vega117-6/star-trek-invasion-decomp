@@ -1,7 +1,7 @@
+#include "common.h"
 /** PauseMenu_OnQuitGame @ 0x800C3AB4 (GAME.OVL) [confirmed]
  * Entry 'Quit Game' (index 0x27) of menu 0x80116e18: after PauseMenu_DrawYesNoConfirm sets 0x8005bd10 = 7.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,10 +1,10 @@
+#include "common.h"
 /** Player_UpdateWeapons @ 0x8007A19C (GAME.OVL) [confirmed]
  * Exits if mode 2 or cutscene; scans weapon selection (state+0x44, primary list 8011a5e0 stride 0x20 and
  * secondary 8011ac28 stride 0x2c, indices in +0x8a/+0x8e, category +0x90), fire with masks +0x40/+0x42, charge
  * (80058c9c[10] and +0x2a), energy cost via Player_DrainWeaponEnergy, strings 'Primary Weapons Disabled' and
  * 'Secondary Weapons Disabled', charge sound 0xd.
  */
-#include "common.h"
 
 typedef struct {
     s32 held;

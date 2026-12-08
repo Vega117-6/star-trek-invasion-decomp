@@ -1,3 +1,4 @@
+#include "common.h"
 /** Stars_RandomizeColors @ 0x8003BFF4 (SLUS_009.24) [confirmed]
  * Verified: for each of the 0x80056A98 stars (array 0x80056BE0, stride 0x14) picks with Math_RandRange(0,
  * p1+p3+p5+p7): random grey 0x1E..200 (weight param_1), colour param_2 (weight param_3), colour param_4 (weight
@@ -5,7 +6,6 @@
  * clamps to 0..255 and writes the colour with 0x6A000000 (semi-transparent TILE_1) into +8. Called only by
  * script Script_Cmd_Call8003BFF4 (GAME 0x800A3A68).
  */
-#include "common.h"
 
 s32 Math_RandRange(s32, s32);
 s32 D_80056A98;

@@ -1,8 +1,8 @@
+#include "common.h"
 /** AudioMenu_InitSfxBar @ 0x8007B0C4 (FRONTEND.OVL) [confirmed]
  * Init of widget 91 (screen 3): bar length = (w-1) * options+0x0A / 0x3FFF; +0x0A is the effects volume
  * (0x8005BD18) according to fe.md.
  */
-#include "common.h"
 
 typedef struct {
     s32 pad0;
@@ -58,15 +58,4 @@ void AudioMenu_InitSfxBar(Screen *screen, void *menu, MenuItem *item) {
     d->state = 0;
 }
 
-void AudioMenu_InitMusicBar(Screen *screen, void *menu, MenuItem *item) {
-    BarData *d;
-    s16 width;
-
-    item->widget->depth = 16000;
-    d = item->widget->data;
-    width = screen->layout->barWidth - 1;
-    d->width = width;
-    d->fill = width - screen->audio->musicVolume * width / 32767;
-    Tween_InitFadeIn(d, 4, 0);
-    d->state = 0;
-}
+void AudioMenu_InitMusicBar(Screen *screen, void *menu, MenuItem *item);

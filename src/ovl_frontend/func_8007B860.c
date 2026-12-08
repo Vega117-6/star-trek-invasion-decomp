@@ -1,8 +1,8 @@
+#include "common.h"
 /** MotionLockMenu_Close @ 0x8007B860 (FRONTEND.OVL) [confirmed]
  * Read: exit animations of the screen 6 widgets (offsets 0x96C..0x99C) with counter +0x12; called from
  * Screen_MotionLock_Handler.
  */
-#include "common.h"
 
 #define FIELD(p, t, off) (*(t *)((u8 *)(p) + (off)))
 

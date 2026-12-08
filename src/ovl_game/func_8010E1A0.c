@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_UpdateImpactFlashes @ 0x8010E1A0 (GAME.OVL) [confirmed]
  * Called by Fx_DrawAll. Only if flag 0x801206EC is set (clears it and sets it again if it finds an active
  * flash). For the 25 flashes with life != 0: (DAT_80058DCC == 0) life--, pos += vel, angle A += rotation, angle
@@ -7,7 +8,6 @@
  * alpha = life*0x1000/15 (the flash grows while fading), color Gfx_ScaleColor(color, alpha) (code 0x2E), UV
  * 0x8011E070 (sprite from atlas+0x1200 loaded in Trail_Init).
  */
-#include "common.h"
 
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;
 typedef struct { s32 vx, vy, vz, pad; } VECTOR;

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_OrderAddScriptedFire @ 0x800A9ED4 (GAME.OVL) [confirmed]
  * Order 23: allocates an 0x18-byte entry appended to the ext+0x94 list: +0 radius arg1*3000, +4 target set arg5,
  * +0xC active, +0x10 period arg2*30, +0x12 random timer, +0x14/+0x16 variation arg3/arg4; read by
  * Ai_UpdateScriptedFire.
  */
-#include "common.h"
 
 typedef struct FireNode {
     s32 timer;

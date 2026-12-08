@@ -1,10 +1,10 @@
+#include "common.h"
 /** Obj_AddBlinkLight @ 0x80025624 (SLUS_009.24) [confirmed]
  * appends to the list obj+0x154 a 0x20-byte node (Mem_Alloc): +0..8 position taken from vertex param_4 of mesh
  * param_3 of slot obj+0x160 (table 0x8005C4D8, 8 bytes per vertex), scaled by shift obj+0xD; +0xC colour
  * param_2; +0x10 next; +0x14=0x3C; +0x16 delay Math_RandRange(0,30); +0x18=0x14A; +0x1C max intensity
  * param_5<<8; only caller Weapon_InitProjectileEntity.
  */
-#include "common.h"
 
 typedef struct Light {
     s32 x, y, z;

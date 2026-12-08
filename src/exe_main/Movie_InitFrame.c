@@ -1,7 +1,7 @@
+#include "common.h"
 /** Movie_InitFrame @ 0x800421F4 (SLUS_009.24) [confirmed]
  * Read: Pool_Alloc(4), ClearOTag and 4 AddPrim (the 4 frame lines) for a movie buffer. Called from Movie_Open.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

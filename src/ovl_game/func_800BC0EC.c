@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ship_DestroyComponent @ 0x800BC0EC (GAME.OVL) [confirmed]
  * If ship alive: event 0x31 (Mission_PostShipEvent), part&=~2, Ship_StartComponentDestruction, recursion on the
  * linked part (char +0xf; parts +0x144 step 0x10, table 8005c9c4 step 0x3c); for player 8011e544 part 0 sets
  * +0x100|=2 and +0x104|=0x1000.
  */
-#include "common.h"
 
 typedef struct Comp {
     u32 flags;

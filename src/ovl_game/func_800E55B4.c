@@ -1,10 +1,10 @@
+#include "common.h"
 /** Beam_Alloc @ 0x800E55B4 (GAME.OVL) [confirmed]
  * For types 1..2 first kills the beams of the same owner, takes a node from free list 8011E468, puts it at the
  * head of the active list and of the per-type list 8011E514+type*4, writes +0 and +4 type, +8=0x220, +0xC weapon
  * index (table 8011C308 stride 0x34, +0x10/+0x12 from its two shorts), +0x14 owner, +0xD0=0x404040,
  * +0xD4=0x1000, calls WeaponType_OnProjectileSpawn.
  */
-#include "common.h"
 
 typedef struct Beam Beam;
 struct Beam {

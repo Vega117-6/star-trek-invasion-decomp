@@ -1,8 +1,8 @@
+#include "common.h"
 /** Reticle_ReturnLockMarkers @ 0x800F5754 (GAME.OVL) [confirmed]
  * Moves +0x7C/+0x7E toward the given point in 64 steps (counter +0x67 <0x40) and limits each step to 1/16 of the
  * screen width/height (0x8005C368/C).
  */
-#include "common.h"
 
 typedef struct LockMarker {
     u8 pad0[0x67];

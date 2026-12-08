@@ -1,8 +1,8 @@
+#include "common.h"
 /** Fx_InitHitBursts @ 0x8010FB38 (GAME.OVL) [confirmed]
  * Sole caller Fx_InitAll: Mem_Alloc(0x3C0) = 16 elements of 0x3C bytes at 0x8012116C, zeroes life (int +0x14) of
  * each and the ring index 0x80121160.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

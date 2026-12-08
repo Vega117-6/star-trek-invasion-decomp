@@ -1,10 +1,10 @@
+#include "common.h"
 /** Cam_ObjectViewMatrix @ 0x800D6B68 (GAME.OVL) [confirmed]
  * Rotates the three columns of matrix param_2 with the camera 8005B400 (gte_ldclmv/rtir/stclmv), computes the
  * translation = object pos - DAT_80058C98+8 reduced by a shift of 2 for every 2 bits above 0x3FFF, transforms it
  * into param_3->t and returns the shift or -1 if >= 6; callers Trail_DrawAll, Flash_DrawAll, ShieldBubble_Draw,
  * Vortex_Draw, Arena_DrawBoundaryWall.
  */
-#include "common.h"
 
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;
 typedef struct { s32 vx, vy, vz, pad; } VECTOR;

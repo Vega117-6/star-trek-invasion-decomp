@@ -1,7 +1,7 @@
+#include "common.h"
 /** Snd_QueueTransferNoLock @ 0x8003E200 (SLUS_009.24) [confirmed]
  * Read: identical to Snd_QueueTransfer without EnterCriticalSection. Called from Snd_StreamOnSector.
  */
-#include "common.h"
 
 extern void Snd_StartTransfer(void);
 void *D_80056C30;

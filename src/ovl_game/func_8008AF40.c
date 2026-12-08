@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ship_UpdateWarpOut @ 0x8008AF40 (GAME.OVL) [confirmed]
  * Read: while ext+0x54==0 stretches (draw Ship_DrawWarpStretch, +0x54 += 600 up to 28000), accelerates
  * x1.25/frame; beyond 2000000 from camera calls Mission_OnShipDestroyed, Fx_SpawnGlow and +0x50; otherwise
  * Ai_ComputeBearing toward the point and Ai_MoveShip.
  */
-#include "common.h"
 
 typedef struct ShipType {
     u8 pad00[0x2D];

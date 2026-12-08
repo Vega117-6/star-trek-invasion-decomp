@@ -1,7 +1,7 @@
+#include "common.h"
 /** ScreenAdjust_InitPanelWidget @ 0x8007E584 (FRONTEND.OVL) [confirmed]
  * Read: Tween_InitGrow(4,0x10), Widget_SetAnchor(0,0), WidgetAnim_Size; panel (widget 105).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

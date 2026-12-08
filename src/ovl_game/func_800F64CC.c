@@ -1,9 +1,9 @@
+#include "common.h"
 /** Reticle_IsTargetInRange @ 0x800F64CC (GAME.OVL) [confirmed]
  * Returns 1 if the target is on screen (Cam_ProjectObjectToScreen, skipped with flag 0x100000 and +0xA alive),
  * 8011FC98==0, param_1+0xC!=1 and distance ctx+0x4C <= 68000 (0x20F58 with obj flag 0x100000); called from
  * Player_UpdateTargeting and Reticle_DrawCrosshair.
  */
-#include "common.h"
 
 /* The reticle target is in range: distance 0x109A0 (or 0x20F58 if the target has flag 0x100000). */
 typedef struct Target {

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Hazard_UpdateGravityWell @ 0x800CA654 (GAME.OVL) [confirmed]
  * Scans the global projectile list 8011A1E4 (next +0x68): within 0x10000 moves position +0x2C toward the well by
  * (0x10000-d)*0x4B0>>16 per direction>>12, within 0x4B0 calls Proj_Kill, and for class 8 (+2) realigns speed
  * +0x44 along pos minus previous pos +0x38 keeping the magnitude; does not touch ships.
  */
-#include "common.h"
 
 typedef struct Proj {
     u8 active;

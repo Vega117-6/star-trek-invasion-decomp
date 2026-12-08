@@ -1,8 +1,8 @@
+#include "common.h"
 /** DualAiMenu_InitItemWidget @ 0x80080F80 (FRONTEND.OVL) [confirmed]
  * Init of widgets 262/263 = entries 0x106/0x107 of screen 20 (longer delay for widget+0x1070 = 263): slide from
  * the top + highlight, WidgetAnim_PositionSelectable.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

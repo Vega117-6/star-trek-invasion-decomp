@@ -1,9 +1,9 @@
+#include "common.h"
 /** Tractor_UpdateShipLink @ 0x8008C0E8 (GAME.OVL) [confirmed]
  * State +0xd4: 0 extension (+0xd0 to +0xd2=7 frames, event 0x1a), 1 grab (drags captured ship; destroys list-2
  * objects and projectiles within 4000 of the head with Tractor_PlayContactEffect, -1 at +0xe0=5), 2 release;
  * restores callback and event 0x1b.
  */
-#include "common.h"
 
 typedef struct Owner {
     u8 pad00[0x50];

@@ -2451,10 +2451,10 @@
 <rect x="1183.3" y="379.6" width="1.7" height="3.0" fill="#2a3354"><title>func_80048BE0 @ 0x80048BE0: 8 bytes, assembly</title></rect>
 <rect x="1181.7" y="382.5" width="3.3" height="1.5" fill="#2a3354"><title>func_80049200 @ 0x80049200: 8 bytes, assembly</title></rect>
 </g></g>
-<g><title>Frontend (FRONTEND.OVL): 99.2% of 121,056 bytes in C</title>
+<g><title>Frontend (FRONTEND.OVL): 99.0% of 121,056 bytes in C</title>
 <rect x="792.8" y="394.0" width="350.1" height="233.0" rx="6" fill="#121a33" stroke="#c792ea" stroke-opacity="0.55"/>
 <text x="802.8" y="412.0" fill="#c792ea" font-size="13" font-weight="700">Frontend · FRONTEND.OVL</text>
-<text x="1132.9" y="412.0" fill="#e8ecf8" font-size="13" font-weight="700" text-anchor="end">99.2%</text>
+<text x="1132.9" y="412.0" fill="#e8ecf8" font-size="13" font-weight="700" text-anchor="end">99.0%</text>
 <g stroke="#121a33" stroke-width="0.6">
 <rect x="796.8" y="420.0" width="51.6" height="74.9" fill="#c792ea"><title>func_800872F0 @ 0x800872F0: 6,736 bytes, C, matching</title></rect>
 <rect x="796.8" y="494.9" width="51.6" height="63.7" fill="#c792ea"><title>func_8007C1E4 @ 0x8007C1E4: 5,728 bytes, C, matching</title></rect>
@@ -2694,7 +2694,7 @@
 <rect x="1094.4" y="534.8" width="8.9" height="9.0" fill="#c792ea"><title>func_8007EE38 @ 0x8007EE38: 140 bytes, C, matching</title></rect>
 <rect x="1103.3" y="534.8" width="8.9" height="9.0" fill="#c792ea"><title>func_8007F468 @ 0x8007F468: 140 bytes, C, matching</title></rect>
 <rect x="1112.2" y="534.8" width="8.9" height="9.0" fill="#c792ea"><title>func_8007F6A0 @ 0x8007F6A0: 140 bytes, C, matching</title></rect>
-<rect x="1121.1" y="534.8" width="8.9" height="9.0" fill="#c792ea"><title>func_8007F970 @ 0x8007F970: 140 bytes, C, matching</title></rect>
+<rect x="1121.1" y="534.8" width="8.9" height="9.0" fill="#2a3354"><title>func_8007F970 @ 0x8007F970: 140 bytes, assembly</title></rect>
 <rect x="1130.0" y="534.8" width="8.9" height="9.0" fill="#c792ea"><title>func_8007FBA8 @ 0x8007FBA8: 140 bytes, C, matching</title></rect>
 <rect x="1058.8" y="543.9" width="9.1" height="8.8" fill="#c792ea"><title>func_8007FF54 @ 0x8007FF54: 140 bytes, C, matching</title></rect>
 <rect x="1058.8" y="552.7" width="9.1" height="8.8" fill="#c792ea"><title>func_80080454 @ 0x80080454: 140 bytes, C, matching</title></rect>

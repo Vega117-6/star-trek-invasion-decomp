@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_DrawShockwave @ 0x80092438 (GAME.OVL) [confirmed]
  * Verified: draws the ship itself with Model_DrawAt(model +0x72, ship pos, matrix, byte scale +0xD,1,0,0) with
  * color fade tint +0x5C (white -> 0x303030); in state 1: if +0x74==2 Fx_AddScreenFlash(200,0x5A,0x5A); factor
@@ -6,7 +7,6 @@
  * tint 0xFF (type 'd') or 0x303030, fading over the last 16 frames; and a sprite Fx_AddSprite(pos,
  * +0x60-Rand(1000,16000), color +0x84, 1). Installed in +0x40 by Fx_StartShockwave.
  */
-#include "common.h"
 
 typedef struct ShockMatrix {
     s16 m[3][3];

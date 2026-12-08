@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_PadResetConfig @ 0x8004CE80 (SLUS_009.24) [confirmed]
  * Callback registered at 0x8005638C. If +0x49 is active, zeroes the state and the configuration pointers and
  * fills the six actuator map bytes at +0x5D with 0xFF.
  */
-#include "common.h"
 
 typedef struct {
     s32 unk0, unk4, unk8;

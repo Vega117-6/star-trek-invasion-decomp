@@ -1,8 +1,8 @@
+#include "common.h"
 /** Hud_DrawTriangleF3 @ 0x800F1E58 (GAME.OVL) [confirmed]
  * Writes a POLY_F3 (code 0x20/0x22) with a base vertex and two offsets; direct AddPrim if the depth is -1,
  * otherwise x01d06c for depth.
  */
-#include "common.h"
 
 extern void *D_80056B18;
 extern s32 D_80056B1C;

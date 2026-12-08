@@ -1,9 +1,9 @@
+#include "common.h"
 /** Trk_ReadCollLists @ 0x8002B148 (SLUS_009.24) [confirmed]
  * Reads from the cursor (param_2) two lists: short count + count*0x28 bytes copied into a Mem_Alloc at +0x1C
  * (count at +0x18); then short count + count*0x24 bytes at +0x24 (count at +0x20). Advances the cursor. Only
  * caller: Trk_ParseColl.
  */
-#include "common.h"
 
 extern void *Mem_Alloc(s32);
 extern void *memcpy(void *, void *, s32);

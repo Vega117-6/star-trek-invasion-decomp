@@ -1,8 +1,8 @@
+#include "common.h"
 /** Versus_DrawScore @ 0x800CB2D8 (GAME.OVL) [confirmed]
  * Format '%d/%d' with the score of the current player and of the opponent (or DAT_8005bd48), right-aligned to
  * g8011db12.
  */
-#include "common.h"
 
 typedef struct VersusPlayer {
     s16 score;

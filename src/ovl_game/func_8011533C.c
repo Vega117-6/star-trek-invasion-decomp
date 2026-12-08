@@ -1,9 +1,9 @@
+#include "common.h"
 /** Player_StartEvasiveAction @ 0x8011533C (GAME.OVL) [confirmed]
  * String 'EVASIVE ACTION' via Msg_Push, Weapon_StopFiring, player mode +0x0C=3, Cam_SaveState and camera
  * anchored at ship+(2000,1000,-4500) (state 8011AB98 stride 0x3C, camera 8005B470 mode 3), then
  * Player_UpdateEvasiveAction; called by Player_UpdateFlight.
  */
-#include "common.h"
 
 #define F(p, t, o) (*(t *)((u8 *)(p) + (o)))
 

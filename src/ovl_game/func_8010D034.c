@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_UpdateShockwaves @ 0x8010D034 (GAME.OVL) [confirmed]
  * Called by Fx_DrawAll. For the 5 active rings of 0x8012097C: (only DAT_80058DCC == 0) life--, radius +0x14 +=
  * growth +0x18, growth -= growth>>4; projected center with GTE (rtps, stsxy/stszotz, position reduced by one
@@ -7,7 +8,6 @@
  * vertices copied to the next primitive), color Gfx_ScaleColor(+0x20, alpha) with code 0x2E, UV 0x8011DF20
  * (sprite from atlas+0x1210 loaded in Trail_Init). Manual clipping 0xFE00/0xFF00.
  */
-#include "common.h"
 
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;
 typedef struct { s16 vx, vy, vz, pad; } SVECTOR;

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_SetNebulaFrame @ 0x800A35E8 (GAME.OVL) [confirmed]
  * Cmd 70, 1 arg: a0=-1 -> 0x8005fa86=1; otherwise 0x8005fa86=0, 0x8005fa84=(a0!=0) and, if a0<0x8005fa28, frame
  * 0x8005fa2a=a0. Read by 0x8002e398/e998/fb08. 8 uses in 5 DSMs (0/1).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Shield_ActivateDome @ 0x800EF044 (GAME.OVL) [confirmed]
  * 8011e540=1 8011e548=0 8011e544=param and Model_TagPolysByHeight, without resizing; only caller
  * NamedObj_SetupCdspstn 800c88d4 (name CDSPSTN).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

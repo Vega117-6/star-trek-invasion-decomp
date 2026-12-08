@@ -1,9 +1,9 @@
+#include "common.h"
 /** Borg_UpdateEscapeBlastWave @ 0x80108550 (GAME.OVL) [confirmed]
  * Explosion front along nodes 2..0x30 of exit tube BGTUEX: advances along +0x110/+0x116/+0x11C, nearby
  * explosions, within 40000 of the player Ship_ApplyDamage 10000 (lethal, even with 80058DEE), within 80000
  * flash, vibration every 30.
  */
-#include "common.h"
 
 typedef struct { s32 x, y, z, w; } Vec4;
 typedef struct Ship {

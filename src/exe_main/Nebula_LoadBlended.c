@@ -1,8 +1,8 @@
+#include "common.h"
 /** Nebula_LoadBlended @ 0x8002F55C (SLUS_009.24) [confirmed]
  * Strings \NEBULA\%s0/1/2.TGA: loads three TGAs, allocates 0xB588 bytes into 0x8005D900 with flag 0x8005FA4A=1,
  * and precomputes colour differences between pairs divided by param_2 steps (cyclic fade among three nebulae).
  */
-#include "common.h"
 
 extern void *Mem_Alloc(s32 size);
 extern void Mem_Free(void *p);

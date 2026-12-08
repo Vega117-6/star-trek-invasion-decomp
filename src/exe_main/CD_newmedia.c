@@ -1,7 +1,7 @@
+#include "common.h"
 /** CD_newmedia @ 0x80046498 (SLUS_009.24) [confirmed]
  * strings 'CD_newmedia: ...', reads the PVD 'CD001' and the path table
  */
-#include "common.h"
 
 typedef union {
     s32 addr;

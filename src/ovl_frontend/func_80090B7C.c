@@ -1,7 +1,7 @@
+#include "common.h"
 /** Movie_WaitDecode @ 0x80090B7C (FRONTEND.OVL) [confirmed]
  * Waits for the end-of-decode flag +0x40 with timeout, prints 'time out in decoding !' and switches buffer
  */
-#include "common.h"
 
 extern s32 printf(void *);
 extern s32 D_80075D0C;

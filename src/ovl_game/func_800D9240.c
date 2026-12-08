@@ -1,3 +1,4 @@
+#include "common.h"
 /** Flash_DrawAll @ 0x800D9240 (GAME.OVL) [confirmed]
  * For the 16 active entries: (only DAT_80058dcc==0) frame+1, scale = start + (end-start)*f/16, color lerp byte
  * by byte /16, angle += speed &0xfff; lifetime 16 frames (f>=16 zeroes the entry). Matrix facing the camera:
@@ -7,7 +8,6 @@
  * (word 0x32000000 = code 0x32, tag 6 words, stride 0x1c): black center (color 0) and two consecutive vertices
  * at the current color; Gfx_AddPrimByDepth with average depth. Semi-transparent star flash without texture.
  */
-#include "common.h"
 
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;
 typedef struct { s32 vx, vy, vz, pad; } VECTOR;

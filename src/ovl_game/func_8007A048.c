@@ -1,8 +1,8 @@
+#include "common.h"
 /** Weapon_StopFiring @ 0x8007A048 (GAME.OVL) [confirmed]
  * Read: WeaponCharge_Stop on the ship, clears +0x104 bit 0x20 (plasma burst state) unless the selected weapon is
  * 0xC, zeroes counters 8011A130/32, copies 8005BED0 to 8005BED4, Snd_Stop of loop 8005BF48.
  */
-#include "common.h"
 
 typedef struct Gun { u8 pad[0x104]; s32 flags; } Gun;
 extern s32 D_800569BC;

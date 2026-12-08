@@ -1,3 +1,4 @@
+#include "common.h"
 /** Nebula_LoadColors @ 0x8002E808 (SLUS_009.24) [confirmed]
  * Verified: reads 32x32 24-bit pixels from file+0x12 (18-byte TGA header), packing B<<16|G<<8|R (TGA BGR = PSX
  * RGB order) into param_2[row*32+col]. Row 31 is also copied as row 32 (piVar3[0x20]) to close the sphere. For
@@ -5,7 +6,6 @@
  * otherwise. Updates 0x8005FA4C (first non-black quad row) and 0x8005FA4E (last one). Callers:
  * Nebula_LoadSingle/Frames/Blended, Sky_Init (loading-screen sky), StarMap_BuildSphere (OVL_FE).
  */
-#include "common.h"
 
 extern s16 D_8005FA4C[];
 extern s16 D_8005FA4E[];

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Tractor_InitBeamStrip @ 0x800A8438 (GAME.OVL) [confirmed]
  * Fills the beam structure: +0 source, +4 target, max width +0x7a = 0x398/7 strips if the target is the player
  * (80058c98+4), otherwise 0xaf0/8; +0x82 = dist/3000 or /6000 (min 2), colour +0x10 0x600060 (0x53900 if
  * +0xfc&0x4000) and strip colours from 80116b10/80116b20.
  */
-#include "common.h"
 
 typedef struct Ship {
     u8 pad0[0xFC];

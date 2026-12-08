@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_StopReinforcementWatch @ 0x800A2B14 (GAME.OVL) [confirmed]
  * Cmd 50, 1 arg: walks Obj_GetListHead(1) and calls +0x4c on objects with flag 0x200 and +0x54 == a0 (id given
  * to cmd 49). 6 uses in 4 DSMs; a0 in {1,2}.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

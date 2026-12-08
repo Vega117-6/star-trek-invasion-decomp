@@ -1,9 +1,9 @@
+#include "common.h"
 /** Obj_SetNodeSpin @ 0x800A9B84 (GAME.OVL) [confirmed]
  * Callers Ai_OrderSetNodeSpin, Borg/Boss/Carrier_Update: for each node of the model (n=8005c9c0[model*100],
  * commands at node+0x144 step 0x10) writes to cmd+0 0x21/0x22/0x24/0x28 for param_3=0..3 with speed in cmd+8, or
  * 0x60 with cmd+4=param_4<<8 for param_3==4; filter param_2.
  */
-#include "common.h"
 
 extern u8 D_8005C9B0[];
 

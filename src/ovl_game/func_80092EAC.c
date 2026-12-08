@@ -1,9 +1,9 @@
+#include "common.h"
 /** Fx_UpdatePeriodicWreckage @ 0x80092EAC (GAME.OVL) [confirmed]
  * Verified: timer +0x64 which, when <1, does +0x60 times: random ship of the set, position (+0x14 or reference
  * +0x1C), Fx_SpawnWreckageChunk(pos,+0x68,DAT_8011A190,+0x6C,-1); then reloads +0x64 = +0x58 +
  * +0x5C*Rand(1,4)*30.
  */
-#include "common.h"
 
 typedef struct Def { u8 pad[9]; u8 count; u8 pad2[2]; s32 first; } Def;
 typedef struct Sub { u8 pad[0x14]; s32 pos[3]; } Sub;

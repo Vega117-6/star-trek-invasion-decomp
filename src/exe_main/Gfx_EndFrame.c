@@ -1,9 +1,9 @@
+#include "common.h"
 /** Gfx_EndFrame @ 0x80029CB4 (SLUS_009.24) [confirmed]
  * Gfx_CheckPrimBufferOverflow; if 0x80058DDA, adds Gfx_AddPauseOverlay, Movie_Draw, Gfx_SubmitFrame (0x8003D6B0)
  * with the OT, Gfx_WaitPending, Movie_FreeFinished; increments the frame counter 0x800569BC and if 0x80058E0C==0
  * sets 0x80058CA0=0x800569BC/0x1E; called from Game_Main, Game_PauseMenu, Frontend_RunScreens.
  */
-#include "common.h"
 
 void Gfx_CheckPrimBufferOverflow(void);
 void Gfx_AddPauseOverlay(void);

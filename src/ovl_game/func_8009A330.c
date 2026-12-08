@@ -1,8 +1,8 @@
+#include "common.h"
 /** Mission_GetBonusStatus @ 0x8009A330 (GAME.OVL) [guessed]
  * Writes 8011C550 (obtained) and 8011C358 (total) based on DAT_8005BCF8 (missions 0xDA..0xF5, bits of 8005BD7C;
  * 0xE1 uses 8005BD60/62), but the two values have no callers or readers.
  */
-#include "common.h"
 
 extern s32 D_8005BCF8;
 extern s16 D_8005BD60;

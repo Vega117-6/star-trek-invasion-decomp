@@ -1,10 +1,10 @@
+#include "common.h"
 /** Ship_FireRearHotspotSalvo @ 0x800C77CC (GAME.OVL) [confirmed]
  * Fires for each hotspot of type 2 (short +0x12 of the 20-byte record in 8005c9ec) a Projectile_SpawnTinted in
  * the radial direction (hotspot position rotated and normalized, NOT toward the player) with +0x8e/+0x90 x4 and
  * +0x89 x2; called by Ship_UpdateHotspotTurrets when the player is behind (local z<-999) every 64 frames; sound
  * 0x24.
  */
-#include "common.h"
 
 extern void ApplyMatrixLV(void *, s32 *, s32 *);
 extern void Math_MatrixFromDirection(void *, s32 *);

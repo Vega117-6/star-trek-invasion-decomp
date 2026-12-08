@@ -1,9 +1,9 @@
+#include "common.h"
 /** Model_DrawMesh @ 0x8001C0D0 (SLUS_009.24) [confirmed]
  * chooses the vertex transform from wave amplitudes 0x8005698C (Z), 0x80056990 (YZ), 0x80056994 (XYZ), otherwise
  * Gte_TransformVertices (buffer in scratchpad if vertices<0xA9); then Model_ComputeEnvMapUv, wireframe debug
  * (0x80056974), Env GT3/GT4 lists, and the normal or Subdiv FT3/FT4/GT3/GT4 lists depending on param_3.
  */
-#include "common.h"
 
 typedef struct MeshData {
     s32 vertices;

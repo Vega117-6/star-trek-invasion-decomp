@@ -1,7 +1,7 @@
+#include "common.h"
 /** Beam_FreePool @ 0x800E54E0 (GAME.OVL) [confirmed]
  * Mem_Free(8011E460), the block allocated by Beam_InitPool; called in Game_Main shutdown.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,7 +1,7 @@
+#include "common.h"
 /** SpuWrite @ 0x8004E630 (SLUS_009.24) [confirmed]
  * Clamps the size to 0x7EFF0 and calls _spu_write
  */
-#include "common.h"
 
 /* identical to SpuRead (matched), with its names changed by decomp.wtf */
 void _spu_write(u8 *addr, u32 size);

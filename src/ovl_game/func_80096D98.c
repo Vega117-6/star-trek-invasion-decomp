@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_FixupPointers @ 0x80096D98 (GAME.OVL) [confirmed]
  * 8011c2dc=8011c310; Mission_RelocateString on the strings (objects +4, types +0/+4, groups +4, composites +4,
  * triggers +0x10, functions +0, variables and sets +0, hardpoints +0xc). Types: +0x10<<8,
  * +0x28=8011c2c0+idx*0x10, +0x2e/+0x30 *256/100. Then Ai_BuildClassActionLists.
  */
-#include "common.h"
 
 typedef struct ShipType {
     char *name;

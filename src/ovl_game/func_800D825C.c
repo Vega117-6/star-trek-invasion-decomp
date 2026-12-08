@@ -1,10 +1,10 @@
+#include "common.h"
 /** Trail_Release @ 0x800D825C (GAME.OVL) [confirmed]
  * If the trail exists and flag 2 is not already set: sets flag 2 (fade: Trail_DrawAll shortens it by 1 point per
  * frame and fades the color until length is 0) and detaches the owner like Trail_Detach (owner+0x58=0, flag
  * 0x2000 cleared, +4=0) but WITHOUT clearing the flags, so the residual tail stays visible. Callers: Proj_Kill,
  * Proj_UpdateClass9, Trail_DrawAll, Weapon_ApplyAreaDamage.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

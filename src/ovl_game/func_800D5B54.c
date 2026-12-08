@@ -1,9 +1,9 @@
+#include "common.h"
 /** BorgTube_CollectNearbyNodes @ 0x800D5B54 (GAME.OVL) [confirmed]
  * Depth-first visit from node tube+0x5a up to param_4: neighbors in bytes node+2.. (count from flags 1/2/4),
  * nodes with flag 8 (door) are skipped if the door is closed (flag 1), opens the entry tube's doors with
  * OpenDoor.
  */
-#include "common.h"
 
 typedef struct Ship {
     u8 pad0[0xD];

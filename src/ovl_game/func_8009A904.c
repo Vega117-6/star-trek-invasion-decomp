@@ -1,8 +1,8 @@
+#include "common.h"
 /** Score_ResolveRecordTies @ 0x8009A904 (GAME.OVL) [confirmed]
  * Read in part: if both players beat the same record (bit 2 in +0x3A/+0x3C) keeps the best by comparing the
  * +0x98 values of the two objects.
  */
-#include "common.h"
 
 typedef struct RecInfo {
     u8 pad0[0x2E];

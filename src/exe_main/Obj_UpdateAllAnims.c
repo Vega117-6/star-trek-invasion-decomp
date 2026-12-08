@@ -1,8 +1,8 @@
+#include "common.h"
 /** Obj_UpdateAllAnims @ 0x8001ADD0 (SLUS_009.24) [confirmed]
  * body of 3 calls in sequence: Obj_UpdateModelAnims, Obj_UpdateTextureAnims, Obj_UpdateLightPointAnims; no
  * direct caller in the decompile (function pointer).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

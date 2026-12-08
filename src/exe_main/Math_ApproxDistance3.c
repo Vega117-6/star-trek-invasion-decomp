@@ -1,7 +1,7 @@
+#include "common.h"
 /** Math_ApproxDistance3 @ 0x80019458 (SLUS_009.24) [confirmed]
  * |x|,|y|,|z| combined twice with max*16+min*5 >>4 (approximation of sqrt(x^2+y^2+z^2)), minimum 1; 77 callers.
  */
-#include "common.h"
 
 s32 Math_ApproxDistance3(s32 arg0, s32 arg1, s32 arg2) {
     s32 lo;

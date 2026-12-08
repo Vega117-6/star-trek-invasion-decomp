@@ -1,8 +1,8 @@
+#include "common.h"
 /** Vram_SplitNeighbour @ 0x8003CA28 (SLUS_009.24) [confirmed]
  * Resolves the neighbour with Pool_FromHandle(+4 | 0x20000), zeroes links +4 and reduces w/h of one of the two
  * rectangles (Vram_UnlinkFree/InsertFree) after an allocation.
  */
-#include "common.h"
 
 typedef struct VramBlock {
     s32 unk0;

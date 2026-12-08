@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_SetPitch @ 0x8003E960 (SLUS_009.24) [confirmed]
  * Read: Pool_FromHandle, driver 0x8004FA68[type], Snd_CalcPitch(note) and marks the channel modified
  * (0x40<<channel). Called from engines and weapons.
  */
-#include "common.h"
 
 typedef struct Channel {
     s32 pad0[3];

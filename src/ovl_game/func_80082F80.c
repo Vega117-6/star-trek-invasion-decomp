@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ship_GetSubobjectWorldPos @ 0x80082F80 (GAME.OVL) [confirmed]
  * Read: n-th element of the list (*ship)+0x9c (next +0x48), local copy +8..14, ApplyMatrixLV with ship matrix
  * +0x10c, adds ship pos +0x14; caller Ai_UpdateAttack.
  */
-#include "common.h"
 
 typedef struct { s32 w[4]; } Vec4W;
 void ApplyMatrixLV(void *matrix, void *in, void *out);

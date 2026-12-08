@@ -1,8 +1,8 @@
+#include "common.h"
 /** BorgTube_CloseDoor @ 0x800D4774 (GAME.OVL) [confirmed]
  * If door flags & 0x21 ==0 sets flag 8 (closing), clears 2, callback +0x34 = 800d4674, sound 0x50; callers
  * Borg_UpdateState5 and Borg_UpdateState8
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

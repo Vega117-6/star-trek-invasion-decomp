@@ -1,7 +1,7 @@
+#include "common.h"
 /** CdControlB @ 0x800446AC (SLUS_009.24) [confirmed]
  * like CdControl, then CD_sync(0,result)==CdlComplete
  */
-#include "common.h"
 
 s32 CD_cw(u8 com, u8 *param, u8 *result, s32 sync);
 extern s32 D_8004FB60[];

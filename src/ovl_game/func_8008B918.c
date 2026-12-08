@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_StartCountdown @ 0x8008B918 (GAME.OVL) [confirmed]
  * Only caller of Script_Cmd_StartCountdown (cmd 40) with arg0*30: Obj_Create at 80058cb8, update 8008b9bc
  * (+0x48), destructor 8008b980 (+0x4c), counter +0x54 = frames+1. Does not destroy a previous countdown (the
  * command does so only with arg0=0).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

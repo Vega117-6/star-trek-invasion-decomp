@@ -1,9 +1,9 @@
+#include "common.h"
 /** Obj_Create @ 0x8003064C (SLUS_009.24) [confirmed]
  * Obj_AllocFromPool(class param_5), then clears fields, pos +0x14..+0x1C and +0x20..+0x28 (previous), class
  * +0xC, update +0x48 and +0x50 = Callback_Nop, destructor +0x4C = Obj_Destroy, draw +0x40 = Obj_DrawModel,
  * MATRIX +0x10C = identity, model +0x160, serial +0x164 from 0x80065FA8; allocates ext and part tables.
  */
-#include "common.h"
 
 typedef struct AnimBuf {
     s32 size;

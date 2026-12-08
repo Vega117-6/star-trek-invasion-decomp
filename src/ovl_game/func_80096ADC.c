@@ -1,10 +1,10 @@
+#include "common.h"
 /** Mission_LoadData @ 0x80096ADC (GAME.OVL) [confirmed]
  * Res_Load(a0=mission file id, 0, 0), returns 0x80096AF4 (recognized by the invasion.mission-override filter,
  * F053), then 22 Mission_ReadSection calls (count 8011c2xx / pointer: ship types 8011c2fc, weapons 8011c308,
  * triggers 8011c2a0, bytecode 8011c2b0, etc.), then Mission_FixupPointers, Script_AllocStateTables,
  * Mission_ResolveReferences, Script_Init; returns the buffer. Only caller Mission_LoadModels.
  */
-#include "common.h"
 
 s32 Mission_FixupPointers();
 s32 Mission_ReadSection(s32 *, void *, s32, void *);

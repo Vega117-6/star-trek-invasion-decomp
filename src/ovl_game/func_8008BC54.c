@@ -1,8 +1,8 @@
+#include "common.h"
 /** Tractor_ReleasePlayerHoldOn @ 0x8008BC54 (GAME.OVL) [confirmed]
  * Scans players (DAT_80058dca) structures at 8011e1d0 step 200: if +0x5c is active and +0x18 (held object)
  * equals param_1, calls Tractor_Release.
  */
-#include "common.h"
 
 typedef struct TractorSlot {
     s32 owner;

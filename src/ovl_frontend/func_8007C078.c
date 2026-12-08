@@ -1,8 +1,8 @@
+#include "common.h"
 /** Databank_LoadPicture @ 0x8007C078 (FRONTEND.OVL) [confirmed]
  * Read: Cd_CancelAllAndWait, Mem_Alloc(0x3EA0), Res_Load of the image, LoadImage of the CLUT (0x300,0x1FF,
  * 256x1) and of 96x70 pixels at (0x340,0x100), Mem_Free; called from Screen_Databank_Handler.
  */
-#include "common.h"
 
 void Cd_CancelAllAndWait(void);
 void *Mem_Alloc(s32);

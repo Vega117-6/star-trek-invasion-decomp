@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_ResetWarbleLoop @ 0x800CD284 (GAME.OVL) [confirmed]
  * Read: zeroes 0x80117140 and the voices, picks random phases 0..0xFFF for 0x8011DD10 and 0x8011DB18; called by
  * Snd_InitGameAudio and Snd_StopWarbleLoop.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

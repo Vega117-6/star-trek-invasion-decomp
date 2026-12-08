@@ -1,3 +1,4 @@
+#include "common.h"
 /** Collision_SegmentVsPartMesh @ 0x800BCBEC (GAME.OVL) [confirmed]
  * Brings the endpoints into g8011d860/g8011d890 in the part's space (scale byte +0xd, matrix +0x10c transposed,
  * part offset +8..+0x10 or +0x30..0x38), AABB test with the part's shape +0xc (half-size shorts +8..+0xc) plus
@@ -5,7 +6,6 @@
  * +0x10, pointer at +0x14 of the shape); reports point g8011d7b8 and normal g8011d880 in world; param_8 with
  * ship type h shortens the segment by 1/16.
  */
-#include "common.h"
 
 typedef struct Vec3 { s32 x, y, z; } Vec3;
 

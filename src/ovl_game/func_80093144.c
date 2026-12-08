@@ -1,8 +1,8 @@
+#include "common.h"
 /** Path_EvalAtFraction @ 0x80093144 (GAME.OVL) [confirmed]
  * Evaluates the Hermite curve (points +0/+0x10, tangents +0x20/+0x30) at parameter param_2/param_3 in 13-bit
  * fixed point.
  */
-#include "common.h"
 
 typedef struct PathPoint {
     s32 x;

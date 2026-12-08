@@ -1,10 +1,10 @@
+#include "common.h"
 /** Fx_DrawWorldSprite @ 0x80025E60 (SLUS_009.24) [confirmed]
  * world halo sprite: point relative to the camera (DAT_80058c98+8/0xC/0x10) reduced with shift to fit 16 bits,
  * GTE RotTransPers; discarded if depth<=0x19 or flag; size = param_2*H/depth (H=0x8005C370), height half of
  * that; one POLY_FT4 (0x2C, 0x2E if param_4) with sprite 0x8005BBD0 (index 0xE3), colour param_3,
  * Gfx_AddPrimByDepth; only caller Proj_UpdateClass11.
  */
-#include "common.h"
 
 typedef struct {
     s16 m[3][3];

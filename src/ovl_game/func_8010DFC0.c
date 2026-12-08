@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_SpawnImpactFlash @ 0x8010DFC0 (GAME.OVL) [confirmed]
  * Param (pos*, vel* or NULL, color A, color B, ?, damage). Ring of 25 at 0x80120978 (index 0x80121168, wraps at
  * >0x18): +0 pos, +0x10 vel (0 if NULL), +0x20 life 0xF, +0x22 size A = 400*d with d = min(damage,0x28), +0x24
@@ -7,7 +8,6 @@
  * 0x800BB2A8, colors from 0x80116B5C[class]+weapon*0x10 +4/+8), Fx_ProjectileImpact (0x800B77A8),
  * Borg_CollidePartWithProjectiles, Borg_BlockProjectilesBehind, Arena_DestroyProjectilesOutside.
  */
-#include "common.h"
 
 typedef struct ImpactFlash {
     s32 pos[3];

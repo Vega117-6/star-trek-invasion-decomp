@@ -1,8 +1,8 @@
+#include "common.h"
 /** Weapon_DeployTorpedo @ 0x800B22A4 (GAME.OVL) [confirmed]
  * Callback +9 of slot 'TORPEDO' and string 'TORPEDO DEPLOYED': creates the torpedo entity (model 0x8011a196,
  * update 0x800b24f8, detonation 0x800b2670) in front of the ship.
  */
-#include "common.h"
 
 typedef struct { s32 v[4]; } Vec4;
 typedef struct { u8 pad[8]; s32 type; } Weapon;

@@ -1,7 +1,7 @@
+#include "common.h"
 /** Text_AppendString @ 0x80085928 (FRONTEND.OVL) [confirmed]
  * Appends string param_2 at the write cursor *param_1
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

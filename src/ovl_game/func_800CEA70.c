@@ -1,9 +1,9 @@
+#include "common.h"
 /** BorgTube_CollideSegmentWithNode @ 0x800CEA70 (GAME.OVL) [confirmed]
  * Brings the segment into the node's system (scale shift, ApplyTransposeMatrixLV, node offset +8/+0xc/+0x10),
  * box test, then Coll_SegmentVsBoxes on the collision record (node+0x2c)+0xc; if it hits, calls
  * Borg_ComputeContactPoint and returns 1; sole caller Borg_CollidePlayerShip.
  */
-#include "common.h"
 
 typedef struct CollMesh {
     s16 c[3];

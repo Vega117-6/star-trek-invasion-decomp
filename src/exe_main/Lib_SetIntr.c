@@ -1,7 +1,7 @@
+#include "common.h"
 /** Lib_SetIntr @ 0x8004895C (SLUS_009.24) [confirmed]
  * sets/clears the callback of an IRQ and updates I_MASK; ChangeClearPAD/RCnt for IRQ 0,4,5
  */
-#include "common.h"
 
 typedef struct IntrEnv { u16 interruptsInitialized; u16 inInterrupt; void *handlers[11]; u16 enabledInterruptsMask; u16 savedMask; } IntrEnv;
 extern IntrEnv D_80050098;

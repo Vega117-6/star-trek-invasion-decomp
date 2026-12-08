@@ -1,9 +1,9 @@
+#include "common.h"
 /** Weapon_ComputeGroupMaskFlags @ 0x8007BB90 (GAME.OVL) [confirmed]
  * Read: index k=0/1/2 depending on whether *param_2 == param_2[4] (k=2), param_2[8] (k=1) or other (k=0); mode 0
  * clears the three flags 8011AC18/1C/20, 1 only k, 2 all except k, 3 all; Weapon_SetupLoadout calls it with mode
  * 1.
  */
-#include "common.h"
 
 #define FIELD(p, t, off) (*(t *)((u8 *)(p) + (off)))
 

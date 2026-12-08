@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ship_GetPartSphere @ 0x800B9018 (GAME.OVL) [confirmed]
  * Radius = short +2 of the shape (part+0x30) and center = part pos +8/+0xC/+0x10 + short +4/+6/+8, scaled with a
  * shift from ship+0xd; with param_6 applies the ship matrix +0x10c and adds position +0x14; used by the three
  * part collisions.
  */
-#include "common.h"
 
 typedef struct { u8 pad0[2]; s16 radius; s16 x; s16 y; s16 z; } Sphere;
 typedef struct { u8 pad0[8]; s32 x; s32 y; s32 z; u8 pad14[0xC]; void *link; u8 pad24[0xC]; Sphere *sphere; } Part;

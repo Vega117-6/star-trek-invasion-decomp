@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_SpawnWreckageChunk @ 0x800C0888 (GAME.OVL) [confirmed]
  * Verified: if DAT_80059046==0 Obj_Create(model param_3,pos,list 6), +0x40=LAB_800C0B08 (draw),
  * +0x48=Fx_UpdateWreckSound, +0x50=Fx_DestroyWreckageChunk, scale byte +0xD=0xFF, life +0xB8=param_2 (0=0x7FFF),
@@ -6,7 +7,6 @@
  * (param_4+Rand(100,200))*0x100 in +0x68 and +0x6C=0x40; +0x78 = random bit. Callers: Fx_UpdatePeriodicWreckage,
  * Script_Cmd_SpawnWreck (800A2CA0), Ship_OnDestroyed (800C0FD8)
  */
-#include "common.h"
 
 typedef struct Wreck {
     u8 pad0[0xD];

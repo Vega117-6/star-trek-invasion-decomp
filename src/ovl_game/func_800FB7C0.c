@@ -1,9 +1,9 @@
+#include "common.h"
 /** Weapon_FireOmniBurst @ 0x800FB7C0 (GAME.OVL) [confirmed]
  * Read: 4 tetrahedron vertices (80119FF8,8011A000,8011A008,8011A010) plus 4 faces subdivided at level 2 = 4+4*13
  * fragments Proj_SpawnClass5(id 0x1C); called from Weapon_UpdateProjectileEntity (id 0x14 with 0x80000, loaded
  * trilithium mine).
  */
-#include "common.h"
 
 extern void Proj_SpawnClass5(s32 owner, void *vertex, s32 count);
 extern void Weapon_FireSubdividedTriangle(void *a, void *b, void *c, s32 depth, s32 owner);

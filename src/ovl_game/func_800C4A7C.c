@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_LoadObjectivesText @ 0x800C4A7C (GAME.OVL) [confirmed]
  * Called by Game_Main: if mission id 0x8005bcf8 is in 0xD9..0xFB (<0x23) and Res_GetSize(id+0x2a)!=0 loads the
  * resource (the objectives .BUL, docs/missions.md) into a Mem_Alloc(0x1000) buffer and passes it to
  * Text_ParseMissionTextFile (words ls_num/ls_str), then Mem_Free.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

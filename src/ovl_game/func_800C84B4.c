@@ -1,8 +1,8 @@
+#include "common.h"
 /** NamedObj_SetupImpact @ 0x800C84B4 (GAME.OVL) [confirmed]
  * Handler for the name 'IMPACT' (0x80116f80): configures four parts +0x144, resizes the model box (0x8005c9d4..)
  * and calls 0x80111f10.
  */
-#include "common.h"
 
 typedef struct Slot {
     u8 pad0[0x10];

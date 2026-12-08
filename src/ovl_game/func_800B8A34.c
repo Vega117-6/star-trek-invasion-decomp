@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_FailFriendlyFire @ 0x800B8A34 (GAME.OVL) [confirmed]
  * (guilty ship, text variant 0/1 from class +0x2d in {2,5}): sets 0x80058dce=1, 0x80058e06=1, 0x8011d8fa=1,
  * stops the movie, creates an object with Mission_UpdateFriendlyFireMessage (+0x54 variant, +0x58 players, +0x5c
  * 0 if the guilty one is player 0) and 0x80058dca=1.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

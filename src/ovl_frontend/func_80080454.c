@@ -1,7 +1,7 @@
+#include "common.h"
 /** SplitScreenMenu_InitPanelWidget @ 0x80080454 (FRONTEND.OVL) [confirmed]
  * Read: Tween_InitGrow(8,8), Widget_SetAnchor(0,0), WidgetAnim_Size; panel (widget 242).
  */
-#include "common.h"
 
 /* identical to DualTimeLimit_InitPanelWidget (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

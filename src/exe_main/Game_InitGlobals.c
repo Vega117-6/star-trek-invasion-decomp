@@ -1,9 +1,9 @@
+#include "common.h"
 /** Game_InitGlobals @ 0x800190FC (SLUS_009.24) [confirmed]
  * called from main (80019188): sets 0x80058DCA=1 (number of players), 0x80058C98=&0x8005B538 (current camera
  * pointer), clears 0x80058DCC (viewport index), 0x80059044 and the player fields 0x8005BD8E..BD9A; no other
  * code.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

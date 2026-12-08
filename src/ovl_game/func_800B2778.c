@@ -1,8 +1,8 @@
+#include "common.h"
 /** Color_ScaleByIntensity @ 0x800B2778 (GAME.OVL) [confirmed]
  * Maximum of the RGB channels of param_1 and each channel of param_2 multiplied by it >>8, returned as 24-bit
  * RGB; callers Projectile_SpawnTinted, Weapon_InitRaceTemplates, Weapon_FireCompressionPhaser.
  */
-#include "common.h"
 
 u32 Color_ScaleByIntensity(u32 color, u32 scale) {
     u32 out;

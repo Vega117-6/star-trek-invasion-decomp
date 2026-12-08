@@ -1,7 +1,7 @@
+#include "common.h"
 /** WidgetAnim_Pulse @ 0x80078F70 (FRONTEND.OVL) [confirmed]
  * Tween_ApplyPulse with decrement of desc+0x12; installed by ModelScreen_AnimateIn.
  */
-#include "common.h"
 
 extern s32 Tween_ApplyPulse(void *, void *);
 extern void Snd_Play(s32, s32);

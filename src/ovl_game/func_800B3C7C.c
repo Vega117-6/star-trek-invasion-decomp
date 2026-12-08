@@ -1,9 +1,9 @@
+#include "common.h"
 /** WeaponType_UpdateCounters @ 0x800B3C7C (GAME.OVL) [confirmed]
  * Each frame increments +4 and re-enables +0 in the 31 entries at 0x8011D650. The table at 0x8006C984 applies to
  * types 0x00–0x15 the limits on active elements (+2) and interval (+4). Types 0x11 and 0x14 share a maximum of 9
  * active elements. Thresholds in docs/mapping/game_2.md.
  */
-#include "common.h"
 
 typedef struct WtEntry {
     s16 flag;

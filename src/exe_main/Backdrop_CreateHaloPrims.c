@@ -1,3 +1,4 @@
+#include "common.h"
 /** Backdrop_CreateHaloPrims @ 0x80032730 (SLUS_009.24) [confirmed]
  * Verified: Mem_Alloc(0x900) = 2 sets x 32 POLY_G4 of 0x24 bytes, tag len 8, code 0x3A (G4 0x38 + semi-
  * transparent); vertex colours 0 and 1 = 0 (black), vertices 2 and 3 = param_1 (halo colour); coordinates
@@ -5,7 +6,6 @@
  * (GAME 0x8008A524) and ...Class9 (0x8008A7FC), per viewport (second set if 0x80058DCA>=2) into obj+0x74/+0x78.
  * Renamed to mirror Backdrop_CreateRingPrims; used only by background objects.
  */
-#include "common.h"
 
 typedef struct {
     s32 font;           /* 0x0 */
@@ -46,35 +46,13 @@ extern char D_8005BBE8[];
 extern u16 D_8005C36A;
 extern TextState D_80065FB0;
 
-void Backdrop_ResetRingTables(void) {
-    D_80056B5C = NULL;
-    D_80056B54 = NULL;
-}
+void Backdrop_ResetRingTables(void);
 
-void Text_DrawInteger(s32 value, s32 x, s32 y) {
-    sprintf(D_8005BBE8, D_800569F8, value);
-    Text_Draw(D_8005BBE8, x, y);
-}
+void Text_DrawInteger(s32 value, s32 x, s32 y);
 
-s32 Text_GetWidth(u8 *s) {
-    s32 width;
-    s32 c;
+s32 Text_GetWidth(u8 *s);
 
-    width = 0;
-    while (*s != 0) {
-        c = *s++ - 0x21;
-        if (c == -1) {
-            width = width + 1 + D_80065FB0.spaceWidth;
-        } else {
-            width += D_80056B68[D_80065FB0.font + c].width + D_80065FB0.spacing;
-        }
-    }
-    return width;
-}
-
-s16 Text_DrawCentered(char *s, s32 y) {
-    return Text_Draw(s, D_8005C36A - ((s16)Text_GetWidth((u8 *)s) >> 1), y);
-}
+s16 Text_DrawCentered(char *s, s32 y);
 
 PolyG4 *Backdrop_CreateHaloPrims(u32 color) {
     PolyG4 *prims;
@@ -98,7 +76,4 @@ PolyG4 *Backdrop_CreateHaloPrims(u32 color) {
     return prims;
 }
 
-void Text_SetFont(s32 font) {
-    D_80065FB0.font = font;
-    D_80065FB0.spaceWidth = (font == 2) ? 6 : 5;
-}
+void Text_SetFont(s32 font);

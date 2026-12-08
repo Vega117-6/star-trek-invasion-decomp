@@ -1,10 +1,10 @@
+#include "common.h"
 /** Player_DrawShip @ 0x8007B5D8 (GAME.OVL) [confirmed]
  * Draw callback (obj+0x40) of the player ship: chooses state from obj+0xFC bit 0x20000 (P1 8005bda8) or
  * otherwise P2 8005bf68, rotates a copy of matrix +0x10c with ext+0x34/+0x38/+0x3c>>8 and the aesthetic angles
  * state+0x58/+0x5c/+0x60, draws the cockpit object state+0x18 in first person, Obj_DrawModel, saves matrix in
  * state+0x1c; pulse color from ext+0x154/+0x156/+0x158.
  */
-#include "common.h"
 
 typedef struct Matrix { s16 m[3][3]; s32 t[3]; } Matrix;
 

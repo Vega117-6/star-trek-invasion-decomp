@@ -1,9 +1,9 @@
+#include "common.h"
 /** Weapon_FireType9Phaser @ 0x800B2D6C (GAME.OVL) [confirmed]
  * Fire handler of slot 'TYPE-9 PHASER' (Weapon_BuildPrimaryList 0x8007c24c): a type 2 beam (Beam_Alloc) per
  * hardpoint, flag |= 3, matrix +0x18 = player state+0x1C (obj+0x10C for AI ships), local direction (0,0,0x1000),
  * maximum length +0xB0 = 40000 (ori at 0x800B2F5C), growth +0xB4 = weapon speed. F044.
  */
-#include "common.h"
 
 typedef struct Row448 { s16 v; u8 pad[446]; } Row448;
 typedef struct ShipType { u8 pad[0xC8]; s16 index; } ShipType;

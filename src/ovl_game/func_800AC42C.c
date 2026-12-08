@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ship_RestoreSuspendedFlags @ 0x800AC42C (GAME.OVL) [confirmed]
  * Restores bits 0x10000, 0x8000 and 0x8000000 to obj+0xFC from the three fields +8,+4,+0xC of the block saved by
  * Ai_OrderSuspendShip in ext+0x168 (which had cleared them); another caller Fx_StartShipSquash.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

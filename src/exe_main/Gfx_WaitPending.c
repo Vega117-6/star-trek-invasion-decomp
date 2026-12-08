@@ -1,9 +1,9 @@
+#include "common.h"
 /** Gfx_WaitPending @ 0x8003D948 (SLUS_009.24) [confirmed]
  * Loops while state 0x80069790 is 5 (DrawOTag in progress), calling Gfx_DrawSyncHandler and ResetGraph(1) on
  * timeout (5 vsyncs from 0x800697a0); then registers VSync(1). Called from Gfx_EndFrame and
  * Gfx_SubmitSceneFrame.
  */
-#include "common.h"
 
 s32 EnterCriticalSection(void);
 s32 ExitCriticalSection(void);

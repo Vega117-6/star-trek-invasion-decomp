@@ -1,8 +1,8 @@
+#include "common.h"
 /** MemCardWriteFile @ 0x80092440 (FRONTEND.OVL) [confirmed]
  * libmcrd API, twin of MemCardReadFile (same Access Denied strings), state 4 and callback
  * Lib_McrdWriteFileEvent.
  */
-#include "common.h"
 
 typedef struct McFile { s32 busy; s32 result; s32 step; s32 chan; s32 fd; s32 offset; s32 size; void *buf; char path[64]; } McFile;
 extern char D_80075E1C[], D_80075E68[], D_80075E94[], D_80075EC4[];

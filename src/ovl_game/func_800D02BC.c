@@ -1,9 +1,9 @@
+#include "common.h"
 /** BorgTube_DetonateSphereNearPlayer @ 0x800D02BC (GAME.OVL) [confirmed]
  * Sole caller BorgTube_UpdateSphere 80102D24 (it is not a mine): if player 0 80115ED4 is within 0x4E20
  * (|dx|,|dy|,|dz| and Math_ApproxDistance3) does red flash 0x2C, Ship_ApplyDamage(50,50), Cam_StartShake(10,10),
  * Snd_PlayExplosion and calls the destructor +0x50 of the object.
  */
-#include "common.h"
 
 typedef struct {
     u8 pad0[0x14];

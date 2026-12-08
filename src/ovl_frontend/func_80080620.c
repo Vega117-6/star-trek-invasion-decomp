@@ -1,8 +1,8 @@
+#include "common.h"
 /** Screen_DualKillLimit_Handler @ 0x80080620 (FRONTEND.OVL) [confirmed]
  * Handler of the TAGS screen. Widget 285 uses sprite 188 of FRONTEND.TEX. Option +0x2C sets the tag limit per
  * round.
  */
-#include "common.h"
 
 #define FIELD(p, t, off) (*(t *)((u8 *)(p) + (off)))
 

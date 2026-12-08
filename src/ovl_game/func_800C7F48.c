@@ -1,8 +1,8 @@
+#include "common.h"
 /** NamedObj_SetupHColB @ 0x800C7F48 (GAME.OVL) [confirmed]
  * Handler for the name 'HCOLB' (0x80116f50): saves the entity in 0x80058dbc and attaches it (Obj_AttachTo) to
  * HCOLA 0x80058db8 with offset 0x8006cc18.
  */
-#include "common.h"
 
 typedef struct NamedVec {
     s32 v[4];

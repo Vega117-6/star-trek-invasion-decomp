@@ -1,8 +1,8 @@
+#include "common.h"
 /** Frontend_BuildRingTables @ 0x8008DC40 (FRONTEND.OVL) [confirmed]
  * Fills six tables of 33 SVECTOR (0x80065FC8-0x800664F0) with rsin/rcos circles of different radii (0x4FB,
  * 0x401, 0xC67/2, 0x5C3, 0x465)
  */
-#include "common.h"
 
 extern u8 D_800661D8[];
 extern u8 D_800662E0[];

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Trk_NextEngineMesh @ 0x80038410 (SLUS_009.24) [confirmed]
  * Returns the next ENGI record from the queue 0x80066A40 (index 0x80056A88 < count 0x80056A84, filled by
  * Trk_LoadEngi). Only caller: Trk_Finalize.
  */
-#include "common.h"
 
 s32 D_80056A84;
 s32 D_80056A88;

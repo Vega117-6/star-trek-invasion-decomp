@@ -1,9 +1,9 @@
+#include "common.h"
 /** Fx_DrawSparkleLines @ 0x80025B20 (SLUS_009.24) [confirmed]
  * four semi-transparent LINE_G2 of 5 words (code 0x52, tag 4) from point (cx,cy) up/down/left/right, length
  * param_3 (black tip = colour 0, centre colour param_4), with Gfx_AddPrimByDepth(param_2); param_3==0 draws
  * nothing; positions from the CPU; only caller Obj_DrawBlinkLights 0x800257EC (cross of the blinking lights).
  */
-#include "common.h"
 
 void Gfx_AddPrimByDepth(void *ctx, void *prim);     /* extern */
 extern void *D_80056B18;

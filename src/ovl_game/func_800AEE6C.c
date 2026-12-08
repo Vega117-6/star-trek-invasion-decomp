@@ -1,8 +1,8 @@
+#include "common.h"
 /** Text_CmdLsNum @ 0x800AEE6C (GAME.OVL) [confirmed]
  * Empty body; it is the handler of the entry 'ls_num' (8006c8c4) at 80116a10 in the table of
  * Text_ParseMissionTextFile, sole caller.
  */
-#include "common.h"
 
 /* identical to func_80023524 (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

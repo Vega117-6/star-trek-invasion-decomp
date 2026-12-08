@@ -1,9 +1,9 @@
+#include "common.h"
 /** Cam_StartShake @ 0x8008E6C4 (GAME.OVL) [confirmed]
  * If not in cutscene (8011c36c) creates or reuses object 80058cbc with update Cam_UpdateShake (+0x48), amplitude
  * in +0x54 (param_1) and duration in +0xB8 (param_2); called by Asteroid_PlayBumpFeedback, Borg_UpdateSphere,
  * Boss_UpdateEnergyNet, etc.
  */
-#include "common.h"
 
 extern s16 D_8011C36C;
 extern void *D_80058CBC[];

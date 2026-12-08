@@ -1,8 +1,8 @@
+#include "common.h"
 /** Cam_SnapToTarget @ 0x8001EFDC (SLUS_009.24) [confirmed]
  * if target (+0): pos = obj+0x14 + Obj_GetCameraOffset; up (cam+0x48) = -(Y axis of the obj matrix,
  * +0x10E,+0x114,+0x11A).
  */
-#include "common.h"
 
 typedef struct Obj {
     u8 pad0[0x14];

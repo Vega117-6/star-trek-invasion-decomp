@@ -1,7 +1,7 @@
+#include "common.h"
 /** Ship_UpdateVanish @ 0x800A5AC8 (GAME.OVL) [confirmed]
  * Read: if the ship is alive and +0xb8==0x5a Snd_PlayAtPosition(0x13), decrements, and at 0 calls +0x4C.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Obj_GetCameraOffset @ 0x8001F088 (SLUS_009.24) [confirmed]
  * -(Z column of obj+0x10C: +0x110,+0x116,+0x11C)/2 - (Y column: +0x10E,+0x114,+0x11A)/8: point behind and above
  * the object; callers Cam_SnapToTarget and Cam_SetViewMode.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

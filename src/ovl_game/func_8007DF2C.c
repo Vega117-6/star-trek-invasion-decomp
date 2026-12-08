@@ -1,9 +1,9 @@
+#include "common.h"
 /** Proj_BreakHomingLocks @ 0x8007DF2C (GAME.OVL) [confirmed]
  * Read: scans lists 8011a4a8 and 8011a4c0; for live projectiles with +0x74==ship: Unregister, clears +0x74,
  * counter +0x8d/+0x78=0x5a, recomputes velocity +0x44..4C = matrix column
  * (+0x1c,+0x22,+0x28)*speed(+0x8e/+0x7c)>>12 (flies straight).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

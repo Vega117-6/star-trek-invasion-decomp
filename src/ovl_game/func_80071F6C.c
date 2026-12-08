@@ -1,8 +1,8 @@
+#include "common.h"
 /** Proj_ShutdownPool @ 0x80071F6C (GAME.OVL) [confirmed]
  * Calls Proj_FlushDeleted, then Proj_Kill on each active element of g8011a1e4 (byte +0 != 0) and
  * Mem_Free(g8011a1e0); called by Game_Main.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

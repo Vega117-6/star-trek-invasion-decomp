@@ -1,9 +1,9 @@
+#include "common.h"
 /** Fx_DrawParticles @ 0x80033790 (SLUS_009.24) [confirmed]
  * Verified: if 0x80056B78!=0 zeroes translation 0x8005B414..1C, SetRotMatrix/SetTransMatrix(0x8005B400), sets
  * 0x80056B74=0x8005905E, clears 0x80056B78 and calls Fx_UpdateDrawParticles(pool 0x80056B70, UV model
  * 0x800665F8, camera position cam+8, viewport index 0x80058DCC). Called from Game_Main.
  */
-#include "common.h"
 
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;
 

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Projectile_SpawnTurretBolt @ 0x800B6360 (GAME.OVL) [confirmed]
  * Proj_Alloc class 8 (bolt with tail) with the weapon passed only by the callers Ship_UpdateHotspotTurrets
  * 800C799C and Spine_UpdateTurret 800C6FD8 (weapon 6, speed 0x898); position and velocity direction*param_3>>12,
  * lifetime table+0x14*30, descriptor from the race template 80116B5C, sound 0x1C, zeroes ShipExt+0x144.
  */
-#include "common.h"
 
 typedef struct Owner {
     u8 pad0[0x50];

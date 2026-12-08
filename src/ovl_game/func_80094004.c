@@ -1,10 +1,10 @@
+#include "common.h"
 /** Ai_FireBeamAtTarget @ 0x80094004 (GAME.OVL) [confirmed]
  * Not only beams: chooses the aim point (Ship_FindVisibleAimPoint); if obstructed raises event 0x24 and falls
  * back to Ai_RunRandomActionByMask / Ai_FireRandomWeapon / Ai_StartRandomClassAction; otherwise
  * Beam_FireBetweenShips (duration 3..60 or 3, damage ext+0xCA, order 29). Callers Ai_TryFireAtTarget and
  * Ai_UpdateScriptedFire.
  */
-#include "common.h"
 
 extern s32 Ai_CanHitTarget(void *, void *, void *, s32);
 extern void Ai_FireRandomSecondary(void *);

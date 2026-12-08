@@ -1,8 +1,8 @@
+#include "common.h"
 /** PadSelectMenu_Close @ 0x80083D00 (FRONTEND.OVL) [confirmed]
  * Read: closes the PadSelect screen (called only by Screen_PadSelect_Handler): three widgets (0x6EC, 0x6FC,
  * 0x6DC) with exit animation and counter +0x12 incremented.
  */
-#include "common.h"
 
 typedef struct DualSub {
     s32 unk0;

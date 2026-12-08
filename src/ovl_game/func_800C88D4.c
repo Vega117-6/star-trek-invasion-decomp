@@ -1,7 +1,7 @@
+#include "common.h"
 /** NamedObj_SetupCdspstn @ 0x800C88D4 (GAME.OVL) [confirmed]
  * Handler for the name 'CDSPSTN' (0x80116f40): sets 0x400 in +0xfc and calls Shield_ActivateDome.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

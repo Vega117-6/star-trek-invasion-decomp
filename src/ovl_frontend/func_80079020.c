@@ -1,8 +1,8 @@
+#include "common.h"
 /** Tween_InitPulse @ 0x80079020 (FRONTEND.OVL) [confirmed]
  * Writes +0=0 (value), +4=0xC00000 (target 0xC0), +8=0x88888 (step), +0x18=delay, +0x1C=0x800000 (rest 0x80);
  * callers ModelScreen_AnimateIn and PadConfig_InitPulseWidget; read by Tween_ApplyPulse
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

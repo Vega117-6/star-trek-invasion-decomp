@@ -1,7 +1,7 @@
+#include "common.h"
 /** Gfx_AddPrimLen @ 0x8001D1BC (SLUS_009.24) [confirmed]
  * generic addPrim: inserts the packet at the head of the list *param_1 with tag = old link OR param_3 (length).
  */
-#include "common.h"
 
 void Gfx_AddPrimLen(u32 *ot, u32 *prim, u32 len)
 {

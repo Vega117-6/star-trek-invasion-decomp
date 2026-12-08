@@ -1,8 +1,8 @@
+#include "common.h"
 /** Obj_UpdateAttachedOffset @ 0x800A7878 (GAME.OVL) [confirmed]
  * Callback (no direct caller): child +0xd0 placed at parent +0xd8 position plus offset +0xac rotated by its
  * matrix +0x10c; if +0x54!=0 also combined matrix MulMatrix0; if either is not alive (+0xc) calls +0x4c.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

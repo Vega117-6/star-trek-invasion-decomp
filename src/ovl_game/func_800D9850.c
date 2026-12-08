@@ -1,8 +1,8 @@
+#include "common.h"
 /** WeaponCharge_AddParticle @ 0x800D9850 (GAME.OVL) [confirmed]
  * Read: first free particle (life +0x18 == 0, step 10, max 32): life=0x20, random angle 0..0xFFF (+0x1A), random
  * radius -800..800 (+0x1C), rgb from charge level +0x14 (>>6, >>6+0x32, >>5+0x64).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

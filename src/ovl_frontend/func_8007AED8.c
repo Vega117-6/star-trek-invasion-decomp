@@ -1,8 +1,8 @@
+#include "common.h"
 /** AudioMenu_InitSliderWidget @ 0x8007AED8 (FRONTEND.OVL) [confirmed]
  * Read: Tween_InitSlideFromTop, links the next bar (tween+0x20) and installs AudioMenu_AnimSlider; slider
  * widgets (90/93/96).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

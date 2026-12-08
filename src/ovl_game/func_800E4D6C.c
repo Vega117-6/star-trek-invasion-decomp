@@ -1,9 +1,9 @@
+#include "common.h"
 /** Player_DisableLockMode @ 0x800E4D6C (GAME.OVL) [confirmed]
  * String LOCKMODE OFF via Hud_ShowMessage, Snd_Play(0x85), zeroes lockmode state 8011E3AC and +0x0C (8005BDB4),
  * clears flag 0x10000 from the ship (+0x104), restores speed Obj_GetSpeed<<8 into ext+0x2C and raises script
  * event 0x27 on the target.
  */
-#include "common.h"
 
 typedef struct ObjBody {
     u8 pad0[0x2C];

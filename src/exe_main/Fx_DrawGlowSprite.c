@@ -1,9 +1,9 @@
+#include "common.h"
 /** Fx_DrawGlowSprite @ 0x80026114 (SLUS_009.24) [confirmed]
  * a fixed semi-transparent POLY_FT4 (0x2E) with sprite 0x8005BBD0 (index 0xE3), centred on the screen point,
  * half width param_3, half height param_3/2, colour param_4, Gfx_AddPrimByDepth(param_2); position from the CPU;
  * callers Obj_DrawBlinkLights, Proj_UpdateHoming, Beam_UpdateBolts/HeldBeams/ShipBeams.
  */
-#include "common.h"
 
 typedef struct {
     u8 tag[3];

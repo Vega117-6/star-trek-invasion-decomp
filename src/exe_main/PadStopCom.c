@@ -1,7 +1,7 @@
+#include "common.h"
 /** PadStopCom @ 0x8004AC60 (SLUS_009.24) [guessed]
  * ChangeClearRCnt(3,1) and SysDeqIntRP(2), pair of PadStartCom
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

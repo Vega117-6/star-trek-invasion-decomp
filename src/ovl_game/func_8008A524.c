@@ -1,9 +1,9 @@
+#include "common.h"
 /** Backdrop_Spawn @ 0x8008A524 (GAME.OVL) [confirmed]
  * Handler of Script_Cmd_SpawnBackdropObject (cmd 10) for categories type 3/10: Ship_Create at (camera->object
  * direction)*distance (table 8006c5e0 minus 0x3a728 for cat.3, fixed 0x336a8 for cat.10), callbacks
  * Backdrop_UpdateBillboard/Destroy, G4 halo and optional ring. Backdrop_ prefix like its siblings.
  */
-#include "common.h"
 
 typedef struct { s32 v[8]; } Table8;
 

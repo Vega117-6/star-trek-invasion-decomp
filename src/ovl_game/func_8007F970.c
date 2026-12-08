@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_RollAccelerate @ 0x8007F970 (GAME.OVL) [confirmed]
  * ext+0x13A += param_4 limited to |param_3|, written to obj+0x12; accumulates ext+0x13C and when
  * |0x13C|>=|0x138| advances ext+0xD9. Called only by Ai_UpdateRollManeuver.
  */
-#include "common.h"
 
 typedef struct RollShip {
     u8 pad0[0xD9];

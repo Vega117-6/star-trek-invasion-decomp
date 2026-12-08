@@ -1,9 +1,9 @@
+#include "common.h"
 /** Reticle_DrawLockTriangle @ 0x800F5F9C (GAME.OVL) [confirmed]
  * Computes with rsin/rcos (angle, angle+-0xF8, radius param_3/2, side 0xD) the 3 vertices around the center,
  * caches them (pointer 0x8011E7E0, ctx+0x88) and with +0x66==1 reuses them, and draws with Hud_DrawTriangleF3;
  * only caller Reticle_DrawCrosshair.
  */
-#include "common.h"
 
 typedef struct { s16 x; s16 y; } P2;
 typedef struct { u8 pad[0x66]; u8 mode; u8 pad67[0xD]; s32 flag; } Ret;

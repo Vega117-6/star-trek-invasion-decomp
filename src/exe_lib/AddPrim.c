@@ -1,7 +1,7 @@
+#include "common.h"
 /** AddPrim @ 0x800107FC (SLUS_009.24) [confirmed]
  * PsyQ signature (ghidra_psx_ldr)
  */
-#include "common.h"
 
 typedef struct { unsigned addr:24; unsigned len:8; } P_TAG_;
 void AddPrim(void *ot, void *p)

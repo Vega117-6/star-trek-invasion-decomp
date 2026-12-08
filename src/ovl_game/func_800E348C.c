@@ -1,9 +1,9 @@
+#include "common.h"
 /** Tractor_UpdateDamageLink @ 0x800E348C (GAME.OVL) [confirmed]
  * Callback +0x48 of Tractor_CreateDamageLink: for up to 0xB3 frames brakes the target (+0x2c toward 0, then
  * attraction +0x80 up to 200 if beyond 0x7530), every +0x74 frames Ship_ApplyDamage(target,0,...,+0x70,+0x70,0)
  * and +0x70 += +0x7c, destroys projectiles within 5000 of the mouth (budget +0x84).
  */
-#include "common.h"
 
 typedef struct Shared {
     u8 pad0[0x2C];

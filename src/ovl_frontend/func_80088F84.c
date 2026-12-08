@@ -1,8 +1,8 @@
+#include "common.h"
 /** MemCard_CheckSlot @ 0x80088F84 (FRONTEND.OVL) [confirmed]
  * MemCardInit once (0x800569B8), MemCardStart, MemCardExist and MemCardAccept on channel 0 with MemCardSync,
  * then directory scan; returns 1 if the file exists or, with param_1, if it was created
  */
-#include "common.h"
 
 void MemCardAccept(s32);
 void MemCardExist(s32);

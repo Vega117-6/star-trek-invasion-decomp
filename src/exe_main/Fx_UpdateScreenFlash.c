@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_UpdateScreenFlash @ 0x80023358 (SLUS_009.24) [confirmed]
  * if the sum of counters 0x80056998/9C/A0 is non-zero and 0x80058DCE==0 and 0x80058E14==0, calls
  * Gfx_DrawFullscreenTile (semi-transparent TILE 0x62, origin 0,0, size 0x8005C368 x 0x8005C36C, at the head of
@@ -5,7 +6,6 @@
  * (0x80058DCC==0) subtracts 5 per frame from each channel (min 0); callers Game_Main (per viewport) and
  * MissionSelect_Update.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

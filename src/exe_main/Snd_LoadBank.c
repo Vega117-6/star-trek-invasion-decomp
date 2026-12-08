@@ -1,9 +1,9 @@
+#include "common.h"
 /** Snd_LoadBank @ 0x8003F2F8 (SLUS_009.24) [confirmed]
  * Read: SpuSetTransferStartAddr(0)+SpuWrite0(0x80000) (clears 512 KB of SPU RAM), unloads the previous bank,
  * Res_Load of the bank, buffer 0x8000, computes the tables (+8/+10/+0xC entries of 8 bytes) at 0x80069990/94/98,
  * Snd_BuildStreamList and upload/streaming.
  */
-#include "common.h"
 
 extern u8 *D_8006998C;
 extern void *D_80069988;

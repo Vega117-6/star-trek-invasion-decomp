@@ -1,7 +1,7 @@
+#include "common.h"
 /** Ai_OrderNop @ 0x800A9C98 (GAME.OVL) [confirmed]
  * Order 19: if the ship is alive, closes the order at once (no other effect in the decompiled code).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

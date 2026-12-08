@@ -1,9 +1,9 @@
+#include "common.h"
 /** Gfx_DrawWorldTriangleG3 @ 0x80103A40 (GAME.OVL) [confirmed]
  * Vec3_Sub of the 3 world points from camera 0x80058C98+8, scale to 14 bits, RotTransPers3 with matrix
  * 0x8005B400 and Gfx_AddPolyG3 with depth (otz<<shift)-param_5 minimum 10; no direct caller (dead code or called
  * via pointer).
  */
-#include "common.h"
 
 typedef struct { s32 vx, vy, vz, pad; } VECTOR;
 typedef struct { s16 vx, vy, vz, pad; } SVECTOR;

@@ -1,7 +1,7 @@
+#include "common.h"
 /** EnergyMenu_InitPanelWidget @ 0x8007BEAC (FRONTEND.OVL) [confirmed]
  * Read: Tween_InitGrow(10,10), Widget_SetAnchor(0,1), WidgetAnim_Size; panel (widget 134).
  */
-#include "common.h"
 
 /* identical to Databank_InitPanelWidget (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

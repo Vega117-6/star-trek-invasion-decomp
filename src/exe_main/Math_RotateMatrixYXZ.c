@@ -1,8 +1,8 @@
+#include "common.h"
 /** Math_RotateMatrixYXZ @ 0x8001C738 (SLUS_009.24) [confirmed]
  * applies in sequence Math_RotateMatrixY(-a), Math_RotateMatrixX(b), Math_RotateMatrixZ(-c), skipping zero
  * angles, and rewrites the matrix.
  */
-#include "common.h"
 
 typedef struct Mat { s16 m[16]; } Mat;
 

@@ -1,7 +1,7 @@
+#include "common.h"
 /** DualAiMenu_CloseRow @ 0x80081338 (FRONTEND.OVL) [confirmed]
  * Partly read: inverse of OpenRow, takes out the 3 rows and panel 0x108.
  */
-#include "common.h"
 
 typedef struct Child {
     u8 pad0[4];

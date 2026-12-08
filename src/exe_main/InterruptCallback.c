@@ -1,7 +1,7 @@
+#include "common.h"
 /** InterruptCallback @ 0x80048550 (SLUS_009.24) [confirmed]
  * slot +8 of the interrupt table; CD_init calls it with (2,handler) = CD-ROM IRQ
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

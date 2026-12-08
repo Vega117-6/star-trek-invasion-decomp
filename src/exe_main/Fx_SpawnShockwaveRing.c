@@ -1,10 +1,10 @@
+#include "common.h"
 /** Fx_SpawnShockwaveRing @ 0x80028A3C (SLUS_009.24) [confirmed]
  * Obj_Create(0,0,0,0) with draw +0x40 = Fx_DrawShockwaveRing, life +0x66=0x1E; copies 4 words of obj+0x14..0x20
  * into +0x54..+0x60 (position); radius +0x68=0; speed +0x6C=0x100000; primitive model +0x70=0x2E404040 (semi-
  * transparent grey FT4); +0x64=obj+0xD; and a UV/CLUT/tpage template of sprite index 0x122 of *0x80056B68
  * (offset 0x1220) at +0x74..+0x7F; caller Ai_UpdateWanderAndPulse (0x800AC5D8).
  */
-#include "common.h"
 
 void *Obj_Create(s32, s32, s32, s32, s32);
 extern u8 *D_80056B68;

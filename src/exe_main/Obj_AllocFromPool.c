@@ -1,8 +1,8 @@
+#include "common.h"
 /** Obj_AllocFromPool @ 0x80030184 (SLUS_009.24) [confirmed]
  * Pops the head of the free list 0x80065F48, appends it to the active list 0x80065F4C/0x80065F50 (links
  * +0x12C/+0x130) and writes the class in +0x16A.
  */
-#include "common.h"
 
 typedef struct PoolObj {
     u8 pad0[0x12C];

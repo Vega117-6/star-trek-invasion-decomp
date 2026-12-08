@@ -1,8 +1,8 @@
+#include "common.h"
 /** DifficultyMenu_InitItemWidget @ 0x8007EEC4 (FRONTEND.OVL) [confirmed]
  * Read: Tween_InitSlideFromRight(10,0x1E) + highlight + WidgetAnim_PositionSelectable; the three difficulty
  * entries (widgets 140-142).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

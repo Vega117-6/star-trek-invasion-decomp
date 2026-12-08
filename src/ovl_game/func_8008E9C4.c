@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_UpdateDriftCurrent @ 0x8008E9C4 (GAME.OVL) [confirmed]
  * Per-frame callback (if +0x58!=0): for each live ship in set +0x54 with speed +0x2c below 30% of the type's max
  * speed (+0x10), adds the attenuated thrust (1-v/vmax) and turns (ratan2, max 2/frame) toward point +0x14; adds
  * full thrust to list-2 objects with +0x168==0x11.
  */
-#include "common.h"
 
 typedef struct Prop {
     u8 pad0[0x2C];

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Cam_ObjectViewMatrixNear @ 0x800D68E0 (GAME.OVL) [confirmed]
  * Identical to Cam_ObjectViewMatrix (same camera matrix 8005B400, same 3 gte_rtir, translation relative to
  * DAT_80058C98+8 reduced by one shift) but returns -1 if the shift is >= 4 instead of >= 6; callers
  * Proj_DrawClass5/6, Projectile_DrawModel, Fx_DrawAttachedGlow.
  */
-#include "common.h"
 
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;
 typedef struct { s32 vx, vy, vz, pad; } VECTOR;

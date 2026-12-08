@@ -1,7 +1,7 @@
+#include "common.h"
 /** Movie_FreeFinished @ 0x80041E80 (SLUS_009.24) [confirmed]
  * Read: if the handle has bit 31, frees the nodes (Pool_Free) and the buffer (Mem_Free) and zeroes 0x80056C90.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Borg_SpawnRandomExplosionInXYPlane @ 0x80107E48 (GAME.OVL) [confirmed]
  * Point at a random distance in [-20000,20000] rotated by a random Z angle (RotMatrixYXZ) around the object,
  * Fx_SpawnExplosionAtPoint gray 0x808080; no direct caller (dead code or called via pointer).
  */
-#include "common.h"
 
 s32 ApplyMatrixLV(s16 *, s32 *, s32 *);
 s32 Fx_SpawnExplosionAtPoint(s32 *, s32, s32);

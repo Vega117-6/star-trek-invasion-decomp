@@ -1,8 +1,8 @@
+#include "common.h"
 /** Gfx_AllocOrderingTables @ 0x8002A0F0 (SLUS_009.24) [confirmed]
  * Allocates the two OTs (0x8005C3E8, 0x8005C460) with Mem_Alloc: 0xC20 entries (0x3080 bytes), or 0x1840 entries
  * (0x6100 bytes) for 2-player missions (id >= 0xF7 or 0x8005BD00); size stored at 0x8005C48C.
  */
-#include "common.h"
 
 void *Mem_Alloc(s32 size);
 extern s32 D_8005BCF8;

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ship_StartComponentDestruction @ 0x80110BBC (GAME.OVL) [confirmed]
  * Called by Ship_DestroyComponent: Obj_Create with timer +0x60=0x3c (60 frames), ship +0x54, shape record +0x58,
  * part +0x5C and callback +0x48 Ship_UpdateComponentDestruction.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

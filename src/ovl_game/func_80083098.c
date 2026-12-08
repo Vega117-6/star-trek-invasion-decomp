@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_FlyToPointFast @ 0x80083098 (GAME.OVL) [confirmed]
  * Multiplies by 2^n type+0x1A (turn acceleration) and ext+0x186, calls Ai_MoveShip and Ai_SteerTowards, restores
  * and returns dist <= threshold param_3. Sole caller Ai_UpdateAttack (threshold 12000).
  */
-#include "common.h"
 
 typedef struct Type { u8 pad[0x1A]; s16 f; u8 pad2[0x44-0x1C]; } Type;
 typedef struct Info { u8 pad[0x1A]; u8 type; } Info;

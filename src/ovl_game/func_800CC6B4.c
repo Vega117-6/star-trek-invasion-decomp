@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_QueueDelayed @ 0x800CC6B4 (GAME.OVL) [confirmed]
  * Read in part: inserts into a queue of 20 entries (0x8011DB30, step 0x18) the id, position and frame 0x800569BC
  * + delay; called by Snd_PlayExplosion.
  */
-#include "common.h"
 
 typedef struct Quad {
     s32 w[4];

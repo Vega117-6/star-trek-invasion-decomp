@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_Op_CallFunc2 @ 0x8009E17C (GAME.OVL) [confirmed]
  * Opcode 74: like opcode 34 but on the function table 0x8011613c.
  */
-#include "common.h"
 
 struct ScriptOpEntry {
     u8 *target;     /* 0x00 */

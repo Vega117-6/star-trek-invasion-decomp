@@ -1,8 +1,8 @@
+#include "common.h"
 /** DualBlastUnits_InitPanelWidget @ 0x8007FF54 (FRONTEND.OVL) [guessed]
  * RENAMED (see DualBlastUnits_Apply): Tween_InitGrow(10,0), Widget_SetAnchor(0,2), WidgetAnim_Size; panel
  * (widget 275).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

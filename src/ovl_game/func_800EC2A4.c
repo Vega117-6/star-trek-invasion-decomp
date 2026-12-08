@@ -1,9 +1,9 @@
+#include "common.h"
 /** Beam_UpdatePressorBeams @ 0x800EC2A4 (GAME.OVL) [confirmed]
  * Type 1 list (8011E518); kills when the key (*(+0xA8)&+0xAC) is released or in pause/cutscene and zeroes
  * 8005BF28/C0E8, otherwise sound 0x7E at random (1/8), length +0x94=+0x9C*6000/30 with +0x9C up to 30,
  * Fx_DrawAttachedGlow and 6 oscillating bytes +0xB4..0xB9 in +-10 with step +0xBA..0xBF.
  */
-#include "common.h"
 
 typedef struct V2 { s8 x; s8 y; } V2;
 typedef struct Sub { s32 pad; V2 pos[3]; V2 vel[3]; } Sub;

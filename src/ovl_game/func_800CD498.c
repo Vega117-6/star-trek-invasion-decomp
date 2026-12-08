@@ -1,10 +1,10 @@
+#include "common.h"
 /** BorgTube_TestSegmentVsNode @ 0x800CD498 (GAME.OVL) [confirmed]
  * Segment of the projectile (current and previous position) against a node: if *param_5==0 only a sphere test
  * with Math_ApproxDistance3, otherwise brings the segment into local space (ApplyTransposeMatrixLV, matrix
  * 80117144+0x59c) and tries Coll_SegmentVsBoxes on the node's boxes (stride 0x28), not triangles; sole caller
  * 800cdb40.
  */
-#include "common.h"
 
 #define OUT(v, bx, k) ((hh = (bx)->h[k], cc = (bx)->c[k], pv = (v), d = pv - cc) >= 0 ? (hh < d) : (hh < cc - pv))
 #define TST(v, bx, k, act) { hh = (bx)->h[k]; cc = (bx)->c[k]; pv = (v); d = pv - cc; if (d >= 0) { if (!(hh < d)) goto CAT(nx,__LINE__); act } else if (hh < cc - pv) act; CAT(nx,__LINE__):; }

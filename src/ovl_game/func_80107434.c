@@ -1,8 +1,8 @@
+#include "common.h"
 /** Borg_InitWavePhase @ 0x80107434 (GAME.OVL) [confirmed]
  * Sets 801206B2=-0x46, state 801206B4=0, timer 60, color 801206C0=0, pod radius 0xA000 and zeroes
  * pod+0x58/+0x5C; called from Borg_SpawnRingPods and driver 80107BBC (jal 80107CDC).
  */
-#include "common.h"
 
 extern s32 D_8011FDB8;
 extern s32 D_80120650;

@@ -1,8 +1,8 @@
+#include "common.h"
 /** MainMenu_SlideInItem @ 0x800863D0 (FRONTEND.OVL) [confirmed]
  * Read: Widget_AddHighlight, depth 16000, WidgetAnim_Position, delay param_4 and slide from left or right
  * according to param_3; called from Screen_MainMenu_Handler and Screen_CampaignMenu_Handler.
  */
-#include "common.h"
 
 typedef struct {
     s32 x0;

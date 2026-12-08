@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_ComputeBearing @ 0x8007E1D8 (GAME.OVL) [confirmed]
  * Read in the decompile: (point - obj+0x14) in the transposed matrix obj+0x10C; writes 8011B408 distance
  * (Math_ApproxDistance3), 8011B40C yaw ratan2(x,z), 8011B410 pitch ratan2(-y,|z|); with param_3 also 8011B414/18
  * from the target's viewpoint. Also used by Player_UpdateLockMode and Reticle (not only AI).
  */
-#include "common.h"
 
 extern s32 ApplyTransposeMatrixLV(void *, s32 *, s32 *);
 extern s32 Math_ApproxDistance3(s32, s32, s32);

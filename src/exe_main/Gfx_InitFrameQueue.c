@@ -1,9 +1,9 @@
+#include "common.h"
 /** Gfx_InitFrameQueue @ 0x8003D7D4 (SLUS_009.24) [confirmed]
  * Zeroes the state 0x80069788..0x800697E4 (tick handler = Gfx_VSyncTickDefault, 0x80069790=2, interval
  * 0x800697A0=1) and installs DrawSyncCallback(Gfx_DrawSyncHandler) and VSyncCallback(Gfx_VSyncHandler) in a
  * critical section. Called from main.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

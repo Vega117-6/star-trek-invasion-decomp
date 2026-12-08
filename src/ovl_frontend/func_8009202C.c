@@ -1,7 +1,7 @@
+#include "common.h"
 /** MemCardWriteData @ 0x8009202C (FRONTEND.OVL) [confirmed]
  * PsyQ libmcrd: asynchronous write with the same checks as MemCardReadData
  */
-#include "common.h"
 
 typedef struct { s32 busy; s32 result; s32 step; s32 chan; s32 fd; s32 ofs; s32 size; s32 buf; } McCtl;
 extern s32 D_800AFBD8;

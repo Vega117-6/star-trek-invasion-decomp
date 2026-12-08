@@ -1,7 +1,7 @@
+#include "common.h"
 /** Pad_SetRepeatB @ 0x80070028 (GAME.OVL) [confirmed]
  * Read: like Pad_SetRepeatA on +0x24/+0x26 and counter +0x16 (second repeat button).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

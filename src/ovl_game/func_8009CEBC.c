@@ -1,8 +1,8 @@
+#include "common.h"
 /** Path_IsAttackPathRecord @ 0x8009CEBC (GAME.OVL) [confirmed]
  * 1 if the pointer does not belong to section 11 (paths), i.e. it is a section 15 record (attack path); used by
  * Path_FindLinkedNode and Path_FindNextMarker.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

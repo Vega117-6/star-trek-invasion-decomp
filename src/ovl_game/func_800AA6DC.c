@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ship_GetHardpointPosAnimated @ 0x800AA6DC (GAME.OVL) [confirmed]
  * Read: same read as Ship_GetHardpointPos (8005c9ec step 0x14) but applies the ship matrix +0x10c, scale +0xd
  * and adds position +0x14; callers Ai_UpdateAttack and Weapon_SelectNearestHardpoints.
  */
-#include "common.h"
 
 void ApplyMatrixLV(void *m, s32 *in, s32 *out);
 

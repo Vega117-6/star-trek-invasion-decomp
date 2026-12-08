@@ -1,8 +1,8 @@
+#include "common.h"
 /** Beam_FireBolt @ 0x800ECD70 (GAME.OVL) [confirmed]
  * Allocates a type 3 bolt (Beam_Alloc(ship,3,3)), direction +0x40 normalized toward target pos*16-prec*15
  * (lead), +0xB0=36000 maximum length, +0xB4=ushort(8011C308+0xA0)>>1 speed, +0xB8=0; only caller Fx_DrawRift.
  */
-#include "common.h"
 
 typedef struct Vec4 { s32 x, y, z, w; } Vec4;
 typedef struct Sub { u8 pad[0x1A]; u8 idx; } Sub;

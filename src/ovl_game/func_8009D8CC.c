@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_Op_Eq @ 0x8009D8CC (GAME.OVL) [confirmed]
  * Opcode 2 (table 0x80116150): replaces the top two values of stack 0x8011d558 with (a == b).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

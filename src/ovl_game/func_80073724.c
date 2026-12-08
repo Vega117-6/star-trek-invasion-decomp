@@ -1,3 +1,4 @@
+#include "common.h"
 /** Proj_UpdateHoming @ 0x80073724 (GAME.OVL) [confirmed]
  * Class 3 list (g8011a4a8): lifetime byte +0x8d (-1 every 2 frames, Proj_Kill at 0), target +0x74, turns
  * orientation +0x18 toward +0x74 (+0x94 offset in target space) with ratan2 and Math_ClampAbs(+0x89 angular
@@ -5,7 +6,6 @@
  * target is dead (+0xc==0 or +0xfc&0x10) unregisters it and goes straight; then draws the model (index +0x87 in
  * table g80116a2c) with glow Fx_DrawGlow*, colors +0x78/7c/80.
  */
-#include "common.h"
 
 typedef struct { s16 m[3][3]; s16 pad; s32 t[3]; } HMat;
 typedef struct { s32 x,y,z,pad; } HVec;

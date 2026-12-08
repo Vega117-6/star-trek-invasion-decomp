@@ -1,7 +1,7 @@
+#include "common.h"
 /** Math_CopyMatrixRot @ 0x800198F0 (SLUS_009.24) [confirmed]
  * copies the 9 shorts of the rotation part of a MATRIX.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

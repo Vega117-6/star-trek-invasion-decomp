@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Op_CallNative @ 0x8009DD80 (GAME.OVL) [confirmed]
  * Opcode 33 (0x21; entry 801161d4): u8 command number, handler and argc from 8011c254+n*8,
  * 8011d588=(mask[n]^1)&1, calls handler(pc,args), result on top of stack and thread+0x90. With thread+0x8e bit 2
  * only runs Script_CmdSetNodeTriggerEnabled, otherwise rewinds pc and returns 0. Name aligned with Script_Op_*.
  */
-#include "common.h"
 
 typedef struct { s32 (*fn)(u8 **ctx); u8 argc; u8 pad5[3]; } NativeEntry;
 typedef struct { u8 pad[0x8E]; u8 flags; u8 pad8F; s32 result; } ScriptState;

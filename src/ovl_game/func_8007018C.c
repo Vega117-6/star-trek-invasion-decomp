@@ -1,8 +1,8 @@
+#include "common.h"
 /** Pad_Update @ 0x8007018C (GAME.OVL) [confirmed]
  * Read: Pad_Read, copies buttons (0x80056BC0/BC4) to the GAME pad states (0x8011A108/134), updates the random
  * seed if a button is pressed, Pad_UpdateRepeat for the two players; called by Game_Main and the pause menus.
  */
-#include "common.h"
 
 extern void Pad_Read(void);
 extern void Pad_UpdateRepeat(s32 *pad, u8 *table);

@@ -1,10 +1,10 @@
+#include "common.h"
 /** Fx_DrawAttachedGlowPair @ 0x80093BBC (GAME.OVL) [confirmed]
  * Verified: if object +0x54 is dead (+0xC==0) or at end of duration calls +0x4C; otherwise position =
  * ApplyMatrixLV(matrix +0x58, offset +0x5C) + object position, and two Fx_AddSprite(pos, size +0x78 / +0x7A,
  * color +0x6C / +0x70 per channel * (+0x76/+0x74), 0): linear color fade over +0x74 frames. Primitives emitted
  * by Fx_AddSprite (other batch).
  */
-#include "common.h"
 
 typedef struct GlowOwner {
     u8 pad0[0xC];

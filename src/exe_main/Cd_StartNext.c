@@ -1,8 +1,8 @@
+#include "common.h"
 /** Cd_StartNext @ 0x80040700 (SLUS_009.24) [confirmed]
  * Read: Snd_SetCdVolume(0), then walks the queue calling the driver start (+0xC) until it returns 1; frees
  * rejected requests; if empty calls Cd_OnQueueEmpty.
  */
-#include "common.h"
 
 typedef struct {
     u8 pad[8];

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_StopEngineLoops @ 0x800CB488 (GAME.OVL) [confirmed]
  * Read in part: for each player (0x80058DCA) calls Snd_Stop on the engine loop handles (0x80058D60/0x80058D94)
  * and Fx_StopShockwaveSounds; called by Snd_SetEngineVoiceCount and Snd_KeyOffAllVoices.
  */
-#include "common.h"
 
 void Snd_Stop(s32);
 void Fx_StopShockwaveSounds(void);

@@ -1,7 +1,7 @@
+#include "common.h"
 /** Math_AddVec3 @ 0x800CD340 (GAME.OVL) [confirmed]
  * Adds vector param_2 to param_1 component by component.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

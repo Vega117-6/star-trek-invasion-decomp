@@ -1,8 +1,8 @@
+#include "common.h"
 /** Weapon_OnPhotonicMissileHit @ 0x800B0B18 (GAME.OVL) [confirmed]
  * Read and verified: 800b122c case 0x10 installs +0x54=Weapon_OnPhotonicMissileHit only if param_7==0 (not
  * loaded); calls Fx_EnergyFlashShipGroup(ship,0x96,0x20A020).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** BorgTube_ActivateElement @ 0x800D1BF8 (GAME.OVL) [confirmed]
  * Dispatches by element type: 0x400 -> 800d1a88, 0x40/0x80/0x800 -> 800d1618, 0x8000 -> 80104ed4 with the string
  * 'PICKUP Weapon X', then takes one of the 15 active slots of the tube.
  */
-#include "common.h"
 
 struct BorgElement {
     s32 type;

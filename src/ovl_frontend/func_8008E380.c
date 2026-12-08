@@ -1,8 +1,8 @@
+#include "common.h"
 /** Frontend_InitMathTables @ 0x8008E380 (FRONTEND.OVL) [confirmed]
  * Called first from Frontend_Main: runs Frontend_BuildDirectionTables, Frontend_BuildSphereTables and
  * Frontend_InitRingTables
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Callback_Nop @ 0x80030514 (SLUS_009.24) [confirmed]
  * No decompile (empty body); Obj_Create/Obj_Destroy set it as default draw +0x40 and update +0x48/+0x50.
  * Obj_Destroy uses it to switch off drawing.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

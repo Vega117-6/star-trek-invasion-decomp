@@ -1,8 +1,8 @@
+#include "common.h"
 /** Databank_InitItemWidget @ 0x8007DC54 (FRONTEND.OVL) [confirmed]
  * Init of widgets 148/149/298/508 = the four entries 0x94/0x95/0x12A/0x1FC of screen 8 (different delay for
  * widget+0x950/0x12A0/0x1FC0), slide from bottom, WidgetAnim_PositionSelectable.
  */
-#include "common.h"
 
 typedef struct Sprite {
     u8 pad0[0x20];

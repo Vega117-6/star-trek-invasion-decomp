@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_EventAllBegin @ 0x80095A60 (GAME.OVL) [confirmed]
  * Callback +0xC of event descriptors 1, 0x10 and 0x11 (pointers to 0x80119A08/0x80119B70/0x80119B88): sets
  * 0x8011C2D8 = 1 and returns 1. Opens the 'all members' aggregation.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

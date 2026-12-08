@@ -1,7 +1,7 @@
+#include "common.h"
 /** Ship_LocalToWorldScaled @ 0x80083DD0 (GAME.OVL) [confirmed]
  * Read: ApplyMatrixLV(+0x10c), then Ship_ScaleByModelShift and adds ship pos +0x14..1C.
  */
-#include "common.h"
 
 extern void ApplyMatrixLV(void *matrix, s32 arg1, void *arg2);
 extern void Ship_ScaleByModelShift(void *ship, void *out);

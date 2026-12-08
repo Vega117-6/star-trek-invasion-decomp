@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Cmd_SetStarfield @ 0x800A1F98 (GAME.OVL) [confirmed]
  * Commands 29 (4 args) and 30 (table entry with argc 0, 0 uses): arg0 number of stars (<= 80056be4), arg1 <=0x82
  * (dust depth 80066eec), arg2 and arg3 max/min dust brightness (default 180/140, 8003b148). Stars_ComputeBudget.
  * 32 uses/28 files.
  */
-#include "common.h"
 
 void Stars_ComputeBudget(void);
 extern u32 D_80056A98;

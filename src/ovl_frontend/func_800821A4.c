@@ -1,7 +1,7 @@
+#include "common.h"
 /** DualArenaMenu_InitPanelWidget @ 0x800821A4 (FRONTEND.OVL) [confirmed]
  * Read: WidgetAnim_Size, Tween_InitGrow(8,8), Widget_SetAnchor(0,1); panel (widget 249).
  */
-#include "common.h"
 
 typedef struct Widget {
     u8 pad0[4];

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_BuildGroupMemberLists @ 0x80095DAC (GAME.OVL) [confirmed]
  * If 80115f94 is null allocates it (n*4); for each group clears byte +9 (member count), +0xc..+0xf = first
  * index, and appends pointers to the objects whose byte +0x1b equals it. Read by Script_DispatchEvent (+9 and
  * +0xc). Freed by Mission_FreeRuntime.
  */
-#include "common.h"
 
 typedef struct GroupEntry {
     u8 pad0[9];

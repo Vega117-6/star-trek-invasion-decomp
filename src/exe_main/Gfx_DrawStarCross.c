@@ -1,9 +1,9 @@
+#include "common.h"
 /** Gfx_DrawStarCross @ 0x8001A6CC (SLUS_009.24) [confirmed]
  * 4 LINE_G2 (code 0x50|2, 0x14 bytes) from the primitive buffer 0x80056B18: param_4 colour at the centre, black
  * (+0xC=0) at the ends; two horizontal at +/-param_3 and two vertical at +/-param_3/2; inserted with
  * Gfx_AddPrimByDepth(param_2); called only from Obj_DrawLightPoints.
  */
-#include "common.h"
 
 typedef struct StarPrim {
     u8 pad0[3];

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_OrderSetSide @ 0x800A9CD8 (GAME.OVL) [confirmed]
  * Renamed (formerly SetFaction): arg1 != 0 sets bit 0x4000 of obj+0xFC (hostile = side B, used by
  * Ship_FindNearestEnemy and Ai_CountShipsOnSide; 0x4004 for type.category 0xB), arg1 == 0 clears it; bit
  * 0x8000000 is aligned to 0x4000. Does not touch ext+0x6E (true faction).
  */
-#include "common.h"
 
 extern s32 Ai_IsPlacedObjectAlive(void *);
 extern void Ai_FinishOrder(void *);

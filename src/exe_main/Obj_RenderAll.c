@@ -1,9 +1,9 @@
+#include "common.h"
 /** Obj_RenderAll @ 0x8003138C (SLUS_009.24) [confirmed]
  * For each live object with draw +0x40: sets SetLightMatrix 0x8005B450 and Light_SetColor (global fade
  * 0x8005B6F8..), SetBackColor from ext+0xC0, calls +0x40 (or Obj_RenderWithWobble if +0xD<0), then damps impulse
  * +0x2C..+0x34 (v-=v>>4, zero if |v|<16) adding v>>8 to pos; finally Obj_FlushPendingFrees.
  */
-#include "common.h"
 
 typedef struct Model {
     u8 pad0[0xC0];

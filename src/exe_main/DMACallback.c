@@ -1,7 +1,7 @@
+#include "common.h"
 /** DMACallback @ 0x80048580 (SLUS_009.24) [confirmed]
  * slot +4; called by CdDataCallback with (3,f) and by _SpuDataCallback
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

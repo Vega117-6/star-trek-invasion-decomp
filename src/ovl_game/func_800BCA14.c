@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_CanHitTarget @ 0x800BCA14 (GAME.OVL) [confirmed]
  * Target must be in the field of view (Model_IsInView) and at distance <= 8*own radius (+0xF8); for capitals it
  * instead traces a ray along the forward axis (Collision_RaycastShip) within 80116DC4. Callers Ai_FindObstacle,
  * Ai_FireBeamAtTarget, Ai_UpdateAttack.
  */
-#include "common.h"
 
 typedef struct { s16 v; u8 pad[98]; } ModelEntry;
 

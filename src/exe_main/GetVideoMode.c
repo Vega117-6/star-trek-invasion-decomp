@@ -1,7 +1,7 @@
+#include "common.h"
 /** GetVideoMode @ 0x80049014 (SLUS_009.24) [confirmed]
  * returns 0x800511A0, called by SetDefDrawEnv
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,9 +1,9 @@
+#include "common.h"
 /** DualVessel_Commit @ 0x8008247C (FRONTEND.OVL) [confirmed]
  * Versus match start: options +0x14/+0x18 = TRK model of the ship (table 0x80093CF8), arena +0x30 (4 = random),
  * 0x8005BCF8=0, 0x8005BCFC=0, 0x8005BD04=0xCD, 0x8005BD0C=0x137, 0x8005BD00 = arena 0xFC-0xFF from table
  * 0x80093CC8
  */
-#include "common.h"
 
 typedef struct DualVesselEntry {
     s32 value0;

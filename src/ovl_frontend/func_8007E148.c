@@ -1,8 +1,8 @@
+#include "common.h"
 /** ScreenAdjust_ApplyAndClose @ 0x8007E148 (FRONTEND.OVL) [confirmed]
  * Writes the chosen offset to ctx+0x34/0x38 and to option +0x10/+0x12 (0x8005BD50/52, used as DISPENV position
  * in Frontend_Main) and animates the exit
  */
-#include "common.h"
 
 typedef struct Pos {
     s32 f0;

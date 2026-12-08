@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Cmd_StartPeriodicWreckage @ 0x800A4974 (GAME.OVL) [confirmed]
  * 6 args: Fx_StartPeriodicWreckage(group, period*30, extra, pieces per burst, life*30, speed);
  * Fx_UpdatePeriodicWreckage 0x80092eac picks a random member and calls Fx_SpawnWreckageChunk; repeats after
  * period+extra*rand(1..4)*30. 2 uses (DEATH2, DEATH4).
  */
-#include "common.h"
 
 s32 Fx_StartPeriodicWreckage(s32 a, s32 b, s32 c, s32 d, s32 e, s32 f);
 

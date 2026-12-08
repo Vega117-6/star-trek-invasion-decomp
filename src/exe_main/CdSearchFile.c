@@ -1,7 +1,7 @@
+#include "common.h"
 /** CdSearchFile @ 0x800461A0 (SLUS_009.24) [confirmed]
  * libcd string '%s: path level (%d) error'; called by Res_Init with the name STARTREK.RES
  */
-#include "common.h"
 
 typedef struct { u8 minute, second, sector, track; } CdlLOC_;
 typedef struct { CdlLOC_ pos; u32 size; s8 name[16]; } CdlFILE_;

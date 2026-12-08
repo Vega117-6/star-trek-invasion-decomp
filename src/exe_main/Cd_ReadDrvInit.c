@@ -1,8 +1,8 @@
+#include "common.h"
 /** Cd_ReadDrvInit @ 0x80040E2C (SLUS_009.24) [confirmed]
  * Pointer to +8 (init) of the READ driver struct 0x8004FA88: Mem_AllocTop(0x800) into 0x800699BC and 0x80056C2C
  * = buffer+0x7F0.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

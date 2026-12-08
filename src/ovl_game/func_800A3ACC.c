@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_SetPlayerEnergy @ 0x800A3ACC (GAME.OVL) [confirmed]
  * Cmd 82, 4 args: for each player (0x80058dca) energy 0x8005bec8=a0<<8, shields 0x8005becc=a2<<8, weapons
  * 0x8005bed0=a1<<8 (step 0x1c0) and 0x80059028=a3<<8. 1 use (MISS10B StartUp: 0,255,255,255).
  */
-#include "common.h"
 
 extern s16 D_80058DCA[];
 extern u8 D_8005BEC8[];

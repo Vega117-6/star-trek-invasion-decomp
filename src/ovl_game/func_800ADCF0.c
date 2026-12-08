@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ship_ForceVisible @ 0x800ADCF0 (GAME.OVL) [confirmed]
  * Read: closes 0x20000 effects with +0x54<2 of the ship, restores +0x40 from +0x44 and clears 0x400010 from
  * +0xfc; caller Script_SetShipHidden.
  */
-#include "common.h"
 
 void *Obj_GetListHead(s32);
 

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Gfx_DrawRectF4 @ 0x8002A23C (SLUS_009.24) [confirmed]
  * Builds a rectangular POLY_F4 (setPolyF4 0x28, 0x2A semi-transparent) at x,y,w,h with colour param_5 from the
  * 2D buffer in scratchpad 0x1F8001C8, and adds it with AddPrim to param_7.
  */
-#include "common.h"
 
 typedef struct {
     u8 pad0[3];

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Model_IsInView @ 0x8001BFF4 (SLUS_009.24) [confirmed]
  * true if max(|x|,|y|,|z|)<=0x5DB; otherwise z>=-(r+r/4) (r minimum 500) and |x|-r<=(z+r)*8000>>12,
  * |y|-r<=(z+r)*K>>12, with K=0x1000 if the camera zoom cam+0xAC==0x1000, otherwise X test with 10000 and Y with
  * 0x15DC.
  */
-#include "common.h"
 
 extern void *g_CurrentCamera;
 

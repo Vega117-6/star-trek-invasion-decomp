@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_DrawBlastDiscs @ 0x80027BA4 (SLUS_009.24) [confirmed]
  * draw callback +0x40: 3-phase state machine (+0x60): phase 0 grows (+0x54+=+0x5C, speed -3 beyond threshold
  * 0x7D; at speed<1 goes to phase 1 with +0x62=0x1E); screen flash 0x80,0x1C,0x1C at counter 10 and
@@ -8,7 +9,6 @@
  * (min(2*intensity,255)); centre projected with GTE RotTransPers, depth Gfx_AddPrimByDepth(z); the state
  * advances at every call without a viewport guard (twice per frame with two players).
  */
-#include "common.h"
 
 typedef struct SVECTOR {
     s16 vx, vy, vz, pad;

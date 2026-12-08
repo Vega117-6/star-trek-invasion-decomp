@@ -1,9 +1,9 @@
+#include "common.h"
 /** Fx_SpawnExplosionFlash @ 0x80026394 (SLUS_009.24) [guessed]
  * Fx_SetFlashLight(0xFFFFFF) plus Obj_Create with callback +0x40=0x80026648 (not in the decompile), sizes scaled
  * to 0x94700/camera distance, two colours with channel steps/0x25; only caller Borg_UpdateSphere. Without the
  * drawing it is not proven to be a flash.
  */
-#include "common.h"
 
 typedef struct Rgb { u8 r; u8 g; u8 b; u8 pad; } Rgb;
 typedef struct Cam { u8 pad0[8]; s32 x; s32 y; s32 z; } Cam;

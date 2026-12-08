@@ -1,9 +1,9 @@
+#include "common.h"
 /** LoadScreen_Start @ 0x80071028 (GAME.OVL) [confirmed]
  * SetDispMask(0), Mem_AllocTop(0x3670) in 0x80056b88, Trk_LoadByIndex(0x8005bd04), Ship_Create of the model,
  * Sky_Init, light and Cam_Init, shuffles the 5 poses, LoadScreen_NextShot, Color_InitFade, two frames and
  * SetDispMask(1); caller Game_Main
  */
-#include "common.h"
 
 #define FIELD(p, type, off) (*(type *)((u8 *)(p) + (off)))
 

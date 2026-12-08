@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ship_CollectNearbyWithDistance @ 0x800B5DD4 (GAME.OVL) [confirmed]
  * Read: live ships (+0xfc&0x14)==4 other than param_1; radius param_3 or 15000, large 0x100000:
  * Ai_GetAvoidRadius or radius+0xf8*5; writes (ship, distance) pairs.
  */
-#include "common.h"
 
 typedef struct Ship {
     u8 pad0[0xC];

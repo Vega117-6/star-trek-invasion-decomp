@@ -1,9 +1,9 @@
+#include "common.h"
 /** Reticle_SelectNextTarget @ 0x800F65C4 (GAME.OVL) [confirmed]
  * Walks Obj_GetListHead(1) (next at +0x130) among living ships with flag 0x8004 and not 0x10 (not the player,
  * filter 0x4000 per 8005BE3A) and picks the one projected closest to the reticle +0x44/+0x46 in pixels
  * (Math_ApproxDistance3), then Reticle_LockTarget or ReleaseTarget if it is already the target.
  */
-#include "common.h"
 
 struct Point {
     s16 x;

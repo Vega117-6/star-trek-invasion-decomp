@@ -1,8 +1,8 @@
+#include "common.h"
 /** Mem_Init @ 0x8003D0B0 (SLUS_009.24) [confirmed]
  * Heap descriptor = *0x8004F95C (6 words: [0] start of blocks, [1] end sentinel with 0x80000000, [4] size), size
  * from 0x8004F960, then Mem_Reset; saved in 0x80056AAC. Called from main.
  */
-#include "common.h"
 
 extern void Mem_Reset(void *block);
 extern u8 *D_8004F95C;

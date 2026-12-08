@@ -1,8 +1,8 @@
+#include "common.h"
 /** PauseMenu_InitLayout @ 0x800C1B78 (GAME.OVL) [confirmed]
  * Read in part: sets the layout variables 0x8011D8B8..FC (e.g. 0x8011D8E4=0x118, 0x8011D8EC=0x14,
  * 0x8011D8EE=0x2A); sole caller Game_Main.
  */
-#include "common.h"
 
 extern u16 D_8005C368;
 extern s32 D_8011D8BC;

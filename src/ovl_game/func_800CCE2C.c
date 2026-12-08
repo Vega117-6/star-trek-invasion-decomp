@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_StartAmbientExplosions @ 0x800CCE2C (GAME.OVL) [confirmed]
  * Read: Obj_Create, two random timers (0..0x1E) at +0x54/+0x58, callback Snd_UpdateAmbientExplosions; sole
  * caller Borg_UpdateEscapeSequence.
  */
-#include "common.h"
 
 typedef struct Obj { u8 pad[0x48]; void (*update)(struct Obj *); u8 pad2[8]; s32 timer; s32 timer2; } Obj;
 Obj *Obj_Create(s32 a, s32 b, s32 c, s32 d, s32 e);

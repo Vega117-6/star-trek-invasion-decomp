@@ -1,9 +1,9 @@
+#include "common.h"
 /** Borg_BlockProjectilesBehind @ 0x800CE4F8 (GAME.OVL) [confirmed]
  * If the dot product of the axes +0x110/+0x116/+0x11c of the player and the tube is < -999 (>>12, opposite ship)
  * kills the projectiles with local z < -0x898 (SparkBurst 800ae170, ImpactFlash 8010dfc0, Proj_Kill); called by
  * 800ce808 only for tube 8011de08 nodes <3 with flag 80117144+0x5d8.
  */
-#include "common.h"
 
 typedef struct Proj {
     u8 active;

@@ -1,7 +1,7 @@
+#include "common.h"
 /** CdDataCallback @ 0x80044858 (SLUS_009.24) [confirmed]
  * DMACallback(3,func): DMA channel 3 = CD-ROM
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

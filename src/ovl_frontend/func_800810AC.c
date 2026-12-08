@@ -1,8 +1,8 @@
+#include "common.h"
 /** DualAiMenu_AnimateIn @ 0x800810AC (FRONTEND.OVL) [confirmed]
  * Read: for 3 rows of list 0x80093C94 Tween_InitSlideFromBottom/Right with delay 0x80000000 and
  * Widget_AddHighlight.
  */
-#include "common.h"
 
 typedef struct UiData {
     u8 pad0[4];

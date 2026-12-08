@@ -1,9 +1,9 @@
+#include "common.h"
 /** Obj_Destroy @ 0x80030BF8 (SLUS_009.24) [confirmed]
  * Frees with Mem_Free the ext buffers (+0x4,+0x5C,+0xA4,+0x15C..+0x168, lists +0x94/+0x98/+0x9C), Trail_FreeAll,
  * Obj_UnregisterModel and the object blocks at +0x144..+0x154; if class!=0 goes to Obj_UpdateCountdownDestroy,
  * otherwise queues at 0x80065E30.
  */
-#include "common.h"
 
 typedef struct ListNode8 {
     u8 pad0[8];

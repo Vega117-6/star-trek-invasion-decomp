@@ -1,9 +1,9 @@
+#include "common.h"
 /** Versus_SpawnBotShip @ 0x800CA04C (GAME.OVL) [confirmed]
  * Read in part: chooses the bot model (0x8011DAD0/D4/D8 according to option 0x8005BD31), random position,
  * Mission_SpawnShip and Ai_AssignTarget on one of the two players; called by Versus_ResetRound and
  * Versus_OnBotDestroyed.
  */
-#include "common.h"
 
 typedef struct Desc { u8 pad0[0x1C]; s32 f1C; } Desc;
 typedef struct Bot {

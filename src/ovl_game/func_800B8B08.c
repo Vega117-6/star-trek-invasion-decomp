@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_UpdateFriendlyFireMessage @ 0x800B8B08 (GAME.OVL) [confirmed]
  * Callback created only by Mission_FailFriendlyFire: 4 lines from table 0x8006ca04 (127-130 'PILOT MISSION
  * TERMINATED / compromised Starfleet Directives', 150-153 'traitor to your own Species'), 120 frames and fade;
  * then Mission_Fail(4) (1 player) or Mission_Complete 2/3 (4 without flag and outside DMISS4/5).
  */
-#include "common.h"
 
 typedef struct { u8 b[16]; } Blob;
 typedef struct Ctx Ctx;

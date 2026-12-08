@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_UpdateAmbientExplosions @ 0x800CCCB8 (GAME.OVL) [confirmed]
  * Read: object callback; when the timer +0x54 expires plays with Snd_PlayAtPosition a large explosion at a
  * random position within +-4000 of the player, then a small one with random timer 0..30.
  */
-#include "common.h"
 
 s32 Math_RandRange(s32 lo, s32 hi);
 s32 Snd_PickExplosionLarge(void);

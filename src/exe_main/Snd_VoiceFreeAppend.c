@@ -1,7 +1,7 @@
+#include "common.h"
 /** Snd_VoiceFreeAppend @ 0x8003EFE0 (SLUS_009.24) [confirmed]
  * Read: inserts the descriptor at the tail of the doubly linked free list 0x800697F8/FC.
  */
-#include "common.h"
 
 extern void *D_800697F8;
 extern void *D_800697FC[];

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Tractor_DestroyShipLink @ 0x8008C800 (GAME.OVL) [confirmed]
  * Destructor +0x4c: source ext+0xBA=0, restores callbacks +0x48/+0x40 saved in +0x5c/+0x60, clears 0x1000 and
  * 0x2000000 from +0xfc of the captured ship and, if rest+0x200000, calls Ai_DispatchOrders, then Obj_Destroy.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

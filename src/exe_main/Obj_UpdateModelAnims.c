@@ -1,8 +1,8 @@
+#include "common.h"
 /** Obj_UpdateModelAnims @ 0x8001A4A0 (SLUS_009.24) [confirmed]
  * model parts at (0x8005C9C4+idx*100) with short count at 0x8005C9C0+idx*100, stride 0x3C; calls
  * Anim_UpdateNode(part, obj+0x144+i*0x10); called from Obj_Create, Obj_DrawModel and Obj_UpdateAllAnims.
  */
-#include "common.h"
 
 extern s32 D_8005C9B0;
 void Anim_UpdateNode(void *, s32);

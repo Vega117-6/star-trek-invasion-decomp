@@ -1,8 +1,8 @@
+#include "common.h"
 /** PadConfig_InitLayoutNameWidget @ 0x80083A24 (FRONTEND.OVL) [confirmed]
  * Init of widgets 116/117/118: slide from the left waiting (0x80000000); PadConfig_SetLayout starts the tween of
  * widget 116 + (layout & 3) (offset 0x74C of the widget table).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

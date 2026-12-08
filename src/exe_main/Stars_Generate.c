@@ -1,3 +1,4 @@
+#include "common.h"
 /** Stars_Generate @ 0x8003BC64 (SLUS_009.24) [confirmed]
  * Verified: if 0x80056BE0==0 Mem_Alloc(0x80056A98*0x14) and 0x80056BE4=count. For each star: random direction in
  * a cube (xorshift 0x8005695C, components (rand&0xFFF)-0x800) normalised with VectorNormal (modulus 0x1000: +0
@@ -7,7 +8,6 @@
  * the second is the first shifted by 8 on both axes, i.e. the opposite direction). Record of 0x14 bytes. Only
  * caller: Stars_Init.
  */
-#include "common.h"
 
 typedef struct Vector {
     s32 vx;

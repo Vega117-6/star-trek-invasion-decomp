@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_SpawnGlow @ 0x80027188 (SLUS_009.24) [confirmed]
  * takes one of the 10 slots of 0x8005B960 (counter 0x8005BBB8, max 10): direction relative to the camera
  * (ApplyTransposeMatrixLV with DAT_80058c98+0x58, normalised) is compared with the dot product Math_DotProduct
@@ -7,7 +8,6 @@
  * (param_2==3, green) or 0xA08080 (bluish) in 0x1E steps; callers Ship_StartWarpIn and Ship_UpdateWarpOut (warp
  * glow).
  */
-#include "common.h"
 
 typedef struct { s32 vx, vy, vz, pad; } Vec4;
 typedef struct Cam { u8 pad0[8]; s32 x; s32 y; s32 z; u8 pad1[0x44]; s32 mtx[1]; } Cam;

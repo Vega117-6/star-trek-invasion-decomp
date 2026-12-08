@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_ShowShipLabel @ 0x800A44C0 (GAME.OVL) [confirmed]
  * Cmd: 2 args (target, on/off): Script_ApplyToTargetReset(arg0,&arg1,Script_SetShipLabelVisible); returns 1. 88
  * uses in 12 files (obj 77, grp 7, comp 4), values 1 x52 / 0 x36.
  */
-#include "common.h"
 
 /* identical to Script_Cmd_WarpIn (matched), with its names changed by decomp.wtf */
 void Script_SetShipLabelVisible();

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_InitProximityWatches @ 0x800AD384 (GAME.OVL) [confirmed]
  * (count): allocates 0x80058cb0 with 16 bytes per pair, clears the active flag +0xe and sets timer +0xc=1, then
  * fills it with Script_BuildProximityWatches; Game_Main. Entry: +0 object A, +4 B, +8 threshold, +0xc timer u16,
  * +0xe active, +0xf event code.
  */
-#include "common.h"
 
 extern s16 D_80058DC8;
 extern s32 D_80058CB0;

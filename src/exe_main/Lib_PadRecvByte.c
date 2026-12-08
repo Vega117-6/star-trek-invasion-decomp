@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_PadRecvByte @ 0x8004BAE0 (SLUS_009.24) [confirmed]
  * Read: waits for JOY_STAT bit 1, reads a byte from JOY_MCD_DATA, checks I_STAT bit 7 (ACK) with timer; called
  * by Lib_PadExchangeData/Header.
  */
-#include "common.h"
 
 typedef struct {
     volatile u8 data;     /* 0x0 */

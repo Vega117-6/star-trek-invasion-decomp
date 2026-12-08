@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_EventAllVisibleMember @ 0x80095B00 (GAME.OVL) [confirmed]
  * Callback +0x10 of event descriptor 0x11 (pointer to 0x80119B8C): clears 0x8011C2D8 if a member still has
  * entity+0xFC & 0x10. The group 'reappeared' trigger fires only when all are visible.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

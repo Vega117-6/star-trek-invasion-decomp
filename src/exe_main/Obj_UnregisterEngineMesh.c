@@ -1,8 +1,8 @@
+#include "common.h"
 /** Obj_UnregisterEngineMesh @ 0x80038D20 (SLUS_009.24) [confirmed]
  * Removes the object from 0x80066988 by replacing it with the last element and decrementing 0x80056A80. Called
  * from Obj_Destroy and Obj_RegisterEngineMesh.
  */
-#include "common.h"
 
 s32 D_80056A80;
 extern s32 D_80066988[];

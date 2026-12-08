@@ -1,9 +1,9 @@
+#include "common.h"
 /** Beam_FlushDeadList @ 0x800E577C (GAME.OVL) [confirmed]
  * For each node queued in 8011E470[0..8011E510) unlinks it from the active list (+0xF0/+0xF4) and from the per-
  * type list (+0xE8/+0xEC) and puts it back in free list 8011E468, decrementing 8011E46C; only caller
  * Beam_UpdateAll.
  */
-#include "common.h"
 
 typedef struct Beam {
     u8 pad0[4];

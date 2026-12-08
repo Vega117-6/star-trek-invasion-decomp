@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Op_SpawnThread @ 0x8009E09C (GAME.OVL) [confirmed]
  * Opcode 77 (0x4D; entry 80116284): u8 index in table 80116138; if the ptr is non-null pops argc words,
  * allocates a thread, copies the arguments (memcpy), starts it with trigger id = index (thread+0x8f) and
  * advances its stack by argc*4. Name aligned with Script_Op_*.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,7 +1,7 @@
+#include "common.h"
 /** Math_CopyVector @ 0x8001987C (SLUS_009.24) [confirmed]
  * copies three words (VECTOR x,y,z) from param_1 to param_2.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

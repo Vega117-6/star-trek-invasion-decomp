@@ -1,8 +1,8 @@
+#include "common.h"
 /** Screen_AbandonCampaign_Handler @ 0x800862BC (FRONTEND.OVL) [confirmed]
  * Handler of screen 29 (descriptor 0x8009820C): entries 499/500, yes -> 0x8005BD5C = 0, Game_ResetSession and
  * screen 0; no or Triangle -> 26.
  */
-#include "common.h"
 
 extern s32 Frontend_ReadMenuInput(void);
 extern void Snd_Play(s32, s32);

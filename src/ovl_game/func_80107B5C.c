@@ -1,7 +1,7 @@
+#include "common.h"
 /** Borg_DestroyRingPods @ 0x80107B5C (GAME.OVL) [confirmed]
  * Obj_Destroy of the 6 non-null pods 8011FDA0 and zeroes the table; only caller Borg_EndCoreBattle 80109948.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Pickup_UpdateObject @ 0x800F6B64 (GAME.OVL) [confirmed]
  * Installed in +0x48 by Pickup_Create: +0xE/+0x10/+0x12=0x14, state +0x166 0: Pickup_FindPlayerInRange then
  * entry+0xC effect, Hud_ShowMessage(entry text+8), flash 0x20/0x20/0x80, e7ec--, Ship_StartVanish, +0x166=1,
  * +0xB8=0x5A, Snd_Play; state 1: after 90 frames destructor +0x4C.
  */
-#include "common.h"
 
 struct PickupInfo {
     s32 msg;

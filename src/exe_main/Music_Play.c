@@ -1,8 +1,8 @@
+#include "common.h"
 /** Music_Play @ 0x80034250 (SLUS_009.24) [confirmed]
  * Read: param 0 = Xa_FadeOut(1); otherwise track from table 0x8004F638[(n-1)] (index 1..8) played with Xa_Play
  * in a loop; cancels the CD if needed.
  */
-#include "common.h"
 
 void Cd_Cancel(s32);
 void Xa_FadeOut(s32);

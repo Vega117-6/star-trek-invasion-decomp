@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_RunRandomActionByMask @ 0x800C15A4 (GAME.OVL) [confirmed]
  * Collects the weapons (bits up to 31) present both in mask param_3 and in type+0x24 and with handler B
  * (Weapon_FindHandlerB), picks one at random with the LFSR 8005695C and runs it; returns 0 if none. With
  * obj+0x104&0x10 removes bits 0x120000 from the mask.
  */
-#include "common.h"
 
 typedef struct Slot { void (*fn)(void *, void *); } Slot;
 typedef struct Weapons { u8 pad[0x24]; u32 mask; } Weapons;

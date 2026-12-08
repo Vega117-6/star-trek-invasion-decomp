@@ -1,8 +1,8 @@
+#include "common.h"
 /** Gfx_DrawLineG2 @ 0x80026AC8 (SLUS_009.24) [confirmed]
  * appends a LINE_G2 (setLineG2, 0x50; 0x52 if semi-transparent when param_6) between two points, with two
  * colours, into OT[param_5] with AddPrim.
  */
-#include "common.h"
 
 extern void *D_80056B18;
 extern s32 D_80056B1C;

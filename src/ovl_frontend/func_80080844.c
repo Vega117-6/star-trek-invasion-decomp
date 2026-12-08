@@ -1,7 +1,7 @@
+#include "common.h"
 /** DualKillLimit_Close @ 0x80080844 (FRONTEND.OVL) [guessed]
  * RENAMED (see DualKillLimit_InitCursor): exit animation of the 5 entries of list 0x80093C82.
  */
-#include "common.h"
 
 typedef struct { u8 pad[4]; s32 unk4; u8 pad2[0x10]; s32 unk18; s16 unk1C; } WidgetGfx;
 typedef struct { u8 pad[4]; u16 flags; u8 pad2[0xA]; WidgetGfx *gfx; } WidgetItemData;

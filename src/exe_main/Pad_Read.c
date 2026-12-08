@@ -1,10 +1,10 @@
+#include "common.h"
 /** Pad_Read @ 0x80037A44 (SLUS_009.24) [confirmed]
  * Re-read in full: under a critical section saves previous buttons (0x80056B9C/BA0), clears 0x80056BC0/BC4; for
  * each of the two ports reads the type from byte 0x80066939/0x80066961 (>>4; 4 = digital, 7 = analog),
  * PadInfoMode, and calls Pad_DecodeDigital/Pad_DecodeAnalog; resolves opposites (up+down -> 0x10, left+right ->
  * 0x80), computes edges 0x80056BA4/BA8 and calls Pad_UpdateVibration(0/1).
  */
-#include "common.h"
 
 extern void EnterCriticalSection(void);
 extern void ExitCriticalSection(void);

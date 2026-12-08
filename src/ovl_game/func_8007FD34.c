@@ -1,9 +1,9 @@
+#include "common.h"
 /** Path_GetFirstNodeAny @ 0x8007FD34 (GAME.OVL) [confirmed]
  * RENAMED: searches with Path_FindLinkedNode(node, id +0, flag 0); in the normal branch finds nodes whose +4
  * equals own +0 (predecessors) or +0 equals (siblings), then climbs back to the start of the chain; not the last
  * node. In the alternate branch 8011c278 the key is node +4. Sole caller Ai_FollowPath (reverse direction).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,10 +1,10 @@
+#include "common.h"
 /** Fx_SpawnExplosionAtPoint @ 0x800234FC (SLUS_009.24) [confirmed]
  * one-line wrapper: FUN_8010a5d8 = Fx_SpawnExplosionAt(0, pos, -2), i.e. an explosion with no object and scale
  * -2; the extra arguments passed by callers (size, colour 0x808080 in Fx_UpdateExplosionCluster and
  * Borg_UpdateSphere) are ignored because the wrapper only uses param_1; 10 callers (Borg, Proj_DefaultImpact,
  * Weapon_ApplyAreaDamage, Tractor_PlayContactEffect, Script_Cmd_Flash...).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

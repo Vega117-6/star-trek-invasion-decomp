@@ -1,9 +1,9 @@
+#include "common.h"
 /** Obj_TransferPointBetweenParts @ 0x801033BC (GAME.OVL) [confirmed]
  * Takes the vector at param_3+0x10, moves it out of part param_3+0x24 with
  * ApplyTransposeMatrixLV(Obj_GetPartWorldMatrix) and into part param_2 with ApplyMatrixLV, then adds the world
  * origin of param_2 into param_3; no direct caller.
  */
-#include "common.h"
 
 void Obj_GetPartWorldMatrix(s32, s32, void *);
 void ApplyTransposeMatrixLV(void *, void *, void *);

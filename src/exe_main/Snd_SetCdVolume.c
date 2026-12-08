@@ -1,7 +1,7 @@
+#include "common.h"
 /** Snd_SetCdVolume @ 0x8003E92C (SLUS_009.24) [confirmed]
  * Writes CD_VOL_L/R (0x1F801DB0) with the value clamped to 0x7FFF.
  */
-#include "common.h"
 
 extern s16 D_800697EA;
 void Snd_SetCdVolume(u32 vol) {

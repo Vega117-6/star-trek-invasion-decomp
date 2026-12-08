@@ -1,9 +1,9 @@
+#include "common.h"
 /** Borg_RaycastNearestHit @ 0x800CDFD4 (GAME.OVL) [confirmed]
  * Brings segment param_2-param_3 into the ship's system; for nearby nodes (BorgTube_CollectNearbyNodes level 3)
  * tries boxes with margin 2000, then Coll_SegmentVsBoxes, and returns in param_4 the nearest contact to
  * 80115ed4+0x14 (player); callers Ai_TryFireAtPlayer 80102b48 and BorgTube_UpdateSpinner 80102198.
  */
-#include "common.h"
 
 typedef struct { s32 x, y, z; } Vec3;
 typedef struct Mesh {

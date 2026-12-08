@@ -1,8 +1,8 @@
+#include "common.h"
 /** DualRounds_InitPanelWidget @ 0x8007FBA8 (FRONTEND.OVL) [guessed]
  * RENAMED (see DualRounds_InitCursor): Tween_InitGrow(8,8), Widget_SetAnchor(0,0), WidgetAnim_Size; panel
  * (widget 280).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

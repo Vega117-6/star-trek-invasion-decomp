@@ -1,8 +1,8 @@
+#include "common.h"
 /** MemCardDeleteFile @ 0x80092BF8 (FRONTEND.OVL) [guessed]
  * libmcrd (chan, file): Lib_McrdMakePath + strcat, synchronous erase() with Lib_McrdAcceptEvent and retries;
  * strings Access Denied. : system busy / event multiple open.
  */
-#include "common.h"
 
 typedef struct McFile { s32 busy; s32 result; s32 step; s32 chan; s32 fd; s32 offset; s32 size; void *buf; char path[64]; } McFile;
 extern char D_80075D74[], D_80075EC4[];

@@ -1,10 +1,10 @@
+#include "common.h"
 /** Asteroid_OnHit @ 0x800C657C (GAME.OVL) [confirmed]
  * Always sparks via Fx_SpawnSparkBurst; only if the node model +0x5A == da86 (large rock): 1/64 (rand&0x3F) or
  * One Hit Kill 8005BD9A breaks it (if da84<200: 10..25 fragments if scale>=-2, Fx_SpawnShipBreakup,
  * Asteroid_FreeNode), otherwise every >10 frames Snd_PlayExplosion and 50 percent a fragment; callers also
  * Beam_HitTestObjects.
  */
-#include "common.h"
 
 typedef struct Asteroid {
     s32 x, y, z;

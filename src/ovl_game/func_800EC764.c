@@ -1,9 +1,9 @@
+#include "common.h"
 /** Beam_FireAtPoint @ 0x800EC764 (GAME.OVL) [confirmed]
  * Creates a type 4 beam (Beam_Alloc(ship,4,0)) with muzzle offset scaled by +0xD and world end point given in
  * param_3 copied to +0x50; if param_5==0 colors/delays/scale come from table 80118888 stride 0x18 indexed by the
  * byte +0x2D of the ship class (8011C2FC+id*0x44); sound 0x2E; callers Borg*, BorgTube*, Carrier_FireBayBeam.
  */
-#include "common.h"
 
 typedef struct Vec3 { s32 x, y, z; } Vec3;
 typedef struct Quad { s32 a, b, c, d; } Quad;

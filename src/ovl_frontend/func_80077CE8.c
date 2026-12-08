@@ -1,8 +1,8 @@
+#include "common.h"
 /** Screen_DualPlayMenu_Handler @ 0x80077CE8 (FRONTEND.OVL) [confirmed]
  * Handler of screen 22 (descriptor 0x80097C7C): entry 0xA5 -> 25 (ship choice), 0xA6 -> 14 (settings), without a
  * second pad (ctx+0x30) or with Triangle -> 0.
  */
-#include "common.h"
 
 extern s32 Frontend_ReadMenuInput(void);
 extern void Snd_Play(s32, s32);

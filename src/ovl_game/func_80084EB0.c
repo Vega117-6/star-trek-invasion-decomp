@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_CheckCollisionCourse @ 0x80084EB0 (GAME.OVL) [confirmed]
  * True if the Z axes of the two ships have dot <= 0 (opposite courses) and distance < 1.5*(radius A + radius B);
  * writes the avoidance point (the other's radius in the direction of the ship). Sole caller Ai_FindObstacle (for
  * capitals).
  */
-#include "common.h"
 
 extern s32 Math_DotProduct(s32 *, s32 *);
 extern void Math_NormalizeVector(void *, void *);

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Tween_InitGrow @ 0x800790AC (FRONTEND.OVL) [confirmed]
  * Two axes: x from 0 to widget width (+0x1C<<16) and y from 0 to height (+0x1E<<16), step = distance/param_3,
  * delay +0x18=param_4; callers *_InitPanelWidget
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,7 +1,7 @@
+#include "common.h"
 /** Math_Sign @ 0x800B50C8 (GAME.OVL) [confirmed]
  * Returns 1 if argument positive, -1 if negative, 0 if zero (param >> 31); called by Player_UpdateManeuver.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

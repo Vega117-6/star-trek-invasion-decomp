@@ -1,9 +1,9 @@
+#include "common.h"
 /** Weapon_FirePlasmaBurstVolley @ 0x800FA9C4 (GAME.OVL) [confirmed]
  * Disasm: called from Weapon_FireProjectilePrimary (jal 800b3464) if weapon id==0xC and ship+0x104&0x20 (flag
  * set by FireChargedPlasmaBurst); 5 shots Projectile_SpawnFromTemplate from 3 hardpoints (x<-300, center, right)
  * and 2 midpoints, directions 80119F9C, +3 to counters 8005BE48/8005C008, sounds 0x75 and 0x2A.
  */
-#include "common.h"
 
 #define F(p, t, o) (*(t *)((u8 *)(p) + (o)))
 

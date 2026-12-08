@@ -1,8 +1,8 @@
+#include "common.h"
 /** Text_WordWrap @ 0x80085A70 (FRONTEND.OVL) [confirmed]
  * Reformats param_1 into param_2 breaking lines when the line exceeds 0x16C pixels (0x123 if a medal is shown),
  * using Text_ReadWord/AppendString/CopyWhitespace
  */
-#include "common.h"
 
 s32 Text_ReadWord(s8 **, s8 *);
 s32 Text_GetWidth(s8 *);

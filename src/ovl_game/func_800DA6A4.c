@@ -1,10 +1,10 @@
+#include "common.h"
 /** ShieldBubble_Draw @ 0x800DA6A4 (GAME.OVL) [confirmed]
  * 15x15 vertex grid (0xe1 = 225, GTE rtpt at 3) of an ellipsoid with semi-axes 0x8005c9d4+idx*100 for radius
  * Shield_GetParams+0x18 with rsin pulsation, semi-transparent quads with UVs animated by sin/cos of the counter
  * 800569bc (base 8011df00/df04/df08/df0c); in inside view (ship+0xfc & 0x60000) adds a ring on screen; only
  * caller ShieldBubble_UpdateDrawAll.
  */
-#include "common.h"
 
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;
 typedef struct { s32 vx, vy, vz, pad; } VECTOR;

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_Complete @ 0x800A04A4 (GAME.OVL) [confirmed]
  * Arg = outcome code (2/3, written to 8005bd10 by the results screen). Stops firing, closes the countdown
  * 80058cb8, Xa_Play(3), Voice_Queue(0x67a), 80066626=1, creates the results screen object (callback 8009899c);
  * in demo or mission 0x100 sets 8005bd10=9. Increments 8005bd14 if mission 0xd9..0xf6 is not already done.
  */
-#include "common.h"
 
 typedef struct Screen {
     u8 pad0[0x40 - 0];

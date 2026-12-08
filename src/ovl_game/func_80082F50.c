@@ -1,7 +1,7 @@
+#include "common.h"
 /** Ship_CountSubobjects @ 0x80082F50 (GAME.OVL) [confirmed]
  * Read: counts the linked list from (*ship)+0x9c with next +0x48; sole caller Ai_StartAttack.
  */
-#include "common.h"
 
 typedef struct Sub { u8 pad[0x48]; struct Sub *next; } Sub;
 typedef struct { u8 pad[0x9C]; Sub *first; } Ext;

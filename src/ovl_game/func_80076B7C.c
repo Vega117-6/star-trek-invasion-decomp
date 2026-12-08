@@ -1,10 +1,10 @@
+#include "common.h"
 /** Player_UpdateControl @ 0x80076B7C (GAME.OVL) [confirmed]
  * RENAMED: not only targeting. Per player (80058dcc): damps thrust if dead/cinematic, vibration
  * Pad_SetVibration, dispatch on state+0xC (8005bdb4) 0=Player_UpdateFlight 1=Player_UpdateLockMode
  * 2=Player_UpdateSpecialMode 3=Player_UpdateEvasiveAction, then target (L2+R2 event 0x21 or 'NO TARGET
  * AVAILABLE'), Select=Cam_SetViewMode, Player_UpdateWeapons; calls Player_CheckCinematicSkip.
  */
-#include "common.h"
 
 typedef struct {
     u8 pad0[0x8];

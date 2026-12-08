@@ -1,8 +1,8 @@
+#include "common.h"
 /** _spu_writeByIO @ 0x8004DB60 (SLUS_009.24) [confirmed]
  * Read: strings 'SPU:T/O [%s]', 'wait (wrdy H -> L)', 'wait (dmaf clear/W)'; writes SPU RAM via I/O (data
  * register +0x1A6/+0x1AA); internal libspu name.
  */
-#include "common.h"
 
 typedef struct {
     u8 pad0[0x1A6];

@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_SpawnParticlesRandom @ 0x80033434 (SLUS_009.24) [confirmed]
  * Verified: param_1=position (3 ints), param_2=RGB colour, param_3=count, param_4/param_5=per-axis velocity
  * range (Math_RandRangeSigned). Circular pool: slot 0x80056B70 + cursor 0x80056B7C*0x1C; cursor reset at
@@ -6,7 +7,6 @@
  * frames. Sets 0x80056B78=1. Callers: Ai_UpdateWeakSpot, BorgTube_OnElementShipDestroyed, Model_DrawNode,
  * Ship_OnDestroyed, Ship_UpdateHullEmitters (all GAME).
  */
-#include "common.h"
 
 typedef struct Particle {
     s32 pos[3];

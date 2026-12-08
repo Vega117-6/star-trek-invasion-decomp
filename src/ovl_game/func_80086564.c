@@ -1,9 +1,9 @@
+#include "common.h"
 /** Fx_FreeWreckSeam @ 0x80086564 (GAME.OVL) [confirmed]
  * Verified: state=5 and Mem_Free of the three arrays of entry +0x4C (widths, n*2 bytes), +0x50 (colors, n*4),
  * +0x54 (fade factors, n*2); called only by Fx_ShutdownWreckSeams (Ship_UpdateBreakApartController frees the
  * same three areas inline)
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Vortex_TriggerCollapse @ 0x800FD760 (GAME.OVL) [confirmed]
  * If +0x166 == 1 sets it to 2 and sets the timer +0xB8 = 1 (detonation starts on the next frame); installed in
  * +0x50 by Weapon_FireChargedType10Phaser and called from 800FDB4C when Vortex_PullShips returns 1.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

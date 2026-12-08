@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_OrderFadeShipColor @ 0x800AB5B8 (GAME.OVL) [confirmed]
  * Order 40: arg1=0 reverses the fade (state ext+0x15C+0x16), otherwise allocates ext+0x15C (0x18) and
  * Color_InitFade from 0x808080 to RGB colour arg2..arg4 over arg5 frames (<<1).
  */
-#include "common.h"
 
 s32 Ai_IsPlacedObjectAlive(void *object);
 void Ai_FinishOrder(void **ship);

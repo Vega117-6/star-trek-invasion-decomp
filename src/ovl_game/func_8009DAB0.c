@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Op_Assign @ 0x8009DAB0 (GAME.OVL) [confirmed]
  * Opcode 22: writes the top of the stack into the variable pointed to by 0x8011d57c (lvalue) and pops two
  * values.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

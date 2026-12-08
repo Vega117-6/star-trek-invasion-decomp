@@ -1,8 +1,8 @@
+#include "common.h"
 /** Obj_ResetSpinSubMeshes @ 0x800DDD80 (GAME.OVL) [confirmed]
  * Zeroes angle +0x54 and speed +0x58, calls Obj_SpinSubMeshes and sets word 80118874 to 0; only caller
  * NamedObj_SetupThoop.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

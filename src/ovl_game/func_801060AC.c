@@ -1,8 +1,8 @@
+#include "common.h"
 /** Borg_CreateSweepBeams @ 0x801060AC (GAME.OVL) [confirmed]
  * For each odd pod with both live neighbors creates 3 Beam_FireFromShip beams (0x2040FF) in 8012062C, zeroes the
  * sweep angle 8011FDB8 and starts the sound with Borg_StartBeamSound; called in state 5 of UpdateBeamPhase.
  */
-#include "common.h"
 
 typedef struct { s32 a, b, c, d; } Quad;
 typedef struct Beam { s32 pad0; s32 pad4; s32 flags; } Beam;

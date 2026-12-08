@@ -1,8 +1,8 @@
+#include "common.h"
 /** WeaponCharge_AllocSlot @ 0x800D97C8 (GAME.OVL) [confirmed]
  * Read: returns the first entry (stride 0x158) with ship +0 == 0, clearing its 32 particles (life u16 at
  * +0x18+10*i) and +0x16; 0 if full.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

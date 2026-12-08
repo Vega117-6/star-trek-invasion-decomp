@@ -1,8 +1,8 @@
+#include "common.h"
 /** Msg_Dismiss @ 0x80033990 (SLUS_009.24) [confirmed]
  * Param 0 -> Msg_Reset; otherwise if 0x800667EA!=0 sets the counter 0x800667E8 to 1 (expires the next frame).
  * Only caller: Script_Cmd_ClearMessages.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

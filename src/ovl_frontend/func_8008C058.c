@@ -1,8 +1,8 @@
+#include "common.h"
 /** MissionSelect_DrawShipModel @ 0x8008C058 (FRONTEND.OVL) [confirmed]
  * Partly read: if model 0x800AF55C is loaded prepares matrices (rotation, scale 0x800AF510, camera) and draws
  * the parts with Gte_TransformVertices and Model_DrawListFT3/FT4/GT3/GT4; called from MissionSelect_Update.
  */
-#include "common.h"
 
 typedef struct Mat { s16 m[3][3]; s16 pad; s32 t[3]; } Mat;
 typedef struct Vec { s32 x, y, z, pad; } Vec;

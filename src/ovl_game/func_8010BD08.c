@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_UpdateDebris @ 0x8010BD08 (GAME.OVL) [confirmed]
  * Called by Fx_DrawAll. For the 18 slots of 0x80121178. Update (only DAT_80058DCC == 0): life--; if attached
  * (+0x100) pos = obj+0x14 + ApplyMatrixLV(obj+0x10C, +0x104), life = 0x10 if obj+0xFC < 0, detached if obj+0xC
@@ -11,7 +12,6 @@
  * Gfx_AddPrimLen on the group (+4 - (16-L)*4), color Gfx_ScaleColor(+0x24, L*0x1000>>4) (word with code 0x2E),
  * UV 0x8011DF70 + (16-L)*0x10. Skips drawing if bit 0x10 of obj+0xFC is set.
  */
-#include "common.h"
 
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;
 typedef struct { s32 vx, vy, vz, pad; } VECTOR;

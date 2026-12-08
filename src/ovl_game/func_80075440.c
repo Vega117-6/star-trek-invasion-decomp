@@ -1,8 +1,8 @@
+#include "common.h"
 /** Proj_UpdateAll @ 0x80075440 (GAME.OVL) [confirmed]
  * Read: for each non-empty list 8011a4a8(Homing) a4b0(Class5) a4b4(Class6) a4bc(Class8) a4b8(Glowing)
  * a4c0(Class9) a4c4(Missile) a4c8(Class11) calls the update; sets SetRotMatrix 8005b400; caller Game_Main.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

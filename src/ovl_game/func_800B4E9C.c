@@ -1,8 +1,8 @@
+#include "common.h"
 /** Math_DistanceRefined @ 0x800B4E9C (GAME.OVL) [confirmed]
  * Math_ApproxDistance3 of the difference between two int vectors and, if < 38000, exact recalculation with
  * Math_Sqrt; callers Ship_UpdateWarpIn and Player_UpdateLockMode.
  */
-#include "common.h"
 
 s32 Math_ApproxDistance3(s32, s32, s32);
 s32 Math_Sqrt(s32);

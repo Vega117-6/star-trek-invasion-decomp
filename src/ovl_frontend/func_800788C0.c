@@ -1,8 +1,8 @@
+#include "common.h"
 /** WidgetAnim_HighlightClip @ 0x800788C0 (FRONTEND.OVL) [confirmed]
  * Partly read: Tween_Step, then rebuilds the DRAWENV of the current buffer (ctx+0x3C/0x40) with clip and offset
  * taken from the tween and SetDrawEnv; closes the +0x12 count when the tween ends.
  */
-#include "common.h"
 
 #define FIELD(p, t, off) (*(t *)((u8 *)(p) + (off)))
 typedef s32 M2C_UNK;

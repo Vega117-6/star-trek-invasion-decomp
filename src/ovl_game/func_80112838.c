@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_StartCloakAttack @ 0x80112838 (GAME.OVL) [confirmed]
  * Called by NamedObj_SetupHColA/B (names HCOLA/HCOLB): creates a controller object (Ai_UpdateCloakAttack) with
  * references to the ship and player (obj+0x54/0x58/0x5C), obj+0x104 |= 0x40C000, zeroes ext+0x172..0x176 and
  * counters 80121190..92.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

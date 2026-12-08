@@ -1,7 +1,7 @@
+#include "common.h"
 /** WidgetAnim_Position @ 0x80078B28 (FRONTEND.OVL) [confirmed]
  * Same as WidgetAnim_Size but with Tween_ApplyPosition; installed by the title inits (e.g. 0x8007AD08).
  */
-#include "common.h"
 
 s32 Tween_ApplyPosition(s32, void *);
 void Snd_Play(s32, s32);

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Asteroid_OnDestroyed @ 0x800C5C38 (GAME.OVL) [confirmed]
  * Installed in +0x50 by Asteroid_SetupLargeAsteroid: Fx_SpawnSparkBurst(200,0x40), Fx_SpawnShipBreakup, 6
  * fragments with Asteroid_SpawnFragments(300,0x3C,0x129) and destructor +0x4C.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

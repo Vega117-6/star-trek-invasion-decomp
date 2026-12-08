@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_SetVoice3D @ 0x800CC458 (GAME.OVL) [confirmed]
  * Read in part: distance with Snd_GetListenerDistance, ApplyTransposeMatrixLV into the camera system, ratan2 for
  * the angle -> Snd_SetPan and volume with Snd_SetChannelVolume/Snd_ScaleVolume.
  */
-#include "common.h"
 
 extern s16 D_80058DCA;
 extern void *D_80058C98;

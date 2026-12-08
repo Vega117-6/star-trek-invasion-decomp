@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_FireWeaponWithSpread @ 0x80084FF8 (GAME.OVL) [confirmed]
  * Weapon_TryFire with the B handler of weapon param_3 (table 8011C308 stride 0x34), then direction toward target
  * param_2 with random dispersion param_4 mask, projectile speed +0x44..4C >> param_6, lifetime +0x78 =
  * param_5/speed +-8. Callers Carrier_Update and Ai_UpdateCloakAttack (not common combat).
  */
-#include "common.h"
 
 #define RAND (D_8005695C = ((-D_8005695C) >> 3) ^ (D_8005695C << 5))
 typedef struct { u8 pad[0x34]; } AiSlot;

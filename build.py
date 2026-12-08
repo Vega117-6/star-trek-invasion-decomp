@@ -27,7 +27,7 @@ PREAMBLE = {
     "ps2": '.include "macro.inc"\n.set noat\n.set noreorder\n.section .text, "ax"\n',
 }
 OWN = ".rodata .rodata.* .data .data.* .sdata .rdata .lit4 .lit8 .bss .sbss"
-DISCARD = ("*(.reginfo) *(.MIPS.abiflags) *(.MIPS.options) *(.pdr) *(.comment) *(.mdebug*) *(.gnu.attributes) "
+DISCARD = ("*(.reginfo) *(.rel.dyn) *(.rela.dyn) *(.MIPS.abiflags) *(.MIPS.options) *(.pdr) *(.comment) *(.mdebug*) *(.gnu.attributes) "
            "*(.note*) *(.gptab.*)")
 
 try:
@@ -57,6 +57,25 @@ def sha1(path: Path) -> str:
     return hashlib.sha1(path.read_bytes()).hexdigest()
 
 
+GTE_LINE = re.compile(r"^(\s*/\* [0-9A-F]+ [0-9A-F]{8} ([0-9A-F]{8}) \*/\s+)([a-z][a-z0-9.]*)\b.*$", re.M)
+
+
+def keep_gte_words() -> None:
+    """The game encodes some GTE commands two ways (NCLIP is 0x4A140006 in places, 0x4B400006 in others) and the
+    disassembly prints both with one mnemonic. Write every COP2 command back as the word the game has."""
+    def fix(m: re.Match) -> str:
+        word = int.from_bytes(bytes.fromhex(m.group(2)), "little")
+        if word >> 26 != 0x12 or not word & (1 << 25):  # COP2 command (CO bit set); moves keep their mnemonic
+            return m.group(0)
+        return f"{m.group(1)}.word 0x{word:08X} /* {m.group(3)} */"
+
+    for path in (ROOT / "asm" / "nonmatchings").glob("**/*.s"):
+        text = path.read_text(encoding="utf-8")
+        new = GTE_LINE.sub(fix, text)
+        if new != text:
+            path.write_text(new, encoding="utf-8")
+
+
 def setup() -> None:
     base = ROOT / B["image"]
     if not base.exists():
@@ -68,6 +87,7 @@ def setup() -> None:
         run([sys.executable, "-m", "splat", "split", "splat.yaml"])
         for generated in (ROOT / "src").glob("*.c"):
             generated.unlink()  # splat's INCLUDE_ASM files; this tree builds one object per function
+        keep_gte_words()
     for seg in B["segments"]:
         if seg.get("incbin"):
             stub = ROOT / seg["stub"]
@@ -81,7 +101,8 @@ def c_source(fn: dict) -> str | None:
 
 
 def objects() -> tuple[list[tuple[str, str, str]], dict[str, str]]:
-    """[(kind, source, object)] to build, and function name -> the object that provides it."""
+    """[(kind, source, object)] to build, and "segment/function" -> the object that provides it (the overlays share
+    addresses, so a generated name like func_8007F970 can exist in both)."""
     out, provides = [], {}
     for a in B["assembly"]:
         out.append(("asm", a["src"], a["obj"]))
@@ -96,8 +117,58 @@ def objects() -> tuple[list[tuple[str, str, str]], dict[str, str]]:
             wrap.write_text(PREAMBLE[B["platform"]] + f'.include "{fn["asm"]}"\n', encoding="utf-8")
             obj = f"build/{Path(fn['asm']).with_suffix('.o').as_posix()}"
             out.append(("asm", wrap.relative_to(ROOT).as_posix(), obj))
-        provides[fn["name"]] = obj
+        provides[f"{fn['seg']}/{fn['name']}"] = obj
     return out, provides
+
+
+def isolate(path: Path, keep: str) -> None:
+    """A C file may carry helper functions besides the one it provides (a dummy the assembler needs, a copy of a
+    neighbour). Keep only `keep` in the image: make the others local, and cut the code section where `keep` ends
+    when it comes first, so the helpers never spill into the next function's address."""
+    import struct
+    from io import BytesIO
+
+    from elftools.elf.elffile import ELFFile
+
+    from decompnet.elfobj import _function_symbols
+
+    data = bytes(path.read_bytes())
+    elf = ELFFile(BytesIO(data))
+    funcs = _function_symbols(elf)
+    others = [n for n in funcs if n != keep]
+    if keep not in funcs or not others:
+        return
+    run([binutils("objcopy"), *[a for n in others for a in ("--localize-symbol", n)], str(path)])
+    shndx, off, size = funcs[keep]
+    if off != 0:
+        return
+    data = bytearray(path.read_bytes())
+    elf = ELFFile(BytesIO(bytes(data)))
+    relocated = any(r["r_offset"] >= size for rs in elf.iter_sections()
+                    if rs.header["sh_type"] in ("SHT_REL", "SHT_RELA") and rs["sh_info"] == shndx
+                    for r in rs.iter_relocations())
+    if relocated:
+        return
+    order = ">" if data[5] == 2 else "<"
+    shoff = struct.unpack_from(order + "I", data, 0x20)[0]
+    shentsize = struct.unpack_from(order + "H", data, 0x2E)[0]
+    struct.pack_into(order + "I", data, shoff + shndx * shentsize + 20, size)
+    path.write_bytes(bytes(data))
+
+
+def weaken_data(path: Path) -> None:
+    """A C file can define a global the game's data also defines (a small $gp variable has to be defined, not
+    declared extern, to be read through $gp). Make the C copy weak, so the original data wins in the full link."""
+    from elftools.elf.elffile import ELFFile
+
+    with open(path, "rb") as f:
+        elf = ELFFile(f)
+        symtab = elf.get_section_by_name(".symtab")
+        names = [s.name for s in symtab.iter_symbols()
+                 if s["st_info"]["type"] == "STT_OBJECT" and s["st_info"]["bind"] == "STB_GLOBAL"
+                 and s["st_shndx"] not in ("SHN_UNDEF", "SHN_COMMON", "SHN_ABS")] if symtab else []
+    if names:
+        run([binutils("objcopy"), *[a for n in names for a in ("--weaken-symbol", n)], str(path)])
 
 
 def trim(path: Path) -> None:
@@ -129,7 +200,8 @@ def trim(path: Path) -> None:
     path.write_bytes(bytes(data))
 
 
-def build_objects(todo: list[tuple[str, str, str]]) -> None:
+def build_objects(todo: list[tuple[str, str, str]], provides: dict[str, str] | None = None) -> None:
+    owner = {obj: key.split("/", 1)[1] for key, obj in (provides or {}).items()}
     cfg = compiler_config(ROOT, {"compiler": B["compiler"]})
     as_ = binutils("as")
     for kind, src, obj in todo:
@@ -145,6 +217,9 @@ def build_objects(todo: list[tuple[str, str, str]]) -> None:
             if res.returncode != 0 or not target.exists():
                 fail(f"compiling {src} failed:\n{(res.stdout + res.stderr)[-3000:]}")
             trim(target)
+            if obj in owner:
+                isolate(target, owner[obj])
+            weaken_data(target)
 
 
 def _size(obj: str, sections: tuple[str, ...]) -> int:
@@ -165,7 +240,7 @@ def fill_gaps(provides: dict[str, str]) -> list[tuple[int, str]]:
             continue
         end = seg["end"] if seg["end"] is not None else len(image)
         covered = [(p["vram"], _size(p["obj"], (".text", ".data", ".rodata", ".sdata", ".rdata"))) for p in seg["pieces"]]
-        covered += [(fn["vram"], _size(provides[fn["name"]], (".text",))) for fn in B["functions"]
+        covered += [(fn["vram"], _size(provides[f"{fn['seg']}/{fn['name']}"], (".text",))) for fn in B["functions"]
                     if fn["rom"] is not None and seg["start"] <= fn["rom"] < end]
         pos = seg["vram"]
         for vram, size in sorted(covered) + [(seg["vram"] + end - seg["start"], 0)]:
@@ -183,6 +258,9 @@ def fill_gaps(provides: dict[str, str]) -> list[tuple[int, str]]:
     return extra
 
 
+SKIPPED: set[str] = set()  # assembly pieces a C object already covers: neither placed nor linked
+
+
 def linker_script(provides: dict[str, str], gaps: list[tuple[int, str]]) -> str:
     lines = ["/* Generated by build.py from build.json: every function and data block at its original address. */",
              "SECTIONS", "{"]
@@ -197,9 +275,19 @@ def linker_script(provides: dict[str, str], gaps: list[tuple[int, str]]) -> str:
         items += [(v, f"{obj}(.data)") for v, obj in gaps if vram <= v < vram + end - start]
         for fn in B["functions"]:
             if fn["rom"] is not None and start <= fn["rom"] < end:
-                items.append((fn["vram"], f"{provides[fn['name']]}(.text)"))
+                items.append((fn["vram"], f"{provides[fn['seg'] + '/' + fn['name']]}(.text)"))
+        # the splitter sometimes cuts one function into several; when a C object covers the pieces after it,
+        # those pieces (still assembly) must not be placed again
+        placed, covered_to = [], 0
+        for v, what in sorted(items):
+            if v < covered_to and "/nonmatchings/" in what:
+                SKIPPED.add(what.split("(")[0])
+                continue
+            placed.append((v, what))
+            if what.startswith("build/src/"):
+                covered_to = max(covered_to, v + _size(what.split("(")[0], (".text",)))
         lines += [f"    .{seg['name']} 0x{vram:08X} : AT(0x{start:X}) SUBALIGN(4)", "    {"]
-        lines += [f"        . = 0x{v - vram:X}; {what}" for v, what in sorted(items)]
+        lines += [f"        . = 0x{v - vram:X}; {what}" for v, what in placed]
         lines.append("    }")
         if seg["bss"]:
             bss_vram = seg["bss"][0]["vram"]
@@ -210,7 +298,7 @@ def linker_script(provides: dict[str, str], gaps: list[tuple[int, str]]) -> str:
     for fn in B["functions"]:
         for section, base in (fn.get("own") or {}).items():
             if c_source(fn):
-                lines.append(f"    .own_{n} 0x{base:08X} (NOLOAD) : {{ {provides[fn['name']]}({section}) }}")
+                lines.append(f"    .own_{n} 0x{base:08X} (NOLOAD) : SUBALIGN(1) {{ {provides[fn['seg'] + '/' + fn['name']]}({section}) }}")
                 n += 1
     # own data of C functions nobody placed yet: kept out of the image; `build.py check` places it
     lines.append(f"    .unplaced 0xF0000000 (NOLOAD) : {{ build/src/*({OWN}) }}")
@@ -218,11 +306,42 @@ def linker_script(provides: dict[str, str], gaps: list[tuple[int, str]]) -> str:
     if B.get("gp"):
         lines.append(f"_gp = 0x{B['gp']:08X};")
     lines += [f"{name} = 0x{addr:08X};" for name, addr in B["symbols"].items()]
+    # calls go by address: a function the assembly calls func_XXXXXXXX may be defined in C under its real name
+    # (and the other way round), so give every function name its address unless an object defines it
+    seen = set(B["symbols"])
+    for fn in B["functions"]:
+        if fn["name"] not in seen:
+            seen.add(fn["name"])
+            lines.append(f"PROVIDE({fn['name']} = 0x{fn['vram']:08X});")
+    # data named after its address (D_80058C98) that the game's data does not define under that name: pin it to
+    # that address. A C file may define it (a $gp variable has to be defined to be read through $gp); that copy is
+    # weak (weaken_data), so this assignment wins and the copy never moves the variable
+    in_data = set()
+    for path in (ROOT / "asm" / "data").glob("**/*.s"):
+        in_data.update(re.findall(r"(?:dlabel|glabel)\s+(\w+)", path.read_text(encoding="utf-8", errors="replace")))
+    for path in [*(ROOT / "src").glob("**/*.c"), *(ROOT / "include").glob("*.h"), *(ROOT / "asm").glob("**/*.s")]:
+        for addr in re.findall(r"\bD_([0-9A-F]{8})\b", path.read_text(encoding="utf-8", errors="replace")):
+            name = f"D_{addr}"
+            if name not in seen and name not in in_data:
+                seen.add(name)
+                lines.append(f"{name} = 0x{addr};")
+    names = ROOT / "symbols.tsv"
+    if names.exists():
+        for line in names.read_text(encoding="utf-8").splitlines()[1:]:
+            _, addr, name = line.split("	")[:3]
+            if name not in seen:
+                seen.add(name)
+                lines.append(f"PROVIDE({name} = 0x{addr});")
     # jump tables in the data point at labels inside functions (.L001006F8); with one object per function those
     # labels are local to another object, so give them their addresses (which their names spell out)
     labels = set()
     for path in (ROOT / "asm" / "data").glob("**/*.s"):
         labels.update(re.findall(r"\.word\s+\.L([0-9A-Fa-f]{8})\b", path.read_text(errors="replace", encoding="utf-8")))
+    # and a few functions branch into a neighbour (a shared tail): those labels live in the other object too
+    for path in (ROOT / "asm" / "nonmatchings").glob("**/*.s"):
+        text = path.read_text(errors="replace", encoding="utf-8")
+        own = set(re.findall(r"^\s*\.L([0-9A-Fa-f]{8}):", text, re.M))
+        labels.update(set(re.findall(r"\.L([0-9A-Fa-f]{8})\b", text)) - own)
     lines += [f'".L{label}" = 0x{label};' for label in sorted(labels)]
     # the segment symbols splat projects use (start-up code clears .bss with them)
     image_size = (ROOT / B["image"]).stat().st_size
@@ -243,10 +362,10 @@ def linker_script(provides: dict[str, str], gaps: list[tuple[int, str]]) -> str:
 def build() -> bool:
     setup()
     todo, provides = objects()
-    build_objects(todo)
+    build_objects(todo, provides)
     gaps = fill_gaps(provides)
     (ROOT / "build" / "game.ld").write_text(linker_script(provides, gaps), encoding="utf-8")
-    objs = sorted({obj for _, _, obj in todo} | {obj for _, obj in gaps})
+    objs = sorted(({obj for _, _, obj in todo} | {obj for _, obj in gaps}) - SKIPPED)
     run([binutils("ld"), *B["ld_flags"], "-T", "build/game.ld", "-o", "build/game.elf", *objs])
     run([binutils("objcopy"), "-O", "binary", "build/game.elf", B["output"]])
     out, base = (ROOT / B["output"]).read_bytes(), (ROOT / B["image"]).read_bytes()

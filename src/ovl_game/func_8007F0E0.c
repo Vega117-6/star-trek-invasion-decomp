@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_SteerTowards @ 0x8007F0E0 (GAME.OVL) [confirmed]
  * Ai_ComputeBearing toward param_2 (or toward the avoidance point ext+0x128 if obj+0x100&4), writes
  * ext+0x40/+0x44 (yaw and pitch error), with param_3 calls Ai_TurnTowardsBearing; returns true if
  * |errors|>>param_4 == 0 (aligned). 13 callers.
  */
-#include "common.h"
 
 typedef struct ShipType { u8 pad0[0x10]; s32 maxSpeed; u8 pad14[0x30]; } ShipType;
 typedef struct Body {

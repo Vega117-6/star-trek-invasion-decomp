@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_SpawnShip @ 0x800979A4 (GAME.OVL) [confirmed]
  * param_1 = object record 0x24 (+8 pos, +0x14/+0x16/+0x18 angles, +0x1a type), idempotent (if +0x1c exists
  * returns it): Ship_Create (model 0 for categories 2/4; 2 for mine 0xc), copies from type +0x8->ent+0xd,
  * +0xc->+0x38, +0xe->+0x3c, +0x10->(ent+0)+0x30; flags ent+0xfc/+0x100, orders, Asteroid_HandleNamedObject.
  */
-#include "common.h"
 
 typedef struct ShipType {
     char *name;

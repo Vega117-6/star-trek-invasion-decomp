@@ -1,9 +1,9 @@
+#include "common.h"
 /** Msg_Update @ 0x80033C3C (SLUS_009.24) [confirmed]
  * Extracts the next message (index 0x80066636), font 2, splits into lines of 0x50 bytes at 0x800667F4 with
  * Msg_WrapLine (width 300/0x122), draws with Text_DrawCentered from y=0x1F (0x19/0x42 when split), step 0xC,
  * colour 0xA000 faded. Called from Game_Main.
  */
-#include "common.h"
 
 typedef struct {
     s16 count;

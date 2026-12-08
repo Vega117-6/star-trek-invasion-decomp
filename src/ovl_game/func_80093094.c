@@ -1,8 +1,8 @@
+#include "common.h"
 /** Path_BuildAllSegments @ 0x80093094 (GAME.OVL) [confirmed]
  * Only caller Mission_PostLoadInit; allocates 8011c24a*0xf4 bytes in 80058cb4; for each node of 8011c250 (step
  * 0x44) calls Path_InitSegment and sets +0xf0 to the length from Path_ComputeLength 80093840.
  */
-#include "common.h"
 
 typedef struct PathSegment {
     u8 pad00[0xF0];

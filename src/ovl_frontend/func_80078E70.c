@@ -1,7 +1,7 @@
+#include "common.h"
 /** WidgetAnim_SizeSelectable @ 0x80078E70 (FRONTEND.OVL) [confirmed]
  * Same as WidgetAnim_PositionSelectable but with Tween_ApplySize and blink parameters at +0x24.
  */
-#include "common.h"
 
 s32 Tween_ApplySize(s32, void *);
 void Tween_FadeToDim(s32, void *);

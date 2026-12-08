@@ -1,9 +1,9 @@
+#include "common.h"
 /** Obj_DrawSubMesh @ 0x80019B44 (SLUS_009.24) [confirmed]
  * loads SetRotMatrix/SetTransMatrix from 0x8005B430, writes obj[0xA+viewport]=1 (seen), decides subdivision
  * (flag obj+0xFC&0x40, scale obj+0xD<=6, z<threshold 0x80056AF8) and calls Model_DrawMesh(obj+0x10C, mesh,
  * subdiv, obj+0x14); callers Obj_DrawModel and Model_DrawNode.
  */
-#include "common.h"
 
 s32 Model_DrawMesh(void *, s32, s32, void *);
 s32 SetRotMatrix(s32 *);

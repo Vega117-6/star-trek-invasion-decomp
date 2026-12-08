@@ -1,9 +1,9 @@
+#include "common.h"
 /** Reticle_DrawLeadMarker @ 0x800F51C8 (GAME.OVL) [confirmed]
  * With +0x30<1 draws a rotated square sprite with Gfx_AddSpriteFT4 (rsin/rcos on angle and angle+0x400, radius
  * +0x38*param_4) faded with Gfx_ScaleColor and, with param_5, the health bars; with +0x30 active draws 3 copies
  * converging on the point.
  */
-#include "common.h"
 
 #define ABS(x) ((x) < 0 ? -(x) : (x))
 

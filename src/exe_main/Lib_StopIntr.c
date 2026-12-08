@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_StopIntr @ 0x80048AA4 (SLUS_009.24) [confirmed]
  * Read: if 0x80050098 is active, saves I_MASK and DPCR, clears/masks them (DPCR & 0x77777777), ResetEntryInt;
  * libetc stopIntr, complement of Lib_StartIntr.
  */
-#include "common.h"
 
 typedef struct {
     u16 initialized;

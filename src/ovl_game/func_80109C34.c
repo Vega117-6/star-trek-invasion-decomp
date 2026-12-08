@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_AcquireSortGroup @ 0x80109C34 (GAME.OVL) [confirmed]
  * Scans the 29 slots of 0x80121180: if one has counter +2 != 0 and key +8 == param (object) increments +2 and
  * returns it; otherwise takes the LAST slot with +2 == 0 (the loop does not stop at the first free one), writes
@@ -5,7 +6,6 @@
  * Fx_SpawnExplosionAt, Fx_SpawnShipExplosion. The counter is never decremented: it is only zeroed when the timer
  * expires (Fx_UpdateSortGroups).
  */
-#include "common.h"
 
 extern void *D_80121180;
 

@@ -1,10 +1,10 @@
+#include "common.h"
 /** Proj_DefaultImpact @ 0x80074808 (GAME.OVL) [confirmed]
  * Value written to +0x54 by Proj_Alloc; receives projectile, target and point: normalizes direction and velocity
  * and computes the reflection (result unused), and only if type +1!=0 and target +0xfc&0x4000000 generates
  * Fx_SpawnSparkBurst(0x10), Fx_SpawnExplosionAtPoint and Asteroid_SpawnFragments(point,1,300,0x3c,0x129): impact
  * effect on an asteroid.
  */
-#include "common.h"
 
 extern void Asteroid_SpawnFragments(void *, s32, s32, s32, s32);
 extern void Fx_SpawnExplosionAtPoint(void *, s32, s32);

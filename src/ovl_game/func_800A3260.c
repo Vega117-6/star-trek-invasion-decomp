@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_PlayMovie @ 0x800A3260 (GAME.OVL) [confirmed]
  * Cmd 61, 3 args: if 0x80058e06==0 sets 0x80058dfc/dfe (0x17/0x13 or 0x1c/0x3e with 0x80059046) and
  * Movie_Request(a0+0x19e); a1 and a2 are not used by the code (always 38/19 except one use). 84 uses in 28 DSMs.
  */
-#include "common.h"
 
 extern s32 Movie_Request(s32);
 extern s16 D_80058DFC;

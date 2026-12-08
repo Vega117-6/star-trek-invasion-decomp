@@ -1,8 +1,8 @@
+#include "common.h"
 /** _card_clear @ 0x800438E0 (SLUS_009.24) [confirmed]
  * Read: _new_card() then _card_write(chan,0x3F,0), writes sector 63 like _card_clear of libcard (official name);
  * only caller Lib_McrdAcceptEvent.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

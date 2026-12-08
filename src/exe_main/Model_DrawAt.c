@@ -1,9 +1,9 @@
+#include "common.h"
 /** Model_DrawAt @ 0x8001B99C (SLUS_009.24) [confirmed]
  * arguments (model index, int pos[3], MATRIX, scale/shift, subdivision flag, semi-transparent flag, forced LOD):
  * same scheme as Obj_DrawModel without an instance, for the parts at 0x8005C9B0+idx*100; 14 callers from EXE, FE
  * and GAME.
  */
-#include "common.h"
 
 typedef struct {
     s32 vx, vy, vz, pad;

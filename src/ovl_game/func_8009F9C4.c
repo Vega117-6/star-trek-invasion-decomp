@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_SetTriggerEnabled @ 0x8009F9C4 (GAME.OVL) [confirmed]
  * Writes +0x14 of the trigger (read by Script_ScanNodeTriggers) and, if enabling, reloads counter +0x19 from
  * +0x1a ('N times' mode); only caller command 4 (8009f87c).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Mission_FindShipTypeByName @ 0x800847D8 (GAME.OVL) [confirmed]
  * Compares the name with strcmp against each entry of the ship type table 8011c2fc (stride 0x44, count 8011c2f8)
  * and returns the found entry
  */
-#include "common.h"
 
 s32 strcmp(s32, s32);
 extern u16 D_8011C2F8;

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Weapon_BuildSecondaryList @ 0x8007C9FC (GAME.OVL) [confirmed]
  * Fills the secondary slots 8011ac28 with name and ammo: strings PHOTON TORPEDOES, QUANTUM TORPEDOES, GRAVITIC
  * MINES, TRACTOR BEAM, CLOAKING DEVICE...
  */
-#include "common.h"
 
 typedef struct {
     void *fire;          /* 0x00 */

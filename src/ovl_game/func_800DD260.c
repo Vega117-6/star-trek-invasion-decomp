@@ -1,3 +1,4 @@
+#include "common.h"
 /** EnergyBarrier_Update @ 0x800DD260 (GAME.OVL) [confirmed]
  * With both ships alive (+0xc and no 0x40000000 in +0xfc) makes 6 trails flicker between hardpoints 3..6 (plus 2
  * midpoints) of ship A and B, 15 points with random offset rsin>>2, trail i follows point 5-i of the other ship;
@@ -5,7 +6,6 @@
  * exceeds about 142 degrees (dot < -0xcb2) calls Player_ApplyDamageTick(0); if one ship dies it marks the other
  * |=0x2000, Trail_Clear x6, Obj_Destroy and white flash 200.
  */
-#include "common.h"
 
 typedef struct { s32 vx, vy, vz, pad; } VECTOR;
 typedef struct { s16 m[3][3]; s16 pad; s32 t[3]; } MATRIX;

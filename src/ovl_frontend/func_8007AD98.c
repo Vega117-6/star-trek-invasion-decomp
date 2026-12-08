@@ -1,7 +1,7 @@
+#include "common.h"
 /** AudioMenu_InitPanelWidget @ 0x8007AD98 (FRONTEND.OVL) [confirmed]
  * Read: Tween_InitGrow(10,10), Widget_SetAnchor(0,0), WidgetAnim_Size; audio menu panel (widget 88).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,7 +1,7 @@
+#include "common.h"
 /** Versus_DrawPrepareForBattle @ 0x800C927C (GAME.OVL) [confirmed]
  * Strings 'Prepare for' and 'Battle' with format '%s %s'; when the g8011daf2 timer expires goes to state 1.
  */
-#include "common.h"
 
 extern void Text_SetFont(s32);
 extern void Text_SetColor(s32);

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Cam_ProjectObjectToScreen @ 0x800F6324 (GAME.OVL) [confirmed]
  * Projects obj+0x14..0x1C relative to the camera (0x80058C98+8..0x10) with matrix 0x8005B400 and RotTransPers,
  * clamps to 16 px from the edges (0x8005C368/C) and returns true only if it was inside; used by HUD, reticle and
  * mod_widescreen_hooks.
  */
-#include "common.h"
 
 typedef struct Mat { s32 w[8]; } Mat;
 typedef struct Cam {

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Vram_AddPage @ 0x8003CCF8 (SLUS_009.24) [confirmed]
  * New free node 0x100x0x100 (x=y=0, +6 page) inserted before the sentinel in both lists (+0x10/+0x14 and
  * +0x18/+0x1C); the page's free counter = 1.
  */
-#include "common.h"
 
 typedef struct Page {
     u8 pad0[4];

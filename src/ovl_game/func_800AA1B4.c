@@ -1,8 +1,8 @@
+#include "common.h"
 /** Obj_SetAnimTrackB @ 0x800AA1B4 (GAME.OVL) [confirmed]
  * If param_2 < 8005c9f2[model*100] (short), applies Obj_SetAnimTrackMode to entry param_2 (step 8) of the list
  * *(obj+0x150)+4; sole caller Ai_OrderSetAnimTrackB 800aa228.
  */
-#include "common.h"
 
 typedef struct { s32 a, b; } Track;
 typedef struct { u8 pad[4]; Track *tracks; } Anim;

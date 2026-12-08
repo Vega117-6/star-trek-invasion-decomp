@@ -1,7 +1,7 @@
+#include "common.h"
 /** SetIntrMask @ 0x8004869C (SLUS_009.24) [guessed]
  * swaps and returns I_MASK (0x1F801074); called by libgpu functions
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,9 +1,9 @@
+#include "common.h"
 /** ShieldBubble_UpdateDrawAll @ 0x800DA4E8 (GAME.OVL) [confirmed]
  * For each active entry computes the fade (20-frame ramp in and out) and calls ShieldBubble_Draw, then in the
  * last viewport zeroes +10 and increments the timer; when timer>duration*30 or ship dead (+0xc==0) it clears
  * flag 8 from ship+0xfc and frees the entry; also plays 0x7e at duration-20; called from Fx_DrawAll 800d6728.
  */
-#include "common.h"
 
 typedef struct Owner {
     u8 pad0[0xC];

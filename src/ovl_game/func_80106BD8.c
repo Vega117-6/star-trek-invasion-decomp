@@ -1,9 +1,9 @@
+#include "common.h"
 /** Borg_UpdateBeamPhase @ 0x80106BD8 (GAME.OVL) [confirmed]
  * Beam phase of the driver 80107BBC: states 801206B4 0..7 (spin 90, odd pods 0xA000->0x14000, link beams, sweep
  * beams with 8011FDB8 up to 0x4000, return), spheres every 150..300 frames; returns 1 at end of cycle or with no
  * pods.
  */
-#include "common.h"
 
 #define BASE ((u8 *)D_801203A0)
 #define D_801206B0 (*(u16 *)(BASE + 0x310))

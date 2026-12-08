@@ -1,7 +1,7 @@
+#include "common.h"
 /** StarMap_DrawSphere @ 0x8008AC74 (FRONTEND.OVL) [confirmed]
  * Transforms the grid (0x8001D1D0) and adds textured quads to OT +0x3068 for the visible cells (mask 0x800AF0F0)
  */
-#include "common.h"
 
 typedef struct {
     u32 addr : 24;

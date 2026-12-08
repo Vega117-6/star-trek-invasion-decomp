@@ -1,9 +1,9 @@
+#include "common.h"
 /** Proj_Kill @ 0x80072328 (GAME.OVL) [confirmed]
  * Calls WeaponType_OnProjectileFree(+1) and Proj_UnregisterIncoming; if active clears byte +0, queues it in
  * g8011a1f0[g8011a498++], with flag +8&0x1000 Mem_Free(+0x58) and with 0x2000 Trail_Release(+0x58); actual
  * recovery is deferred to Proj_FlushDeleted; 23 callers.
  */
-#include "common.h"
 
 typedef struct Proj {
     u8 active;

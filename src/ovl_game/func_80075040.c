@@ -1,8 +1,8 @@
+#include "common.h"
 /** Proj_UpdateClass11 @ 0x80075040 (GAME.OVL) [confirmed]
  * Read: iterates list 8011a4c8 (link +0x60), integrates +0x2C with velocity +0x44..4C, lifetime +6 with
  * Proj_Kill, rotates +0x74/+0x76, Model_DrawAt(8011a1ac) and two Fx_DrawWorldSprite; called by Proj_UpdateAll.
  */
-#include "common.h"
 
 typedef struct Proj {
     u8 active;

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Screen_MemCard_Handler @ 0x800872F0 (FRONTEND.OVL) [confirmed]
  * Handler of screen 13 (descriptor 0x80097BDC): strings Select A File To Save To / Select A File To Load /
  * Empty, calls MemCardInit/Exist/Accept/Open/ReadData/WriteData, MemCard_CreateSaveFile,
  * Settings_LoadFromGlobals/StoreToGlobals, exits with MemCardMenu_GetReturnScreen.
  */
-#include "common.h"
 
 typedef struct {
     u8 pad0[8];

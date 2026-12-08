@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ship_UpdateAppear @ 0x800A61C8 (GAME.OVL) [confirmed]
  * Read: +0xb8++, at 1 Snd_PlayAtPosition(0x13), at >=0x5a restores +0x40 from +0x44 and clears 0x400000 of
  * +0xfc, then +0x4C.
  */
-#include "common.h"
 
 void Snd_PlayAtPosition(void *pos, s32 id);
 typedef struct Target { u8 pad0[0xC]; s8 active; u8 pad1[7]; u8 pos[0x2C]; s32 cur; s32 saved; u8 pad2[0xB4]; s32 flags; } Target;

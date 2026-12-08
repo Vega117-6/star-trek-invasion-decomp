@@ -1,8 +1,8 @@
+#include "common.h"
 /** Pad_UpdateVibration @ 0x80038168 (SLUS_009.24) [confirmed]
  * Read: decrements the duration timers, zeroes the intensity when a timer expires, and sends with
  * PadSetAct/PadSetActAlign when PadGetState allows it.
  */
-#include "common.h"
 
 typedef struct { u8 b[2]; } P2;
 s32 PadGetState(s32 port);

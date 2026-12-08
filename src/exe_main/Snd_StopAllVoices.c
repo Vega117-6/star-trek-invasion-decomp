@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_StopAllVoices @ 0x8003E6E8 (SLUS_009.24) [confirmed]
  * Read: loops over the sound's voices (field +0x14) and returns all of them to the free list with key off.
  * Called from Snd_UpdateType2.
  */
-#include "common.h"
 
 extern void Snd_VoiceFreePrepend(void *voice);
 extern void Snd_VoiceFreeUnlink(void *voice);

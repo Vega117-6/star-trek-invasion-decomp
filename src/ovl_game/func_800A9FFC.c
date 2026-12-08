@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_OrderStopScriptedFire @ 0x800A9FFC (GAME.OVL) [confirmed]
  * Order 24: sets state 1 (2->1, otherwise 0 = off) in the ext+0x94 entries and frees the turret list ext+0x98;
  * Ai_FinishOrder.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

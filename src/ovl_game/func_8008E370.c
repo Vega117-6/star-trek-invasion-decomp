@@ -1,7 +1,7 @@
+#include "common.h"
 /** Hud_DestroyMessage @ 0x8008E370 (GAME.OVL) [confirmed]
  * Installed in obj+0x4C by Hud_ShowMessage: clears 80058cc0 and Obj_Destroy.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

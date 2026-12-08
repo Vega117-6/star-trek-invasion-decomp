@@ -1,8 +1,8 @@
+#include "common.h"
 /** DualVessel_UpdateBars @ 0x80082550 (FRONTEND.OVL) [confirmed]
  * Read: if the displayed ship (+8/+0xC) differs from the confirmed one (+0x10/+0x14) calls DualVessel_ShowName
  * and ShowStatBars and updates; for each player.
  */
-#include "common.h"
 
 typedef struct { s32 pad0; s32 pad4; s32 curA; s32 curB; s32 newA; s32 newB; } BarState;
 typedef struct { s32 pad0; BarState *bars; } Vessel;

@@ -1,8 +1,8 @@
+#include "common.h"
 /** _spu_FsetRXXa @ 0x8004E230 (SLUS_009.24) [confirmed]
  * Read: aligns the address to the 0x8005645C step, transforms it (shift 0x80056458) and writes it to the given
  * register; called from SpuSetTransferStartAddr.
  */
-#include "common.h"
 
 extern u16 *D_80056430;
 extern s32 D_80056454;

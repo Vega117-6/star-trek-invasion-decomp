@@ -1,9 +1,9 @@
+#include "common.h"
 /** Reticle_Init @ 0x800F3228 (GAME.OVL) [confirmed]
  * Called from Game_Main: for the 2 reticle contexts (0x8011E650, stride 200) zeroes the state and sets
  * +0x4C=15000, +0x68=0xBB0000, +0xB8/BC/C0=(100,100,250), sines/cosines of +-0x200 and +-0xF8 in +0x54..0x5A,
  * colors +0x04/+0x08 depending on DAT_8005BCF8==0xE6.
  */
-#include "common.h"
 
 s16 rsin(s32);
 s16 rcos(s32);

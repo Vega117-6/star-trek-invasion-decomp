@@ -1,9 +1,9 @@
+#include "common.h"
 /** Proj_FireGlowingShot @ 0x800E035C (GAME.OVL) [confirmed]
  * Read: Proj_Alloc(owner,7), position in +0x2C/+0x38, lifetime +6=arma[+0x14]*30, velocity +0x44..4C =
  * normalized direction*arma[+4]>>12 (arma=8011c308+id*0x34), light radii +0x7C=r*9 +0x80=r*7 +0x84=r*5, Snd
  * 0x32; callers Player_UpdateSpecialMode and Weapon_UpdateTurretBurst.
  */
-#include "common.h"
 
 typedef struct { u8 pad0[4]; u16 speed; u8 pad1[0xE]; u16 life; u8 pad2[0x1E]; } ShotDef;
 typedef struct Owner { struct Owner *parent; u8 pad[0x4C]; s32 root; u8 pad2[0x110]; s16 team; } Owner;

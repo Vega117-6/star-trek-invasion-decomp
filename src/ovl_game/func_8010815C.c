@@ -1,9 +1,9 @@
+#include "common.h"
 /** Borg_UpdateSecondaryEscapeBlast @ 0x8010815C (GAME.OVL) [confirmed]
  * Second wavefront created by Borg_UpdateEscapeBlastWave starting from node 5 and initially aimed at node 0x31.
  * Follows the tube nodes with jumps 5->0x31->0x32 and 0x35->0x36->0x0C. If it reaches the player within 40000
  * units it deals 10000 damage and removes itself.
  */
-#include "common.h"
 
 typedef struct Vec4 {
     s32 a, b, c, d;

@@ -1,10 +1,10 @@
+#include "common.h"
 /** Ai_UpdateScriptedFireObject @ 0x800C17F4 (GAME.OVL) [confirmed]
  * Read: every obj+0x64 frames, by obj+0x58 = mode: -1 action of weapon obj+0x54 (Ai_ExecuteAction), 0 random
  * weapon, 1 strongest primary, 2 weakest primary, 3 random secondary, 4 strongest secondary, 5 weakest
  * secondary, 6 Ai_RunRandomActionByMask(0x258000), 7 random between 3 and 0; obj+0x60 = shots remaining, closes
  * at zero or when the ship dies.
  */
-#include "common.h"
 
 typedef struct Owner {
     u8 pad[0xC8];

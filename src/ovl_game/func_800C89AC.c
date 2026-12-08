@@ -1,9 +1,9 @@
+#include "common.h"
 /** NamedObj_UpdateSteam @ 0x800C89AC (GAME.OVL) [confirmed]
  * Callback created by the STEAM name handler: if the source (obj+0xD0) has +0xC==0 calls the destructor +0x4C,
  * otherwise pushes by vector>>6 the objects of type m within radius +0xF8 (excluding player 8011E1E8 if
  * 8011E22C)
  */
-#include "common.h"
 
 #define OBJ_S8(p, off) (*(s8 *)((u8 *)(p) + (off)))
 #define OBJ_S16(p, off) (*(s16 *)((u8 *)(p) + (off)))

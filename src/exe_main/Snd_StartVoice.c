@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_StartVoice @ 0x8003E4C4 (SLUS_009.24) [confirmed]
  * Read: computes left/right volumes from the master 0x800697E8, writes the SPU voice registers
  * (VOICE_00_LEFT_RIGHT + index*16), ADSR and ADPCM address. Called from Snd_UpdateType0/1/2.
  */
-#include "common.h"
 
 typedef struct { s16 a; s16 busy; u8 pad[12]; } Voice;
 typedef struct {

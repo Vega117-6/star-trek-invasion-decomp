@@ -1,8 +1,8 @@
+#include "common.h"
 /** Borg_UpdateStateEntryTubeInner @ 0x800D24B4 (GAME.OVL) [confirmed]
  * State 4: ->3 (restores +0x40=Obj_DrawModel) if 8011de62<2; at node 0x67 calls Borg_StartCoreBattle 801095b4
  * and goes to 5; otherwise stays at 4.
  */
-#include "common.h"
 
 extern void BorgTube_UpdatePlayerNode(void *node);
 extern void Borg_StartCoreBattle(void);

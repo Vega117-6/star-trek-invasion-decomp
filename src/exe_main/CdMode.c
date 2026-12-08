@@ -1,7 +1,7 @@
+#include "common.h"
 /** CdMode @ 0x800442A0 (SLUS_009.24) [guessed]
  * returns 0x8004FC04, the byte written by CD_cw when com==0x0E (CdlSetmode)
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Pad_DecodeAnalog @ 0x80037C48 (SLUS_009.24) [confirmed]
  * Read: decodes the axes of an analog pad (type 7) into directional bytes with a dead zone. Only caller:
  * Pad_Read.
  */
-#include "common.h"
 
 typedef struct PadOut {
     u8 flag0;

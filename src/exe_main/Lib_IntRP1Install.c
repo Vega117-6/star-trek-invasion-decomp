@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_IntRP1Install @ 0x80043BA4 (SLUS_009.24) [confirmed]
  * Read: EnterCriticalSection, SysDeqIntRP+SysEnqIntRP(1, 0x80069A90) with two handlers, ExitCriticalSection;
  * called by InitPAD and PAD_init.
  */
-#include "common.h"
 
 extern int EnterCriticalSection(void);
 extern int ExitCriticalSection(void);

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_SetPointBehindShip @ 0x800C1AE8 (GAME.OVL) [confirmed]
  * Writes into obj+0xA0..0xA8 (the object's work area, not ext) the position of ship param_2 (the target) shifted
  * by -radius*0x80 along its forward axis (Ship_AddForwardOffset). Called only by Ai_StartGetBehind;
  * Ai_UpdateCombat in state 0x10 points to it (obj+0xA0).
  */
-#include "common.h"
 
 extern s32 Ship_AddForwardOffset(void *ship, void *offset, s32 dist);
 

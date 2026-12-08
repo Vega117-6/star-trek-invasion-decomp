@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_DrawEnergyNet @ 0x801004EC (GAME.OVL) [confirmed]
  * Called from Boss_UpdateEnergyNet (80101844) with (ctx, center, 3x3 short matrix, scale; max 0x30d4). Fills in
  * g8011fc9c (+0..0x3ff) 64 vertices (stride 16: x,y,z,pad) of an 8x8 grid with axes from columns 0 and 1 of the
@@ -10,7 +11,6 @@
  * the ends)<<8|0x10). No projection here: SetRotMatrix(camera DAT_8005b400), the projection is in
  * Fx_DrawLightningLine.
  */
-#include "common.h"
 
 typedef struct { s32 vx, vy, vz, pad; } VECTOR;
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;

@@ -1,8 +1,8 @@
+#include "common.h"
 /** SpuInit @ 0x8004E420 (SLUS_009.24) [guessed]
  * Was SsUtReverbOff from the automatic signature; exe_hi: SPU init body (calls _SpuInit), see
  * docs/mapping/exe_hi.md
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

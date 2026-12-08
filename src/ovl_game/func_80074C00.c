@@ -1,10 +1,10 @@
+#include "common.h"
 /** Proj_UpdateMissile @ 0x80074C00 (GAME.OVL) [confirmed]
  * Class 10 list (g8011a4c4): short lifetime +0x80 (Proj_Kill at <=0), for age +0x86<30 trail Fx_SpawnSparkJet
  * (first 10 with 3..6 jets), int speed +0x74 += 400 up to +0x78 and advance = Z column * (v>>8)>>12, homes on
  * +0x7c with ratan2/Math_ClampAbs(+0x84, grows), delay +0x82; loses the target if angle >0x400 or +0xc==0, and
  * Trail_Register(+0x58).
  */
-#include "common.h"
 
 typedef struct Target {
     u8 pad0[0xC];

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Weapon_SpawnMineEntity @ 0x800AF644 (GAME.OVL) [confirmed]
  * Obj_Create(model param_4, pos, 2); if param_7 sets +0x100|=0x80000 (loaded variant),
  * Weapon_InitProjectileEntity, WeaponType_OnProjectileSpawn; all callers are mines
  * (DeployGravitic/TrilithiumMine, DropMineBehind, FireChargedGravitic/TrilithiumMines).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,7 +1,7 @@
+#include "common.h"
 /** Movie_RestoreCallbacks @ 0x8009074C (FRONTEND.OVL) [confirmed]
  * Restores the callbacks saved by Movie_SaveCallbacks
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

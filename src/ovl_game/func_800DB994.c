@@ -1,10 +1,10 @@
+#include "common.h"
 /** MuzzleFlash_Spawn @ 0x800DB994 (GAME.OVL) [confirmed]
  * Chooses among the 4 entries (stride 0x2c) the one already active for the same ship (+0) or the first free one;
  * +4=1 active, +6=0x14 (20 frames), +8/+0xa=0, 4 random angles 0..0xfff in +0xc..0x12, 4 random angular speeds
  * -50..0 in +0x14..0x1a, attachment position = Ship_GetHardpointPos(ship, index
  * *(DAT_8005bf04+DAT_80058dcc*0x1c0), +0x1c). Only caller Weapon_FireChargedEnhancedPolaron (800fa3a4).
  */
-#include "common.h"
 
 typedef struct {
     s32 owner;

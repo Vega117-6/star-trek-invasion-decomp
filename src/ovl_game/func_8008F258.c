@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_SpawnVortexObject @ 0x8008F258 (GAME.OVL) [confirmed]
  * Script_Cmd_SpawnVortex (cmd 68, 6 args): Ship_Create at ~0x302 from player position toward the object, 3 rings
  * of 33 points (radii 80115f6c/70/74, 0x108 bytes), arg1/arg2 enable models 0xca/0xcb, arg3/arg4 in +0x58/+0x5c;
  * direction in 80058da4, which Player_MoveShip uses to turn the ship toward the vortex.
  */
-#include "common.h"
 
 typedef struct Pt16 {
     s16 x;

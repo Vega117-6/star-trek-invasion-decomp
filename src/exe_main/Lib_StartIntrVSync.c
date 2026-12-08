@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_StartIntrVSync @ 0x80048C40 (SLUS_009.24) [confirmed]
  * Sets timer 1 (hretrace) to 0x100, zeroes the VBlank counter and the eight slots, registers Lib_DispatchVBlank
  * on IRQ 0 and returns Lib_SetVSyncCallbackSlot. Called by Lib_StartIntr.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

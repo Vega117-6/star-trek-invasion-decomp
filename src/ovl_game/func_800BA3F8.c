@@ -1,3 +1,4 @@
+#include "common.h"
 /** Collision_ShipVsObjects @ 0x800BA3F8 (GAME.OVL) [confirmed]
  * For each object in list 2 (Obj_GetListHead(2), next +0x138) with flag +0xfc&0x200 and owner +0xd0 different
  * from the ship, box filter on ship radius*1.5, then segment prev(+0x20)->pos against the ship with
@@ -5,7 +6,6 @@
  * +0x164, or if the ship has +0x100&0x20000000 attaches with Obj_AttachTo and mission event 0x2b; exact object
  * type not verified.
  */
-#include "common.h"
 
 typedef struct Owner { u8 pad[0x50]; void *f50; } Owner;
 typedef struct Obj Obj;

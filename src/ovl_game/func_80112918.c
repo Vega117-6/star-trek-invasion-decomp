@@ -1,10 +1,10 @@
+#include "common.h"
 /** Ai_UpdateCloakAttack @ 0x80112918 (GAME.OVL) [confirmed]
  * Read: ambush loop: Ship_StartVanish at distance < 300000 if behind the player, wait 120-183 frames,
  * Ship_StartAppear at a random position near the player (Ship_FindNearestOther), then for 300 frames
  * Ai_FireWeaponWithSpread (weapon 0x13); elsewhere uses Ai_ExecuteAction (weapons 20 and 21) and
  * Ai_FireRandomWeapon; rotates ext+0x172..0x176 for roll. Used only by the name HCOLA.
  */
-#include "common.h"
 
 typedef struct { s32 vx, vy, vz, pad; } VECTOR;
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;

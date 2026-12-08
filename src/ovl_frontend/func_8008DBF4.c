@@ -1,8 +1,8 @@
+#include "common.h"
 /** Frontend_InitRingTables @ 0x8008DBF4 (FRONTEND.OVL) [confirmed]
  * Read: Frontend_BuildRingTables and sets the work pointers 0x80056B60/0x80056B58 and 0x80056B50=0xD6; called
  * from Frontend_InitMathTables.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

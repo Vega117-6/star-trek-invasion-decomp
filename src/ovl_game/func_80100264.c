@@ -1,8 +1,8 @@
+#include "common.h"
 /** Boss_PickRandomAliveParts @ 0x80100264 (GAME.OVL) [confirmed]
  * Picks at random (xorshift, modulo n, max 0x31 attempts) parts still alive via Boss_IsPartAlive and returns the
  * bit mask (bit i = part i); single caller, Boss_SelectActiveParts.
  */
-#include "common.h"
 
 /* Randomly picks count live parts and returns the mask of the chosen bits */
 s32 Boss_IsPartAlive(s32, s32);

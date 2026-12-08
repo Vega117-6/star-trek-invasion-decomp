@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Cmd_PlaySoundAt @ 0x800A49D8 (GAME.OVL) [confirmed]
  * 2 args (object, type): position = the object's ship+0x14, or the camera if 0/-1 (in all 121 uses it is 'none'
  * = camera); type 0..3 = Snd_PlayExplosion with table 0x8006c89c {4,1,-1,0} (huge, large, small, small), 4 =
  * Snd_PickRandomBlast, 5 = sound 0xd4 with Snd_Play(0xd4)+2x(0x6a).
  */
-#include "common.h"
 
 typedef struct SoundTable {
     s16 id[4];

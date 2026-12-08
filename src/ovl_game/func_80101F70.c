@@ -1,8 +1,8 @@
+#include "common.h"
 /** Boss_Init @ 0x80101F70 (GAME.OVL) [confirmed]
  * memset 0x2C on boss data 8011FCA0 and 0xA0 on groups 8011FCE8, zeroes 8011FCE4, 8011FC9C and 8011FC98; called
  * from Game_Main (8006CFEC).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

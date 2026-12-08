@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_OrderReleaseShips @ 0x800AC134 (GAME.OVL) [confirmed]
  * Order 52: for the receiver and for live objects arg1/arg2 sets ext+0x2C = current speed<<8, ext+0x28 = 0,
  * obj+0x48 = Ai_UpdateIdle and detaches them (Obj_Detach; the receiver with Ai_FinishOrder); sets 3 and 1 in the
  * part flags obj+0x144+0x10.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

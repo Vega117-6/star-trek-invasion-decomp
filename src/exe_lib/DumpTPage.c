@@ -1,7 +1,7 @@
+#include "common.h"
 /** DumpTPage @ 0x800106B4 (SLUS_009.24) [confirmed]
  * PsyQ signature (ghidra_psx_ldr)
  */
-#include "common.h"
 
 extern int GetGraphType(void);
 extern char D_80010000[];

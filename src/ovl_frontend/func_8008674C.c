@@ -1,9 +1,9 @@
+#include "common.h"
 /** Screen_MissionSelect_Handler @ 0x8008674C (FRONTEND.OVL) [confirmed]
  * Handler of screen 1 (descriptor 0x80097BB8): entry Gfx_SetFrameInterval(2), MissionSelect_Open, music
  * Xa_Play(0x29A); frame MissionSelect_DrawTransition/Update; on launch copies the fields of mission 0x800ABF4C
  * into the globals 0x8005BCF8..0x8005BD0C and goes to 23.
  */
-#include "common.h"
 
 typedef struct Screen {
     u8 pad0[0x10];

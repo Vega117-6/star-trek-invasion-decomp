@@ -1,9 +1,9 @@
+#include "common.h"
 /** Borg_AlignToExitWaypoint @ 0x80107D60 (GAME.OVL) [confirmed]
  * Model_NodeToWorld on the BGTUEX object (+0x5C0) for the nodes obj+0x54 (position +0x14) and obj+0x58 (target
  * +0xAC), then Math_MatrixFromDirection into +0x10C toward the target; callers EscapeSequence and
  * EscapeBlastWave.
  */
-#include "common.h"
 
 void Model_NodeToWorld(s32, s32 *, s32, void *);
 void Math_NormalizeVector(s32 *, s32 *);

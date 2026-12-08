@@ -1,8 +1,8 @@
+#include "common.h"
 /** Fx_ClearFlashLight @ 0x80026B4C (SLUS_009.24) [confirmed]
  * only writes 0x8005B6F8=0 (active flag of the flash light read by Obj_RenderAll); the Ghidra comment
  * _SsVmDamperOff is a false positive; called from Game_Main.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

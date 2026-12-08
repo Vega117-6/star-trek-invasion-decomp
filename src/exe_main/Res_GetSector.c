@@ -1,8 +1,8 @@
+#include "common.h"
 /** Res_GetSector @ 0x80040E98 (SLUS_009.24) [confirmed]
  * Returns *Res_GetEntry(): first field of the TOC entry (LBA/sector). Used by Movie_Open, Snd_LoadBank,
  * Xa_LoadBank, Briefing_CheckSecretCode and Frontend_Main.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Weapon_FireChargedPhotonicMissile @ 0x800FC02C (GAME.OVL) [confirmed]
  * Read: player only: WeaponCharge_Stop, Projectile_SpawnFromHardpoint(...,id,9,1) from hardpoint 8005BF04 toward
  * 8011E668, +8|=8 and replaces the trail with Trail_Spawn color 0xF0E080.
  */
-#include "common.h"
 
 typedef struct { s32 v[4]; } Vec4;
 typedef struct { s32 x, y, z; } Vec3;

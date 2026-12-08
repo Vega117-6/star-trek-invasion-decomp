@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_AttachShipTo @ 0x800A16F4 (GAME.OVL) [confirmed]
  * Command 16 callback on (ship, args[parent,mode]): if both are alive (Ai_IsOrderTargetAlive) detaches the ship
  * (Script_DetachShip), sets callback +0x48=0x80030514 and Obj_AttachTo(child entity, parent entity, mode) which
  * takes one of the 45 slots at 0x8011b800.
  */
-#include "common.h"
 
 typedef struct { s32 vx, vy, vz; } SVEC3;
 
@@ -37,48 +37,13 @@ extern s16 D_8005FA44;
 extern s16 D_8005FA46;
 extern s16 D_80058DD4;
 
-s32 Script_Cmd_SetSkyWave(void *self, s32 *args) {
-    D_8005FA44 = args[0];
-    D_8005FA46 = args[1];
-    return 1;
-}
+s32 Script_Cmd_SetSkyWave(void *self, s32 *args);
 
-s32 Script_Cmd_ScreenFlash(void *self, s32 *args) {
-    Fx_AddScreenFlash(*args++, args[0], args[1]);
-    return 1;
-}
+s32 Script_Cmd_ScreenFlash(void *self, s32 *args);
 
-s32 Script_Cmd_SpinSky(void *self, s32 *args) {
-    s32 a;
-    s32 b;
-    s32 c;
-    s32 d;
-    u32 speed;
+s32 Script_Cmd_SpinSky(void *self, s32 *args);
 
-    a = *args++;
-    b = *args++;
-    c = *args++;
-    speed = args[1];
-    d = args[0];
-    D_8005FA42 = 1;
-    D_8005FA30 = a;
-    D_8005FA34 = b;
-    D_8005FA38 = c;
-    D_8005FA3C = d;
-    if (speed == 0) {
-        speed = 1;
-    } else if (speed > 10) {
-        speed = 10;
-    }
-    D_8005FA40 = speed;
-    return 1;
-}
-
-s32 Script_Cmd_LoadNebula(void *self, s32 *args) {
-    Nebula_LoadFrames(*args++, args[0], args[1]);
-    D_80058DD4 = 1;
-    return 1;
-}
+s32 Script_Cmd_LoadNebula(void *self, s32 *args);
 
 s32 Script_AttachShipTo(Placed *self, s32 *args) {
     Placed *parent;
@@ -98,12 +63,4 @@ s32 Script_AttachShipTo(Placed *self, s32 *args) {
     return 1;
 }
 
-void func_800A1628(Obj *obj) {
-    if (obj->pos.vx == obj->goal.vx && obj->pos.vy == obj->goal.vy && obj->pos.vz == obj->goal.vz) {
-        obj->update = Callback_Nop;
-        return;
-    }
-    obj->pos.vx += (obj->pos.vx - obj->goal.vx) >> 4;
-    obj->pos.vy += (obj->pos.vy - obj->goal.vy) >> 4;
-    obj->pos.vz += (obj->pos.vz - obj->goal.vz) >> 4;
-}
+void func_800A1628(Obj *obj);

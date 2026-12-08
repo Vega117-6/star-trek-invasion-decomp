@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ship_FindVisibleAimPoint @ 0x800B58B4 (GAME.OVL) [confirmed]
  * Read: brings the point into the ship's local space, scans the parts of 8005c9b0+type*100 (+0x3c, node +0x144)
  * for the nearest unobstructed one (Collision_RaycastShip); caller Ai_FireBeamAtTarget.
  */
-#include "common.h"
 
 typedef struct V4 {
     s32 x;

@@ -1,10 +1,10 @@
+#include "common.h"
 /** Shield_IntersectSegment @ 0x800EDA8C (GAME.OVL) [confirmed]
  * Projectile segment (+0x38..0x40 previous, +0x2c..0x34 current) brought into model space with
  * ApplyTransposeMatrixLV on ship+0x10c, quadratic equation with Math_Sqrt for the ellipsoid (radius rec+0x18,
  * half-axes 8005c9d4 or 80118fb4 for the player with 8011e164) and t in 1/256; returns 1 with point and normal;
  * only caller Collision_ProjectilesVsShip 800b77c0.
  */
-#include "common.h"
 
 typedef struct ShieldEntry {
     u8 pad0[0x24];

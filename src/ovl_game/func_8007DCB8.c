@@ -1,3 +1,4 @@
+#include "common.h"
 /** Cloak_Update @ 0x8007DCB8 (GAME.OVL) [confirmed]
  * Verified: composes +0x134 = R(+0x60>>8)|G(+0x64>>8)<<8|B(+0x68>>8)<<16; state 0 = fade-in (45 frames, then
  * state 1), state 1 = hold (if +0x88==0 calls Player_DrainWeaponEnergy(state,0x3C) per frame and ends when
@@ -5,7 +6,6 @@
  * button (short masks +0x40/+0x42 against DAT_80058c9c+8) calls Cloak_StartDecloak. Linked from Cloak_Start
  * (+0x48)
  */
-#include "common.h"
 
 typedef struct Ship {
     u8 pad0[0x40];

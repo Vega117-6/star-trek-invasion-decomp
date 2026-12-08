@@ -1,7 +1,7 @@
+#include "common.h"
 /** DecDCTout @ 0x80090E88 (FRONTEND.OVL) [confirmed]
  * PsyQ libpress: wrapper of MDEC_out
  */
-#include "common.h"
 
 /* identical to CdFlush (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

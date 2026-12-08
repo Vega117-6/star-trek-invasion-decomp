@@ -1,8 +1,8 @@
+#include "common.h"
 /** Movie_VSyncCallback @ 0x80090638 (FRONTEND.OVL) [confirmed]
  * Read: at each VSync decrements 0x800AFB70 and, if Movie_Play signaled a ready frame (0x800AFB78==1),
  * PutDispEnv + SetDispMask(1); with -1 SetDispMask(0).
  */
-#include "common.h"
 
 typedef struct {
     s32 count;

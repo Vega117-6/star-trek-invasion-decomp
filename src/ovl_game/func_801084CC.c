@@ -1,9 +1,9 @@
+#include "common.h"
 /** Borg_UpdateExitBlastAftermath @ 0x801084CC (GAME.OVL) [confirmed]
  * Installed by Borg_UpdateEscapeBlastWave on exit. Every eighth frame out of seven calls
  * Borg_SpawnEscapeExplosion. When Obj+0xB8 expires (300 frames) calls the destructor and then the callback +0x50
  * of the exit tube model, at level+0x5C0.
  */
-#include "common.h"
 
 void Borg_SpawnEscapeExplosion(void *, s32);
 extern u8 *D_80117144;

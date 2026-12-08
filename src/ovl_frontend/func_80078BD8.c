@@ -1,7 +1,7 @@
+#include "common.h"
 /** WidgetAnim_Brightness @ 0x80078BD8 (FRONTEND.OVL) [confirmed]
  * Same as WidgetAnim_Size but with Tween_ApplyBrightness.
  */
-#include "common.h"
 
 s32 Tween_ApplyBrightness(s32, void *);
 void Snd_Play(s32, s32);

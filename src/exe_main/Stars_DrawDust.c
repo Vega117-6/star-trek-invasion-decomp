@@ -1,3 +1,4 @@
+#include "common.h"
 /** Stars_DrawDust @ 0x8003B254 (SLUS_009.24) [confirmed]
  * Verified: space dust (velocity streaks). Skips if 0x80058E0C!=0 or 0x80066F12!=0. Computes the velocity vector
  * 0x80066ECC/D0/D4 = cam+8 - cam+0x18 (current minus previous position) plus camera velocity>>4 (zeroed if
@@ -9,7 +10,6 @@
  * Fx_DrawSpaceDustMoving (0x8001DB3C) with slot OT+0xBFC. The primitives of Fx_DrawSpaceDust are LINE_G2 (codes
  * 0x50/0x52, see its decompile; to be confirmed in its batch). Called from Stars_Draw and Game_Main.
  */
-#include "common.h"
 
 typedef struct MATRIX {
     s16 m[3][3];

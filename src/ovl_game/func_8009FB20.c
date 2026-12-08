@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_ApplyToTarget @ 0x8009FB20 (GAME.OVL) [confirmed]
  * Resolves the reference by pointer range: placed object (8011c2dc, 0x24), group (8011c2e4, 0x14: members from
  * 80115f94+first), composite (8011c288, 0xc: section 10 members 8011c2bc, node type 0/1/2, recursive with
  * param_4+1). Calls Script_ApplyToShip for each ship.
  */
-#include "common.h"
 
 typedef struct ShipEnt { u8 b[36]; } ShipEnt;
 

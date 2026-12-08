@@ -1,9 +1,9 @@
+#include "common.h"
 /** Projectile_SpawnFromTemplate @ 0x800B38F8 (GAME.OVL) [confirmed]
  * Chooses the template per race 80116B5C[ship class +0x2D] entry weapon*0x10, fires with Proj_FireFromShip
  * 800723EC and completes with Projectile_ApplyTemplate; sole caller Weapon_FirePlasmaBurstVolley 800FA9C4
  * (weapon 2, direction from 80119F9C); matrices 8005BDC4/8005BF84 for players.
  */
-#include "common.h"
 
 typedef struct Owner { u8 pad[0xC8]; s16 classIndex; } Owner;
 typedef struct Ship { Owner *owner; u8 pad0[0xFC - 4]; u32 flags; u8 pad1[0x10C - 0x100]; u8 matrix[32]; } Ship;

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ship_UpdateMotionDamp @ 0x800BDAD8 (GAME.OVL) [confirmed]
  * Timer callback: if +0xfc&0x40000==0 sets +0x100|=0x10000 and reduces the displacement (pos minus previous pos)
  * by factor +0x54/256, which grows by 10 per frame up to 255; speed +0x2c from Math_ApproxDistance3, for +0xb8
  * frames; then clears the flag and closes.
  */
-#include "common.h"
 
 typedef struct ShipEffect {
     u8 pad0[0x2C];

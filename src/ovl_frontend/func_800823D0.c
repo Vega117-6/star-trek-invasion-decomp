@@ -1,8 +1,8 @@
+#include "common.h"
 /** DualVessel_HandleInput @ 0x800823D0 (FRONTEND.OVL) [confirmed]
  * Read: button 0x4000 (X) confirms the ship of player param_4 (sounds 0xCF/0xD0), returns 1 when both have
  * confirmed; 0xA0 (left/right) -> DualVessel_Cycle and sound 0xCE.
  */
-#include "common.h"
 
 extern void Snd_Play(s32 id, s32 vol);
 extern void DualVessel_Cycle(void *a, void *b, s32 buttons, s32 idx);

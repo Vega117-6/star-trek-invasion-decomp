@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_UpdateObjectEmitter @ 0x8008E4B8 (GAME.OVL) [confirmed]
  * Verified: counter +0x70 which, at 0, reloads from +0x6C; position/orientation from object +0x54 (+8..+0x10,
  * with angles +0x14..+0x18 if it has no reference +0x1C; otherwise +0x14.. and column +0x110/116/11C of the
@@ -5,7 +6,6 @@
  * Fx_SpawnSparkBurst(pos,n,+0x64,color,+0x68), otherwise Fx_SpawnSparkJet(pos,dir,n,+0x64,color,+0x68,+0x60);
  * +0x74 emissions (0 = infinite), at 0 calls +0x4C.
  */
-#include "common.h"
 
 typedef struct EmitSub {
     u8 pad0[0xC];

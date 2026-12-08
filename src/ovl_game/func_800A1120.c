@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_Cmd_SetAmbientColor @ 0x800A1120 (GAME.OVL) [confirmed]
  * Native command 11 (3 args): saves R,G,B in 0x8005c484/86/88 and calls SetBackColor.
  */
-#include "common.h"
 
 void SetBackColor(s16, s16, s16);
 extern s16 D_8005C484;

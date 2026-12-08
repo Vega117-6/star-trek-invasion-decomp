@@ -1,8 +1,8 @@
+#include "common.h"
 /** DualAiMenu_Apply @ 0x80080DD4 (FRONTEND.OVL) [confirmed]
  * Read: index of the entry in list 0x80093CA2 -> option +0x35 (0x8005BD31); parameter 2 goes to +0x36 (number of
  * bots, 0..?); consistent with Versus_SpawnBotShip.
  */
-#include "common.h"
 
 extern s16 D_80093CA2[];
 

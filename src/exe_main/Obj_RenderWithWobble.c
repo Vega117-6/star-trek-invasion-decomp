@@ -1,9 +1,9 @@
+#include "common.h"
 /** Obj_RenderWithWobble @ 0x800319A8 (SLUS_009.24) [confirmed]
  * Saves position and matrix, applies the offsets ext+0xDC/+0xE8 and rotates on Z according to ext+0x127. The
  * jolts depend on the ratio of current speed ext+0x2C to max speed ext+0x30. Calls the draw callback +0x40 and
  * restores position and matrix.
  */
-#include "common.h"
 
 #define F(p, t, o) (*(t *)((u8 *)(p) + (o)))
 

@@ -1,7 +1,7 @@
+#include "common.h"
 /** Math_RotateMatrixY @ 0x800195C0 (SLUS_009.24) [confirmed]
  * rotation matrix around Y (m11=0x1000, m00=m22=cos, m20=sin, m02=-sin), passed to MulMatrix0.
  */
-#include "common.h"
 
 void MulMatrix0(s32, void *, s32);
 s16 rcos(s32);

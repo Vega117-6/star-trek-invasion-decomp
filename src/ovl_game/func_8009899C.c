@@ -1,3 +1,4 @@
+#include "common.h"
 /** Mission_UpdateResultsScreen @ 0x8009899C (GAME.OVL) [confirmed]
  * Callback obj+0x40 installed by Mission_Complete (0x800A06EC), Mission_Fail (0x800A0998) and Versus_EndRound
  * (0x800C9EB0). Draws the lines 'Accuracy', 'Enemy Kills', 'Overall Score', 'Rating', 'Secrets Found:' (table
@@ -5,7 +6,6 @@
  * and Mission_GetBonusStatus. Writes 0x8005BD10 = obj+0x60 or 8/11 (0x8009A1AC-0x8009A244). Ghidra does not
  * define it.
  */
-#include "common.h"
 
 #define ADDR(T, G) ((T *)((u32)&G >> 31 >> 1 | (u32)&G))
 typedef struct {

@@ -1,10 +1,10 @@
+#include "common.h"
 /** Fx_SpawnSparkJet @ 0x800AE58C (GAME.OVL) [confirmed]
  * Verified: parameters (pos, dir, n, speed (0=1000), colour, fade, spread): speed =
  * Math_NormalizeVector(dir)*speed>>12 plus random noise (rand & (spread-1)) - spread/2 per axis, same special
  * colour codes -1..-4 and colour/fade decrement as Fx_SpawnSparkBurst; called by Proj_UpdateMissile (l.41:
  * n,100,0x5050,0x1E,0x20 for the trail) and 8 other callers.
  */
-#include "common.h"
 
 typedef struct Spark {
     s32 pos[3];

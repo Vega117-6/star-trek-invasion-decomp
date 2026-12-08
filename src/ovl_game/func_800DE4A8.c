@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_SpawnPlayerTurret @ 0x800DE4A8 (GAME.OVL) [confirmed]
  * Called from Mission_ActivateObject when the ship category (+10) is 0xD = turret of the Typhon TYCOCK
  * (docs/ships.md; missions 10A,13A,13C,14A): creates ship+cabins (TRK 0x2a-0x30), player mode 2, callback
  * Player_OnSpecialShipDestroyed/DestroySpecialShip, 0x80058dca++.
  */
-#include "common.h"
 
 #define F32(p, off) (*(u32 *)((u8 *)(p) + (off)))
 

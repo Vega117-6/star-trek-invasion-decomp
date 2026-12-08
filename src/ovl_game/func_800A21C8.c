@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Cmd_CreateAsteroidField @ 0x800A21C8 (GAME.OVL) [confirmed]
  * Cmd 32, 6 args: Asteroid_InitField(a0..a4, 0x129, 0x104, a5); a0/a1 = counts of the two types
  * (Asteroid_SetFieldCounts), a2 = background sprite, a4 = object (direction) or none, a5 = colour (0x505050 in 8
  * of 18 uses). 18 uses in 12 DSMs.
  */
-#include "common.h"
 
 s32 Asteroid_InitField(s32 a, s32 b, s32 c, s32 d, s32 e, s32 f, s32 g, s32 h);
 

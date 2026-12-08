@@ -1,7 +1,7 @@
+#include "common.h"
 /** Lib_PadSetMainMode @ 0x8004C530 (SLUS_009.24) [confirmed]
  * Read: sets +0x46, callbacks +0x14/+0x18 (Lib_PadModeCallback), +0x51/+0x52/+0x53; only caller PadSetMainMode.
  */
-#include "common.h"
 
 typedef struct {
     u8 pad0[0x14];

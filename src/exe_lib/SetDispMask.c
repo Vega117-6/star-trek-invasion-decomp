@@ -1,7 +1,7 @@
+#include "common.h"
 /** SetDispMask @ 0x800112DC (SLUS_009.24) [confirmed]
  * PsyQ signature (ghidra_psx_ldr)
  */
-#include "common.h"
 
 typedef struct { char pad[0x10]; int (*f10)(); } GPUFN_;
 extern char D_800101AC[];

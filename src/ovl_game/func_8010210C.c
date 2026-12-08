@@ -1,8 +1,8 @@
+#include "common.h"
 /** Boss_CaptureInNet @ 0x8010210C (GAME.OVL) [confirmed]
  * net+4=0x1D4C, net+8=3 (capture state), net+0xA=0, 8011FC98=1, 80058E00=1 and Player_DisableLockMode if the
  * player has +0x104 bit 0x10000; called from Boss_UpdateEnergyNet (states 0 and 2).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

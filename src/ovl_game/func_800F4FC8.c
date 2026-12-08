@@ -1,9 +1,9 @@
+#include "common.h"
 /** Hud_DrawTargetHealthBars @ 0x800F4FC8 (GAME.OVL) [confirmed]
  * With obj+0xFC bit 0x10000000 off: grey hull bar (obj+0x3C over max from table 0x8011C2FC+type*0x44 +0xE or
  * ext+0x190, width 12 or 36) at (+0xF,-9) from the given point and red shield bar 0xA00000 (obj+0x38 over max
  * +0xC or ext+0x18C) below it; uses Gfx_DrawRectF4.
  */
-#include "common.h"
 
 typedef struct ShipType {
     u8 pad0[0xC];

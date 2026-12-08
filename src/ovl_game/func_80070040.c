@@ -1,8 +1,8 @@
+#include "common.h"
 /** Pad_UpdateRepeat @ 0x80070040 (GAME.OVL) [confirmed]
  * Read: updates counters +0x12/+0x16 of the buttons (config masks +0x40/+0x42) and builds the 'repeated' bits
  * +0x18 and 'held' bits +0x1C with delays +0x20/+0x22; sole caller Pad_Update.
  */
-#include "common.h"
 
 typedef struct Pad {
     u8 pad0[4];

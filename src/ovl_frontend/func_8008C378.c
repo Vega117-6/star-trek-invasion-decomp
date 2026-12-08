@@ -1,8 +1,8 @@
+#include "common.h"
 /** MissionSelect_FindNextUnlocked @ 0x8008C378 (FRONTEND.OVL) [confirmed]
  * Distance to the next unlocked mission in 0x8005BD68 (limit 0x1D, 0xD with difficulty 0); beyond that, the Dual
  * Play missions if enough missions are completed (Campaign_CountCompleted/6)
  */
-#include "common.h"
 
 typedef struct MenuState {
     u8 pad0[4];

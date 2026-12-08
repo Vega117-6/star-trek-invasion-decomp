@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_ScanNodeTriggers @ 0x8009F238 (GAME.OVL) [confirmed]
  * For the node, scans the triggers (section 6, step 0x30, from 8011c2a0+idx*0x30): active +0x14, code +0 ==
  * event, key +0x15 == param_2; checks the arguments with Script_CheckEventParam, wakes a waiting thread or
  * starts the body (+2) with Script_StartThread; mode +1: 0 once, 2 N times (+0x19).
  */
-#include "common.h"
 
 typedef struct EventParam {
     u16 value;

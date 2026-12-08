@@ -1,8 +1,8 @@
+#include "common.h"
 /** Cutscene_UpdateSkip @ 0x80085938 (GAME.OVL) [confirmed]
  * When the fade to white is done: Mission_PostShipEvent(record, 0x28), Cutscene_FastForwardTimers(1),
  * Cutscene_Abort (queue discarded), then fade from white. From Game_Main after Script_UpdateThreads.
  */
-#include "common.h"
 
 void Mission_PostShipEvent(s32, s32, s32, s32, s32);
 void Cutscene_FastForwardTimers(s32);

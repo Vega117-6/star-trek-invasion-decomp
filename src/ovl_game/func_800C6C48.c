@@ -1,8 +1,8 @@
+#include "common.h"
 /** NamedObj_SetupSpine @ 0x800C6C48 (GAME.OVL) [confirmed]
  * Handler for the name 'SPINE' (0x80116f38): activates the dome shield (Shield_ActivateDomeScaled), configures
  * the parts +0x144 and creates turrets model 0x6d with update 0x800c6fd8 and destruction 0x800c7778.
  */
-#include "common.h"
 
 typedef struct Vec4 {
     s32 x, y, z, w;

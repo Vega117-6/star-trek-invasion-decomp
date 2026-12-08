@@ -1,9 +1,9 @@
+#include "common.h"
 /** Tween_ApplySize @ 0x80079698 (FRONTEND.OVL) [confirmed]
  * Tween_Step, then for x and for y a switch on 6 modes (+0x1C, +0x20 plus 3 if prim+7 bit 4 is clear) that moves
  * the polygon edges (offsets 8..0x22) from left, right or center; callers WidgetAnim_Size and
  * WidgetAnim_SizeSelectable
  */
-#include "common.h"
 
 typedef struct Tween {
     s32 xAccum;

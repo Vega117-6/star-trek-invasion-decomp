@@ -1,8 +1,8 @@
+#include "common.h"
 /** Mission_DestroyVortexObject @ 0x80090210 (GAME.OVL) [confirmed]
  * Destructor (+0x4c) installed by Mission_SpawnVortexObject: Mem_Free of the three rings +0x60/+0x64/+0x68, of
  * +0x8c (0x8004 buffer from resource 0x12f, type 0x10 only) if present, then Obj_Destroy.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

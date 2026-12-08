@@ -1,8 +1,8 @@
+#include "common.h"
 /** Mission_IsSetRef @ 0x800B564C (GAME.OVL) [confirmed]
  * True if the pointer lies in [0x8011c288, 0x8011c288 + count(0x8011c284)*0xc - 0xc] (12-byte set table); a
  * reference that is neither object nor set is a group.
  */
-#include "common.h"
 
 typedef struct { s32 pad[3]; } MissionSet;
 extern u16 D_8011C284;

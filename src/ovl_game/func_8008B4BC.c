@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ship_UpdateWarpJump @ 0x8008B4BC (GAME.OVL) [confirmed]
  * Read: state +0x166==0: +0x54 += 0x44c, accelerates; at 2000000 from camera switches to state 1 (timer
  * +0xb8=+0x58); when the timer expires restores draw and calls Ship_StartWarpIn(param_1, ext+0x54, +0x5c, 0).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

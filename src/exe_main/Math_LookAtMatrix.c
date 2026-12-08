@@ -1,8 +1,8 @@
+#include "common.h"
 /** Math_LookAtMatrix @ 0x8001EDCC (SLUS_009.24) [confirmed]
  * normalises the direction and the 'up' vector, derives the axes with two OuterProduct12 and writes the three
  * columns into the 9 shorts of the matrix: orientation matrix from direction + up.
  */
-#include "common.h"
 
 extern void Math_NormalizeVector(void *src, void *dst);
 extern void OuterProduct12(void *a, void *b, void *out);

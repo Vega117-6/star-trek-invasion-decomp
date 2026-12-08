@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_GetHullDamagePercent @ 0x800B4890 (GAME.OVL) [confirmed]
  * If the object is alive: maximum = descriptor +400 (if +0xfc bit 0x80000) or class table
  * 0x8011c2fc[class+200]*0x44+0xe; hull +0x3c clamped to [0,max]; returns 100 - hull*100/max. Callers
  * Mission_OnShipHit and Mission_AccumulateDamagePercent.
  */
-#include "common.h"
 
 s32 Ai_IsPlacedObjectAlive(void *);
 extern u8 *D_8011C2FC;

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Hud_FindShipInfo @ 0x800F3108 (GAME.OVL) [confirmed]
  * Scans table 80119488 of records of 5 pointers (20 bytes, first field = name, first entry VALKYRIE 1, ends at a
  * null name) with strcmp and returns the record with the given name, or 0; only caller Hud_SelectLayout
  * (2-player game).
  */
-#include "common.h"
 
 s32 strcmp(s32, s32);
 extern s32 D_80119488[];

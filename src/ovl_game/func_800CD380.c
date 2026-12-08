@@ -1,7 +1,7 @@
+#include "common.h"
 /** Math_SubVec3 @ 0x800CD380 (GAME.OVL) [confirmed]
  * Subtracts vector param_2 from param_1 component by component.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

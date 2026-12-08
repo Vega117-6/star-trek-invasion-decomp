@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_WakeWaitingThread @ 0x8009F5B8 (GAME.OVL) [confirmed]
  * Scans the 0x18 threads (80116144, step 0x98): if flag 4 (thread from trigger) with +0x8f == trigger index
  * (Script_GetTriggerIndex) and flag 1 (waiting, set by WaitForEvent), clears flag 1 and returns 1; only caller
  * Script_ScanNodeTriggers.
  */
-#include "common.h"
 
 s32 Script_GetTriggerIndex(s32);
 extern u8 *D_80116144;

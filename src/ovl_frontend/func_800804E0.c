@@ -1,7 +1,7 @@
+#include "common.h"
 /** SplitScreenMenu_InitLabelWidget @ 0x800804E0 (FRONTEND.OVL) [confirmed]
  * Read: Tween_InitSlideFromTop(8,0x10) + highlight + WidgetAnim_Position; labels (widgets 243/244).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

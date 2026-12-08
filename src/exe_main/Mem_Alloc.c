@@ -1,7 +1,7 @@
+#include "common.h"
 /** Mem_Alloc @ 0x8003D190 (SLUS_009.24) [confirmed]
  * Best-fit on the block heap with header size|0x80000000; 'MEMORY FAILURE' if full. 16 callers.
  */
-#include "common.h"
 
 typedef struct {
     s32 unk0;

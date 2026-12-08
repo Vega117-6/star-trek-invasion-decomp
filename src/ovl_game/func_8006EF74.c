@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ship_UpdateAllPerViewport @ 0x8006EF74 (GAME.OVL) [confirmed]
  * Per viewport (80058dcc) scans the object list Obj_GetListHead(1) via +0x130: nearest enemy in state+0x3C,
  * nearest table 0x80058ce8 (stride 0xC), then per ship sparks/trails, damage, name label, arcs,
  * Fx_SpawnPulseRing, timer ext+0x154 (INVINCIBILITY OFF), periodic damage ext+0x16C; caller Game_Main
  */
-#include "common.h"
 
 typedef struct {
     s16 m[3][3];

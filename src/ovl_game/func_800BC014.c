@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ship_StartTemporaryVanish @ 0x800BC014 (GAME.OVL) [confirmed]
  * Called by Ship_ApplyDamage when the class table +10 is 0x14 (damage zeroed): if +0xfc&0x400000==0 creates a
  * timer with +0xb8=0x168, callback +0x48 Ship_UpdateDelayedAppear and calls Ship_StartVanish.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

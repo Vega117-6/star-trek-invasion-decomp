@@ -1,8 +1,8 @@
+#include "common.h"
 /** Obj_CloneShip @ 0x8010D528 (GAME.OVL) [confirmed]
  * Ship_Create(type obj+0x160, pos +0x14..0x1C, 1) and copies velocity +0x20..0x34, matrix +0x10C..0x12C, flags
  * +0xFC/+0x100/+0x104 (clearing bits), 6+6 shorts of ext+8/+0x18, ext+0x50/+0x26 and obj+0xD; no direct caller.
  */
-#include "common.h"
 
 typedef struct Quad { s32 a, b, c, d; } Quad;
 

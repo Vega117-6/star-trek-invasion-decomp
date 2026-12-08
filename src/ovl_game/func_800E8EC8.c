@@ -1,10 +1,10 @@
+#include "common.h"
 /** Beam_ProjectQuad @ 0x800E8EC8 (GAME.OVL) [confirmed]
  * Subtracts the camera (80058C98+8..0x10), clips with Gfx_ClipSegmentToView, projects the two endpoints with
  * RotTransPers and writes into param_5 (primitive) the wide vertices param_3/depth (max 0x2A) using the
  * direction table 80056BF4; returns flag and depth for Gfx_AddPrimByDepth; callers UpdateHeldBeams and
  * UpdateShipBeams.
  */
-#include "common.h"
 
 typedef struct { s32 pad0[2]; s32 x; s32 y; s32 z; } Camera;
 typedef struct { s16 x; s16 y; s16 z; s16 pad; } SVec;

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_SetCollisionAvoidance @ 0x800A2938 (GAME.OVL) [confirmed]
  * Cmd 47, 2 args: a0=-1 -> 0x8011b420=(a1!=0), which lets Ai_UpdateCollisionAvoidance run even when
  * 0x8011c36c!=0; otherwise callback 800a298c per ship. a1: 0 x30, 1 x4. 34 uses in 11 DSMs.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

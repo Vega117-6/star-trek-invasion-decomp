@@ -1,9 +1,9 @@
+#include "common.h"
 /** Coll_SegmentVsObjectEllipsoid @ 0x800E6F10 (GAME.OVL) [confirmed]
  * Moves the segment into object space (object scale, transpose of the matrix), pre-test Math_ClipSegmentToBox
  * with half-axes 8005C9D4/D6/D8[model*0x64]*radius>>12, then quadratic equation with Math_Sqrt on the axes
  * scaled by 8005C9DC/DE/E0 (ellipsoid factors) and radius param_8; returns the impact point in world space.
  */
-#include "common.h"
 
 extern u8 D_8005C9B0[];
 

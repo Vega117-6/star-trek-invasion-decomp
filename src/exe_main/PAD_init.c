@@ -1,8 +1,8 @@
+#include "common.h"
 /** PAD_init @ 0x80043A1C (SLUS_009.24) [confirmed]
  * Read: Lib_PadPatchKernel2/Lib_PadPatchKernel, ChangeClearPAD(0), Lib_IntRP1Install, PAD_init2 with the same
  * arguments, flag 0x8004FB30=1; libapi PAD_init (capitalization as in the original).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

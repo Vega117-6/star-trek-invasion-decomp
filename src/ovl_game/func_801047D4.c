@@ -1,9 +1,9 @@
+#include "common.h"
 /** Obj_FindNearestPartFace @ 0x801047D4 (GAME.OVL) [confirmed]
  * Walks the 4 face lists of the mesh (tri +0x1C n +0x10 stride 0x18, quad +0x20 n +0x12 stride 0x1C, tri tex
  * +0x24 n +0x14, quad tex +0x28 n +0x16) of the node part via 0x8005C9C8 and with Obj_TestPartFaceDistance keeps
  * the one nearest to point param_4; caller BorgTube_InitBeamElementTransform.
  */
-#include "common.h"
 
 typedef struct Tri { s16 idx[3]; s16 vert2; s16 pad[8]; } Tri;
 typedef struct Quad { s16 idx[4]; s16 vert2; s16 pad[9]; } Quad;

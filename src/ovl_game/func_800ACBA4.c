@@ -1,8 +1,8 @@
+#include "common.h"
 /** Obj_AttachToParent @ 0x800ACBA4 (GAME.OVL) [confirmed]
  * Sole caller Ai_OrderAttachToParent: update +0x48=Obj_UpdateFollowParent, parent +0x54, offset +0x58..+0x60 =
  * own position minus the parent's, flags 0x10000 and 0x80 of +0xfc cleared and restored into +0x68/+0x6c.
  */
-#include "common.h"
 
 void Obj_UpdateFollowParent(void);
 typedef struct Follow {

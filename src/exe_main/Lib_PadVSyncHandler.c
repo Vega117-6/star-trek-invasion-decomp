@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_PadVSyncHandler @ 0x8004B27C (SLUS_009.24) [confirmed]
  * Read: increments the timeouts of the two ports (cap 0x96); if libpad is active (0x800563C0) calls
  * Lib_PadTransfer and Lib_PadNextStep for each port and writes JOY_CTRL; pad IRQ handler.
  */
-#include "common.h"
 
 typedef struct { u8 b[0xF0]; } PadPort;
 s32 Lib_PadNextStep(PadPort *);

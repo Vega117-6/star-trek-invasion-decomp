@@ -1,9 +1,9 @@
+#include "common.h"
 /** Player_DrainWeaponEnergy @ 0x8007E0C8 (GAME.OVL) [confirmed]
  * Subtracts param_2 from state+0x128 (weapon energy, 0xff00=100%, minimum 0) and queues Voice_Queue 0x1b6 when
  * crossing below 35% or 0x236 below 10% (with 2 players table 80115f08); called by Player_UpdateWeapons and
  * Cloak_Update.
  */
-#include "common.h"
 
 void Voice_Queue(s16, s32, void *, u32);
 

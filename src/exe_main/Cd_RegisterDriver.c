@@ -1,8 +1,8 @@
+#include "common.h"
 /** Cd_RegisterDriver @ 0x80040308 (SLUS_009.24) [confirmed]
  * Read: if the slot for the type (table 0x800699A0[*param_1]) is empty, registers it and calls its init (+8).
  * Called from main and Res_Init.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

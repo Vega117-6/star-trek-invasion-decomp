@@ -1,9 +1,9 @@
+#include "common.h"
 /** Screen_PadConfig_Handler @ 0x80083118 (FRONTEND.OVL) [hot]
  * Handler of screen 12 (descriptor 0x80097834): entry Res_Load(0x132) and PadConfig_Open, left/right cycles
  * layouts 0..2 (bit 2 = analog), PadConfig_SetLayout/Close, X writes the layout to options+8+pad (0x80093DA0);
  * exit Mem_Free.
  */
-#include "common.h"
 
 extern s32 D_80056ACC;
 extern s32 D_800AAAE8;

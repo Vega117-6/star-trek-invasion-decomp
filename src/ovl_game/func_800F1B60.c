@@ -1,8 +1,8 @@
+#include "common.h"
 /** Hud_DrawSprite @ 0x800F1B60 (GAME.OVL) [confirmed]
  * Builds a SPRT (SetSprt, GetClut) from a 16-byte sprite record of 0x8011E61C (u/v, w/4, h, clut x/y) plus a
  * DR_MODE (SetDrawMode) and links them into the ordering table 0x80056B1C at the given index.
  */
-#include "common.h"
 
 typedef struct SPRT {
     u32 tag;

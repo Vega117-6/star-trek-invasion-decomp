@@ -1,8 +1,8 @@
+#include "common.h"
 /** Vortex_DestroyParticleHost @ 0x800FC42C (GAME.OVL) [confirmed]
  * Installed by Vortex_AttachParticles in the object's +0x4C: frees the slot (owner +8 = 0 of the slot pointed to
  * by +0x9C) and calls Obj_Destroy; no direct caller.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

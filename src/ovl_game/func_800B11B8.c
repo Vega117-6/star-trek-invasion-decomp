@@ -1,8 +1,8 @@
+#include "common.h"
 /** Weapon_OnWarheadHitArea @ 0x800B11B8 (GAME.OVL) [confirmed]
  * Read and verified: 800b122c case 0x13 (ENHANCED TRILITHIUM WARHEAD) installs +0x54; clears 80116A1C/A20 for
  * the player, Proj_DefaultImpact and Weapon_ApplyAreaDamage.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

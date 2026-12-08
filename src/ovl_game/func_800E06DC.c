@@ -1,9 +1,9 @@
+#include "common.h"
 /** Proj_FireHomingMissile @ 0x800E06DC (GAME.OVL) [confirmed]
  * Read: Snd 0x35, Proj_Alloc(...,10,0x1d), +0x10=player ship, +0x58=Trail_Create with color 0x2b3e3f, +4=3000,
  * flag +8|=0x1000, +0x7C=target (if 0 flies straight at speed arma[+0x5e8], otherwise +0x74/+0x78=vel<<8 and
  * +0x80=duration*30); only caller Player_UpdateSpecialMode.
  */
-#include "common.h"
 
 typedef struct Vec3 {
     s32 x, y, z;

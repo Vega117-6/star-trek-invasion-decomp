@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Cmd_StartButtonEvents @ 0x800A41B8 (GAME.OVL) [confirmed]
  * Obj_Create(0,0,0,0,1) and installs Script_PostButtonEvents (+0x48), returns 1; 0 arguments. DSM uses: 2 (MISS1
  * SequenceFinished(1stExerciseStart), MISS16 ButtonPress/Message), with the per-frame callback sending button
  * events 0x34-0x3B.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,9 +1,9 @@
+#include "common.h"
 /** WeaponCharge_TickPrimary @ 0x800B21AC (GAME.OVL) [confirmed]
  * Callback +0x18 of the chargeable primary slots (Weapon_BuildPrimaryList): Ship_GetHardpointPos(hardpoint
  * 0x8005BF04) and WeaponCharge_Update(ship, pos, (charge<<12)/slot+0x14); called by Player_UpdateWeapons when
  * counter +0x28 exceeds 10.
  */
-#include "common.h"
 
 s32 Ship_GetHardpointPos(s32, s32 *, s32 *);
 s32 WeaponCharge_Update(s32, s32 *, s32);

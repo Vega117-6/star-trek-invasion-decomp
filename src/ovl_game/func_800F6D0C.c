@@ -1,8 +1,8 @@
+#include "common.h"
 /** Pickup_FindPlayerInRange @ 0x800F6D0C (GAME.OVL) [confirmed]
  * Scans the 80058DCA players (80115ED4, 80115ED8) and returns the first with Ship_GetDistance 800B4490 < 16000,
  * otherwise 0; only caller Pickup_UpdateObject.
  */
-#include "common.h"
 
 extern s16 D_80058DCA;
 extern s32 D_80115ED4;

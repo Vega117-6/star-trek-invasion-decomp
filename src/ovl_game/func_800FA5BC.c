@@ -1,7 +1,7 @@
+#include "common.h"
 /** Weapon_FireChargedPressorBeam @ 0x800FA5BC (GAME.OVL) [confirmed]
  * Read: WeaponCharge_Stop, Beam_CreatePlayerType1 (type 1 beam), 8005BF28[p]=1, sounds 0x9F and 0x7F.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Pad_UpdateVibrationRamp @ 0x8008F038 (GAME.OVL) [confirmed]
  * Read: Pad_SetVibration(0,1,intensity>>8,1) every frame, reduces intensity by the step and at end of duration
  * calls callback +0x4C.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Gfx_SetClearColor @ 0x8002A204 (SLUS_009.24) [confirmed]
  * Writes r,g,b into the r0,g0,b0 fields (+0x19..+0x1B) of both DRAWENVs 0x8005C378 and 0x8005C3F0: background
  * clear colour.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ship_UpdateHullEmitters @ 0x800AAEA8 (GAME.OVL) [confirmed]
  * Read: walks the list (*ship)+0x9c (next +0x48), timer +0x34, computes points with matrix +0x10c and LFSR noise
  * 8005695c, type +0x18 0/2 sparks (SparkBurst or SparkJet if +0x24), type 1/2 smoke 0x114181; caller
  * Player_Update.
  */
-#include "common.h"
 
 typedef struct Owner {
     s32 pad0[5];

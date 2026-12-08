@@ -1,8 +1,8 @@
+#include "common.h"
 /** Obj_UpdateLinearMotion @ 0x80094F18 (GAME.OVL) [confirmed]
  * Adds velocity +0xac/+0xb0/+0xb4 to position +0x14/+0x18/+0x1c and, if timer +0xb8 is non-zero, decrements it
  * and at zero calls +0x4c; no direct caller (callback installed by pointer).
  */
-#include "common.h"
 
 typedef struct Obj {
     u8 pad[0x14];

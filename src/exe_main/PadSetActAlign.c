@@ -1,7 +1,7 @@
+#include "common.h"
 /** PadSetActAlign @ 0x8004B000 (SLUS_009.24) [guessed]
  * called with (port, alignment table) after PadGetState==6.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Borg_UpdateClearPartFlagsTimer @ 0x800D21A8 (GAME.OVL) [confirmed]
  * Callback +0x48 created by 800d2368 with timer +0xb8=0x3c: at 60 frames zeroes bits 0 and 1 of the part records
  * (stride 0x10, offsets 0x10..0x40 and 0x60) of ship +0x5c4 (+0x144), sets bit 0 of +0x50 and Obj_Destroy;
  * meaning of the bits not verified.
  */
-#include "common.h"
 
 typedef struct Parts {
     u8 pad0[0x144];

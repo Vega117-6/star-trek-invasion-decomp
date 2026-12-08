@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Cmd_WarpJump @ 0x800A1E7C (GAME.OVL) [confirmed]
  * Command 27 (4 args): arg0 ship (alive), arg1 destination nav, arg2 seconds (x30), arg3 percentage of the ship
  * type's speed (+0x10): Ship_StartWarpJump(entity, arg1, arg2, speed*arg3/100). Real arg3 values 100 x74, 0 x20.
  * 98 uses/11 files.
  */
-#include "common.h"
 
 s32 Ai_IsPlacedObjectAlive(void *obj, s32 *arg);
 s32 Ship_StartWarpJump(s32, s32, s32, s32);

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Game_RestoreSavedOptions @ 0x800718C4 (GAME.OVL) [confirmed]
  * Clears 0x80059044 and, if the exit code 0x8005bd10 is not 1..3, restores 0x8005bd60/62 from 0x8005906c/6e
  * (saved by Game_ResetGlobals); caller Game_Main
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Versus_StartNextRound @ 0x800C9FB0 (GAME.OVL) [confirmed]
  * Read: state 0, 0x8011DAF2=60, round++, Versus_PlacePlayerShip and Versus_ResetPlayerShip for the two players;
  * no direct caller (object callback).
  */
-#include "common.h"
 
 extern void Versus_PlacePlayerShip(s32, s32);
 extern void Versus_ResetPlayerShip(s32, s32);

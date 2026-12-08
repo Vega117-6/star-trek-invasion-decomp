@@ -1,8 +1,8 @@
+#include "common.h"
 /** BorgTube_OnSpinnerHit @ 0x800D153C (GAME.OVL) [confirmed]
  * Callback +0x50 of bgtutu (type 0x800): if element+0x48 lacks 0x40, white flash, DisableSpinner, sets 0x40 and
  * Snd_PlayExplosion; installed by SpawnElementShip.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

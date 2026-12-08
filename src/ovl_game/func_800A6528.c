@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ship_UpdateWarpIn @ 0x800A6528 (GAME.OVL) [confirmed]
  * Read: pos += (target-pos)>>4 per frame, speed ext+0x2c from type 8011c2fc+0x10; ends when within 0x400 on the
  * axes (or 89999 with +0x54!=0) and calls Ship_EndWarpIn.
  */
-#include "common.h"
 
 typedef struct ShipType {
     u8 pad00[0x10];

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Weapon_ResumeLoopSounds @ 0x8007B564 (GAME.OVL) [confirmed]
  * Read: for each player (DAT_80058dca) with loop 8005BF48 active (stride 0x1C0) restarts Snd_Play(0xD,0xF); sole
  * caller Snd_RestartAllLoops.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ship_FindNearestOther @ 0x800B3E7C (GAME.OVL) [confirmed]
  * Read: nearest live ship with flag +0xfc&4 (Math_ApproxDistance3), excluding param_1 and param_3, result in
  * *param_2; caller Ai_UpdateCloakAttack.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

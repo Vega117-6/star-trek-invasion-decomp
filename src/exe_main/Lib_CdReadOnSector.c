@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_CdReadOnSector @ 0x80046D98 (SLUS_009.24) [confirmed]
  * Read: advances the data pointer, decrements the sector count, at zero restores the callbacks and sends
  * CdControlB(9=Pause) and the user callback 0x8004FB50(2); sector callback of CdRead.
  */
-#include "common.h"
 
 typedef struct CdReadInfo {
     s32 f00; s32 f04; u32 *addr; s32 f0C; s32 size; s32 cnt; s32 f18; s32 f1C;

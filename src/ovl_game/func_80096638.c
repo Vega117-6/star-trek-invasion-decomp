@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_ForEachCompositeMember @ 0x80096638 (GAME.OVL) [confirmed]
  * Recursive visit of the members of a composite (objects, groups, composites) calling callback +0x10; for
  * unknown types prints 'unknown ai group member'.
  */
-#include "common.h"
 
 typedef void (*MemberFn)(void *ctx, void *member, void *args, void *user);
 

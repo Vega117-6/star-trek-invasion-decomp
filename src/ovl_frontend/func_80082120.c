@@ -1,7 +1,7 @@
+#include "common.h"
 /** DualArenaMenu_InitTitleWidget @ 0x80082120 (FRONTEND.OVL) [confirmed]
  * Read: WidgetAnim_Position, Tween_InitSlideFromLeft(8,0) + highlight; title (widget 248).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

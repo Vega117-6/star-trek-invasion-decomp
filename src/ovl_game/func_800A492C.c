@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Cmd_SetAiWeaponBias @ 0x800A492C (GAME.OVL) [confirmed]
  * Cmd: 0 args: 0x8011b434=1 (cleared by Mission_ResetState 0x80097200); Ai_ChooseWeaponIndex 0x800bf34c lines
  * 13-17: for ships with +0xfc&0x4000 it skips the random weapon choice about half the time. 3 uses (MISS4 Main,
  * MISS5A, MISS6).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

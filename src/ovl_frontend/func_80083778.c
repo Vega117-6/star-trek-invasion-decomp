@@ -1,8 +1,8 @@
+#include "common.h"
 /** PadConfig_Open @ 0x80083778 (FRONTEND.OVL) [confirmed]
  * Screen 12: chooses the pad to configure (0x80093DA0: 0/1, 2 = single pad), reads the pad type (0x80056B90/92,
  * 7 = analog) and forces bit 4 of the layout in option +8/+9, then loads the images
  */
-#include "common.h"
 
 typedef struct {
     u8 pad0[0x18];

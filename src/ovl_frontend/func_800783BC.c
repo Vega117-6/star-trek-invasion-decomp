@@ -1,8 +1,8 @@
+#include "common.h"
 /** Widget_BuildSprite @ 0x800783BC (FRONTEND.OVL) [confirmed]
  * Builds a POLY_FT4 (SetPolyFT4, SetShadeTex, SetSemiTrans from flags 8/4) from a sprite entry (tpage, clut, uv,
  * w, h) at the widget position and copies it into the second buffer
  */
-#include "common.h"
 
 typedef struct { s32 w[16]; } Blk64;
 typedef struct {

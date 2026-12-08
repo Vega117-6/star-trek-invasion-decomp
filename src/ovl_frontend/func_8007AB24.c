@@ -1,8 +1,8 @@
+#include "common.h"
 /** AudioMenu_AdjustVolume @ 0x8007AB24 (FRONTEND.OVL) [confirmed]
  * Partly read: moves the bar (+0x1C) and applies the volume with Snd_SetMasterVolume (effects),
  * Snd_SetCdVolume/Xa_SetVolume (music/voice) and Snd_SetVolume for the preview.
  */
-#include "common.h"
 
 typedef struct Sub { u8 pad0[4]; s32 f4; u8 pad8[8]; s32 f10; u8 pad14[4]; s32 f18; u16 cur; s16 max; } Sub;
 typedef struct Ent { u8 pad0[4]; u16 flags; u8 pad6[0xA]; Sub *sub; } Ent;

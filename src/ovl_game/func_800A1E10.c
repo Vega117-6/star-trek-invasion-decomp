@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_Detach @ 0x800A1E10 (GAME.OVL) [confirmed]
  * Command 26 (1 arg target): callback Script_DetachShip. 242 uses/35 files; mirror of command 16 (used in pairs
  * for the cameras).
  */
-#include "common.h"
 
 /* identical to Script_Cmd_WarpIn (matched), with its names changed by decomp.wtf */
 void Script_DetachShip();

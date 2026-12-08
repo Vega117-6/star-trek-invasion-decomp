@@ -1,9 +1,9 @@
+#include "common.h"
 /** Carrier_UpdateGlow @ 0x80111100 (GAME.OVL) [confirmed]
  * If the ship is alive (+0xC) brings ext+0x18..+0x22 to 4000 when the first value of part0's structure (+0x144
  * -> +0x14) has bit 1 or the second value is >= 51, to 0 when bit 2 or second value < 50 (hysteresis, unchanged
  * at 50); color levels, not shields (F039); called by Carrier_Update.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

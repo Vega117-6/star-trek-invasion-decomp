@@ -1,8 +1,8 @@
+#include "common.h"
 /** DecDCTinSync @ 0x80090EA8 (FRONTEND.OVL) [confirmed]
  * libpress: mode 0 gives MDEC_in_sync, otherwise bit 29 of MDEC_status (input busy); follows DecDCTin in library
  * order.
  */
-#include "common.h"
 
 extern s32 MDEC_in_sync();
 extern u32 MDEC_status();

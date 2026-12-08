@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_DispatchVBlank @ 0x80048C98 (SLUS_009.24) [confirmed]
  * IRQ 0 handler registered by Lib_StartIntrVSync. Increments counter 0x80051160 and visits in order the eight
  * non-null callbacks in table 0x80051140.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

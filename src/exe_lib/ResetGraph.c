@@ -1,7 +1,7 @@
+#include "common.h"
 /** ResetGraph @ 0x80010EB8 (SLUS_009.24) [confirmed]
  * PsyQ signature (ghidra_psx_ldr)
  */
-#include "common.h"
 
 typedef struct { int (*f[13])(); int (*reset)(); } GPUFN_;
 extern char D_80010104[], D_80010124[];

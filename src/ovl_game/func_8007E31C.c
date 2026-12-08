@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_ComputeBearingFromCamera @ 0x8007E31C (GAME.OVL) [guessed]
  * Same formula as Ai_ComputeBearing with matrix 8011E1AC, writes 8011B408/0C/10; sole caller
  * Reticle_DrawCrosshairAndPointer; nobody writes 8011E1AC in the decompile, so it is not proven to be the
  * camera.
  */
-#include "common.h"
 
 extern s32 ApplyTransposeMatrixLV(void *, s32 *, s32 *);
 extern s32 Math_ApproxDistance3(s32, s32, s32);

@@ -1,10 +1,10 @@
+#include "common.h"
 /** Cam_SetViewMode @ 0x80077548 (GAME.OVL) [confirmed]
  * Writes 80058e08[player]=param_3 and camera 8005b470 (stride 0x5c): +0x00=1, +0x58=mode; mode 0:
  * state+0xE=param_4 and obj+0x100 |=1; otherwise camera pos +8 = Obj_GetCameraOffset + ship pos, +0x28 = -Y
  * column, obj+0x100 &=~1. Which mode is internal/external is not verified; called by Mission_SpawnPlayer and the
  * Select button.
  */
-#include "common.h"
 
 typedef struct Owner { u8 pad[0x100]; s32 flags; } Owner;
 typedef struct Rig { s32 *pad0; Owner *owner; } Rig;

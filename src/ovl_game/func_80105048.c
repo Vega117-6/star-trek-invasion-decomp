@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_MoveToWaypoint @ 0x80105048 (GAME.OVL) [confirmed]
  * Called from Ai_UpdateMoveTo with obj+0x104&0x8000000 (order 64): advances obj+0x14..0x1C toward obj+0xAC..0xB4
  * by ext+0x2C>>8 per axis (stops each axis when within one step), writes 8011B408/40C/410 and returns true on
  * arrival on all three axes. Ai_UpdateMoveTo then cancels the displacement of Ai_MoveShip.
  */
-#include "common.h"
 
 typedef struct WpSpec { u8 pad[0x2C]; s32 speed; } WpSpec;
 typedef struct WpObject {

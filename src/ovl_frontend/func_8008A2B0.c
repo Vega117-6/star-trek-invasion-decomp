@@ -1,8 +1,8 @@
+#include "common.h"
 /** Gfx_AddSprite @ 0x8008A2B0 (FRONTEND.OVL) [confirmed]
  * Creates an SPRT (SetSprt, GetClut) from a sprite entry and a DR_MODE (GetTPage, SetDrawMode) and adds them
  * with AddPrim to the OT 0x80056B1C
  */
-#include "common.h"
 
 typedef struct {
     s32 tag;

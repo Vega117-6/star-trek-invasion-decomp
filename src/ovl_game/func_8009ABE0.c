@@ -1,8 +1,8 @@
+#include "common.h"
 /** Score_UpdateEnterInitials @ 0x8009ABE0 (GAME.OVL) [confirmed]
  * String 'Enter Initials'; installed by Score_ResolveRecordTies, calls Score_StoreRecordEntry and draws with
  * Text_DrawCentered.
  */
-#include "common.h"
 
 typedef struct Tbl { char c[32]; } Tbl;
 

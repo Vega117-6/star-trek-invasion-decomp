@@ -1,8 +1,8 @@
+#include "common.h"
 /** Gfx_DrawSyncHandler @ 0x8003DB50 (SLUS_009.24) [confirmed]
  * If bit 4 of 0x80069790 is set, uses the 4-bit command queue (word at +4 of 0x800697a8, nibble>>4): index 1..5
  * in jump table 0x800189a0 to DrawOTag/LoadImage. Called from WaitIdle and WaitPending.
  */
-#include "common.h"
 
 typedef struct { s32 pad0[3]; s32 rect; s32 *p; } ImgReq;
 typedef struct {

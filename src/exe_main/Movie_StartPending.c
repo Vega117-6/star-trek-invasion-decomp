@@ -1,8 +1,8 @@
+#include "common.h"
 /** Movie_StartPending @ 0x80041E10 (SLUS_009.24) [confirmed]
  * Read: if no movie is active and one is queued, opens it with Movie_Open(id,1) and clears the queue. Called
  * from Gfx_EndFrame.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

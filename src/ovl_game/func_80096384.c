@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_DispatchEvent @ 0x80096384 (GAME.OVL) [confirmed]
  * (object, event, arg count, args, filter): descriptor 801199e4+ev*0x18 (+0xc pre, +0x10 per member, +0x14
  * aggregate -> 8011c2d4); if the object's group has a trigger (node+1!=0) applies it, then to each composite
  * containing the object; each ends with Script_RaiseEvent. 7 callers.
  */
-#include "common.h"
 
 typedef struct Word0 { s32 w; } Word0;
 typedef struct EventHandler {

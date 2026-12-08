@@ -1,10 +1,10 @@
+#include "common.h"
 /** Cloak_StartDecloak @ 0x8007DB40 (GAME.OVL) [confirmed]
  * RENAMED: the sole caller is Cloak_Update, operates on the cloak object at +0x130 of the player state: clears
  * flag 0x10 on the ship (+0x58 of object, +0xfc &= ~0x10), sets state +0x5C=2, resets the target color to 0x8000
  * per channel and recomputes the steps (color and scale +0x138 toward 0) over (0x2D - counter +0x84) frames
  * (minimum 1), then Snd_Play(0x13,0xf). This is the uncloaking phase, not a generic 'inverse scale'.
  */
-#include "common.h"
 
 typedef struct CloakFx {
     s32 pad0[0x16];

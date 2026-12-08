@@ -1,8 +1,8 @@
+#include "common.h"
 /** Light_InitDefaults @ 0x8002A3E4 (SLUS_009.24) [confirmed]
  * For the 3 lights calls Light_SetDirection(i, constant vector 0x80017E54) and zeroes 4 shorts (+0..+6) of the
  * 0x18-byte record at 0x8005C490+i*0x18. Called from Gfx_Init, Game_Main, Databank_SetFade, DualVessel_Open.
  */
-#include "common.h"
 
 typedef struct {
     s32 w[4];

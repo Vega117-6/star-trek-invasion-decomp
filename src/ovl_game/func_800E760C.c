@@ -1,3 +1,4 @@
+#include "common.h"
 /** Beam_HitTestObjects @ 0x800E760C (GAME.OVL) [confirmed]
  * Segment +0x60..0x6C/+0x70..0x7C tested against list 1 ships (Coll_SegmentVsObjectShield,
  * Collision_RaycastShip) and asteroids 8011DA34 (Coll_SegmentVsObject, radius 5000, Asteroid_OnHit); picks the
@@ -5,7 +6,6 @@
  * Ship_ApplyDamage(+0x10 shields,+0x12 hull,+0xC weapon, negated if flag 0x1000), Ship_DamageComponent and
  * Versus_ScoreKill.
  */
-#include "common.h"
 
 typedef struct {
     s32 x, y, z, pad;

@@ -1,10 +1,10 @@
+#include "common.h"
 /** Tractor_CreateDamageLink @ 0x800E3238 (GAME.OVL) [confirmed]
  * Only caller Carrier_Update: Obj_Create with +0x48 Tractor_UpdateDamageLink and +0x4c Tractor_DestroyLink, ship
  * +0x54, target +0x68 (+0xfc|=0x1000, +0x100|=1), damage +0x70, increment +0x7c, interval +0x74, absorbable
  * projectiles +0x84, 0x98 bytes of strips with Tractor_InitBeamStrip; and a beam that damages, not the player's
  * tractor.
  */
-#include "common.h"
 
 typedef struct Beam {
     u8 pad0[0x10];

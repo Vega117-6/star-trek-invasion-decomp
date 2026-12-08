@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_UpdateWeakSpot @ 0x800AB864 (GAME.OVL) [confirmed]
  * For each live projectile (list 8011A1E4) of others within < 1000 of the point: shield (Shield_SpawnHit) or
  * sparks, Ship_ApplyDamage on the parent ship with the projectile's data and Proj_Kill; closes (obj+0x4C) if the
  * parent ship dies.
  */
-#include "common.h"
 
 #define FIELD(p, t, off) (*(t *)((u8 *)(p) + (off)))
 

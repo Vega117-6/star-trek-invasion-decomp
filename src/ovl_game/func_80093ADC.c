@@ -1,9 +1,9 @@
+#include "common.h"
 /** Fx_CreateAttachedGlowPair @ 0x80093ADC (GAME.OVL) [confirmed]
  * Verified: Obj_Create with +0x40=Fx_DrawAttachedGlowPair, +0x54=object, +0x58=matrix, local offset (param_2: 3
  * ints) in +0x5C/+0x60/+0x64, colors +0x6C and +0x70, shorts sizes +0x78 and +0x7A, duration
  * +0x74=+0x76=param_8. Called by Player_UpdateSpecialMode (800DF53C).
  */
-#include "common.h"
 
 extern void *Obj_Create(s32, s32, s32, s32, s32);
 extern void Fx_DrawAttachedGlowPair();

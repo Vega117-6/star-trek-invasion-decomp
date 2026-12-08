@@ -1,7 +1,7 @@
+#include "common.h"
 /** Lib_McrdClearEventStack @ 0x80093028 (FRONTEND.OVL) [confirmed]
  * libmcrd internal: event stack index 0x800AA94C = -1
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

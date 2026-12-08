@@ -1,9 +1,9 @@
+#include "common.h"
 /** Asteroid_Spawn @ 0x800C559C (GAME.OVL) [confirmed]
  * Allocates a node with Asteroid_AllocNode and sets model +0x5A, scale +0x46, position +0..8, short speed
  * +0x34..0x38 (random or along the unit vector param_5), rotation +0x3A..0x44, identity matrix +0x14 and radius
  * +0x10 = short of table 8005C9DA (step 100) shifted by +0x46; the type +0x54 is written by the callers.
  */
-#include "common.h"
 
 typedef struct Node {
     s32 x;

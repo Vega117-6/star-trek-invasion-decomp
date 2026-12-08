@@ -1,8 +1,8 @@
+#include "common.h"
 /** Player_CheckFriendlyFire @ 0x800B86B0 (GAME.OVL) [confirmed]
  * Shows with 8008d7d4 the messages 'PILOT, DO NOT TARGET ALLIED VESSELS.' / 'DO NOT TARGET YOUR OWN RACE.'
  * (table 0x8004f6e8, indices 0x7b-0x95) and at the third level calls 800b8a34.
  */
-#include "common.h"
 
 typedef struct Tab { s16 v[8]; } Tab;
 

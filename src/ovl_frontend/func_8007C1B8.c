@@ -1,8 +1,8 @@
+#include "common.h"
 /** Databank_SetPage @ 0x8007C1B8 (FRONTEND.OVL) [confirmed]
  * Read: 0x800AB2F4 = page, clears 0x800AB2FC and sets the factors 0x800AAB04 and 0x80093DA4 to 0x10000; called
  * from Screen_Databank_Handler.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

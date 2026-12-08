@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_SetShipLabelVisible @ 0x800A44EC (GAME.OVL) [confirmed]
  * Callback for live ship: arg!=0 sets bit 0x40000000 of +0x104, arg==0 clears it; Player_Update 0x8006ef74 line
  * 127 tests the bit and calls Hud_DrawShipNameLabel 0x800853d4 (Cam_ProjectObjectToScreen + Text_Draw).
  */
-#include "common.h"
 
 extern s32 Ai_IsPlacedObjectAlive(void *);
 

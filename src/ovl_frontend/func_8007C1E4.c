@@ -1,9 +1,9 @@
+#include "common.h"
 /** Screen_Databank_Handler @ 0x8007C1E4 (FRONTEND.OVL) [confirmed]
  * Handler of screen 8 (descriptor 0x80097970): four submodes in 0x80093968 chosen with X on entries 0x95 (Dual
  * Player statistics, strings Dual Player Stats/High Scores), 0x94 (end credits from 0x80093974), 0x1FC
  * (Databank_Open/Update) and 0x12A (movies, Movie_Play, string Unlocked).
  */
-#include "common.h"
 
 typedef struct { s16 x, y, w, h; } RECT;
 typedef struct { u32 tag; u32 code[15]; } DR_ENV;

@@ -1,7 +1,7 @@
+#include "common.h"
 /** Borg_EmptyHook @ 0x80102190 (GAME.OVL) [confirmed]
  * Empty body (just jr ra), only caller Borg_UpdateStateExitTubeEnd 800d25bc.
  */
-#include "common.h"
 
 /* identical to func_80023524 (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

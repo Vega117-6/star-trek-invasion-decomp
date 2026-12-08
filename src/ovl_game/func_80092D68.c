@@ -1,8 +1,8 @@
+#include "common.h"
 /** Hud_DrawProgressCounter @ 0x80092D68 (GAME.OVL) [confirmed]
  * Font 2, color 0x808080, sprintf '%d/%d' (8006c620) of the count (80059040 if +0x60==0, otherwise
  * *(8011c294)+4) over the total +0x54, Text_Draw at (+0x58,+0x5c).
  */
-#include "common.h"
 
 extern s16 D_80059040;
 extern void *D_8011C294;

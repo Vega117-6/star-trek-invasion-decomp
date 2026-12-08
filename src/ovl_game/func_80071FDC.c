@@ -1,10 +1,10 @@
+#include "common.h"
 /** Proj_Alloc @ 0x80071FDC (GAME.OVL) [confirmed]
  * Pops from the free list g8011a1e8, init from weapon record g8011c308+type*0x34 (u16 +2 into +0x50, u16 +0 into
  * +0x52), +1=type, +0/+2=class, +4=2000 and flag +8=1, pushed to g8011a1e4 (peak g8011a1d8) and to the head of
  * class list g8011a49c[class] (prev +0x5c, next +0x60), +0xc=param_1 and +0x10/+0x14 owner (ship +0x1c, short
  * +0x164), callback +0x54=Proj_DefaultImpact; calls WeaponType_OnProjectileSpawn(type).
  */
-#include "common.h"
 
 typedef struct Proj {
     u8 list;

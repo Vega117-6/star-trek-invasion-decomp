@@ -1,7 +1,7 @@
+#include "common.h"
 /** Weapon_FireTractorBeam @ 0x800B2014 (GAME.OVL) [confirmed]
  * Fire handler assigned to slot 'TRACTOR BEAM' by Weapon_BuildSecondaryList.
  */
-#include "common.h"
 
 #define FIELD(p, t, off) (*(t *)((u8 *)(p) + (off)))
 

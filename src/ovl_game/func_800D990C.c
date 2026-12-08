@@ -1,9 +1,9 @@
+#include "common.h"
 /** WeaponCharge_Update @ 0x800D990C (GAME.OVL) [confirmed]
  * Read: finds or allocates the entry for the ship (copies 16 bytes of position to +4), writes charge level +0x14
  * (u16, full=0x1000), screen flash (0x80,0x80,0xA0) when 0x1000 and +0x16==0, adds a particle on even frames
  * (DAT_800569BC&1==0).
  */
-#include "common.h"
 
 #define FIELD(p, t, off) (*(t *)((u8 *)(p) + (off)))
 typedef struct { s32 w[4]; } Quad;

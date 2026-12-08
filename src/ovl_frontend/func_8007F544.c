@@ -1,7 +1,7 @@
+#include "common.h"
 /** DualTimeLimit_Close @ 0x8007F544 (FRONTEND.OVL) [confirmed]
  * Read: exit animation of the 4 entries (list 0x80093C5A) and widgets 0x123/0x124.
  */
-#include "common.h"
 
 typedef struct DualSub {
     s32 unk0;

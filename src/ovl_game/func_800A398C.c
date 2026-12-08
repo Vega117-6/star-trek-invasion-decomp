@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_CreateGravityWell @ 0x800A398C (GAME.OVL) [confirmed]
  * Cmd 77, 2 args: Hazard_CreateGravityWell(a0 object, a1 strength/radius 200..300). Used only in the versus DSMs
  * (DEATH1/2/4). 7 uses in 3 DSMs.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

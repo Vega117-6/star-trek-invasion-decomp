@@ -1,9 +1,9 @@
+#include "common.h"
 /** Weapon_FireChargedPlasmaBurst @ 0x800FB0D8 (GAME.OVL) [confirmed]
  * Read: does not fire: WeaponCharge_Stop, creates object (draw +0x40=800facac, life +0xB8=0xF0=240 frames) with
  * the 3 hardpoint positions (+0x58,+0x60,+0x68) and sets ship+0x104|=0x20, which enables
  * Weapon_FirePlasmaBurstVolley for the primaries.
  */
-#include "common.h"
 
 typedef struct ShipData {
     u8 pad0[0xC8];

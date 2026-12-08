@@ -1,7 +1,7 @@
+#include "common.h"
 /** _spu_FsetRXX @ 0x8004E1EC (SLUS_009.24) [confirmed]
  * Read: writes an SPU register by index (*2), with or without address shift (0x80056458); called from _SpuInit.
  */
-#include "common.h"
 
 extern u16 *D_80056430;
 extern s32 D_80056458;

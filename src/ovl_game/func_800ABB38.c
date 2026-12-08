@@ -1,10 +1,10 @@
+#include "common.h"
 /** Ai_OrderSetShieldsOnline @ 0x800ABB38 (GAME.OVL) [confirmed]
  * Renamed (formerly SetShieldDrain, a vague name): arg1 != 0 sets obj+0xF6 = 0, arg1 == 0 sets 0xFFFF;
  * Ship_ApplyDamage 800BAB88 (line 289) subtracts from shields obj+0x38 only if obj+0xF6 == 0, otherwise damage
  * goes directly to the hull; Fx_StartShipEnergyFlash does not overwrite negative values. Exception for the
  * special ship 8011E544 (variable 8011E540).
  */
-#include "common.h"
 
 s32 Ai_IsPlacedObjectAlive(void *);
 void Ai_FinishOrder(void *);

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Weapon_FireSubdividedTriangle @ 0x800FB680 (GAME.OVL) [confirmed]
  * Read: barycenter of the three normalized directions (VectorNormalSS), Proj_SpawnClass5(pos+0x14,dir,0x1C) and
  * recursion on the three subtriangles until param_4>0; caller Weapon_FireOmniBurst (level 2) and itself.
  */
-#include "common.h"
 
 typedef s32 M2C_UNK;
 

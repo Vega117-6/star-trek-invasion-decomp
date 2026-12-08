@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_CollectAttackCandidate @ 0x800A6D38 (GAME.OVL) [confirmed]
  * Callback per entity: discards those with no entity, class obj+0xC == 0, ext+0x168 != 0 (suspended) or
  * +0xFC&0x10 (hidden); keeps the nearest (Ship_GetDistance from ship 8011D5D0) or, with the flag, appends it to
  * 8011D5D8 (count 8011D610).
  */
-#include "common.h"
 
 typedef struct Model { u8 pad[0x168]; s32 f168; } Model;
 typedef struct Ship {

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Cheat_CheckCodeInput @ 0x8008D388 (FRONTEND.OVL) [confirmed]
  * Recognizes the 9-button sequence 0x80074C64, then L1+R1 and L2+R2: enables the cheats (0x8005BD8C=1) and
  * unlocks all missions (0x8005BD68=0x3FFFFFFF), sound 0xBA
  */
-#include "common.h"
 
 typedef struct CodeSeq {
     u32 buttons[9];

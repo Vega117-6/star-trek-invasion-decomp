@@ -1,8 +1,8 @@
+#include "common.h"
 /** Weapon_StunHit @ 0x800BD9A0 (GAME.OVL) [confirmed]
  * Contains the string 'Target Craft Stunned' shown with 8008d7d4; creates a timer object 0xf0 on the hit ship
  * and effect 800284ac color 0x803030.
  */
-#include "common.h"
 
 #define FIELD(p, t, off) (*(t *)((u8 *)(p) + (off)))
 typedef s32 M2C_UNK;

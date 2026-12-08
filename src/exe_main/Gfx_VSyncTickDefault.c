@@ -1,8 +1,8 @@
+#include "common.h"
 /** Gfx_VSyncTickDefault @ 0x8003DE18 (SLUS_009.24) [confirmed]
  * Default vsync handler: decrements +0x14; if state +8==3 (frame ready) reloads +0x18, Gfx_ApplyFrameEnv and
  * Snd_ServiceUpdates; otherwise counts lost vsyncs in +0x10.
  */
-#include "common.h"
 
 typedef struct VSyncCtxDefault {
     s32 unk00;

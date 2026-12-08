@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ship_OnDestroyed @ 0x800C0FD8 (GAME.OVL) [confirmed]
  * Snd_PlayExplosion; ship scale +0xd<2 only Fx_SpawnShipExplosion, otherwise sparks, screen flash (0xa0,0,0x40)
  * and Ship_SpawnWreck; spawns N wreckage pieces (Fx_SpawnWreckageChunk) with N = short +0x22 of the class table
  * (8011c2fc step 0x44); then callback +0x4c.
  */
-#include "common.h"
 
 #define FIELD(p, t, o) (*(t *)((u8 *)(p) + (o)))
 

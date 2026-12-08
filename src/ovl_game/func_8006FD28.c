@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_LoadExtraModels @ 0x8006FD28 (GAME.OVL) [confirmed]
  * Game_Main after Mission_LoadModels. Trk_LoadByIndex: 0x53 always; for each object 0x48 if type flag
  * +0x24&0x20000, 0x49 if &0x100000, 0x47/0x17e/0x54/0x19a/0x193 by model name; 0x88..0x8d always (cache
  * 8011a188..8011a1aa). Bug: tests 8011a198 but stores to 8011a19a.
  */
-#include "common.h"
 
 typedef struct ShipType {
     char *name;

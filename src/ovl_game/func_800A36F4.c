@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_SetCockpitView @ 0x800A36F4 (GAME.OVL) [confirmed]
  * Cmd 72, 1 arg: player view 0x8005bdb6+p*0x1c0 = a0 and 0x8011fd94 (read by 80076b7c and 80097200); a0=0 shows
  * the ship (+0x100 bit0 off, camera+0x98=1, Cam_SnapToTarget), otherwise hides it. 0 uses in the DSMs.
  */
-#include "common.h"
 
 typedef struct CockpitShip {
     u8 pad0[0x100];

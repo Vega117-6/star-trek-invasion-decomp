@@ -1,8 +1,8 @@
+#include "common.h"
 /** Text_Init @ 0x800321D4 (SLUS_009.24) [confirmed]
  * Sets the text state 0x80065FB0: font=param, colour 0xFF00 (+4), space 5 (+0xA), semi-transparency flag 1
  * (+0xC), letter spacing 1 (+0xE), OT index 0 (+0x10) and 0x80058DFA=1. Called from Game_Main and Frontend_Init.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

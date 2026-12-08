@@ -1,7 +1,7 @@
+#include "common.h"
 /** GsGetTimInfo @ 0x8004AB30 (SLUS_009.24) [guessed]
  * fills a GsIMAGE structure (pmode, px,py,pw,ph, pixel, cx,cy,cw,ch, clut) from a TIM; called by Tim_Upload
  */
-#include "common.h"
 
 typedef struct TimInfo {
     u32 flags;     /* 0x00 */

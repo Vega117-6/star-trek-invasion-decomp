@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ship_GetWeakPointMultiplier @ 0x80112580 (GAME.OVL) [confirmed]
  * Called by Ship_ApplyDamage with hull: class weak points (8005ca04 count, 8005ca0c record 0x2C: center short
  * +0/+2/+4, radius +8, multiplier +0xA, normal +0x18/+0x1A/+0x1C); a hit within the radius with dot(normal, hit
  * direction) < -500 gives the max multiplier, default 1.
  */
-#include "common.h"
 
 typedef struct WeakPoint {
     s16 x;

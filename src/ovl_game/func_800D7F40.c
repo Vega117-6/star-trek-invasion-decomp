@@ -1,10 +1,10 @@
+#include "common.h"
 /** Trail_AllocUnowned @ 0x800D7F40 (GAME.OVL) [confirmed]
  * Takes the g8011e0e4 entry of the pool (30 x 0xe8) without checking whether it is free and sets +0=1 (reserved:
  * Trail_Spawn skips entries with +0!=0), flag +0x28=1 (active), length +0x18=15, head +0x1a=0; no owner; then
  * advances g8011e0e4 modulo 30. Only caller EnergyBarrier_InitTrails (800dd110); Trail_Clear releases them.
  * Note: does not return the trail, so the caller must get it from the index.
  */
-#include "common.h"
 
 typedef struct {
     s16 active;

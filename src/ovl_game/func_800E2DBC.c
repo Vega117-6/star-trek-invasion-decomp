@@ -1,9 +1,9 @@
+#include "common.h"
 /** Tractor_FindTarget @ 0x800E2DBC (GAME.OVL) [confirmed]
  * Walks list 1: alive ships with (+0xfc&0x3010)==0x2000 within the local box (limit 4000 or 8005c9da scaled),
  * cone dot>0xf6e (>3000 if dist<8000), dist < +0x54*15000/+0x58; the nearest one: state +0x60=3, +0xfc|=0x1000,
  * offset +0x20, saves +0x40 and replaces it with 800e31c0, event 0x1a.
  */
-#include "common.h"
 
 typedef struct Owner {
     u8 pad00[0x50];

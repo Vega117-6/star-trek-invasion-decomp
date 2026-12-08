@@ -1,9 +1,9 @@
+#include "common.h"
 /** Asteroid_CollideProjectiles @ 0x800C63E8 (GAME.OVL) [confirmed]
  * From Collision_UpdateAll: projectiles of list 8011A1E4 whose owner +0xC has +0x1C == 80115ED4 against active
  * nodes: if inside radius +0x10 (cube + distance) calls Fx_SpawnExplosionAt if flag 0x40, Asteroid_OnHit and
  * Proj_Kill.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_Op_NotInComposite @ 0x8009EBF8 (GAME.OVL) [confirmed]
  * Opcode 70: negation of Mission_IsInComposite(b, a, 0xff).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** DualTimeLimit_Apply @ 0x8007F4F4 (FRONTEND.OVL) [confirmed]
  * Read: from the chosen entry (list 0x80093C5A) takes the value from table 0x80093C64 and writes it to option
  * +0x20.
  */
-#include "common.h"
 
 extern s16 Fx_DrawAttachedGlowPair[];
 

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_PadNextStep @ 0x8004B840 (SLUS_009.24) [confirmed]
  * Read: picks the step from table 0x8005640C indexed by 0x800563CC, waits for ACK with timer (0x3C), errors
  * 0xFFFFFFFD; called by the vsync handler.
  */
-#include "common.h"
 
 void Lib_PadTimerStart(s32);
 s32 Lib_PadWaitAck(void);

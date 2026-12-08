@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_GetRollMatchAngle @ 0x8007F5B8 (GAME.OVL) [confirmed]
  * Returns ratan2(obj+0x112,+0x114) + ratan2 of the reference ship (sum, 16 bit) and with param_3 saves the roll
  * in ext+0x13E; callers Ai_StartRollMatch and Ai_RollDecelerate.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

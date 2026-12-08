@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_CheckBonusObjective @ 0x8009D3F0 (GAME.OVL) [confirmed]
  * a1 = accuracy %: if 80059050 (arg1 of SetBonusObjective, cmd 116, scaled 80% at difficulty 0) <= a1 and
  * 800569c0/30 (mission seconds) <= 80059054 (arg2), then 8005bd7c |= 1<<(mission-0xd9) and returns 1. No direct
  * caller (docs/missions.md 5.3).
  */
-#include "common.h"
 
 extern s32 D_8005BCF8;
 extern s32 D_800569C0;

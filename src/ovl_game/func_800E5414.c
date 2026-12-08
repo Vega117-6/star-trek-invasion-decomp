@@ -1,8 +1,8 @@
+#include "common.h"
 /** Beam_InitPool @ 0x800E5414 (GAME.OVL) [confirmed]
  * Mem_Alloc(0x26C0)=40*0xF8 in 8011E460, chains the nodes with links +0xF0/+0xF4 into free list 8011E468, zeroes
  * 8011E464/E46C/E510 and the 10 heads per type 8011E514..E538; called from Game_Main.
  */
-#include "common.h"
 
 typedef struct Beam { s32 first; u8 pad[0xE4]; s32 e8; s32 ec; struct Beam *prev; struct Beam *next; } Beam;
 extern Beam *D_8011E460[];

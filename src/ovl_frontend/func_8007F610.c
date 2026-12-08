@@ -1,7 +1,7 @@
+#include "common.h"
 /** DualTimeLimit_InitTitleWidget @ 0x8007F610 (FRONTEND.OVL) [confirmed]
  * Read: Tween_InitSlideFromLeft(8,0) + highlight + WidgetAnim_Position; title (widget 291).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Reticle_ValidateTarget @ 0x800F4AFC (GAME.OVL) [confirmed]
  * Zeroes ctx+0 and, if target +0x18 has a dead slot (obj+0x0C==0), flag 0x10 in +0xFC or
  * Reticle_IsTargetVisible=0, calls Reticle_ReleaseTarget; cited as a reference in mod_chase_camera.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

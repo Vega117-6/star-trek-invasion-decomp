@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_SetDriftCurrent @ 0x800A28A0 (GAME.OVL) [confirmed]
  * Cmd 46, 3 args: direction = Z axis of the rotation (+0x14..+0x18) of object a0; Mission_StartSetDrift creates
  * 0x80058ce0 with force a2 (>>12) on set a1; a2=0 turns it off. 6 uses in 3 DSMs (a2: 50, 250, 300, 0).
  */
-#include "common.h"
 
 typedef struct { s16 m[3][3]; s16 pad; s32 t[3]; } Mtx;
 typedef struct { s32 pad0[2]; s32 pos[3]; u16 rx; u16 ry; u16 rz; } Ctx;

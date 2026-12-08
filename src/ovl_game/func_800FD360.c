@@ -1,10 +1,10 @@
+#include "common.h"
 /** Vortex_UpdateParticles @ 0x800FD360 (GAME.OVL) [confirmed]
  * For the 0x8A particles: the first 18 spawn 1 per frame on a ring of radius 8000+rand(0,4000), the other 120
  * (15 groups of 8) one group every 8 frames with radius 4000+rand(0,8000)+-500..1000; the live ones use
  * Vortex_SwirlParticle (s=4), pos += vel>>5, vel -= vel>>4 and phase +0x1E up to 0x800 then they die; update
  * +0x48 of Hazard_CreateGravityWell and called from 800FDB4C in states 1-2.
  */
-#include "common.h"
 
 typedef struct VortexParticle {
     s16 x, y, z;

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Cmd_KillPlayerProjectiles @ 0x800A4DF0 (GAME.OVL) [confirmed]
  * Cmd: 0 args: if the frame counter 0x800569bc!=0 walks the projectile list 0x8011a1e4 (next +0x68) and
  * Proj_Kill for active ones whose owner (+0xc) has the ship +0x1c equal to the player's 0x80115ed4. 2 uses
  * MISS1.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

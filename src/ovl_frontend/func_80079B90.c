@@ -1,7 +1,7 @@
+#include "common.h"
 /** WidgetAnim_DimOrHighlight @ 0x80079B90 (FRONTEND.OVL) [confirmed]
  * Tween_PingPongBrightness if the object is the selected entry (desc+0x10), otherwise Tween_FadeToDim.
  */
-#include "common.h"
 
 extern void Tween_PingPongBrightness(s32, s32, void *);
 extern void Tween_FadeToDim(s32, s32, void *);void WidgetAnim_DimOrHighlight(void *arg0, void *arg1, void *arg2) {

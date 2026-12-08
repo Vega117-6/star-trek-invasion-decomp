@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_UpdateFlares @ 0x8010F30C (GAME.OVL) [confirmed]
  * Called by Fx_DrawAll. For the 10 flares of 0x801206F8 (+0 flags: bit 0 attached; +2 life; +4 angle; +6
  * viewport; +8 size; +0xC/+0x10 colors; +0x24 screen xy; +0x28 object; +0x2C matrix; +0x30 offset): attached =
@@ -8,7 +9,6 @@
  * same quad at half side with color B, colors +0xC and +0x10 scaled with Gfx_ScaleColor(life*0x200) (code 0x2E),
  * UV 0x8011E0B0 (atlas+0x1160). Life drops by 1 per frame (not while paused).
  */
-#include "common.h"
 
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;
 typedef struct { s32 vx, vy, vz, pad; } VECTOR;

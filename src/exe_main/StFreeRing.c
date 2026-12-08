@@ -1,7 +1,7 @@
+#include "common.h"
 /** StFreeRing @ 0x800475E0 (SLUS_009.24) [confirmed]
  * frees the ring slots from the given address (state 4 to 0), returns 0 if freed
  */
-#include "common.h"
 
 extern u32 *D_80069B20;
 extern s32 D_80069B24;

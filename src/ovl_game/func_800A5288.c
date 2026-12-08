@@ -1,9 +1,9 @@
+#include "common.h"
 /** Radar_Draw @ 0x800A5288 (GAME.OVL) [confirmed]
  * Called by Hud_Draw 800ef6c8: iterates Obj_GetListHead(1), vector relative to the viewport 80058c98
  * (+8/+0xc/+0x10)>>10 rotated by 8005b400, ellipse x*0x26>>8 and z*0xb>>8, colour +0x140/faction/target
  * 0x5050ff, Gfx_AddLineG2 per point and stick.
  */
-#include "common.h"
 
 typedef struct Ship { u8 pad00[0x2D]; u8 kind; u8 pad2E[0x44 - 0x2E]; } Ship;
 

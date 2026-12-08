@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_FireRandomSecondary @ 0x800C1738 (GAME.OVL) [confirmed]
  * Renamed (formerly StartRandomClassAction, a vague name): picks a random index in the type's secondary list
  * (8011D8B0 + type*0xC, count at +2) and fires with Ai_FireWeapon(param_3 = 0 = secondary list). Callers
  * Ai_FireBeamAtTarget and Ai_UpdateScriptedFireObject (mode 3).
  */
-#include "common.h"
 
 extern u8 *D_8011D8B0;
 extern s32 D_8005695C;

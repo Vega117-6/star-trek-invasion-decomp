@@ -1,9 +1,9 @@
+#include "common.h"
 /** Carrier_StartController @ 0x80111F10 (GAME.OVL) [confirmed]
  * Sole caller NamedObj_SetupImpact 800C84B4 (model IMPACT): creates the controller with Obj_Create(0,0,0,0,1),
  * Carrier_InitController(ship, ctrl, player ship), flag +0x100 |= 0x4000000, zeroes ext+8..+0x12 and
  * ext+0x18..+0x22 (color levels, not shields) and the tractor counter 8012118C.
  */
-#include "common.h"
 
 void Carrier_InitController(void *, void *, s32);
 void *Obj_Create(s32, s32, s32, s32, s32);

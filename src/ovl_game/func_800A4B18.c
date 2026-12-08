@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Cmd_SetBonusObjective @ 0x800A4B18 (GAME.OVL) [confirmed]
  * 3 args (points, minimum accuracy %, max seconds): writes 0x80059048 (never read), 0x80059050, 0x80059054;
  * difficulty 0x8005bd5a: 0 = minimum*80%, 2 = points*180% and time*150% (mission 0xe2: fixed 382 s); read by
  * Mission_CheckBonusObjective 0x8009d3f0. 15 uses.
  */
-#include "common.h"
 
 extern s16 D_8005BD5A;
 extern s32 D_8005BCF8;

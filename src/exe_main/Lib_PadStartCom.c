@@ -1,7 +1,7 @@
+#include "common.h"
 /** Lib_PadStartCom @ 0x8004B3FC (SLUS_009.24) [confirmed]
  * Read: SysDeqIntRP/SysEnqIntRP(2,0x8006BFA8), I_STAT/I_MASK, ChangeClearRCnt(3,0); only caller PadStartCom.
  */
-#include "common.h"
 
 s32 ChangeClearRCnt(s32, s32);
 s32 EnterCriticalSection(void);

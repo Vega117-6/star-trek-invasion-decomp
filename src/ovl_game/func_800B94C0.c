@@ -1,10 +1,10 @@
+#include "common.h"
 /** Collision_ResolveShipImpact @ 0x800B94C0 (GAME.OVL) [confirmed]
  * Speed = max of the distance pos-prev (obj+0x14..0x1c minus +0x20..0x28) of the two ships; damage = (short +0xc
  * and +0xe of table g8011c2fc step 0x44 indexed by byte +0x1a of the ship record /8)*speed>>11 (>>15 if the
  * other has flag +0x104&0x400000 or +0x100<0) to Ship_ApplyDamage(...,2); then Pad_RumbleOnImpact,
  * Collision_BounceOffHull or push + Ship_ApplyImpactSpin; sole caller Collision_ShipVsShip.
  */
-#include "common.h"
 
 typedef struct ImpactRoot { void *obj; } ImpactRoot;
 typedef struct ImpactDef { u8 pad[0x50]; void *def; } ImpactDef;

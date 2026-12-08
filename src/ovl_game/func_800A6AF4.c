@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_OrderSetCloak @ 0x800A6AF4 (GAME.OVL) [confirmed]
  * Order 1 (script 0): slot+8 = 0 Ship_StartAppear (if hidden, +0xFC&0x10) + event 0x11; = 1 Ship_StartVanish +
  * event 0x10 (Mission_PostShipEvent); then Ai_FinishOrder.
  */
-#include "common.h"
 
 s32 Ai_IsPlacedObjectAlive(void *);
 s32 Ai_FinishOrder(void *);

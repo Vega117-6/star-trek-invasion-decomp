@@ -1,7 +1,7 @@
+#include "common.h"
 /** Gfx_AddBlendAdd @ 0x8002A368 (SLUS_009.24) [confirmed]
  * Appends a DR_MODE to OT[param_1] with GetTPage(0,1,0,0): semi-transparency mode 1 (additive).
  */
-#include "common.h"
 
 void AddPrim(s32 ot, void *prim);
 s32 GetTPage(s32 mode, s32 tp, s32 x, s32 y);

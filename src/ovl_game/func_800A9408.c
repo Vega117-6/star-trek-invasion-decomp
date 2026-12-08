@@ -1,10 +1,10 @@
+#include "common.h"
 /** Ai_UpdateBeamBarrage @ 0x800A9408 (GAME.OVL) [confirmed]
  * Update of order 13: alternates a pause (obj+0xB8, then obj+0x54 + rand*obj+0x60) and bursts of obj+0x6C shots
  * every ~15..30 frames; at each shot a hull point (Ship_GetHullPointToward) and, if distance < 300000,
  * Beam_FireBetweenShips with duration 3 (0x1E in mode 1) and damage from the target ship +0xCA; closes after
  * obj+0x58 bursts or if a ship dies.
  */
-#include "common.h"
 
 typedef struct ShipDef { u8 pad[0xCA]; s16 beamId; } ShipDef;
 typedef struct Ship {

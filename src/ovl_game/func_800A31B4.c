@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_SetArenaBoundary @ 0x800A31B4 (GAME.OVL) [confirmed]
  * Cmd 60, 2 args: Versus_SetArenaRadius(position of object a0, a1*3000). Versus mode only (DEATH1-4, a1 =
  * 80/100/150). 4 uses in 4 DSMs.
  */
-#include "common.h"
 
 typedef struct ArenaVec {
     s32 vx, vy, vz, pad;

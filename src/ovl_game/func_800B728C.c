@@ -1,10 +1,10 @@
+#include "common.h"
 /** Collision_ShipVsShip @ 0x800B728C (GAME.OVL) [confirmed]
  * Skips if turret mode (8011E164) or the other ship has no type +0x160 / is not active; radius prefilter
  * max(+0xF8)*17/16, computes the player's probe points (8011D8A4/D8A8), then for each part (table 8005C9C4,
  * stride 0x3C, count 8005C9C0) with flag &2 Collision_ShipVsShipPart; on impact Collision_ResolveShipImpact,
  * flag +0x104|=4, sound 0x86.
  */
-#include "common.h"
 
 typedef struct Hull {
     s32 flags;

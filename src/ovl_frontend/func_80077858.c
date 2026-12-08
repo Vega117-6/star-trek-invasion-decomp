@@ -1,8 +1,8 @@
+#include "common.h"
 /** Screen_Options_Handler @ 0x80077858 (FRONTEND.OVL) [confirmed]
  * Handler (desc+0xC) of screen 2 in table 0x80098220: option list 0x80093908; X on entries 0x3B..0x41/0x8B/0xF0
  * writes screens 3..9/11/12/15 into ctx+0x1C; Triangle returns to 0 or 26.
  */
-#include "common.h"
 
 typedef struct Widget {
     u8 pad0[0x14];

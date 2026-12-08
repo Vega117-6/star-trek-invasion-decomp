@@ -1,8 +1,8 @@
+#include "common.h"
 /** ScreenAdjust_InitFrameWidget @ 0x8007E71C (FRONTEND.OVL) [confirmed]
  * Read: Tween_InitGrow(0xC,0x1C), Widget_SetAnchor(2,2), WidgetAnim_Size; frame (widget 100) of the screen
  * adjustment.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

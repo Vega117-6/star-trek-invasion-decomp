@@ -1,8 +1,8 @@
+#include "common.h"
 /** DualKillLimit_Apply @ 0x800807F4 (FRONTEND.OVL) [confirmed]
  * RENAMED (see DualKillLimit_InitCursor): from the chosen entry (list 0x80093C82) writes the value of table
  * 0x80093C8C to option +0x2C.
  */
-#include "common.h"
 
 extern s16 Fx_DrawAttachedGlowPair[];
 

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Fx_DestroySpriteBurst @ 0x80091390 (GAME.OVL) [confirmed]
  * Verified: walks the block chain from +0x54 following +0x6D8 with Mem_Free, then Obj_Destroy; installed in
  * +0x4C by Fx_SpawnSpriteBurst (the DAT_8005904C pointer is not cleared here).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Game_SetPaused @ 0x80026A78 (SLUS_009.24) [confirmed]
  * sets 0x80058DDA=1 (pause, read by Gfx_EndFrame and Fx_DrawSuns) and clears DAT_8005C390 and DAT_8005C408,
  * which are the isbg bytes of the two DRAWENVs (0x8005C378+0x18 and 0x8005C3F0+0x18): the background is no
  * longer cleared; called from Game_PauseMenu and Script_Cmd_SetPaused.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

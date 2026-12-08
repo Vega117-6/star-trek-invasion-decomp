@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_FreeWithData @ 0x8003F774 (SLUS_009.24) [confirmed]
  * Entries 1 and 2 of table 0x8004FA5C: Snd_UnlinkActive, Pool_FreeNoLock of the data node +0x1C and then of the
  * sound.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_SpawnModelBreakup @ 0x80110624 (GAME.OVL) [confirmed]
  * Renamed: the only callers (jal in GAME.OVL) are Asteroid_OnDestroyed (0x800C5C84) and Asteroid_OnHit
  * (0x800C66B0), not ships. Param (pos*, matrix, model index, scale shift, object or NULL, reference pos*).
@@ -11,7 +12,6 @@
  * 0, 0x8011A060 = 1, Fx_SpawnShipExplosion(obj), restore and flash Fx_AddScreenFlash(0x60,0x60,0x60). Finally
  * Snd_PlayExplosion(pos, shift).
  */
-#include "common.h"
 
 typedef struct BreakupPiece {
     s16 m[9];

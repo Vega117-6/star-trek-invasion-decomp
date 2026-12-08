@@ -1,8 +1,8 @@
+#include "common.h"
 /** BorgTube_ActivateElementsInNodes @ 0x800D1D28 (GAME.OVL) [confirmed]
  * For each node in the list scans the element list (node+0x18, next +0x6c) and calls ActivateElement for those
  * without flag 0x40 (or of type 0x800) not already in the 15 slots.
  */
-#include "common.h"
 
 typedef struct BorgTubeElement {
     s32 type;

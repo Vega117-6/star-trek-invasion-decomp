@@ -1,7 +1,7 @@
+#include "common.h"
 /** Snd_VoiceFreeUnlink @ 0x8003F090 (SLUS_009.24) [confirmed]
  * Read: removes a descriptor from the free list, updating head/tail.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

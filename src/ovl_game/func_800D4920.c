@@ -1,8 +1,8 @@
+#include "common.h"
 /** BorgTube_UpdatePlayerNode @ 0x800D4920 (GAME.OVL) [confirmed]
  * Writes tube+0x5a: if -1 tries the initial nodes +0x54/+0x56 with Model_IsPointInNodeBox, otherwise neighboring
  * nodes (depth 1) without flags 0x30, the nearest to player 0 (80115ed4+0x14); callers Borg_UpdateState1..8
  */
-#include "common.h"
 
 typedef struct BorgTubeSegment {
     s32 flags;

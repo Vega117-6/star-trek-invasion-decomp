@@ -1,7 +1,7 @@
+#include "common.h"
 /** Voice_Reset @ 0x80033FD0 (SLUS_009.24) [confirmed]
  * Read: zeroes the voice queue counters (0x8006661C..28). Called from Game_Main and Voice_Stop.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Databank_UpdateAutoRotation @ 0x8008E5A0 (FRONTEND.OVL) [confirmed]
  * Advances the angle 0x800AF670 by 0x800AFAC0 and rebuilds the model matrix 0x800AFAD8 (order depends on the
  * flag of entry 0x80098934)
  */
-#include "common.h"
 
 void Math_SetIdentityMatrix(void *);
 void Math_RotateMatrixY(void *, void *, s32);

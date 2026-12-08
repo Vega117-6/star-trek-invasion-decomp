@@ -1,8 +1,8 @@
+#include "common.h"
 /** DualAiMenu_StepBack1 @ 0x80081558 (FRONTEND.OVL) [guessed]
  * RENAMED from StepAnimB: reverse step of DualAiMenu_StepForward1, called by the handler when the state drops to
  * 2.
  */
-#include "common.h"
 
 typedef struct DualSub {
     s32 unk0;

@@ -1,10 +1,10 @@
+#include "common.h"
 /** Shield_UpdateDomeAndDrawHits @ 0x800ED690 (GAME.OVL) [confirmed]
  * With dome 8011e544 active it keeps list 2 objects and player 80115ed4 on their own side (flag +0x100 0x2000000
  * inside, 0x40000 outside; zeroes velocity +0x2c..+0x34/+0xac..+0xb4; pushes the player back with
  * Ship_ApplyImpactSpin and sparks; event 0x2f); in any case then 80118fb0+=0x40, calls 80113ae0 (hit drawing,
  * named Shield_DrawHits) and Shield_UpdateDomeFx; from Game_Main.
  */
-#include "common.h"
 
 typedef struct Parent { u8 pad[0x50]; s32 id; } Parent;
 typedef struct Obj Obj;

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Frontend_ReadMenuInput @ 0x80076990 (FRONTEND.OVL) [confirmed]
  * Combines the buttons of the two pads (0x80056BC0/0x80056BC4) with the ctx mask 0x800AAA88; if no button for
  * 0x708 frames returns 0x2000200 (inactivity bit used by the main menu for the demo)
  */
-#include "common.h"
 
 void Frontend_UpdatePads(void *);
 extern s32 D_80056BA4;

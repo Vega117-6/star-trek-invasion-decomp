@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_Cmd_InitBorgLevel @ 0x800A32D4 (GAME.OVL) [confirmed]
  * Cmd 62, 0 args: calls Borg_InitLevel (0x800d3690). 1 use (MISS13 CreatedObjects), together with cmd 83.
  */
-#include "common.h"
 
 /* identical to CdMix (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

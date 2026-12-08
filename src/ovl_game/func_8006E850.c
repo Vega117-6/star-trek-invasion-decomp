@@ -1,8 +1,8 @@
+#include "common.h"
 /** Game_SetupSplitViewport @ 0x8006E850 (GAME.OVL) [confirmed]
  * For viewport 1 sets 80058dcc=1, 80058c9c=0x8011a134 and camera P2 (Cam_Update); computes origin 0x8011a160/62
  * and half-screen size per 0x8005bd64, SetDefDrawEnv and AddPrim of the drawenv in OT+0x3078; caller Game_Main
  */
-#include "common.h"
 
 typedef struct ViewDef {
     u16 w;

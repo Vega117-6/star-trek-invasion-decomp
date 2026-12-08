@@ -1,8 +1,8 @@
+#include "common.h"
 /** Xa_FadeTo @ 0x80041394 (SLUS_009.24) [confirmed]
  * Read: resolves the handle and, for requests of type >1 not finished, writes target level +5 (cap 0x7F) and
  * step +7 (minimum 1). No direct caller found (probably indirect).
  */
-#include "common.h"
 
 typedef struct XaCh { u8 pad0[5]; u8 vol; u8 pad6; u8 step; } XaCh;
 typedef struct XaVoice { u8 pad0[8]; u8 state8; volatile u8 flags9; u8 pad[6]; XaCh *ch; } XaVoice;

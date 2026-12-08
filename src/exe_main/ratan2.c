@@ -1,8 +1,8 @@
+#include "common.h"
 /** ratan2 @ 0x8004A410 (SLUS_009.24) [confirmed]
  * classic libgte ratan2(y,x): absolute values, ratio <<10 (division with trap for zero divisor) and table
  * lookup; ~20 callers (Ai_, Proj_, Reticle_) for 12-bit angles.
  */
-#include "common.h"
 
 extern s16 D_80055B70[];
 s32 ratan2(s32 y, s32 x) {

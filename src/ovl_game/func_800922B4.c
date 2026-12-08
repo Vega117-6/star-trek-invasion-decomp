@@ -1,10 +1,10 @@
+#include "common.h"
 /** Fx_InitShockwaveParticle @ 0x800922B4 (GAME.OVL) [confirmed]
  * Verified: particle of 0x24 bytes: position = ship (+0x14..), velocity +0x10/+0x14/+0x18 from rotated vector
  * (random Y rotation 0..0xFFF of ship matrix, then X Rand(-param_4,param_4)) for amplitude
  * Math_RandRangeSigned(14000,24000)>>12, color +0xC = (param_3 & 0xFFFFFF)|0x52000000, short life +0x20 =
  * (rand&0x3F)+0x3C = 60..123. Only for non-'d' ships. Called by Fx_UpdateShockwave.
  */
-#include "common.h"
 
 typedef struct { s32 x, y, z; } Vec3;
 typedef struct { Vec3 pos; s32 color; s32 vx, vy, vz; s32 pad1C; s16 life; } ShockParticle;

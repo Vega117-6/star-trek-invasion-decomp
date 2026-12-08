@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_UpdateNearbyEngines @ 0x800CBE4C (GAME.OVL) [confirmed]
  * Read in part: for nearby ships updates pitch (Snd_SetPitch) and 3D position (Snd_SetVoice3D) of the engine
  * loops with Math_DotProduct/Math_NormalizeVector.
  */
-#include "common.h"
 
 typedef struct EngineObj {
     s32 id;

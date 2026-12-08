@@ -1,7 +1,7 @@
+#include "common.h"
 /** AudioMenu_InitMusicBar @ 0x8007B160 (FRONTEND.OVL) [confirmed]
  * Init of widget 94: like 0x8007B0C4 but with options+0x0C (music volume) / 0x7FFF.
  */
-#include "common.h"
 
 typedef struct {
     s32 pad0;
@@ -44,18 +44,7 @@ typedef struct {
 
 void Tween_InitFadeIn(void *data, s32 frames, s32 delay);
 
-void AudioMenu_InitSfxBar(Screen *screen, void *menu, MenuItem *item) {
-    BarData *d;
-    s16 width;
-
-    item->widget->depth = 16000;
-    d = item->widget->data;
-    width = screen->layout->barWidth - 1;
-    d->width = width;
-    d->fill = width - screen->audio->sfxVolume * width / 16383;
-    Tween_InitFadeIn(d, 4, 0);
-    d->state = 0;
-}
+void AudioMenu_InitSfxBar(Screen *screen, void *menu, MenuItem *item);
 
 void AudioMenu_InitMusicBar(Screen *screen, void *menu, MenuItem *item) {
     BarData *d;

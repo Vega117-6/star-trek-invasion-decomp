@@ -1,9 +1,9 @@
+#include "common.h"
 /** Gfx_StartLightTransition @ 0x800928C4 (GAME.OVL) [confirmed]
  * Only caller Script_Cmd_LightTransition 800a3c08: Obj_Create with update +0x48, duration +0x74 (min 1), light
  * +0x78, direction from/to in +0x54..+0x5c with step +0x64..+0x6c, 8-bit RGB color in 12.12 at +0x7c..+0x84 with
  * step +0x88..+0x90.
  */
-#include "common.h"
 
 typedef struct LightTransition {
     u8 pad0[0x48];

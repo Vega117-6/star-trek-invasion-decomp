@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Cmd_MissionFail @ 0x800A07A4 (GAME.OVL) [confirmed]
  * Command 6 (1 arg): arg0 ? Mission_Fail(5) : Mission_Fail(4) (0 x54 uses, 1 x9: total 64/29 files); first
  * unpauses and closes the countdown 80058cb8. Does nothing if 80058dce (mission over) is already set. Outcome
  * codes in docs/missions.md 4.1.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

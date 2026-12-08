@@ -1,8 +1,8 @@
+#include "common.h"
 /** MissionSelect_Open @ 0x8008A6F4 (FRONTEND.OVL) [confirmed]
  * Entry of screen 1: saves 3 texture pages in VRAM (Vram_SaveTexturePage 0xD/0x1B/0xC), Trk_Parse of the four
  * models, colors and initial state; if cheats are active (0x8005BD8C) unlocks everything (0x8005BD68=0x3FFFFFFF)
  */
-#include "common.h"
 
 extern s32 D_80056AA4;
 extern s32 D_8005BD68[];

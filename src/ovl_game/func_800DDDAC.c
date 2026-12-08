@@ -1,9 +1,9 @@
+#include "common.h"
 /** Gate_GetSideOfObject @ 0x800DDDAC (GAME.OVL) [confirmed]
  * Returns 0 if the distance gate-object exceeds 0x11F8 scaled by the gate's +0xD, otherwise projects (gate -
  * object) with ApplyTransposeMatrixLV on the gate's matrix +0x10C: 2 if local z <= 0, 1 if > 0; only caller
  * Gate_SetCurrent (and callback 800DDE74).
  */
-#include "common.h"
 
 typedef struct GateObj {
     u8 pad00[0x0D];

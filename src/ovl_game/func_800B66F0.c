@@ -1,7 +1,7 @@
+#include "common.h"
 /** Game_StopMovie @ 0x800B66F0 (GAME.OVL) [confirmed]
  * One-line wrapper of Movie_Stop 80041f84; callers Game_StopMediaStreams and Mission_FailFriendlyFire.
  */
-#include "common.h"
 
 /* identical to CdFlush (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

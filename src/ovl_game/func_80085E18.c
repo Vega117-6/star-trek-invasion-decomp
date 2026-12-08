@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_InitSeamCrawler @ 0x80085E18 (GAME.OVL) [confirmed]
  * Verified: fills a cursor of 0x24 bytes (18 shorts): pos [0..2] = vertex param_4, target [3..5] = next vertex
  * (param_5==0 forward with wrap to 0, otherwise backward with wrap to n-1), polyline pointer [6..7], ship
@@ -5,7 +6,6 @@
  * [0xe]=accumulated width, [0xf]=start index, [0x10]=direction; polyline: +0 count, +4 SVECTOR vertices of 8
  * bytes. Called twice (forward and backward) by Fx_AddWreckSeam on entry offsets +4 and +0x28
  */
-#include "common.h"
 
 typedef struct SeamEntry {
     u16 a;

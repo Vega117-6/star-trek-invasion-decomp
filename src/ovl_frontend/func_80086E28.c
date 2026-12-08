@@ -1,8 +1,8 @@
+#include "common.h"
 /** MemCard_BuildSaveHeader @ 0x80086E28 (FRONTEND.OVL) [confirmed]
  * Prepares the save buffer 0x800AB918 with checksum, file name 'BASLUS-00924STARTREK'+'%.2d', header 'SC' 0x11
  * with icon (0x80094E28) and title 'Star Trek Invasion' in Shift-JIS, play time 0x8005BCF0 in h/m/s
  */
-#include "common.h"
 
 typedef struct { char b[32]; } B32;
 typedef struct { char b[64]; } B64;

@@ -1,10 +1,10 @@
+#include "common.h"
 /** Ai_IsPlacedObjectAlive @ 0x800A0414 (GAME.OVL) [confirmed]
  * Renamed (ex IsOrderTargetAlive): the argument is always a placed object of the .DSM (0x24 bytes, +0x1C =
  * entity, +0x20 bit 0 = not created/destroyed), i.e. the slot+4 recipient of the order or an arg1/arg2 object,
  * not the order target. Returns 1 if the entity exists, the bit is off and obj+0xC != 0. Used by all order
  * handlers, Ai_PushOrder, Ai_InitPathFollow.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

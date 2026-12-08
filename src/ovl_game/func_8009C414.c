@@ -1,3 +1,4 @@
+#include "common.h"
 /** Cutscene_Update @ 0x8009C414 (GAME.OVL) [confirmed]
  * Called by Game_Main before Cam_Update. Skip icon (482,162); position: path = Path_EvalAtFraction(seg, elapsed,
  * segment duration) (+ anchor offset), fixed camera = entity or record pos; destroyed entity (+0xC==0) or modes
@@ -6,7 +7,6 @@
  * CameraReached still on the arrival object = twice on the last segment; then Cutscene_End or Cutscene_Start
  * from the queue). docs/cutscenes.md 3.3-3.7
  */
-#include "common.h"
 
 #define F(p, t, o) (*(t *)((u8 *)(p) + (o)))
 

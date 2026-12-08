@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_Op_Sub @ 0x8009DC44 (GAME.OVL) [confirmed]
  * Opcode 28: a - b.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

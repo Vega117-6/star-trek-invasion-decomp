@@ -1,8 +1,8 @@
+#include "common.h"
 /** BorgTube_UnlinkElement @ 0x800D1154 (GAME.OVL) [confirmed]
  * Removes the element from its node's list (+0x58): updates the head node+0x18 or the links +0x6c/+0x70 of the
  * neighbor; callers RemoveActiveElement and UpdateElementNode.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ship_SpawnDebrisPieces @ 0x80089250 (GAME.OVL) [confirmed]
  * Read: two passes (iVar6=0,1) over nodes 8005c9c4+type (stride 0x3c): Obj_Create class 1 with speed 600 or
  * 0x960 (>>8), Debris_UpdateDrift in +0x48 and Debris_ExplodeChunk in +0x50, flag +0xfc|=0x10000; pool limit
  * DAT_80065fa4.
  */
-#include "common.h"
 
 typedef struct DebrisPoint {
     s32 pad0;

@@ -1,10 +1,10 @@
+#include "common.h"
 /** Proj_UpdateClass5 @ 0x800729B0 (GAME.OVL) [confirmed]
  * Scans the class 5 list (g8011a4b0): culling on the camera frustum (DAT_80058c98+8..0x10, +0xa6, +0x5c/62/68),
  * projects 6 SVECTOR vertices of descriptor +0x6c with rtpt, u8 color in r2[6] scaled by lifetime<16, draws 8
  * triangles with Gfx_AddPrimLen and a quad with Fx_DrawScreenLineQuad; also (DAT_80058dcc==0) lifetime +6--
  * (Proj_Kill at 0) and pos += +0x44..4c: not just drawing.
  */
-#include "common.h"
 
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;
 typedef struct { s32 vx, vy, vz, pad; } VECTOR;

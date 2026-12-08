@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_UpdateFlyStraight @ 0x800A98B0 (GAME.OVL) [confirmed]
  * Counts obj+0x54 down to zero, then reduces ext+0x2C by obj+0x58 to 0, and advances obj+0x14..0x1C along the
  * local axis by ext+0x2C>>8. No turning.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

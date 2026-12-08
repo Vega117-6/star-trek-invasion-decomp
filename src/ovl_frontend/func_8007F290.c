@@ -1,7 +1,7 @@
+#include "common.h"
 /** ModelScreen_InitTitleWidget @ 0x8007F290 (FRONTEND.OVL) [confirmed]
  * Read: Tween_InitSlideFromTop(10,0x2D) + highlight + WidgetAnim_Position; title (widget 163).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

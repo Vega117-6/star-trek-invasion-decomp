@@ -1,7 +1,7 @@
+#include "common.h"
 /** MemCardExist @ 0x80091794 (FRONTEND.OVL) [confirmed]
  * PsyQ libmcrd: starts the presence test on the channel; string 'Access Denied. : event multiple open'
  */
-#include "common.h"
 
 typedef struct McEvent { s32 busy; s32 result; s32 step; s32 chan; } McEvent;
 extern char D_80075D74[];

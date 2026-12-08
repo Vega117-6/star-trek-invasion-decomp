@@ -1,9 +1,9 @@
+#include "common.h"
 /** Trk_ReadPrimAnims @ 0x8002B8C4 (SLUS_009.24) [confirmed]
  * Read: for each slot animation (short count at slot+0x38 of 0x8005C9B8, stride 100) allocates elements of 0x24
  * with a pointer to a primitive field chosen by type 0-5 (mesh lists +0x1C..+0x30, strides
  * 0x18/0x1C/0x24/0x2C/0x3C/0x48), plus 8 alternative values. Only caller: Trk_Parse.
  */
-#include "common.h"
 
 typedef struct {
     s16 node;

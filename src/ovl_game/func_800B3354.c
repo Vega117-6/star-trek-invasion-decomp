@@ -1,3 +1,4 @@
+#include "common.h"
 /** Weapon_FireProjectilePrimary @ 0x800B3354 (GAME.OVL) [confirmed]
  * Fire handler (+0) assigned by Weapon_BuildPrimaryList to slots PRESSOR BEAM, TYPE-10 PHASER, PULSE PHASER,
  * ENHANCED PULSE PHASER, POLARON BEAM, CHARGED POLARON BEAM, ENHANCED POLARON BEAM, DISRUPTOR, PULSE DISRUPTOR,
@@ -5,7 +6,6 @@
  * calls Projectile_SpawnFromTemplate (0x800B3618) and Fx_SpawnMuzzleFlash; id 0xC with ship+0x104&0x20 diverts
  * to Weapon_FireSpreadVolley; WeaponType_CanFire for non-player ships; alternates slot+0xC.
  */
-#include "common.h"
 
 typedef struct { s32 x, y, z, pad; } Vec;
 typedef struct { s16 vx, vy, vz, pad; } SVec;

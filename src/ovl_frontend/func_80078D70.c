@@ -1,8 +1,8 @@
+#include "common.h"
 /** WidgetAnim_PositionSelectable @ 0x80078D70 (FRONTEND.OVL) [confirmed]
  * Tween_ApplyPosition, then Tween_PingPongBrightness if the object is the selected entry (desc+0x10), otherwise
  * Tween_FadeToDim: animation of the menu entries that slide in.
  */
-#include "common.h"
 
 s32 Tween_ApplyPosition(s32, void *);
 void Tween_FadeToDim(s32, void *);

@@ -1,10 +1,10 @@
+#include "common.h"
 /** Collision_ShipVsShipPart @ 0x800B8DE8 (GAME.OVL) [confirmed]
  * If the part (param_3) has flag +0x34&8 exits with 0; without mesh (**(short**)(p3+0x30)==0) or with ship flag
  * +0x100&0x1000 uses a sphere of radius max(+0xf8 of both ships) and Math_ApproxDistance3; otherwise for each
  * probe point (g8011d8a4 for player 0 80115ed4, g8011d8a8 for player 2, step 0x10, count g8011d808) calls
  * Collision_SegmentVsPartMesh; caller Collision_ShipVsShip.
  */
-#include "common.h"
 
 typedef struct Vec { s32 x, y, z, pad; } Vec;
 typedef struct PartDef { s16 kind; } PartDef;

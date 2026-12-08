@@ -1,8 +1,8 @@
+#include "common.h"
 /** Beam_SetTargetPoint @ 0x800ED1FC (GAME.OVL) [confirmed]
  * Copies the 4-word vector param_2 into +0x50..0x5C and sets flag +8 |= 4; callers Borg_UpdateLinkBeams,
  * Borg_UpdateSweepBeams, BorgTube_*, Carrier_UpdateBayBeam.
  */
-#include "common.h"
 
 typedef struct { s32 x, y, z, w; } Vec4;
 typedef struct Beam {

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Weapon_DropFarthestTarget @ 0x800FBC94 (GAME.OVL) [confirmed]
  * Read: finds the pair (ptr,dist) with maximum distance in an array of param_2 pairs of 8 bytes, replaces it
  * with the last one and returns param_2-1; loop in Weapon_SplitClusterMissile up to 5 targets.
  */
-#include "common.h"
 
 typedef struct TargetEntry {
     s32 id;

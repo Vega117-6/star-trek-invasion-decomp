@@ -1,9 +1,9 @@
+#include "common.h"
 /** Beam_CreatePressorBeam @ 0x800EC078 (GAME.OVL) [confirmed]
  * Creates (one per owner) a type 1 beam with Beam_Alloc(owner,1,weapon index 0=PRESSOR BEAM), flag |0x43, matrix
  * 8005BDC4+vp*0xE0, muzzle point from Ship_GetHardpointPos, key *(+0xA8)&+0xAC, random oscillations
  * +0xB4..+0xBF; only caller Weapon_FireChargedPressorBeam.
  */
-#include "common.h"
 
 typedef struct Beam {
     u8 pad0[8];

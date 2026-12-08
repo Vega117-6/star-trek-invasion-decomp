@@ -1,8 +1,8 @@
+#include "common.h"
 /** Math_ScaleVectorMulDiv @ 0x8007FAF4 (GAME.OVL) [confirmed]
  * v = (((v*param_2)>>12)*param_3)/param_4 for the three components (division-by-zero trap), then multiplied by
  * param_5 if !=1; in Path_BuildSplineControls with factors 10 and -10 for the tangents.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

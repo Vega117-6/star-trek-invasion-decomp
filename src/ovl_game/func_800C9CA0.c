@@ -1,7 +1,7 @@
+#include "common.h"
 /** Versus_IsSpawnPointBlocked @ 0x800C9CA0 (GAME.OVL) [confirmed]
  * Read: scans the ship list 1 and returns 1 if another ship with flag 4 is within radius(+0xF8)*9/8.
  */
-#include "common.h"
 
 typedef struct Entity {
     u8 pad00[0xC];

@@ -1,7 +1,7 @@
+#include "common.h"
 /** Snd_ServiceUpdates @ 0x8003EF24 (SLUS_009.24) [confirmed]
  * Read: for sounds with flags 0x3FC calls the callback +0x18 and clears the flags. Called from the vsync ticks.
  */
-#include "common.h"
 
 typedef struct SndNode SndNode;
 

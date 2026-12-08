@@ -1,10 +1,10 @@
+#include "common.h"
 /** Hud_SelectLayout @ 0x800EF504 (GAME.OVL) [confirmed]
  * Layout index in table 80119260 (stride 0x20): 7 if 80058DCA==2 (also looks up Hud_FindShipInfo for the two
  * names), 4 if the ship byte +0x2D==1, 3 if category +10==0xD (turret), otherwise 1 if the name contains '2' and
  * 2 if it contains '3' (0 default); saves entry in 8011E5E4 and color in 8011E5F4 (+0x303030 if 8011E56A==0);
  * caller Mission_PostLoadInit.
  */
-#include "common.h"
 
 typedef struct HudEntry {
     u8 pad0[4];

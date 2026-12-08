@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_InitHandlerTables @ 0x8009F194 (GAME.OVL) [confirmed]
  * Called by Script_Init (jal 8009ef88): 8011c254=0x801162ac (native commands, entries {handler,argc}) and
  * 8011c2cc=0x801166bc (AI orders); 8011c24c/8011c2c8 = entry count via Script_CountHandlerEntries (129 commands,
  * 67 orders).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

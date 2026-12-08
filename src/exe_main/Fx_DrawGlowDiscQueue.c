@@ -1,9 +1,9 @@
+#include "common.h"
 /** Fx_DrawGlowDiscQueue @ 0x800338E4 (SLUS_009.24) [confirmed]
  * Verified: if 0x80056B84!=0 zeroes translation (0x8005B414..1C), SetRotMatrix/SetTransMatrix(0x8005B400), calls
  * Fx_DrawSpriteList(0x80056B80, count, cam+8, 0x8005C370) and zeroes the count (the queue lasts one frame).
  * Called from Game_Main. Renamed together with Fx_AddSprite.
  */
-#include "common.h"
 
 typedef struct { s32 vx, vy, vz; } SVEC3;
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;
@@ -53,23 +53,6 @@ void Fx_DrawGlowDiscQueue(void) {
     }
 }
 
-void Voice_Queue(s32 id) {
-    if (D_80066608.busy == 0 && D_80066608.count < 5) {
-        D_80066608.queue[D_80066608.writeIndex] = id;
-        if (++D_80066608.writeIndex >= 5) {
-            D_80066608.writeIndex = 0;
-        }
-        D_80066608.count++;
-    }
-}
+void Voice_Queue(s32 id);
 
-s32 Obj_GetDistance(Obj *a, Obj *b) {
-    s32 dx;
-    s32 dy;
-    s32 dz;
-
-    dx = b->pos.vx - a->pos.vx;
-    dy = b->pos.vy - a->pos.vy;
-    dz = b->pos.vz - a->pos.vz;
-    return Math_ApproxDistance3(dx, dy, dz);
-}
+s32 Obj_GetDistance(Obj *a, Obj *b);

@@ -1,7 +1,7 @@
+#include "common.h"
 /** Fx_FreeWarpGateBuffers @ 0x800F9794 (GAME.OVL) [confirmed]
  * Callback +0x4C of Fx_CreateWarpGate. Frees the buffers at the pointers 0x8011E7F8, 0x8011E7FC and 0x8011E800.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

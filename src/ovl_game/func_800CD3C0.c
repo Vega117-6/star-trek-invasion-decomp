@@ -1,9 +1,9 @@
+#include "common.h"
 /** BorgTube_GetNodeBoundingSphere @ 0x800CD3C0 (GAME.OVL) [confirmed]
  * From the node's collision record (+2 radius, +4/+6/+8 center) and the ship scale obj+0xD computes radius and
  * center, rotated with matrix obj+0x10c and translated to the position; sole caller 800cdb40, which passes nodes
  * of 0x30 bytes of the model: Part was a node of the tube.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

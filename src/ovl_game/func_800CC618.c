@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_PlayAtPosition @ 0x800CC618 (GAME.OVL) [confirmed]
  * Read: if the source is within 150000 calls Snd_Play(id,0xF) and positions it with Snd_SetVoice3D(...,8000); if
  * Snd_Play fails sets 0x80117034; many callers (collisions, beams, borg).
  */
-#include "common.h"
 
 s32 Snd_GetListenerDistance(s32 listener, s32 *out);
 s32 Snd_Play(s32 sound, s32 volume);

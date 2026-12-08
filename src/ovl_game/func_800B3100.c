@@ -1,8 +1,8 @@
+#include "common.h"
 /** Weapon_FireCompressionPhaser @ 0x800B3100 (GAME.OVL) [confirmed]
  * Fire handler assigned to slot 'COMPRESSION PHASER' by Weapon_BuildPrimaryList 0x8007c24c: Beam_Alloc beam with
  * colour scaled by Color_ScaleByIntensity.
  */
-#include "common.h"
 
 typedef struct Vec3 { s32 x, y, z; } Vec3;
 typedef struct PlayerSlot { u8 pad[448]; } PlayerSlot;

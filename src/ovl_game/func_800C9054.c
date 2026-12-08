@@ -1,8 +1,8 @@
+#include "common.h"
 /** Versus_UpdateRoundTimer @ 0x800C9054 (GAME.OVL) [confirmed]
  * Read: draws the countdown 0x8011DAE6/30, entry 0x36A at 300 frames, Versus_DrawScore; at zero calls
  * Versus_EndRound(1) (tie on time); increments the alive-time counters (0x8005BE58/0x8005C018).
  */
-#include "common.h"
 
 typedef struct Ship {
     u8 pad[0x3C];

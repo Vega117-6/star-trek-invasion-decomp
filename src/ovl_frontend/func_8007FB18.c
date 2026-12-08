@@ -1,8 +1,8 @@
+#include "common.h"
 /** DualRounds_InitTitleWidget @ 0x8007FB18 (FRONTEND.OVL) [guessed]
  * RENAMED (see DualRounds_InitCursor): Tween_InitSlideFromLeft(8,0) + highlight + WidgetAnim_Position; title
  * (widget 279).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

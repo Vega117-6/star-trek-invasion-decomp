@@ -1,9 +1,9 @@
+#include "common.h"
 /** BorgTube_CollideNodeWithProjectiles @ 0x800CDB40 (GAME.OVL) [confirmed]
  * For tube node param_3: sphere with minimum radius 0x708 (+200 if box), scans the projectile list (link +0x68,
  * skips those with owner +0x100&0x2000) and list 2 objects (link +0x138); a hit projectile is pushed back with
  * SparkBurst + ImpactFlash + Proj_Kill, a list 2 object receives callback +0x50 and +0x58=-1.
  */
-#include "common.h"
 
 typedef struct Body {
     u8 pad00[0xC];

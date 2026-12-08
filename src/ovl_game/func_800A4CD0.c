@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Cmd_ReduceFxPools @ 0x800A4CD0 (GAME.OVL) [hot]
  * Before start (0x80059056=0) it reduces sparks, particles and light discs if their respective arguments are 0.
  * Reduces projectiles if the fourth argument is non-zero. Observed with the original scripts of MISS2 and MISS5,
  * with capacities 132/51/70/(170 or 102).
  */
-#include "common.h"
 
 extern s16 D_80059056;
 extern s16 D_8005905A[];

@@ -1,7 +1,7 @@
+#include "common.h"
 /** StartPAD @ 0x80043B3C (SLUS_009.24) [guessed]
  * StartPAD2, ChangeClearPAD(0), Lib_PadKernelJump1, returns 1: libapi wrapper of StartPAD.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

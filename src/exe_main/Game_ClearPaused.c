@@ -1,9 +1,9 @@
+#include "common.h"
 /** Game_ClearPaused @ 0x80026A9C (SLUS_009.24) [confirmed]
  * inverse of Game_SetPaused: 0x80058DDA=0 and isbg=1 on the two DRAWENVs (0x8005C390 and 0x8005C408, as in
  * Gfx_InitDoubleBuffer); called from Game_PauseMenu, Mission_Complete, Script_Cmd_MissionFail,
  * Script_Cmd_SetPaused.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

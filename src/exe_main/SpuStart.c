@@ -1,7 +1,7 @@
+#include "common.h"
 /** SpuStart @ 0x8004E528 (SLUS_009.24) [confirmed]
  * Once only: _SpuDataCallback + OpenEvent(0xF0000009,0x20,0x2000) + EnableEvent
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

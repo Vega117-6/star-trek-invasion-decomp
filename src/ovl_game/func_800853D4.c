@@ -1,8 +1,8 @@
+#include "common.h"
 /** Hud_DrawShipNameLabel @ 0x800853D4 (GAME.OVL) [confirmed]
  * Cam_ProjectObjectToScreen: if visible ext+0x14b rises up to 0x20, otherwise falls (alpha=*0xff>>5), font 0x72
  * and Text_Draw of the class name (*(ext+0x50)+4) at (x, y+6); called by Player_Update.
  */
-#include "common.h"
 
 typedef struct {
     s16 x;

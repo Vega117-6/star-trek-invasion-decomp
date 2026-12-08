@@ -1,7 +1,7 @@
+#include "common.h"
 /** DualBlastUnits_Close @ 0x8007FE88 (FRONTEND.OVL) [guessed]
  * RENAMED (see DualBlastUnits_Apply): exit animation of widgets 0x113-0x115 of screen 18.
  */
-#include "common.h"
 
 typedef struct DualSub {
     s32 unk0;

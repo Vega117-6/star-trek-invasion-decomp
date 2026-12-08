@@ -1,7 +1,7 @@
+#include "common.h"
 /** _spu_FsetDelayW @ 0x8004E368 (SLUS_009.24) [confirmed]
  * Read: SPU_DELAY = (x & 0xF0FFFFFF) | 0x20000000 (write delay).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

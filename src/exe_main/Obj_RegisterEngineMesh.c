@@ -1,9 +1,9 @@
+#include "common.h"
 /** Obj_RegisterEngineMesh @ 0x80038B84 (SLUS_009.24) [confirmed]
  * If the type (0x8005C9B0+type*100) has flag 0x800 and obj+0 is non-null, puts the object in 0x80066988 (max
  * 0x28) and sets the 6 band intensities +8..+0x12 (4000 if +0x6E==0, otherwise 0) and the targets +0x18..+0x22.
  * Called from Ship_Create.
  */
-#include "common.h"
 
 void Obj_UnregisterEngineMesh(void);
 s32 D_80056A80;

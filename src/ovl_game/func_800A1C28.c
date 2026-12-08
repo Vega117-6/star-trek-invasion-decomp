@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Cmd_TeleportTo @ 0x800A1C28 (GAME.OVL) [confirmed]
  * Command 24 (2 args): if arg0 is alive, copies position and orientation of arg1 (from the entity if created,
  * otherwise from the placed values +8/+0x14), zeroes speed (+0x28/+0x2c) and +0xf4; if player (flag 0x60000)
  * Player_ResetThrust and realigns 0x8005b580. 600 uses/38 files.
  */
-#include "common.h"
 
 typedef struct Ship {
     struct Ship *link;

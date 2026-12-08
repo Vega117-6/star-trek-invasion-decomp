@@ -1,10 +1,10 @@
+#include "common.h"
 /** Cam_Update @ 0x8001E14C (SLUS_009.24) [confirmed]
  * camera of 0xB0 bytes (+0 target, +4 owner, +8 pos, +0x38 offset, +0x48 up, +0x58 matrix, +0x98 mode, +0xA6
  * octant mask, +0xA8 H, +0xAA/+0xAC target/current zoom, -100 per frame): modes 0/7 copy the matrix from
  * 0x8005BDA8/0x8005BF68; 1 damped follow (+0x9E, step +0xA2); 2/3 aim; view matrix 0x8005B400 with x*8/5 if
  * width 0x200 and y*0x100/0xF0 if PAL; '<<<' is a false positive.
  */
-#include "common.h"
 
 typedef struct { s16 m[3][3]; s16 pad; s32 t[3]; } MATRIX;
 typedef struct { s32 vx, vy, vz, pad; } VECTOR;

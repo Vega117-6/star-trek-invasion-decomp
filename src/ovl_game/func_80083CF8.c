@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_StartAvoidance @ 0x80083CF8 (GAME.OVL) [confirmed]
  * obj+0x100 |= 4, ext+0x146 = 0 (timeout counter), ext+0xDA = duration param_3, ext+0x150 = obstacle. Read by
  * Ai_MoveShip (turns off at 0x1C2 frames or <0x5DC from the point) and Ai_SteerTowards (turns toward ext+0x128).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

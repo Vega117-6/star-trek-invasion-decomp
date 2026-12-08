@@ -1,8 +1,8 @@
+#include "common.h"
 /** Frontend_SwapDrawEnv @ 0x80076538 (FRONTEND.OVL) [confirmed]
  * Read: toggles ctx+0x4C (double buffer), SetDefDrawEnv 512x512 with isbg=1 and black background,
  * Gfx_SubmitFrame and Gfx_WaitIdle; called from Frontend_Main.
  */
-#include "common.h"
 
 extern s32 D_800569B0;
 

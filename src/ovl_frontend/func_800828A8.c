@@ -1,8 +1,8 @@
+#include "common.h"
 /** DualVessel_Open @ 0x800828A8 (FRONTEND.OVL) [confirmed]
  * Allocates 0x150 bytes, sets GTE lights and loads with Trk_LoadByIndex the 3 models of table 0x80093CF8 for
  * both players, positions the cursor on the ships of options +0x14/+0x18
  */
-#include "common.h"
 
 typedef struct VesselSlot {
     s32 trk;

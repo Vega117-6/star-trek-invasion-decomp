@@ -1,8 +1,8 @@
+#include "common.h"
 /** Cd_Pause @ 0x8003FF84 (SLUS_009.24) [confirmed]
  * Read: Cd_AbortCurrent, then state 4 (suspended) on the head request. Called from Game_PauseMenu and from
  * saving.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

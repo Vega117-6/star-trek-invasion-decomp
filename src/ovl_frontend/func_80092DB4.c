@@ -1,7 +1,7 @@
+#include "common.h"
 /** MemCardFormat @ 0x80092DB4 (FRONTEND.OVL) [confirmed]
  * PsyQ libmcrd: format('bu00:') and result conversion
  */
-#include "common.h"
 
 typedef struct { s32 busy; s32 a; s32 b; s32 chan; } McrdState3;
 extern void Lib_McrdClearEvents(void);

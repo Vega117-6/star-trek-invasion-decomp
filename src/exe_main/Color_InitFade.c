@@ -1,8 +1,8 @@
+#include "common.h"
 /** Color_InitFade @ 0x800288B0 (SLUS_009.24) [confirmed]
  * from two 24-bit RGB colours and a number of steps, computes the initial 8.8 value and the per-component
  * increment in the structure param_1 (+0..+8 values, +0xC..+0x10 steps, +0x12 counter).
  */
-#include "common.h"
 
 typedef struct ColorFade {
     s32 red; s32 green; s32 blue;

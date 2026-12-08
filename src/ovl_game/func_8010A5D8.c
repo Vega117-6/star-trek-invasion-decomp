@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_SpawnExplosionAt @ 0x8010A5D8 (GAME.OVL) [confirmed]
  * Param (obj or NULL, pos int*, scale short). Variant of Fx_SpawnShipExplosion with explicit position: if
  * DAT_80059068 < 0x51 generates only 1 explosion (loop runs once) in one slot of 0x80121174: life 0x1E, mode
@@ -8,7 +9,6 @@
  * register, not verified). 11 callers, including Ship_ApplyDamage (scale -3 and -2), Fx_SpawnShipBreakup,
  * Asteroid_CollideProjectiles, Borg_UpdateCoreExplosions, Player_UpdateDeathSequence.
  */
-#include "common.h"
 
 typedef struct { s32 v[4]; } V4;
 typedef struct { s32 v[8]; } M8;

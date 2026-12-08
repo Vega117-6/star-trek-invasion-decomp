@@ -1,9 +1,9 @@
+#include "common.h"
 /** DualTimeLimit_InitCursor @ 0x8007F468 (FRONTEND.OVL) [confirmed]
  * Read: searches table 0x80093C64 (60,90,120,0) for the value equal to option +0x20 (0x8005BD3C) and positions
  * the cursor; Versus_Init multiplies it by 30 (0x8011DAEC), i.e. seconds per round at 30 frames/s;
  * Versus_UpdateRoundTimer counts it down and ends the round at zero.
  */
-#include "common.h"
 
 extern s8 D_80093C64[];
 extern s8 D_80093C65;

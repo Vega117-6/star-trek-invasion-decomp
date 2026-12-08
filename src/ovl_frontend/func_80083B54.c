@@ -1,7 +1,7 @@
+#include "common.h"
 /** PadConfig_InitPulseWidget @ 0x80083B54 (FRONTEND.OVL) [confirmed]
  * Starts Tween_InitPulse and WidgetAnim_Pulse for the PLAYER 1 and PLAYER 2 labels (widgets 131 and 132).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

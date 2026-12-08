@@ -1,9 +1,9 @@
+#include "common.h"
 /** Weapon_StartTurretBurst @ 0x800947AC (GAME.OVL) [confirmed]
  * Read: if there is room in the pool, creates an object with update Weapon_UpdateTurretBurst (+0x48), saves
  * source/target/enable in +0x54/+0x5C/+0x58/+0x70, 3..6 shots (+0x68), interval 30/(4..8) frames (+0x64), 50%
  * lateral sweep +0x74..+0x80 from OuterProduct12; only caller Ai_FireTurretAtSet.
  */
-#include "common.h"
 
 #define F(p, t, o) (*(t *)((u8 *)(p) + (o)))
 

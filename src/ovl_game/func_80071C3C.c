@@ -1,8 +1,8 @@
+#include "common.h"
 /** Pad_CheckQuitCombo @ 0x80071C3C (GAME.OVL) [confirmed]
  * Read: if (pad & 9)==9 (Select+Start: PSX register bits 0 and 3, same mask as MissionSelect_CheckReset)
  * increments a per-player counter and after 60 frames calls Game_QuitSession; otherwise clears it.
  */
-#include "common.h"
 
 extern s32 *D_80058C9C;
 extern s16 D_80058E0C;

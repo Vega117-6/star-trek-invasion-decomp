@@ -1,8 +1,8 @@
+#include "common.h"
 /** WidgetAnim_Size @ 0x80078A78 (FRONTEND.OVL) [confirmed]
  * Animation callback (obj+0x14): Tween_ApplySize, decrements desc+0x12 at end of animation and plays 0xD5 on the
  * first useful frame if obj+4 bit 0.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

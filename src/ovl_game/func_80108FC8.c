@@ -1,9 +1,9 @@
+#include "common.h"
 /** Borg_SpawnRingPods @ 0x80108FC8 (GAME.OVL) [confirmed]
  * Zeroes 8011FDA0/80120614, creates 6 Ship_Create of model +0x618 ('BGTUCD') with shields and hull 150
  * (+0x38/+0x3C), +0x50=OnRingPodDestroyed, +0x54=index, Fx_InitShipArcs, 801206BA=2 and Borg_InitWavePhase; sole
  * caller StartCoreBattle.
  */
-#include "common.h"
 
 typedef struct Parts {
     s32 hp;

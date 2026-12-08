@@ -1,10 +1,10 @@
+#include "common.h"
 /** AiGroup_Create @ 0x800FDCB0 (GAME.OVL) [confirmed]
  * Obj_Create with update +0x48=AiGroup_Update, guide in +0x54, rotation +0x58/5C/60, angular speed +0x64/+0x68,
  * min/max at +0x74/+0x78 and mode at +0x7C, owner +0x98; with param_2!=0 (command 69 Script_Cmd_CreateAiGroup)
  * reads the members from group table 8011C2BC (stride 0xC) into slots 8011FCE8; with param_2==0
  * (Boss_LaunchParasites) installs +0x4C=AiGroup_Destroy and +0x94=1.
  */
-#include "common.h"
 
 typedef struct Rec { u16 shipIndex; u16 pad02; u16 composite; u8 pad06[6]; } Rec;
 typedef struct Holder { u8 pad00[0x1C]; struct Ent *ent; } Holder;

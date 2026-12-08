@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_DrawShipSquash @ 0x80091520 (GAME.OVL) [confirmed]
  * Verified: clone copying matrix/position from ship +0xD0 (destroys itself if +0xC==0), tint Color_StepFade
  * (+0x78) into DAT_80056964 and flags DAT_80056974/78; state 0 scales the X column of the matrix
@@ -7,7 +8,6 @@
  * squash to 0x500, then X to 0 and destroys the clone (ship stays undrawn). Draws with Obj_DrawModel. Names of
  * the modes and the meaning of 'squash' are hypotheses.
  */
-#include "common.h"
 
 typedef struct Squash {
     s32 state;      /* 0x54 */

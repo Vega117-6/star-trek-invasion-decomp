@@ -1,8 +1,8 @@
+#include "common.h"
 /** LoadScreen_NextShot @ 0x800702E8 (GAME.OVL) [confirmed]
  * Index 0x3656 modulo 5 over permutation 0x3664 of buffer 0x80056b88, random duration 120..150 in 0x3652, model
  * distance 700/200/0x1194 per 0x8005bd04, xorshift reseed 0x8005695c; sole caller LoadScreen_Start
  */
-#include "common.h"
 
 extern u8 *D_80056B88;
 extern volatile s32 g_RandomSeed;

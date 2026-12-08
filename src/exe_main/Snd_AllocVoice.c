@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_AllocVoice @ 0x8003E3EC (SLUS_009.24) [confirmed]
  * Read: takes the first voice of the free list 0x800697F8, removes it from its previous owner and assigns it to
  * the sound. Called from Snd_UpdateType0/1/2.
  */
-#include "common.h"
 
 extern void *D_800697F8[];
 extern s32 D_800697FC;

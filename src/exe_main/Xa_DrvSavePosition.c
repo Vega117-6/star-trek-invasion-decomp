@@ -1,8 +1,8 @@
+#include "common.h"
 /** Xa_DrvSavePosition @ 0x800417E0 (SLUS_009.24) [confirmed]
  * Pointer to +0x18 of the ADPCM driver struct 0x8004FAA8: CdControlB(0x10 = CdlGetlocL) and copies the MSF
  * position into the request (+0xC..+0xE), or the initial one if it fails.
  */
-#include "common.h"
 
 typedef struct XaDrv {
     u8 pad[0xC];

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Vram_Alloc @ 0x8003C760 (SLUS_009.24) [confirmed]
  * (w,h,shift): w<<shift, Vram_FindFreeRect, used node with +4 shift, +6 page, +8 x>>shift, +10 y, +0xC w, +0xE
  * h; then Vram_LinkUsed, Vram_UnlinkFree, Vram_SplitNeighbour and Vram_SplitRect. Called from Tim_Upload and
  * Frontend_LoadSprites.
  */
-#include "common.h"
 
 typedef struct VramNode {
     u8 pad0[4];

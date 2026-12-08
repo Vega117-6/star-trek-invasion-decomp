@@ -1,8 +1,8 @@
+#include "common.h"
 /** Game_DrawSplitDivider @ 0x800717CC (GAME.OVL) [confirmed]
  * Gfx_DrawRectF4 white (0xffffff) of thickness 1: line width 0x200 if 0x8005bd64==0, otherwise height
  * 0x8005c36c; caller Game_Main per viewport
  */
-#include "common.h"
 
 extern s32 Gfx_DrawRectF4(s32, s32, s32, s32, s32, s32, s32);
 extern s32 D_80056B1C;

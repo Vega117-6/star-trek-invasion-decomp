@@ -1,9 +1,9 @@
+#include "common.h"
 /** Path_GetChordLength @ 0x80093A38 (GAME.OVL) [confirmed]
  * Two Path_EvalPoint(seg,&p,t) calls at parameters param_2 and param_3, and the square root of the sum of
  * squared differences (Math_Sqrt 8003322c); no direct caller, it is the chord length between two points of the
  * curve.
  */
-#include "common.h"
 
 typedef struct Vec3 {
     s32 x;

@@ -1,7 +1,7 @@
+#include "common.h"
 /** NamedObj_SetupSteam @ 0x800C8954 (GAME.OVL) [confirmed]
  * Handler for the name 'STEAM' (0x80117008): creates an object with callback 0x800c89ac linked to the entity.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

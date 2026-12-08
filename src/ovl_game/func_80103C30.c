@@ -1,8 +1,8 @@
+#include "common.h"
 /** Gfx_ProjectPoints @ 0x80103C30 (GAME.OVL) [confirmed]
  * For N world points (stride 0x10) subtracts the camera (0x80058C98+8), projects with RotTransPers to screen xy
  * and writes the depth minus a bias.
  */
-#include "common.h"
 
 typedef struct { s32 vx, vy, vz, pad; } VECTOR;
 typedef struct { s16 vx, vy, vz, pad; } SVECTOR;

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Trk_LoadEngi @ 0x80038290 (SLUS_009.24) [confirmed]
  * While 0x80056A84<0x1E: relocates pointers +0xC/+0x10/+0x14, copies the header from 0x4C and three arrays
  * (count short +2 x0x18, +4 x0x1C, +6 x0x24) with Mem_Alloc+memcpy, registers in 0x80066A40. Trk_Parse calls it
  * on tag 0x49474E45 (ENGI).
  */
-#include "common.h"
 
 struct Engi {
     s16 f0;

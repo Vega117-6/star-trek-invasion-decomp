@@ -1,7 +1,7 @@
+#include "common.h"
 /** Databank_Nop @ 0x8008E598 (FRONTEND.OVL) [confirmed]
  * Empty function (jr ra), called by Databank_FreeModels
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

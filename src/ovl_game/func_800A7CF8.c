@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_OrderDropMines @ 0x800A7CF8 (GAME.OVL) [confirmed]
  * Order 3: arg1 = number of mines (0 = closes the ship's class 'f' objects), arg2*30 = interval, arg3*30 = mine
  * duration; creates an object (class 0x66, update Ai_UpdateMineLayer) with the mine model from type+0x24 (bit
  * 0x20000 -> 8011A188, 0x100000 -> 8011A18A). Ai_FinishOrder immediately: the laying continues in parallel.
  */
-#include "common.h"
 
 typedef struct MineOrder {
     s32 pad0;

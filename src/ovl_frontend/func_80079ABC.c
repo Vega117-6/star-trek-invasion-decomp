@@ -1,7 +1,7 @@
+#include "common.h"
 /** WidgetAnim_Highlight @ 0x80079ABC (FRONTEND.OVL) [confirmed]
  * Wrapper of Tween_PingPongBrightness; the handlers of screens 2 and 14 put it on the selected entry.
  */
-#include "common.h"
 
 /* identical to WidgetAnim_Dim (matched), with its names changed by decomp.wtf */
 typedef struct {
@@ -49,73 +49,12 @@ void WidgetAnim_Highlight(Screen *screen, Menu *menu, Widget *w) {
     Tween_PingPongBrightness(w->prim[screen->buffer], w->fade);
 }
 
-void Widget_InitBlink(void *screen, Menu *menu, MenuItem *item) {
-    Fade *f;
+void Widget_InitBlink(void *screen, Menu *menu, MenuItem *item);
 
-    f = item->widget->fade;
-    f->value = 0x800000;
-    f->target = 0xF80000;
-    f->step = 0x60000;
-}
+void WidgetAnim_FadeToMin(Screen *screen, Menu *menu, Widget *w);
 
-void WidgetAnim_FadeToMin(Screen *screen, Menu *menu, Widget *w) {
-    Fade *f;
-    Prim *p;
-    u32 c;
+void Tween_PingPongBrightness(Prim *p, Fade *f);
 
-    f = w->fade;
-    f->target = 0xF80000;
-    if (f->value != 0x200000) {
-        f->value -= f->step;
-        if (f->value < 0x200000) {
-            f->value = 0x200000;
-        }
-    }
-    p = w->prim[screen->buffer];
-    c = (u32)(f->value + 0x8000) >> 16;
-    p->b = c;
-    p->g = c;
-    p->r = c;
-}
+void Widget_InitBlinkSelectable(void *screen, Menu *menu, MenuItem *item);
 
-void Tween_PingPongBrightness(Prim *p, Fade *f) {
-    u32 c;
-
-    if (f->value < f->target) {
-        f->value += f->step;
-        if (f->value >= f->target) {
-            f->value = f->target;
-            f->target = 0x800000;
-        }
-    } else if (f->value > f->target) {
-        f->value -= f->step;
-        if (f->value <= f->target) {
-            f->value = f->target;
-            f->target = 0xF80000;
-        }
-    }
-    c = (u32)(f->value + 0x8000) >> 16;
-    p->b = c;
-    p->g = c;
-    p->r = c;
-}
-
-void Widget_InitBlinkSelectable(void *screen, Menu *menu, MenuItem *item) {
-    Widget *w;
-    Fade *f;
-
-    w = item->widget;
-    f = w->fade;
-    f->value = 0x800000;
-    f->target = 0xF80000;
-    f->step = 0x60000;
-    w->anim = WidgetAnim_DimOrHighlight;
-}
-
-void WidgetAnim_DimOrHighlight(Screen *screen, Menu *menu, Widget *w) {
-    if (w == screen->items[menu->selected].widget) {
-        Tween_PingPongBrightness(w->prim[screen->buffer], w->fade);
-    } else {
-        Tween_PingPongBrightness(w->prim[screen->buffer], w->fade);
-    }
-}
+void WidgetAnim_DimOrHighlight(Screen *screen, Menu *menu, Widget *w);

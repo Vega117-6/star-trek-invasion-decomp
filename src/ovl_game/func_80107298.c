@@ -1,9 +1,9 @@
+#include "common.h"
 /** Borg_UpdateSpinPhase @ 0x80107298 (GAME.OVL) [confirmed]
  * Every 2 frames speed 801206B2 +2 while the timer >=0xE2 then -2, limit +-0x32, rotates the ring
  * (801206B0+=speed), Fx_UpdateShipArcs on the pods, spheres every 30..120; returns 1 at timer<=0 or with no
  * pods.
  */
-#include "common.h"
 
 extern u16 D_801206B0;
 extern s16 D_801206B2;

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Player_CheckCinematicSkip @ 0x800773DC (GAME.OVL) [confirmed]
  * Cinematic active, X (0x4000) of P1 (or P2), 8011B42C==0, Cutscene_FramesSinceStart>59: object = fixed camera
  * or end_obj of the last segment (Path_GetLastNode); if its node has a trigger with event code 0x28 ('(') calls
  * Cutscene_RequestSkip; does not check enabled or the counter.
  */
-#include "common.h"
 
 extern void Cutscene_RequestSkip(u16 *);
 extern u16 *Path_GetLastNode(u16 *);

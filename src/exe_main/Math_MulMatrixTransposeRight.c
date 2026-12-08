@@ -1,7 +1,7 @@
+#include "common.h"
 /** Math_MulMatrixTransposeRight @ 0x8001C4C8 (SLUS_009.24) [confirmed]
  * transposes the rotation of param_2 into a local MATRIX and calls MulMatrix0(param_1, transposed, param_3).
  */
-#include "common.h"
 
 void MulMatrix0(s32, void *, s32);
 

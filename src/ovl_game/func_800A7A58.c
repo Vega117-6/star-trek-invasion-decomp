@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_UpdateFollowPathOrder @ 0x800A7A58 (GAME.OVL) [confirmed]
  * Update of order 9: with obj+0x65 == 2 Ai_FollowPath; with state > 2 Ai_FinishOrder and
  * Script_RaiseEventType4(object, node record 8011C310 + id*0x24) = end-of-path event.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

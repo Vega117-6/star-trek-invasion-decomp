@@ -1,3 +1,4 @@
+#include "common.h"
 /** Shield_SpawnHit @ 0x800EE830 (GAME.OVL) [confirmed]
  * Exits at once if ship+0xfc & 8 (bubble active); picks a free slot or the oldest in 8011e54c (100 bytes); if
  * the same ship has a hit within 35000 on each axis and it is still young it does not create one, otherwise
@@ -5,7 +6,6 @@
  * duration (rec+6), +0x58 point and 3x3 base rotated/scaled (+0xc..+0x1c); 5 callers including
  * Beam_HitTestObjects.
  */
-#include "common.h"
 
 typedef struct ShieldParams {
     u8 pad0[6];

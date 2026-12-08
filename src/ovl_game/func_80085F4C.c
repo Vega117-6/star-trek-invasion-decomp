@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_StepSeamCrawler @ 0x80085F4C (GAME.OVL) [confirmed]
  * Verified (previous note corrected): moves the cursor toward the target by (unit vector 4096 * 5 >> 9) = ~40
  * units per frame (not 5/512 of the distance), widens the current index width by 0xF (shorts array param_2) and
@@ -5,7 +6,6 @@
  * target equals the start index [0xf] inverts direction [0x10]. Sole caller Debris_UpdateChunk (800883d4, state
  * 0)
  */
-#include "common.h"
 
 typedef struct SeamPath {
     s32 count;

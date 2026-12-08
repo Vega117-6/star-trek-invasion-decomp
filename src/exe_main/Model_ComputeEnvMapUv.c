@@ -1,9 +1,9 @@
+#include "common.h"
 /** Model_ComputeEnvMapUv @ 0x8001C948 (SLUS_009.24) [confirmed]
  * rotates the normals (mesh+4, short count +0xC, >>6) with RotTrans; u,v = projection+0x40 clamped to 0..0x7F
  * and written into the records of the Env GT3 (mesh+0x18, ptr +0x2C) and GT4 (+0x1A, ptr +0x30) lists:
  * environment mapping; not '4 and 5' but the two Env lists.
  */
-#include "common.h"
 
 typedef struct { s32 x, y, z; } EnvVec;
 typedef struct { s32 u, v, pad0, pad1; } EnvUv;

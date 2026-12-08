@@ -1,8 +1,8 @@
+#include "common.h"
 /** Path_InitHermiteTables @ 0x80092FDC (GAME.OVL) [confirmed]
  * Called by Game_Main at init: fills 4 tables of 32 entries (0x8011bfc8, 0x8011c048, 0x8011c0c8, 0x8011c148)
  * with the Hermite bases 2t^3-3t^2, 3t^2-2t^3, t^3-2t^2+t, t^3-t^2.
  */
-#include "common.h"
 
 extern s32 D_8011BFC8[];
 extern s32 D_8011C048[];

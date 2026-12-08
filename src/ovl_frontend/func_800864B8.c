@@ -1,8 +1,8 @@
+#include "common.h"
 /** Screen_FadeOutWidgets @ 0x800864B8 (FRONTEND.OVL) [guessed]
  * Partly read: for each widget of the list sets a brightness tween from 0x80 to 0 in N frames and installs
  * WidgetAnim_FadeSprite/FadeRect; no reference found (dead code?), so the function is not proven in use.
  */
-#include "common.h"
 
 typedef struct FadeParams {
     s32 start;

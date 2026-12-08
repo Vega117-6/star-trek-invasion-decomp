@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ship_Create @ 0x8003051C (SLUS_009.24) [confirmed]
  * Obj_Create + Mem_Alloc(0x194) zeroed at +0x00; model from 8005c9f6+type*100 (part count, allocates n*0x2c in
  * ext+4), Obj_RegisterModel, zeroes ext+0x178..182.
  */
-#include "common.h"
 
 #define FIELD(p, t, off) (*(t *)((u8 *)(p) + (off)))
 

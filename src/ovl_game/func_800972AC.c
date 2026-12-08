@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_LoadDataAndModels @ 0x800972AC (GAME.OVL) [confirmed]
  * Game_Main(80115e04=file id): Mission_LoadData, Mission_ApplyDifficulty, x6/5 on type fields if 8005c372==1,
  * Borg_InitAdaptation, collects the distinct model names into 8011c570 (excluding categories 2,4,6-8), sorts
  * them by TRK size descending and loads them with Trk_LoadByName. Does not load only models.
  */
-#include "common.h"
 
 typedef struct ShipType {
     s32 name;

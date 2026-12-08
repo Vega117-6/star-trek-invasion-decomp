@@ -1,8 +1,8 @@
+#include "common.h"
 /** Screen_Vibration_Handler @ 0x8007B298 (FRONTEND.OVL) [confirmed]
  * Handler of screen 5 (descriptor 0x80097A40): entries 0x9B/0x9C from options+7 (0x8005BD56), preview with
  * 0x8003812C, VibrationMenu_Apply/Close, returns to 2.
  */
-#include "common.h"
 
 typedef struct VibScreen {
     u8 pad0[0x7];

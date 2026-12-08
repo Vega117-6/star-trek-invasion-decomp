@@ -1,10 +1,10 @@
+#include "common.h"
 /** Collision_ProjectilesVsShipPart @ 0x800B7F38 (GAME.OVL) [confirmed]
  * As ProjectilesVsShip but against a part (sphere from Ship_GetPartSphere and Collision_SegmentNearSphere, then
  * Collision_SegmentVsPartMesh); min radius 0x708, damage Ship_ApplyDamage with the same fields
  * proj+0x50/+0x52/+1, Ship_DamageComponent on the part (ship flags &0x800 and +0x104&0x80000 off) and callback
  * proj+0x54 with normal 8011D880.
  */
-#include "common.h"
 
 typedef struct PartInfo {
     s16 solid;

@@ -1,7 +1,7 @@
+#include "common.h"
 /** CheatMenu_ToggleOneHitKill @ 0x800C1FE8 (GAME.OVL) [confirmed]
  * Callback of the 'One Hit Kill' entry (table 0x80116dcc): toggles DAT_8005bd9a and draws 'YES'/'NO'.
  */
-#include "common.h"
 
 extern s32 D_8004F904;
 extern s32 D_8004F908;

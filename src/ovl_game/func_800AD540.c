@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_CheckProximity @ 0x800AD540 (GAME.OVL) [confirmed]
  * If the ships of both records exist and Ship_GetDistanceInRadii (distance / diameter 2*radius +0xf8 of ship A)
  * is < threshold +8, raises event +0xf (5 or 6) on node A with arguments (other object, distance).
  */
-#include "common.h"
 
 typedef struct Ship { u8 pad0[0x1C]; void *body; } Ship;
 typedef struct Prox {

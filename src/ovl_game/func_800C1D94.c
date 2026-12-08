@@ -1,8 +1,8 @@
+#include "common.h"
 /** CheatMenu_Draw @ 0x800C1D94 (GAME.OVL) [confirmed]
  * Draws and navigates the entries of table 0x80116dcc: 'One Hit Kill', 'Player Can't Die', 'All Weapons', 'Back'
  * (strings 0x8004f790..0x8004f7bc).
  */
-#include "common.h"
 
 typedef struct {
     s32 id;

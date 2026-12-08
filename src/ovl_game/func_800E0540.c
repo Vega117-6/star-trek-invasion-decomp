@@ -1,9 +1,9 @@
+#include "common.h"
 /** Proj_UpdateGlowingShots @ 0x800E0540 (GAME.OVL) [confirmed]
  * Read: list 8011a4b8 from Proj_UpdateAll; three Fx_AddSprite calls (0xffffff radius +0x84, 0x2080ff +0x7C,
  * 0x0530af +0x80 behind +0x74..78), advances pos, lifetime +6; when lifetime < +0x7C the radii shrink by 1 per
  * frame; Proj_Kill when lifetime <1.
  */
-#include "common.h"
 
 typedef struct Proj {
     u8 active;

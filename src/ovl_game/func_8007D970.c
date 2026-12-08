@@ -1,3 +1,4 @@
+#include "common.h"
 /** Cloak_Start @ 0x8007D970 (GAME.OVL) [confirmed]
  * Verified: Obj_Create(0,0,0,0,1) with +0x48=Cloak_Update and +0x50=Cloak_End, ship flag +0xfc|=0x10, player
  * state +0x130=object, +0x134=color (initial 0x808080), +0x138=scale; param_4==0 starts from state 0 (fade-in
@@ -8,7 +9,6 @@
  * with param_3=1 and param_4=1 (entry effect); the other callers in the previous note do not appear in the
  * caller list and were not verified.
  */
-#include "common.h"
 
 typedef struct CloakData {
     void *target;

@@ -1,8 +1,8 @@
+#include "common.h"
 /** PauseMenu_DrawMain @ 0x800C3084 (GAME.OVL) [confirmed]
  * Called by Game_PauseMenu; 'Paused' / '%s %d  %s' (Player N Paused), 'Insert Controller', menu entries with
  * callbacks from g8011d910.
  */
-#include "common.h"
 
 typedef struct PauseItem {
     s32 label;

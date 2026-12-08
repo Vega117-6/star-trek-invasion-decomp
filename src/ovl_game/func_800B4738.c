@@ -1,7 +1,7 @@
+#include "common.h"
 /** Ship_GetDistanceInRadii @ 0x800B4738 (GAME.OVL) [confirmed]
  * Read: Ship_GetDistance(a,b) / (radius +0xf8 of ship 1 * 2).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

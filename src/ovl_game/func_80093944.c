@@ -1,8 +1,8 @@
+#include "common.h"
 /** Path_GetSegment @ 0x80093944 (GAME.OVL) [confirmed]
  * Node index from Path_GetNodeIndex; copies endpoints (+0,+0x10), tangents (+0x20,+0x30) and length (+0xf0) from
  * 80058cb4+idx*0xf4 into the buffer param_1; callers Ai_FollowPath, Cutscene_Start, Cutscene_Update.
  */
-#include "common.h"
 
 s32 Path_GetNodeIndex(s32);
 extern u8 *D_80058CB4;

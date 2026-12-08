@@ -1,8 +1,8 @@
+#include "common.h"
 /** Boss_PruneDeadParts @ 0x80100450 (GAME.OVL) [confirmed]
  * For i=0..5 clears bit i in data+0x3B if Boss_IsPartAlive(i) is false; called from states 6, 7, 8 of
  * Boss_Update.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

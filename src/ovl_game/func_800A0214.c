@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_NopBeginApply @ 0x800A0214 (GAME.OVL) [confirmed]
  * Empty body; only caller Script_ApplyToTarget (jal 8009fdd4) before ApplyToShip on a single object when byte +8
  * of the composite member is not 0xff (args: byte, 8011d558).
  */
-#include "common.h"
 
 /* identical to func_80023524 (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

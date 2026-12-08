@@ -1,8 +1,8 @@
+#include "common.h"
 /** Weapon_FirePhotonTorpedo @ 0x800B05EC (GAME.OVL) [confirmed]
  * Fire handler assigned to slot 'PHOTON TORPEDOES' by Weapon_BuildSecondaryList: for hardpoints with flag 0x4000
  * calls Projectile_SpawnTinted.
  */
-#include "common.h"
 
 typedef struct { s32 v[4]; } Vec4;
 typedef struct { s32 x, y, z; } Vec3;

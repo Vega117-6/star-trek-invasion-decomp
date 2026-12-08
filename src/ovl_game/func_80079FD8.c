@@ -1,9 +1,9 @@
+#include "common.h"
 /** Math_ApproachClamped @ 0x80079FD8 (GAME.OVL) [confirmed]
  * Moves param_1 toward param_2 by |param_3| without overshooting (the step sign is ignored, step 0 = unchanged);
  * not a signed step as previously written; used by Player_UpdateFlight, Player_UpdateLockMode,
  * Fx_DrawShipSquash, Fx_UpdateShockwave.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

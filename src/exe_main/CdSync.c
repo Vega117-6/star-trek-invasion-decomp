@@ -1,8 +1,8 @@
+#include "common.h"
 /** CdSync @ 0x800443D4 (SLUS_009.24) [confirmed]
  * One-line wrapper of CD_sync, just before CdReady (0x800443F4, wrapper of CD_ready) and after CdFlush: same
  * structure as libcd.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

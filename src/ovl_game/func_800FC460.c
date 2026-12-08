@@ -1,10 +1,10 @@
+#include "common.h"
 /** Vortex_AttachParticles @ 0x800FC460 (GAME.OVL) [confirmed]
  * Picks the last free slot (+8==0) of the 3 at 0x8011E908, binds it to the object (+0x9C, slot+8 = object),
  * writes slot+2 = 0x8A particles, slot+4 = param_3 (0 well, 1 weapon), zeroes the phases (+6 of each 8-byte
  * particle from slot+0xC) and sets the destructor +0x4C; param_2 unused; callers Hazard_CreateGravityWell and
  * Weapon_FireChargedType10Phaser.
  */
-#include "common.h"
 
 typedef struct VortexParticle {
     s16 x;

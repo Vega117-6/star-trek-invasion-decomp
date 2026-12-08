@@ -1,9 +1,9 @@
+#include "common.h"
 /** BorgTube_CollideNodesWithProjectiles @ 0x800CE808 (GAME.OVL) [confirmed]
  * If the current node tube+0x5a != -1 and there are projectiles/list 2 objects, collects nearby nodes (level 1,
  * 80117144+0x54 with count +0xa4) and for each calls 800cdb40 (and 800ce4f8 if tube 8011de08, index <3, flag
  * +0x5d8); called by Borg_UpdateLevel for both tubes.
  */
-#include "common.h"
 
 extern void *D_80117144;
 extern s32 D_8011DE08;

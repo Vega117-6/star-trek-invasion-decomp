@@ -1,7 +1,7 @@
+#include "common.h"
 /** Trail_Free @ 0x800D7F18 (GAME.OVL) [confirmed]
  * Mem_Free(g8011e0f4); called from Fx_FreeAll.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Proj_UpdateClass8 @ 0x800735B0 (GAME.OVL) [confirmed]
  * Sets GTE matrix g8005b400 with zero translation, calls Proj_DrawBolts on the class 8 list (g8011a4bc) and, if
  * DAT_80058dcc==0, for each active one: lifetime +6--, Proj_Kill at <=0, otherwise pos += vel +0x44..4c; with
  * flag +8&4 emits sparks Fx_SpawnSparkBurst(pos,1,0x80,descriptor color+4).
  */
-#include "common.h"
 
 typedef struct Proj {
     u8 active;

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_UpdateType2 @ 0x8003FBBC (SLUS_009.24) [confirmed]
  * Read: starts up to 4 layers when the delay reaches 0 (Snd_AllocVoice/Snd_StartVoice per layer),
  * Snd_StopAllVoices on flag 0x10, volume and pitch per layer.
  */
-#include "common.h"
 
 typedef struct SndSlot { u8 pad[0x14]; u8 cnt[4]; } SndSlot;
 typedef struct Chan { s32 pad0; u8 *ent[4]; u8 cnt[4]; } Chan;

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Borg_CreateLinkBeams @ 0x80105A80 (GAME.OVL) [confirmed]
  * Beam_FireFromShip from each even pod toward itself with color 0x2040FF for each live neighbor (max 6 beams in
  * 80120614), flag +8 |=0x500 and &=~0x20; only caller state 1 of UpdateBeamPhase.
  */
-#include "common.h"
 
 typedef struct { s32 a, b, c, d; } Quad;
 typedef struct Beam { s32 pad0; s32 pad4; s32 flags; } Beam;

@@ -1,7 +1,7 @@
+#include "common.h"
 /** Lib_McrdStopCard @ 0x800933E4 (FRONTEND.OVL) [confirmed]
  * Read: single instruction StopCARD(); only caller is MemCardEnd.
  */
-#include "common.h"
 
 /* identical to CdFlush (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

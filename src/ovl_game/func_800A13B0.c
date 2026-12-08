@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_ClearOrders @ 0x800A13B0 (GAME.OVL) [confirmed]
  * Clears the order queue (ext+0x70/0x72, ext+0x74=-1, 14 free slots), clears obj+0xFC 0x200000/0x800, frees the
  * list ext+0x94 with Mem_Free, if not in cockpit/attached sets obj+0x48 = 0x800A1628 and Obj_Detach. Called by
  * Cutscene_FastForwardTimers 80085490 (cutscene skip), not by a script command.
  */
-#include "common.h"
 
 typedef struct ListNode {
     u8 pad0[8];

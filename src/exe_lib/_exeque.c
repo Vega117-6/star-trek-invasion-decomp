@@ -1,7 +1,7 @@
+#include "common.h"
 /** _exeque @ 0x80013714 (SLUS_009.24) [confirmed]
  * PsyQ signature (ghidra_psx_ldr)
  */
-#include "common.h"
 
 typedef struct {
     void (*func)(unsigned long *, int);

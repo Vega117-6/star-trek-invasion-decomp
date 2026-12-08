@@ -1,10 +1,10 @@
+#include "common.h"
 /** Asteroid_InitField @ 0x800C4BC0 (GAME.OVL) [confirmed]
  * With resource 0x129 loads model Trk 0x5A into da86, otherwise 4 models Trk 0x77+rand(0..16) into 8011daa8;
  * allocates the pool, once Res_Load+Tim_Upload of the texture (da8c..daa2, color param_8 in da94), then
  * Asteroid_SetFieldCounts and Asteroid_InitBackdropSprites; callers opcode 32 and
  * Asteroid_InitFieldRandomModels.
  */
-#include "common.h"
 
 s16 Trk_LoadByIndex(s32 index, s32 flag);
 s32 Math_RandRange(s32 lo, s32 hi);

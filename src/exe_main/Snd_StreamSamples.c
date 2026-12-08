@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_StreamSamples @ 0x80041118 (SLUS_009.24) [confirmed]
  * Read: creates the streaming CD request (Pool_Alloc(3), CdIntToPos, Cd_AllocRequest/QueueRequest) with callback
  * Snd_MarkSamplesLoaded if <=0x180 sectors. Called from Snd_LoadBank.
  */
-#include "common.h"
 
 void *Pool_Alloc(s32);
 void *Cd_AllocRequest(s32);

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Gfx_DrawScreenFade @ 0x8008EE48 (GAME.OVL) [confirmed]
  * From Game_Main: if 80058d90!=3 advances Color_StepFade(80058d78) (at end of run, state 1 resets, otherwise 3),
  * draws full-screen Gfx_DrawRectF4 (8005c368 x 8005c36c) with the current color and, if 80058d92==0, adds
  * DR_MODE with GetTPage(0,2,..) (abr 2); the subtractive effect is a hypothesis.
  */
-#include "common.h"
 
 typedef struct { s32 w[3]; } Prim12;
 extern s32 Color_StepFade(void *);

@@ -1,7 +1,7 @@
+#include "common.h"
 /** Campaign_IsMissionCompleted @ 0x8008DB6C (FRONTEND.OVL) [confirmed]
  * Mission <30: bit in 0x8005BD6C; Dual Play: bit index-30 in 0x8005BD70
  */
-#include "common.h"
 
 extern s32 D_8005BD6C;
 extern s32 D_8005BD70;

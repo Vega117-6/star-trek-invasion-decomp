@@ -1,9 +1,9 @@
+#include "common.h"
 /** Weapon_FindShipsInBlast @ 0x800AF078 (GAME.OVL) [confirmed]
  * Read: walks list 1 (link +0x130), keeps live ships with +0x3C>0, +0xFC&0x4002004, not hidden (0x10), filtered
  * by param_4 (0 all, 1 friendly +0xFC&0x4000==0, 2 hostile), distance <= param_2 (+12000 if +0xFC&0x100), writes
  * the pointers into param_3; called by Weapon_ApplyAreaDamage.
  */
-#include "common.h"
 
 typedef struct BlastObj {
     u8 pad0[0xC];

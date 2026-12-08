@@ -1,9 +1,9 @@
+#include "common.h"
 /** Borg_UpdateRingPods @ 0x801069B4 (GAME.OVL) [confirmed]
  * Positions the 6 pods 8011FDA0 around +0x5C8 with vector 80120650+i*16 rotated by 801206B0+i*0x2AA (+8011FDB8
  * on odd ones), copies the matrix; if (80117FC8&1)==0 resets +0x38/+0x3C/+0x78/+0x7C to 150; flashes when
  * shields/hull change.
  */
-#include "common.h"
 
 typedef struct { s32 v[4]; } V4;
 typedef struct Ring {

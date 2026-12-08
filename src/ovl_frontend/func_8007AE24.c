@@ -1,7 +1,7 @@
+#include "common.h"
 /** AudioMenu_InitRowLabelWidget @ 0x8007AE24 (FRONTEND.OVL) [confirmed]
  * Read: Tween_InitSlideFromTop + highlight + WidgetAnim_PositionSelectable; row labels (widgets 89/92/95).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

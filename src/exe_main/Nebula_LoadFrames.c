@@ -1,8 +1,8 @@
+#include "common.h"
 /** Nebula_LoadFrames @ 0x8002F44C (SLUS_009.24) [confirmed]
  * Stream string \NEBULA\%s%d.TGA: loads N TGAs (0x8005FA28 = N, delay 0x8005FA2C/2E) in blocks of 0x14A0 with
  * Nebula_LoadColors. Called from GAME 0x800A177C.
  */
-#include "common.h"
 
 s32 Mem_Alloc(s32);
 void Mem_Free(s32);

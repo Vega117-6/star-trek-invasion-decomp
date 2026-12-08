@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_DrawSunSprite @ 0x8002406C (SLUS_009.24) [confirmed]
  * sun sprite as 4 POLY_FT4 (0x2C, 0x2E if param_5), one per mirrored quadrant; vertices computed on the CPU with
  * rsin/rcos rotated by angle param_7 around the screen point param_2; texture side = width*param_6>>8; 16-byte
@@ -5,7 +6,6 @@
  * AddPrim into OT[param_3] (fixed 0xC17 from Fx_DrawSuns), colour param_4 (0x402525 if fully visible); only
  * caller Fx_DrawSuns.
  */
-#include "common.h"
 
 typedef struct SunSprite {
     u16 word0;

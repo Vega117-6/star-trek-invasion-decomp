@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_Op_PushGlobalVar @ 0x8009E408 (GAME.OVL) [confirmed]
  * Opcode 39: pushes the +4 value of the global variable at the byte index of table 0x8011c294 (step 0xC).
  */
-#include "common.h"
 
 extern s32 *D_8011D558;
 extern s32 *D_8011D57C;

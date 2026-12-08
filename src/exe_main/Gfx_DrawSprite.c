@@ -1,9 +1,9 @@
+#include "common.h"
 /** Gfx_DrawSprite @ 0x80025D64 (SLUS_009.24) [confirmed]
  * writes a POLY_FT4 (code 0x2C|2 semi-transparent, 9 words) centred at (param_2,param_3): width 2*param_4,
  * height param_4, UV/clut/tpage from structure param_1 (+0..0x14), colour param_5, depth param_6 via
  * Gfx_AddPrimByDepth; only caller Obj_DrawLightPoints.
  */
-#include "common.h"
 
 extern u8 *D_80056B18;
 extern void Gfx_AddPrimByDepth(s32 depth, u8 *prim, s32 sortY);

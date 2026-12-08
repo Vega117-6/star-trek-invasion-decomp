@@ -1,7 +1,7 @@
+#include "common.h"
 /** DecDCTReset @ 0x80090CA8 (FRONTEND.OVL) [confirmed]
  * PsyQ libpress: with 0 also restores the callbacks (0x80048520), then MDEC_reset
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

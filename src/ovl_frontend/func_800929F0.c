@@ -1,7 +1,7 @@
+#include "common.h"
 /** MemCardCreateFile @ 0x800929F0 (FRONTEND.OVL) [confirmed]
  * PsyQ libmcrd: open with creation and block count, then close
  */
-#include "common.h"
 
 typedef struct McFile { s32 busy; s32 result; s32 step; s32 chan; s32 fd; s32 offset; s32 size; void *buf; char path[64]; } McFile;
 extern char D_80075D74[], D_80075EC4[];

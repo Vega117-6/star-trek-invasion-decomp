@@ -1,8 +1,8 @@
+#include "common.h"
 /** StarMap_DrawRegionFill @ 0x8008B5CC (FRONTEND.OVL) [confirmed]
  * Adds flat quads (codes 0x28/0x2A) to the OT for each face of the region, with a semi-transparent DR_MODE if
  * param_4==2
  */
-#include "common.h"
 
 typedef struct {
     u16 x, y;

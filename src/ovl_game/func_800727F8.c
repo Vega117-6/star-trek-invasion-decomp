@@ -1,8 +1,8 @@
+#include "common.h"
 /** Proj_SpawnAt @ 0x800727F8 (GAME.OVL) [confirmed]
  * Proj_Alloc(0,class,type) with no owner (+0xc=+0x10=0), pos param_1 into +0x2c and +0x38, velocity =
  * param_2*param_4>>12 in +0x44..4c, lifetime +6=param_6, +0x6c=0; sole caller Proj_SpawnClass5.
  */
-#include "common.h"
 
 void *Proj_Alloc(s32, s32, s32);
 

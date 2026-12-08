@@ -1,8 +1,8 @@
+#include "common.h"
 /** Decoy_Draw @ 0x8007D820 (GAME.OVL) [confirmed]
  * Installed in +0x40 by Weapon_DeployDecoy (8007D5BC): angles +0xE/+0x10/+0x12 = negated owner's +0xD0,
  * Hud_DrawOtherPlayerMarker if the owner is not the camera ship, then Obj_DrawModel.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

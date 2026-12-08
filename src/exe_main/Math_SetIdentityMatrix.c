@@ -1,7 +1,7 @@
+#include "common.h"
 /** Math_SetIdentityMatrix @ 0x800198C4 (SLUS_009.24) [confirmed]
  * writes 0x1000 on the diagonal and 0 elsewhere of the 3x3 shorts of a MATRIX.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

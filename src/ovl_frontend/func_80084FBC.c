@@ -1,9 +1,9 @@
+#include "common.h"
 /** Screen_Briefing_Handler @ 0x80084FBC (FRONTEND.OVL) [confirmed]
  * Handler of screen 23 (descriptor 0x800980A8): Text_WordWrap of the briefing 0x80094504[0x8005BCF8], Xa_Play
  * entry from 0x800940F0 (default 0x5C6), Briefing_CheckSecretCode1/2, Text_DrawScrolling; X when text is
  * finished -> ctx+0x1C = -1 (starts the mission), Triangle -> 1.
  */
-#include "common.h"
 
 typedef struct Rect {
     u16 x;

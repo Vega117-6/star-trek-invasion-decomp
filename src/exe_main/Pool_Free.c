@@ -1,7 +1,7 @@
+#include "common.h"
 /** Pool_Free @ 0x8003C3BC (SLUS_009.24) [confirmed]
  * Zeroes tag +2 and next +4, appends to the tail 0x80056C00 in a critical section, decrements 0x80056C04.
  */
-#include "common.h"
 
 extern void EnterCriticalSection(void);
 extern void ExitCriticalSection(void);

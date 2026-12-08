@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_UpdateFaceTargetManeuver @ 0x80084184 (GAME.OVL) [confirmed]
  * Interpolates the forward axis toward the stored direction (Math_LookAtMatrix on obj+0x10C), handles roll
  * obj+0x12, reinitializes with Ai_InitFaceTargetManeuver and returns true if dot(forward, toward target) > 2999.
  * Sole caller Boss_Update (boss, not common AI).
  */
-#include "common.h"
 
 typedef struct FaceManeuver {
     u16 t;          /* 0x00 */

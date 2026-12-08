@@ -1,9 +1,9 @@
+#include "common.h"
 /** Proj_UpdateClass6 @ 0x80072F3C (GAME.OVL) [confirmed]
  * As Proj_UpdateClass5 on the class 6 list (g8011a4b4): same culling, loads SVECTOR vertices of descriptor +0x6c
  * with indices 0..9 (rtps/rtpt), color in r2[10], draws with Gfx_AddPrimLen prims of 0x8000000 and
  * Fx_DrawScreenLineQuad; same +6 decrement and +0x2c += +0x44 integration.
  */
-#include "common.h"
 
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;
 typedef struct { s32 vx, vy, vz, pad; } VECTOR;

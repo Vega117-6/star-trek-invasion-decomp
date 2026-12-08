@@ -1,10 +1,10 @@
+#include "common.h"
 /** Proj_Bounce @ 0x80074940 (GAME.OVL) [confirmed]
  * Normal param_4 (or, if null, (projectile pos - obj+0x14 pos) >>5 normalized with Math_Sqrt); v +=
  * n*2*|v.n|>>12 on +0x44..4c, copies pos to prev +0x38, advances pos by one velocity, recomputes orientation
  * +0x18, flag +8|=0x800, for class 8 updates the short tail +0x74..78 = Z column * descriptor[0]>>12; callers
  * Collision_ProjectilesVsShip and ...ShipPart.
  */
-#include "common.h"
 
 typedef struct ProjObj {
     u8 pad0[2];

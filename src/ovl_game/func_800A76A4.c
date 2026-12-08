@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_UpdatePatrolAround @ 0x800A76A4 (GAME.OVL) [confirmed]
  * Every 60..210 frames picks a random nearby target (Math_RandRangeSigned 5000..60000 per axis); if the distance
  * from the anchor in radii exceeds the radius obj+0x54 it points to the anchor instead (Ai_ComputeBearing,
  * 120..180 frames); random target speed up to type+0x10 >> 2; Ai_MoveShip.
  */
-#include "common.h"
 
 typedef struct Target { u8 pad0[0xC]; s8 state; u8 pad1[0xF]; void *ship; } Target;
 typedef struct Body { u8 pad0[0x28]; s32 f28; u8 pad2C[0x14]; s32 f40; s32 f44; s32 f48; u8 pad4C[8]; Target *owner; u8 pad58[0x70]; s16 type; } Body;

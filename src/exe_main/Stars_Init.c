@@ -1,9 +1,9 @@
+#include "common.h"
 /** Stars_Init @ 0x8003B0A8 (SLUS_009.24) [confirmed]
  * Verified: zeroes 0x80056BE0, stores the star count in 0x80056A98, calls Stars_Generate (allocates/fills the
  * star array), Stars_InitDust, Stars_ComputeBudget. Callers: Game_Main (GAME 0x8006CFEC) and MissionSelect_Open
  * (OVL_FE 0x8008A6F4).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Borg_SpawnSphereTrio @ 0x80106688 (GAME.OVL) [confirmed]
  * If 801206C8<6 tries 8 positions around the core +0x5C8 (angle 0x100+0x200*k, vectors 8006CF48/58), picks the
  * one nearest to the player and creates 3 spheres with Borg_SpawnSphere (k, k+1, k-1).
  */
-#include "common.h"
 
 typedef struct { s32 x, y, z; } Vec3;
 typedef struct { s32 x, y, z, w; } Vec4;

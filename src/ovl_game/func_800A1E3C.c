@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_DetachShip @ 0x800A1E3C (GAME.OVL) [confirmed]
  * If the ship is alive (Ai_IsOrderTargetAlive) calls Obj_Detach(entity +0x1c); callback of command 26 and called
  * by Script_AttachShipTo 800a16f4 before reattaching.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

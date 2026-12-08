@@ -1,9 +1,9 @@
+#include "common.h"
 /** Model_NodeToWorld @ 0x800D0E44 (GAME.OVL) [confirmed]
  * Node 8005c9c8[model]+idx*0x30: Math_EulerToMatrix from short node+0x18/0x1a/0x1c, rotates param_2, adds
  * node+8..+0x10, left shift of obj+0xd, matrix +0x10c and position +0x14: the node's local point in world
  * coordinates in param_4.
  */
-#include "common.h"
 
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;
 typedef struct { s32 vx, vy, vz, pad; } VECTOR;

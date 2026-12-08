@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_AccumulateDamagePercent @ 0x80095998 (GAME.OVL) [confirmed]
  * Verified pointer in event descriptor 0 (ShotAt) 801199e4+0x10 (entry 801199f4, with 80095980 at +0xc and
  * 80095a00 at +0x14): for each member adds Mission_GetShieldDamagePercent into 8011c2b4 and
  * Mission_GetHullDamagePercent into 8011c266, returns 1.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

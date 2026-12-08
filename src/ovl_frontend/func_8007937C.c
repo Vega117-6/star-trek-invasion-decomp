@@ -1,8 +1,8 @@
+#include "common.h"
 /** Tween_InitSlideFromBottom @ 0x8007937C (FRONTEND.OVL) [confirmed]
  * Copies widget w,h into tween+0x1C/0x1E; y (+0xC) from +h to 0 (<<16) with step h/param_3, delay +0x18; callers
  * Databank_InitItemWidget and PadConfig_InitModeWidget
  */
-#include "common.h"
 
 typedef struct Tween {
     s32 value;      /* 0x00 */

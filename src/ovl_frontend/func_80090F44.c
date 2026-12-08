@@ -1,7 +1,7 @@
+#include "common.h"
 /** DecDCToutCallback @ 0x80090F44 (FRONTEND.OVL) [confirmed]
  * PsyQ libpress: DMACallback(1, func) (0x80048580)
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_BuildStreamList @ 0x8003F590 (SLUS_009.24) [confirmed]
  * Read: walks the bank's entries and groups those to load by streaming into requests Pool_Alloc(3). Called from
  * Snd_LoadBank.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

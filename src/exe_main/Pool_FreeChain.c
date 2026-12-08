@@ -1,7 +1,7 @@
+#include "common.h"
 /** Pool_FreeChain @ 0x8003C4C8 (SLUS_009.24) [confirmed]
  * Follows the +4 chain calling Pool_Free on each node until NULL. No caller in the decompile.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

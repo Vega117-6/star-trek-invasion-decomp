@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_SpawnWreck @ 0x800A2CA0 (GAME.OVL) [confirmed]
  * Cmd 54, 2 args: ship class model of object a0 (Mission_FindModel on 8011c2fc+class*0x44), then
  * Fx_SpawnWreckageChunk(pos, a1*30, model, 0, +0x08 of the class). 1 use (MISS10B WarpPlasma, 0).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

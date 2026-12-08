@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_UpdatePathAimPoint @ 0x800813D8 (GAME.OVL) [confirmed]
  * Writes obj+0x54+0x38 = current sample (Ai_GetPathPoint on obj+0x54+0x12) and obj+0x54+0x28 = direction to the
  * next sample (normalized + point); for capitals (obj+0xFC&0x100000) the direct next sample. Callers
  * Ai_FollowPath, Ai_StartPathFlight, Ai_OrderFollowPath.
  */
-#include "common.h"
 
 #define FIELD(p, t, off) (*(t *)((u8 *)(p) + (off)))
 

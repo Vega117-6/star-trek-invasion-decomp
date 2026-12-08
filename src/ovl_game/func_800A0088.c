@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_FreeData @ 0x800A0088 (GAME.OVL) [confirmed]
  * Called by Game_Main 8006cfec:397 with arg 1: Mem_Free of 80115f9c (only if arg!=0), 8011614c, 80116134,
  * 80116138, 8011613c (cleared except 8011614c); it is the counterpart of Mission_LoadData + Script_Init +
  * Script_AllocStateTables.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

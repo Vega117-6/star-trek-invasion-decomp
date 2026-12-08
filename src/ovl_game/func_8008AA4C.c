@@ -1,3 +1,4 @@
+#include "common.h"
 /** Backdrop_UpdateBillboard @ 0x8008AA4C (GAME.OVL) [confirmed]
  * Verified: +0x54 += +0x58 (8-bit fractional angle, +0xE = +0x54>>8); when the integer value changes or +0x70
  * !=0 rebuilds matrix +0x10C with third column = unit vector toward camera (position DAT_80058C98+8..+0x10 minus
@@ -5,7 +6,6 @@
  * product: object always faces the camera (billboard). Also writes +0x162 = 0x1E. Installed (+0x48) by
  * Mission_SpawnBackdropObject (8008a524 r.55) and Class9 (8008a7fc r.44).
  */
-#include "common.h"
 
 typedef struct {
     s32 vx;

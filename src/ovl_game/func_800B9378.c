@@ -1,9 +1,9 @@
+#include "common.h"
 /** Collision_ImpactPointToWorld @ 0x800B9378 (GAME.OVL) [confirmed]
  * Adds param_2 to g8011d7b8..c0, rotates with ApplyMatrixLV(obj+0x10c), scales by the signed byte obj+0xd
  * (negative >>, positive <<) and adds the position obj+0x14..0x1c: local to world; no direct caller in the
  * decompiled code.
  */
-#include "common.h"
 
 extern void ApplyMatrixLV(void *, s32 *, s32 *);
 extern s32 D_8011D7B8[];

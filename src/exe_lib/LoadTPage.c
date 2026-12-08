@@ -1,7 +1,7 @@
+#include "common.h"
 /** LoadTPage @ 0x80010304 (SLUS_009.24) [confirmed]
  * PsyQ signature (ghidra_psx_ldr)
  */
-#include "common.h"
 
 typedef struct { short x, y, w, h; } RECT_;
 extern void LoadImage(RECT_ *, unsigned long *);

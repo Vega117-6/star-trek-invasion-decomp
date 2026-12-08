@@ -1,7 +1,7 @@
+#include "common.h"
 /** Snd_PollBankLoad @ 0x8003F278 (SLUS_009.24) [confirmed]
  * Read: if no bank is loading returns 1; with Cd_ReadStatus==2 frees the buffer 0x80069988 and returns 1.
  */
-#include "common.h"
 
 extern s32 Cd_ReadStatus(s32 status);
 extern void Mem_Free(s32 ptr);

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_UpdateOrders @ 0x80098770 (GAME.OVL) [confirmed]
  * Called by Game_Main 8006CFEC: for live list-1 entities with obj+0xFC&0x200000, ext+0x70 != 0 and not being
  * destroyed (0x2000000) calls Ai_DispatchOrders; then clears +0xFC&0x800 if ext+0x7A - 6 > 1 (ext+0x7A is the
  * slot index, not the opcode: probably an oversight, the intent seems to be opcodes 6 and 7 for free movement).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

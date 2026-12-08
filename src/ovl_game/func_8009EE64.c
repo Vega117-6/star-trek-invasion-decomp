@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_AllocStateTables @ 0x8009EE64 (GAME.OVL) [confirmed]
  * Called by Mission_LoadData: allocates 80116134 (nodes 8011c292 x4: pointer to the node's owner, read by
  * ApplyToTarget/AiGroup_Create), 80116138 (section 9 functions 8011c2f0 x8) and 8011613c (section 12 8011c2e8
  * x8) with Script_AllocTable 8009eee8; returns the total bytes.
  */
-#include "common.h"
 
 s32 Script_AllocTable(void *, u16, s32);
 extern u8 D_80116134[];

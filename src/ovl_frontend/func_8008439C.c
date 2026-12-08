@@ -1,9 +1,9 @@
+#include "common.h"
 /** Screen_Debrief_Handler @ 0x8008439C (FRONTEND.OVL) [confirmed]
  * Pointed to by the descriptor of screen 24 (0x800980EC+0xC = 0x800980F8); on entry reads 0x8005BCF4 - 0xD9,
  * Trk_ResetTables, Debrief_LoadMedalModel and creates the object with Debrief_DrawRevealSprites. Not a function
  * in Ghidra (it lies inside 0x80084360).
  */
-#include "common.h"
 
 typedef struct { s16 x, y, w, h; } RECT;
 typedef struct { u32 tag; u32 code[15]; } DR_ENV;

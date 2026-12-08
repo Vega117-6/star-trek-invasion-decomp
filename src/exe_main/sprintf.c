@@ -1,8 +1,8 @@
+#include "common.h"
 /** sprintf @ 0x80042F40 (SLUS_009.24) [confirmed]
  * sprintf(buffer, fmt, ...) signature with the formatter body (Lib_SprintfFormat); dozens of callers format file
  * names/HUD texts; the old note 'Cant find file' was just one use.
  */
-#include "common.h"
 
 typedef struct {
     u32 word;

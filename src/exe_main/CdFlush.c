@@ -1,7 +1,7 @@
+#include "common.h"
 /** CdFlush @ 0x80044338 (SLUS_009.24) [guessed]
  * wrapper of CD_flush (0x80045958)
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

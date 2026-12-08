@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_PostShipEvent @ 0x800AD7E0 (GAME.OVL) [confirmed]
  * (record, event, arg0, number of args, group flag): Script_RaiseEvent(*record,0xff,event,&arg0,n) and, if
  * group!=0, Script_DispatchEvent. Wide use: 23 callers (keys 0x34-0x3B, 0x13-0x18, 0x17, 0x30, etc.), not only
  * the ids listed in the previous note.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

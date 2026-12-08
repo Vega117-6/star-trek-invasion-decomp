@@ -1,8 +1,8 @@
+#include "common.h"
 /** Text_ReadWord @ 0x800858B0 (FRONTEND.OVL) [confirmed]
  * Copies the next word (up to a space, tab/line break or end) from cursor *param_1 into param_2 and returns its
  * length
  */
-#include "common.h"
 
 s32 Text_ReadWord(u8 **src, u8 *dst) {
     u8 *p;

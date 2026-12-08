@@ -1,7 +1,7 @@
+#include "common.h"
 /** Snd_StopAll @ 0x8003E150 (SLUS_009.24) [confirmed]
  * Read: walks the active sound list (0x800697F0) and sets bit 0x10 in +0xE.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

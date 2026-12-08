@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_SpawnEnergyBarrier @ 0x800A2110 (GAME.OVL) [confirmed]
  * Command 86 (2 args): EnergyBarrier_Spawn 800dd0a4 creates a list object 5 between the entities (+0x1c) of arg0
  * and arg1 (state +0x56=0). Requires created entities. 2 uses in MISS5 (KJ ENERGY PLOUGH1/2).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

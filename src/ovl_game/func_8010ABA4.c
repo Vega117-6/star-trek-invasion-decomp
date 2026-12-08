@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_UpdateDrawExplosion @ 0x8010ABA4 (GAME.OVL) [confirmed]
  * Explosion = 5 sprites. If DAT_80058DCC == 0 (first viewport of the frame): life--, pos += vel>>8, rotates
  * matrix +0x28 with Math_RotateMatrixYXZ(+0x4C..0x50), velocity friction vel -= vel>>6; each sprite (0x10 bytes:
@@ -12,7 +13,6 @@
  * filled by Trail_Init 0x800D77F0 from atlas DAT_80056B68+0x1020..+0x1110). TPage/CLUT not verified (they are in
  * the atlas data).
  */
-#include "common.h"
 
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;
 typedef struct {

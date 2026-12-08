@@ -1,8 +1,8 @@
+#include "common.h"
 /** Msg_Reset @ 0x80033968 (SLUS_009.24) [confirmed]
  * Zeroes 0x80066630 (queued messages), 0x80066634 (write index), 0x80066636 (read index) and 0x800667EA (active
  * message). Called from Game_Main, Voice_Stop, Versus_EndRound.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

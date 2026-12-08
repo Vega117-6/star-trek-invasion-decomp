@@ -1,8 +1,8 @@
+#include "common.h"
 /** VibrationMenu_Apply @ 0x8007B424 (FRONTEND.OVL) [confirmed]
  * Read: entry 0x9B -> option +7 = 1, otherwise 0, and writes 0x8005BD56 (vibration enable read by
  * Pad_SetVibration).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

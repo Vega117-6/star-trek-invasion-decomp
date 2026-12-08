@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_NopPreSpawnHook @ 0x800A0468 (GAME.OVL) [confirmed]
  * Empty body (jr ra). 5 callers with (object, class 0/3/9/10): Script_WarpInObject 800a0a5c,
  * Script_Cmd_SpawnBackdropObject 800a1020, Script_Cmd_SpawnGroupAtGroup 800a1a84, Script_Cmd_SpawnWreck
  * 800a2cfc, Mission_SpawnDerelict 800a2d80.
  */
-#include "common.h"
 
 /* identical to func_80023524 (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

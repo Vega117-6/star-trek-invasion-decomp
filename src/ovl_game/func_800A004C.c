@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_CountAffected @ 0x800A004C (GAME.OVL) [confirmed]
  * Stores the object into 8011d598 if it is 0, then 8011d590++ (byte); only caller Script_ApplyToShip. GAME.OVL
  * scan: 8011d598/8011d590 are written only here, in Script_ApplyToTargetReset/NoGroup: no reader (vestigial).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

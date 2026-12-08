@@ -1,8 +1,8 @@
+#include "common.h"
 /** Mission_IsSecondaryScriptEntry @ 0x8009601C (GAME.OVL) [confirmed]
  * Returns 1 if the address is outside table 8011c2f4 (count 8011c2f0, step 0x1c), i.e. it belongs to the section
  * 12 function table (8011c2ec); used by Mission_ResolveScriptEntry to choose the bytecode base.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

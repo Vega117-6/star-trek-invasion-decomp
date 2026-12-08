@@ -1,8 +1,8 @@
+#include "common.h"
 /** Reticle_ReleaseTarget @ 0x800F6794 (GAME.OVL) [confirmed]
  * If target +0x18 is OFF screen (Cam_ProjectObjectToScreen=0) saves its clamped position in +0x7C/+0x7E (from
  * which the markers return), then zeroes +0x18.
  */
-#include "common.h"
 
 typedef struct { u8 b[4]; } Bytes4;
 

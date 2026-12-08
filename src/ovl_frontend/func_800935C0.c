@@ -1,7 +1,7 @@
+#include "common.h"
 /** Lib_McrdWaitSwEvent @ 0x800935C0 (FRONTEND.OVL) [confirmed]
  * libmcrd internal: waits for one of the 4 software events, clears them and returns the index
  */
-#include "common.h"
 
 extern s32 TestEvent(s32);
 extern s32 D_800AFC80;

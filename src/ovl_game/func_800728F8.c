@@ -1,9 +1,9 @@
+#include "common.h"
 /** Proj_SpawnClass5 @ 0x800728F8 (GAME.OVL) [confirmed]
  * Calls Proj_SpawnAt with class 5, velocity from weapon table g8011c308+type*0x34+4, lifetime (+0x14)*0x1e; sets
  * descriptor +0x6c=g80118ad8, orientation Math_MatrixFromDirection(+0x18) and callback +0x54=stub 80030514;
  * callers Weapon_FireOmniBurst and Weapon_FireSubdividedTriangle.
  */
-#include "common.h"
 
 extern u8 *D_8011C308;
 extern s32 D_80118AD8;

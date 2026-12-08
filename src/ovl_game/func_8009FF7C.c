@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_ApplyToShip @ 0x8009FF7C (GAME.OVL) [confirmed]
  * Counts (Script_CountAffected), then: if 8011d55c==0xff calls the callback(ship,args); otherwise
  * Ai_PushOrder(ship, type 8011d55c, args, priority 8011d574), skipping player ships (node+4 bit0) if 8011d588
  * (argc bit0 mask) is 1 and 8011e164==0.
  */
-#include "common.h"
 
 void Script_CountAffected(void);
 void func_800982B4(u16 *, u8, s32, u8);

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Tween_InitFadeIn @ 0x80079054 (FRONTEND.OVL) [confirmed]
  * Value 0 -> target 0x800000 with step 0x800000/param_2 (division, traps if 0), delay +0x18=param_3; callers
  * AudioMenu_Init*Bar, DualAiMenu_InitRowItemWidget, PadConfig_InitButton
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

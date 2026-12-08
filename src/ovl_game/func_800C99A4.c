@@ -1,8 +1,8 @@
+#include "common.h"
 /** Versus_ResetPlayerShip @ 0x800C99A4 (GAME.OVL) [confirmed]
  * Read: restores hull/shields from the class descriptor (+0xC/+0xE), Player_OnShipDestroyed callback, zeroes the
  * player's statistics (0x8005BE04.. etc.); called by Versus_StartNextRound.
  */
-#include "common.h"
 
 #define FIELD(p, t, off) (*(t *)((u8 *)(p) + (off)))
 

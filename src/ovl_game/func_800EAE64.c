@@ -1,9 +1,9 @@
+#include "common.h"
 /** Beam_UpdateShipBeams @ 0x800EAE64 (GAME.OVL) [confirmed]
  * List type 4 (8011E524): scales +0xA0/+0xA4 (delays) and +0x9C (duration), kills at end of duration, dead owner
  * (+0xC==0) or pause/cutscene, sound 0x2E only if the owner is not a player; draws GT4 (flag 0x200) and two G4
  * with colors +0xC8, in the delay phase the charge quad with +0xCC, width +0xD4*40000>>12.
  */
-#include "common.h"
 
 typedef struct Owner {
     u8 pad0[0xC];

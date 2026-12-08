@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_Op_MulAssign @ 0x8009DB74 (GAME.OVL) [confirmed]
  * Opcode 25: *lvalue *= top.
  */
-#include "common.h"
 
 extern s32 *D_8011D558;
 extern s32 *D_8011D57C;

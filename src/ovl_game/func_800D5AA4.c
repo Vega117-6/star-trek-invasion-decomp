@@ -1,8 +1,8 @@
+#include "common.h"
 /** BorgTube_ClearVisitedNodes @ 0x800D5AA4 (GAME.OVL) [confirmed]
  * Zeroes node+6 and node+0x16 for all nodes (count from 8005c9c2) and the two visit stacks g80117144+0xfc/+0x14c
  * (20 entries), zeroes the exit counter.
  */
-#include "common.h"
 
 extern u8 D_8005C9B0[];
 extern u8 *D_80117144;

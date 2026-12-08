@@ -1,9 +1,9 @@
+#include "common.h"
 /** Gfx_LoadFontAndVramImage @ 0x80033114 (SLUS_009.24) [confirmed]
  * Gfx_ClearVram(0,1); loads resource param_1 (font/sprite table) into 0x80056B68 and, if param_3 != 0, resource
  * param_2 into a 0x4B000-byte buffer loaded to VRAM with LoadImage at (0x200,0), width param_3 and height 0x100
  * (verified by the coordinator: the name 'FontAtlas' was partial).
  */
-#include "common.h"
 
 extern void DrawSync(s32 mode);
 extern void Gfx_ClearVram(s32 a, s32 b);

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Model_WorldToNode @ 0x800D0F90 (GAME.OVL) [confirmed]
  * Inverse of Model_NodeDistanceToPoint: (world pos - obj+0x14) with the transpose of matrix obj+0x10C, >> scale
  * obj+0xd, minus node offset (table 8005C9C8 +0x30*n, +8..+0x10) and the transpose of the Euler matrix (node
  * +0x18..+0x1C); callers Borg_CollidePlayerShip and Borg_DetachPart.
  */
-#include "common.h"
 
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;
 typedef struct { s32 vx, vy, vz, pad; } VECTOR;

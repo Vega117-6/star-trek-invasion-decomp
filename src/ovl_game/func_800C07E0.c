@@ -1,9 +1,9 @@
+#include "common.h"
 /** Fx_UpdateWreckSound @ 0x800C07E0 (GAME.OVL) [confirmed]
  * Verified: callback +0x48 of the pieces created by Fx_SpawnWreckageChunk; keeps the sound loop 0x81 in +0x74:
  * in frames with (DAT_800569BC&0xF)!=0 updates with Snd_SetVoice3D(pos,voice,8000), otherwise stops and restarts
  * with Snd_PlayAtPosition(0x81); every 8 frames ((&7)==0) a random impact sound via Snd_PickImpactSound.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_PadParseResponse @ 0x8004D4C4 (SLUS_009.24) [confirmed]
  * Read: saves the type (>>4) in +0xE8, copies the response into buffer +0x30, advances the state with
  * Lib_PadQueryResult; pointer in 0x800563A8.
  */
-#include "common.h"
 
 typedef struct PadPortR {
     u8 pad0[0x14];

@@ -1,8 +1,8 @@
+#include "common.h"
 /** BorgTube_SpawnElementHazard @ 0x800D1A88 (GAME.OVL) [confirmed]
  * Element 0x400: Obj_Create(g8011a190, node position, 6) with update 800c0b08 + Fx_UpdateWreckSound, sound 0x81,
  * random rotation +-31 in +0x56..+0x5a; caller ActivateElement.
  */
-#include "common.h"
 
 typedef struct Hazard {
     u8 pad0[0xD];

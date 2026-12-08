@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_StartEngineLoops @ 0x800CB62C (GAME.OVL) [confirmed]
  * Read in part: if the voice count 0x80058CE4 is 0 brings it to 3, starts the engine loops per player with
  * Snd_Play and sets them to volume 0 with Snd_SetChannelVolume.
  */
-#include "common.h"
 
 extern s32 D_80058CE4[];
 extern u8 D_80058CF0[];

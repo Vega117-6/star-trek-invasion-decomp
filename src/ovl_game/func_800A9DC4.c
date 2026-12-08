@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_OrderSetHealth @ 0x800A9DC4 (GAME.OVL) [confirmed]
  * Order 21: obj+0x38 = type+0xC * arg1 / 100 (shields), obj+0x3C = type+0xE * arg2 / 100 (hull), copied to
  * ext+0x18C/0x190 and obj+0xFC |= 0x80000.
  */
-#include "common.h"
 
 typedef struct ShipData {
     u8 pad0[0xC8];

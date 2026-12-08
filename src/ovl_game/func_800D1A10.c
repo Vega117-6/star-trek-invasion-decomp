@@ -1,7 +1,7 @@
+#include "common.h"
 /** BorgTube_OnHazardHit @ 0x800D1A10 (GAME.OVL) [confirmed]
  * One-line wrapper: calls Fx_DestroyWreckageChunk; installed as callback +0x50 by SpawnElementHazard.
  */
-#include "common.h"
 
 /* identical to CdFlush (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

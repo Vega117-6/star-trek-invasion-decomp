@@ -1,8 +1,8 @@
+#include "common.h"
 /** Cutscene_RequestSkip @ 0x8008589C (GAME.OVL) [confirmed]
  * Read: 0x8011B428=1, saves param in 0x8011B42C and starts with Color_InitFade a fade to white in 15 frames
  * (0x80058D78, 0x80058D90=1); called by Player_CheckCinematicSkip.
  */
-#include "common.h"
 
 extern s32 D_80058D78[];
 extern s32 D_80058D7C;

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Mission_GetShieldDamagePercent @ 0x800B4990 (GAME.OVL) [confirmed]
  * As the hull but shields +0x38 and maximum descriptor +0x18c or class +0xc (if max=0 uses 1, the hull does
  * not); returns 100 - shields*100/max. Callers Mission_OnShipHit and Mission_AccumulateDamagePercent.
  */
-#include "common.h"
 
 #define FIELD(p, t, off) (*(t *)((u8 *)(p) + (off)))
 

@@ -1,7 +1,7 @@
+#include "common.h"
 /** Borg_StartBeamSound @ 0x801052AC (GAME.OVL) [confirmed]
  * Snd_Play(0xBD,0xF) with handle in 801206D8 and flag 801206DC=1; only caller Borg_CreateSweepBeams 801060AC.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

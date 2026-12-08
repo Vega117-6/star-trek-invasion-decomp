@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_UpdateHitBursts @ 0x8010FE18 (GAME.OVL) [confirmed]
  * Called by Fx_DrawAll. For the 16 elements with life != 0 (life -= 1 if not paused): ApplyMatrixLV(obj+0x10C,
  * offset +4) + obj pos - camera, shifted down, GTE rtps (stsxy/stszotz); radius = min(0x200000/z,200)*2 (half if
@@ -6,7 +7,6 @@
  * center with color Gfx_ScaleColor(group, alpha), vertices 1 and 2 black (color 0) at angle a and a+300 (0x12C)
  * with rsin/rcos (y >>13): shards fading to transparent; the angle advances by the group's speed per frame.
  */
-#include "common.h"
 
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;
 typedef struct { s32 vx, vy, vz, pad; } VECTOR;

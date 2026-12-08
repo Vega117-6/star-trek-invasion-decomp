@@ -1,10 +1,10 @@
+#include "common.h"
 /** Fx_StartShipHullArcs @ 0x800B0B50 (GAME.OVL) [confirmed]
  * Renamed: not a flash but the start of electric arcs on the hull: if ship+0xF6>=0 sets it to param_2; if the
  * ship descriptor *ship exists: Mem_Alloc(0x164) at descriptor+0x160 if null and Fx_InitShipArcs(ship, 7 arcs
  * (10 if byte scale +0xD>0), colour 0x4040, life 0x96, width 8, buffer). Called by Fx_EnergyFlashShipGroup; same
  * mechanism as Weapon_StunHit and Ai_OrderStartShipArcs (colour 0x803030 in the first).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

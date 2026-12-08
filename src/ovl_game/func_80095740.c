@@ -1,7 +1,7 @@
+#include "common.h"
 /** Mission_ReadSection @ 0x80095740 (GAME.OVL) [confirmed]
  * Reads an 8-byte header: short count in *param_2, pointer = base + offset in *param_4, advances by 8.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Borg_ResumeBeamSound @ 0x80105274 (GAME.OVL) [confirmed]
  * If 801206dc is on it re-launches Snd_Play(0xbd,0xf) saving the handle in 801206d8; 801206dc is set to 1/0 by
  * 801052ac/801052e4/8010531c; called from Snd_RestartAllLoops 800cb93c.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_OrderWarpOut @ 0x800A6E28 (GAME.OVL) [confirmed]
  * Handler for type 5: obj+0x104 |= 0x40000 and Ship_StartWarpOut(ship, speed = sqrt(|pos - previous pos
  * (+0x20)|^2), arg1, arg2).
  */
-#include "common.h"
 
 s32 Math_Sqrt(s32 v);
 void Ship_StartWarpOut(void *ship, s32 dist, s32 a2, s32 a3);

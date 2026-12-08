@@ -1,9 +1,9 @@
+#include "common.h"
 /** Movie_Play @ 0x80090220 (FRONTEND.OVL) [confirmed]
  * Plays an STR movie: prepares buffers and decoder, starts the CD read (0x8004489C on param+0xC), decode/display
  * loop with DISPENV at 0x8005BD50/52; Start skips (returns 0), X skips after param+0x1C frames; returns 1 at end
  * of movie
  */
-#include "common.h"
 
 #define ADDR(T, G) ((T *)((u32)&G >> 31 >> 1 | (u32)&G))
 typedef struct {

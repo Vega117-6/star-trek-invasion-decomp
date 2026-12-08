@@ -1,8 +1,8 @@
+#include "common.h"
 /** Widget_Load @ 0x800782A4 (FRONTEND.OVL) [confirmed]
  * Allocates the graphics object (Widget_AllocGfx), then sprite>=0 -> Widget_BuildSprite, sprite<0 ->
  * Widget_BuildRect from the color table; calls the init callback (+8) and sets bit 1
  */
-#include "common.h"
 
 s32 Widget_AllocGfx(void);
 void Widget_BuildRect(void *, s32);

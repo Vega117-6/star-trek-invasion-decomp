@@ -1,8 +1,8 @@
+#include "common.h"
 /** Borg_InitLevel @ 0x800D3690 (GAME.OVL) [confirmed]
  * Allocates 0x688 bytes in g80117144 and looks up by name the mission objects 'BGTUEN', 'BGTUEX', 'BGTUCO',
  * 'BGTUCD', 'BGTUCC', 'bgdrne', 'bgsphr' (strcmp), then initializes the two tubes and state 1.
  */
-#include "common.h"
 
 typedef struct { s32 x, y, z, pad; } VECTOR;
 typedef struct { s16 m[3][3]; s16 pad; s32 t[3]; } MATRIX;

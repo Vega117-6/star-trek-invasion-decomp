@@ -1,8 +1,8 @@
+#include "common.h"
 /** Screen_DualTimeLimit_Handler @ 0x8007F320 (FRONTEND.OVL) [confirmed]
  * Handler of screen 16 (descriptor 0x80097E50): DualTimeLimit_InitCursor/AnimateIn, Menu_CycleItem on
  * 0x80093C58, DualTimeLimit_Apply/Close, returns to 14.
  */
-#include "common.h"
 
 typedef struct DualTimeLimitCtx {
     s32 pad0[5];

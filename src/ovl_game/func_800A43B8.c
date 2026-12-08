@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_HideFromRadar @ 0x800A43B8 (GAME.OVL) [confirmed]
  * Cmd: 2 args (target, mode): Script_ApplyToTargetReset(arg0, &arg1, Script_SetRadarVisibility); returns 1. 12
  * uses in 2 files (DMISS4/DMISS5, comp/grp targets), modes 0/1/2 all present.
  */
-#include "common.h"
 
 /* identical to Script_Cmd_WarpIn (matched), with its names changed by decomp.wtf */
 void Script_SetRadarVisibility();

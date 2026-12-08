@@ -1,8 +1,8 @@
+#include "common.h"
 /** Hud_LoadSprites @ 0x800F2F58 (GAME.OVL) [confirmed]
  * Res_Load of the layout resource (GRAPHICS\HUDFED.TEX, HUDTYPH.TEX, HUDKLI.TEX, HUD2P.TEX: indices 374-377 at
  * 0x80119260+0x18), Tim_Upload of each TIM and table of 16-byte sprite records at 0x8011E61C (Mem_AllocTop).
  */
-#include "common.h"
 
 typedef struct TimHeader {
     u8 pad0[6];

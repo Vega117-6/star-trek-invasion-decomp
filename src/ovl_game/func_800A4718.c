@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Cmd_KillThread @ 0x800A4718 (GAME.OVL) [confirmed]
  * Cmd: 1 arg: frees the first thread in the pool 0x8011c710 without flag 4 whose tag +0x8f (index of the script
  * function it was started with, see Script_StartThread) equals arg; verified MISS10: KillThread(7) = function 7
  * 'Main'. 44 uses in 24 files.
  */
-#include "common.h"
 
 typedef struct TriggerRec {
     s32 active;

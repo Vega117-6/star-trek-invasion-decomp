@@ -1,8 +1,8 @@
+#include "common.h"
 /** Boss_Attach @ 0x800FE6F8 (GAME.OVL) [confirmed]
  * obj+0x9C=0x8011FCA0, obj+0x48=Boss_Update, obj+0x98=mode (param), data+0x14=1, and if obj+0x100 bit31 is zero
  * it turns it on and calls Boss_InitParts; returns obj+0x54; called from commands 55/56 (800AD8E4/800AD938).
  */
-#include "common.h"
 
 extern s32 Boss_InitParts(void);
 extern void Boss_Update(void);

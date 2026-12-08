@@ -1,8 +1,8 @@
+#include "common.h"
 /** Vram_AddPages @ 0x8003C654 (SLUS_009.24) [confirmed]
  * Masks new bits (~0x80056C18 & param) and for each bit 0..31 calls Vram_AddPage, then updates the mask. Called
  * from Game_Main and LoadScreen.
  */
-#include "common.h"
 
 void Vram_AddPage(s32);
 s32 D_80056C18;

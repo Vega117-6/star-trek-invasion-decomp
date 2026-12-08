@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Op_PushRandomPathSet @ 0x8009E724 (GAME.OVL) [confirmed]
  * Opcode 84 (entry 0x801162a0): reads u8 i and pushes 0x8011c25c+i*0xc (section 17); Path_ResolveRandomNode
  * (80081aa4) checks the range of that table and picks a random node. 0 uses in the DSMs (section 17 has 1
  * record, in MISS3, never usable).
  */
-#include "common.h"
 
 typedef struct { s32 a, b, c; } PathSet;
 

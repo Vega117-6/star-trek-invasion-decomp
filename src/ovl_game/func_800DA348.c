@@ -1,9 +1,9 @@
+#include "common.h"
 /** ShieldBubble_Start @ 0x800DA348 (GAME.OVL) [confirmed]
  * Picks a free entry or one already for the same ship among the 2 (the last one that matches), writes +0 ship,
  * +4 matrix pointer, +8 timer=0, +10 hit=0 and ship+0xfc |= 8; only caller Weapon_FireChargedPulsePhaser
  * 800fa8c4.
  */
-#include "common.h"
 
 extern u8 *D_8011E0E8;
 

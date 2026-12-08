@@ -1,7 +1,7 @@
+#include "common.h"
 /** CdMix @ 0x800447F8 (SLUS_009.24) [confirmed]
  * wrapper of CD_vol (0x800458D0) that writes the CD attenuation; returns 1
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

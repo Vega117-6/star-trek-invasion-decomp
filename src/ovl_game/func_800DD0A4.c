@@ -1,9 +1,9 @@
+#include "common.h"
 /** EnergyBarrier_Spawn @ 0x800DD0A4 (GAME.OVL) [confirmed]
  * Obj_Create(0,0,0,0,5) = object in list 5, writes +0x78=0xffff (no flicker), +0x58/+0x5c = the two ships,
  * +0x56=0 (off) and callback +0x48=EnergyBarrier_InitTrails; only caller Script_Cmd_SpawnEnergyBarrier 800a2110
  * (command 86).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

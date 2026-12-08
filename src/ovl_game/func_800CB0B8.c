@@ -1,8 +1,8 @@
+#include "common.h"
 /** Versus_ScoreKill @ 0x800CB0B8 (GAME.OVL) [confirmed]
  * Read: if versus and hp<=0 and the ship has flag 0x60000 calls Versus_AddKill with +1 (killed by a player) or
  * -1 (suicide/unknown); called by collisions and weapons.
  */
-#include "common.h"
 
 typedef struct Ship {
     u8 pad0[0x3C];

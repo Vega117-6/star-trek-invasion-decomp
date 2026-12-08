@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_UpdateWarpGate @ 0x800F8E14 (GAME.OVL) [confirmed]
  * Callback +0x48 (update+draw) created by Fx_CreateWarpGate (800f85c8, which installs +0x40=800f9640,
  * +0x4c=800f9794, +0xd0=WGATE object, texture WARPGATE.TIM resource 0x12e): steps the scale (g8011e864 toward
@@ -11,7 +12,6 @@
  * DAT_800569bc&1) added with AddPrim into OT slots DAT_80056b1c+0x303c-4k (k=ring 0..14, OT bottom). The meaning
  * of the last argument of Gte_TransformVertices (g8011e86a=0x56) is not clarified.
  */
-#include "common.h"
 
 typedef struct Mtx {
     s16 m[9];

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Menu_DrawSliderBar @ 0x800C3E64 (GAME.OVL) [confirmed]
  * Read: fill of width param_3*param_7>>8 and border with Gfx_DrawRectF4; called by
  * PauseMenu_OnMusicVolume/SfxVolume/SpeechVolume.
  */
-#include "common.h"
 
 typedef struct { u8 pad[0x70]; s32 ot; } Ctx;
 void Gfx_DrawRectF4(s32, s32, s32, s32, s32, s32, s32);

@@ -1,10 +1,10 @@
+#include "common.h"
 /** Projectile_ApplyTemplate @ 0x800B3ADC (GAME.OVL) [confirmed]
  * Copies the descriptor from template[weapon*0x10+0xC] into +0x6C, the matrix into +0x18; for class 8 computes
  * the tail +0x74..+0x78 = Z column*descriptor[0]>>12 and ORs the flags into +8; with DAT_8005BF00 of the player
  * set and weapon 2 doubles +0x50/+0x52 and uses descriptor 80116C64; callers Carrier_Update and
  * SpawnFromTemplate.
  */
-#include "common.h"
 
 typedef struct Owner {
     u8 pad0[0xFC];

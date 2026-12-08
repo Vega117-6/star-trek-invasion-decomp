@@ -1,10 +1,10 @@
+#include "common.h"
 /** Fx_UsesAltExplosionColor @ 0x801099D0 (GAME.OVL) [confirmed]
  * Returns 1 if *obj != 0 and the class byte +0x2D (table 0x8011C2FC, index = byte +0x1A of *(*obj+0x50), stride
  * 0x44) is 3 or 7, otherwise 0. Callers: Fx_SpawnShipExplosion, Fx_SpawnExplosionAt, Fx_SpawnSpark,
  * Player_Update, which with 1 use color word 0x8011A068 (0x2E208820, green) instead of 0x8011A064 (0x2E204064,
  * orange): values read from GAME.OVL (base 0x8006C268). What classes 3 and 7 are is not verified.
  */
-#include "common.h"
 
 extern u8 *g_ShipTypes;
 

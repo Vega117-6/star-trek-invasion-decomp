@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_OrderSetBeamDamage @ 0x800AA948 (GAME.OVL) [confirmed]
  * Order 29: ext+0xCA = arg1, passed twice (damage) to Beam_FireBetweenShips by Ai_FireBeamAtTarget and
  * Ai_UpdateBeamBarrage (read from the target ship in the second).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,10 +1,10 @@
+#include "common.h"
 /** Collision_SegmentVsShip @ 0x800BA708 (GAME.OVL) [confirmed]
  * Zeroes g8011d810/d824/d83c, for each active part (part flag &2, step 0x10 in array +0x144, part record step
  * 0x3c in table 8005c9c4) uses Ship_GetPartSphere + Collision_SegmentNearSphere and, if the part has a mesh,
  * Collision_SegmentVsPartMesh with step g80116d8c; saves hit part in g8011d810/g8011d824 and point in g8011d7b8;
  * 5 callers including Tractor_UpdateHeldObject and Player_UpdateLockMode.
  */
-#include "common.h"
 
 typedef struct PartMesh {
     s16 isSphere;

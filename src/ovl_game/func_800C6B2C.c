@@ -1,8 +1,8 @@
+#include "common.h"
 /** Paras_OnDestroyed @ 0x800C6B2C (GAME.OVL) [confirmed]
  * Installed in +0x50 by the handler 800C6AF4 of the paras object (table 80116EF0, disasm: sw 0x6B2C in +0x50 and
  * +0xFC bit31 cleared): Fx_SpawnSpriteBurst(pos +0x14, 0x10E, obj) and Ship_OnDestroyed.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

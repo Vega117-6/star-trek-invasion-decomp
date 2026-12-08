@@ -1,9 +1,9 @@
+#include "common.h"
 /** Obj_SetupEngineMeshes @ 0x80038D8C (SLUS_009.24) [confirmed]
  * Writes the class byte +0x2D (table *0x8011C2FC, stride 0x44) into state+0x6E and into mesh+0x48 of each part
  * with +0x38, and zeroes field +2 of the primitives if obj+0xD<=0. Called from LoadScreen_Start and
  * Mission_SpawnShip.
  */
-#include "common.h"
 
 typedef struct Face { s16 pad0; s16 flag; u8 pad[0x18]; } Face;      /* 0x1C */
 typedef struct Quad { s16 pad0; s16 flag; u8 pad[0x20]; } Quad;      /* 0x24 */

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_UpdateTimedTurn @ 0x800A7C58 (GAME.OVL) [confirmed]
  * Adds the 8.8 steps obj+0x54/0x58 to the angles obj+0xE/obj+0x10 (remainder in obj+0x5C/0x60) and closes the
  * order after obj+0x64 frames.
  */
-#include "common.h"
 
 typedef struct Order {
     u8 pad0[0xE];

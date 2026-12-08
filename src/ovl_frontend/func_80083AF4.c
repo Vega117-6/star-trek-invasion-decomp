@@ -1,8 +1,8 @@
+#include "common.h"
 /** PadConfig_InitButtonLabelWidget @ 0x80083AF4 (FRONTEND.OVL) [confirmed]
  * Starts the fade-in of the four quadrants of the controller diagram (widgets 127–130) with Tween_InitFadeIn and
  * WidgetAnim_Brightness. Updates the counter to +0x12.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

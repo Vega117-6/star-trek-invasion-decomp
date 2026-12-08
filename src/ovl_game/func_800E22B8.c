@@ -1,9 +1,9 @@
+#include "common.h"
 /** Tractor_UpdateHeldObject @ 0x800E22B8 (GAME.OVL) [confirmed]
  * Object held at +0x18 at offset +0x20..0x28 in the ship system, rotated toward the reticle (ratan2) and kept
  * beyond 5000 with thrust 0xaf; collides with ships in list 1 flag 4 (radius max(0x9c4,+0xf8)) or
  * Collision_SegmentVsShip: impulse x8 on the holding ship, Ship_ApplyImpactSpin on both, sound 0x86.
  */
-#include "common.h"
 
 typedef struct {
     s16 m[3][3];

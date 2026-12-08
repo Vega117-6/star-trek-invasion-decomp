@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Op_Return @ 0x8009E998 (GAME.OVL) [confirmed]
  * Opcodes 37 and 67: at depth 0 ends the script (0x8011d584 = 1), otherwise restores result (thread+0x90),
  * constants, frame, pc, pops the arguments and decrements thread+0x8d.
  */
-#include "common.h"
 
 extern s32 D_8011D554;
 extern s32 *D_8011D558;

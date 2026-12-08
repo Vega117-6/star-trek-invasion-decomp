@@ -1,8 +1,8 @@
+#include "common.h"
 /** Borg_DestroySweepBeams @ 0x80106250 (GAME.OVL) [confirmed]
  * Beam_Kill of the 3 beams 8012062C of each live odd pod, then Borg_StopBeamSound; called in state 7 of
  * UpdateBeamPhase.
  */
-#include "common.h"
 
 void Beam_Kill(s32 beam);
 void Borg_StopBeamSound(void);

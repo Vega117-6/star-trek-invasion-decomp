@@ -1,9 +1,9 @@
+#include "common.h"
 /** MissionSelect_DrawTransition @ 0x8008C644 (FRONTEND.OVL) [confirmed]
  * Partly read: switch on state 0x800AF570 (7 cases, table 0x80074C48) that draws lines (Gfx_DrawLineG2), scales
  * the colors and draws models (Model_DrawAt) with Snd_Play; map animation; called from
  * Screen_MissionSelect_Handler.
  */
-#include "common.h"
 
 typedef struct {
     s16 x;

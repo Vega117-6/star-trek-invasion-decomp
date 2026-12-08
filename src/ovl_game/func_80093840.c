@@ -1,8 +1,8 @@
+#include "common.h"
 /** Path_ComputeLength @ 0x80093840 (GAME.OVL) [confirmed]
  * Sums the distances (square root 8003322c) between the 32 consecutive points of the segment obtained with
  * Path_EvalPoint.
  */
-#include "common.h"
 
 extern void Path_EvalPoint(void *path, s32 *out, s32 t);
 extern s32 Math_Sqrt(s32 v);

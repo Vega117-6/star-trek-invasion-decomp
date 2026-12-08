@@ -1,8 +1,8 @@
+#include "common.h"
 /** Screen_DualSettings_Handler @ 0x80077DBC (FRONTEND.OVL) [confirmed]
  * Handler of screen 14 (descriptor 0x80097D80): list 0x80093920, switch on entry id 0xF7..0x129 to screens
  * 16..21, Triangle -> 22.
  */
-#include "common.h"
 
 typedef struct WidgetAnimObj {
     u8 pad00[0x14];

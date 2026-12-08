@@ -1,10 +1,10 @@
+#include "common.h"
 /** Debris_IsOutOfRange @ 0x8008815C (GAME.OVL) [confirmed]
  * Verified: Math_ApproxDistance3 distance between param_1 (player ship) and the debris param_2; returns 1 if >
  * 1000000, or if >= 300001 and the visibility byte param_2+10+viewport index is 0 (index = param_1==0x80115ED8
  * except DAT_80058dca==1 where it is 0: viewport logic unclear); the normalized vector computed is not used.
  * Called only by Debris_UpdateDrift
  */
-#include "common.h"
 
 s32 Math_ApproxDistance3(s32, s32, s32);
 void Math_NormalizeVector(s32 *, s32 *);

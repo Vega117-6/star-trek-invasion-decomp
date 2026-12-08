@@ -1,8 +1,8 @@
+#include "common.h"
 /** WeaponCharge_Stop @ 0x800D99E0 (GAME.OVL) [confirmed]
  * Read: zeroes the ship pointer of all entries with ship param_1 (loops over WeaponCharge_FindByShip); called
  * from Weapon_StopFiring, from the Weapon_FireCharged*, Player_UpdateWeapons and Weapon_DeployTorpedo.
  */
-#include "common.h"
 
 void *WeaponCharge_FindByShip(void *ship);
 

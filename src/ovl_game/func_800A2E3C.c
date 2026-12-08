@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_SetPlayerAmmo @ 0x800A2E3C (GAME.OVL) [confirmed]
  * Cmd 57, 3 args: player index 0 if Obj+0x1c of a0 == 0x80115ed4, otherwise 1; secondary slot (0x8011ac28, step
  * 0x2c, +0x8 = weapon id as in Weapon_BuildSecondaryList) with id a1 -> +0x10 (ammo) = a2. 0 uses in the DSMs.
  */
-#include "common.h"
 
 typedef struct Weapon {
     u8 pad0[8];

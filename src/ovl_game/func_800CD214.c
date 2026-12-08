@@ -1,7 +1,7 @@
+#include "common.h"
 /** Snd_KeyOnWarbleVoices @ 0x800CD214 (GAME.OVL) [confirmed]
  * Read: starts 4 voices with Snd_Play(0x81,0xF) in 0x8011DD20 and applies Snd_UpdateWarbleLoop immediately.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

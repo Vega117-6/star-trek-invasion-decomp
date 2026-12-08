@@ -1,7 +1,7 @@
+#include "common.h"
 /** Snd_PickExplosionHuge @ 0x800CCB48 (GAME.OVL) [confirmed]
  * Read: sole instruction Snd_PickExplosionLarge(); used by Snd_PlayExplosion for size >= 4.
  */
-#include "common.h"
 
 /* identical to CdFlush (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

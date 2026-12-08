@@ -1,8 +1,8 @@
+#include "common.h"
 /** DualAiMenu_MoveCursor @ 0x80081B48 (FRONTEND.OVL) [confirmed]
  * Read: Menu_CycleItem on list 0x80093CA0 for the chosen entry and moves the frames (widgets 0x10D-0x10F) to the
  * new row.
  */
-#include "common.h"
 
 typedef struct MenuBuf {
     s32 pad0[3];

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Hud_Draw @ 0x800EF6C8 (GAME.OVL) [confirmed]
  * In-game HUD: nothing if 80058DCE, toggle 80058E18[player] (inverted in OVL_GAME 80077BA8), 80059072, +0x9A
  * camera or 8011C36C; draws CLOAKED (blinking with DAT_800569BC&0x10), ship sprite, Hud_DrawWeapons,
  * Hud_DrawShipDamage, color bars and Radar_Draw; caller Game_Main.
  */
-#include "common.h"
 
 typedef struct HudImage {
     u16 x;

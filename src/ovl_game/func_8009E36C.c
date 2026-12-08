@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Op_JumpIfFalse @ 0x8009E36C (GAME.OVL) [confirmed]
  * Opcodes 35 and 36: if the top of the stack is 0 jumps by a relative big-endian s16, otherwise skips the
  * operand; pops one value.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

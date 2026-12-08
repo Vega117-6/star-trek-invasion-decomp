@@ -1,7 +1,7 @@
+#include "common.h"
 /** Lib_TrapIntr @ 0x8004878C (SLUS_009.24) [confirmed]
  * strings 'unexpected interrupt(%04x)' and 'intr timeout': IRQ dispatcher
  */
-#include "common.h"
 
 typedef struct {
     u16 interruptsInitialized;

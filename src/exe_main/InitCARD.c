@@ -1,7 +1,7 @@
+#include "common.h"
 /** InitCARD @ 0x80043920 (SLUS_009.24) [confirmed]
  * ChangeClearPAD(0), EnterCriticalSection, InitCARD2(pad_enable), kernel patch, ExitCriticalSection
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

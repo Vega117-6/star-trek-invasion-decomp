@@ -1,8 +1,8 @@
+#include "common.h"
 /** Proj_RegisterIncoming @ 0x80075698 (GAME.OVL) [confirmed]
  * Read: same player selection as Unregister; if counter 8011a4d8[i] < 0x1c adds the projectile to
  * 8011a4e0[n*2+i] (max 28).
  */
-#include "common.h"
 
 typedef struct Projectile {
     u8 pad00[8];

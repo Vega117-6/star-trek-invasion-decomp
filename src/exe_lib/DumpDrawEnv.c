@@ -1,7 +1,7 @@
+#include "common.h"
 /** DumpDrawEnv @ 0x80010C8C (SLUS_009.24) [confirmed]
  * PsyQ signature (ghidra_psx_ldr)
  */
-#include "common.h"
 
 typedef struct { short x, y, w, h; } RECT_;
 typedef struct { RECT_ clip; short ofs[2]; RECT_ tw; unsigned short tpage; unsigned char dtd, dfe; } DRAWENV_;

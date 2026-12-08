@@ -1,8 +1,8 @@
+#include "common.h"
 /** Pool_Alloc @ 0x8003C2F0 (SLUS_009.24) [confirmed]
  * Pops the head of the free list 0x80056C08 in a critical section, increments 0x80056C04 and writes the tag
  * (parameter) at +2; returns 0 if empty.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

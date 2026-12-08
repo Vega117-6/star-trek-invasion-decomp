@@ -1,7 +1,7 @@
+#include "common.h"
 /** Lib_VSyncWait @ 0x80048478 (SLUS_009.24) [confirmed]
  * string 'VSync: timeout' (v_wait of libetc)
  */
-#include "common.h"
 
 s32 puts(const char *);
 void ChangeClearPAD(s32);

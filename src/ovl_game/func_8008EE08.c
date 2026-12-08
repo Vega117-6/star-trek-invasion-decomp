@@ -1,9 +1,9 @@
+#include "common.h"
 /** Asteroid_InitFieldRandomModels @ 0x8008EE08 (GAME.OVL) [confirmed]
  * Wrapper of Asteroid_InitField 800C4BC0 with type0=0, speed=0, direction=0, fixed resource 0x12A (branch with 4
  * random rock models Trk 0x77+rand) and 0x104; only caller Script_Cmd_SpawnAsteroidField 800A2C68 (opcode 53
  * SpawnAsteroidBackdrop).
  */
-#include "common.h"
 
 extern void Asteroid_InitField(s32, s32, s32, s32, s32, s32, s32, s32);
 

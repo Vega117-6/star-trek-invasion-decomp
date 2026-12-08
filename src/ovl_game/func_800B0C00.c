@@ -1,10 +1,10 @@
+#include "common.h"
 /** Fx_StartShipGroupHullArcs @ 0x800B0C00 (GAME.OVL) [confirmed]
  * Renamed (consistent with Fx_StartShipHullArcs): if ship param_1 has a descriptor and is not 0x8011E544, starts
  * arcs on the ship, plays Snd_PickImpactSound with Snd_PlayAtPosition and, if it has flag +0x104&0x800000, also
  * starts arcs on DAT_80058DB8/BC/C0 (if different and with the same flag). Called by Weapon_OnPhotonicMissileHit
  * and Weapon_OnWarheadHitSplit.
  */
-#include "common.h"
 
 typedef struct { s32 f0; u8 pad[0x10]; s32 pos; u8 pad2[0xEC]; u32 flags; } Ship;
 

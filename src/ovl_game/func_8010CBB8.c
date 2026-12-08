@@ -1,10 +1,10 @@
+#include "common.h"
 /** Fx_SpawnDebrisPiece @ 0x8010CBB8 (GAME.OVL) [confirmed]
  * Param (obj, vel*, pos*, scale). Callers: Fx_SpawnDebrisPieces, Fx_SpawnHitDebris. vel<<6, model =
  * 8011A1A0[xorshift(0x8005695C)%6]; if the entry is 0 returns NULL (table filled at runtime), otherwise
  * Fx_SpawnDebris(pos, vel, model, trailFlag 0, alt 0, mode 0, scale-1, obj) and life = 0x5A (90 frames). No
  * trail color, so model only.
  */
-#include "common.h"
 
 extern s16 *Fx_SpawnDebris(s32, s32 *, s16, s32, s32, s32, s16, s32);
 extern s16 D_8011A1A0[];

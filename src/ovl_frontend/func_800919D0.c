@@ -1,7 +1,7 @@
+#include "common.h"
 /** MemCardAccept @ 0x800919D0 (FRONTEND.OVL) [confirmed]
  * PsyQ libmcrd: starts the full card test on the channel
  */
-#include "common.h"
 
 typedef struct McEvent { s32 busy; s32 result; s32 step; s32 chan; } McEvent;
 extern char D_80075D74[];

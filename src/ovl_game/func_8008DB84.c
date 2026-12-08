@@ -1,8 +1,8 @@
+#include "common.h"
 /** Hud_DrawTextBackdrop @ 0x8008DB84 (GAME.OVL) [confirmed]
  * Gfx_AddBlendAdd, Gfx_DrawRectF4 height 7, width Text_GetWidth+param_4 at (param_2,param_3-1),
  * Gfx_AddBlendSubtract; only caller Hud_DrawWeaponSelectList.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

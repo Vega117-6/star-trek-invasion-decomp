@@ -1,9 +1,9 @@
+#include "common.h"
 /** BorgTube_SpawnPickup @ 0x80104ED4 (GAME.OVL) [confirmed]
  * With type name param_3 ('PICKUP Weapon X', passed by ActivateElement for type 0x8000) creates the ship in
  * 8011fd90 only once with Mission_SpawnDerelict, moves it to Model_NodeToWorld, rotates Y 0x400 and installs
  * OnPickupDestroyed
  */
-#include "common.h"
 
 typedef struct Mat { s16 m[3][3]; s16 pad; s32 t[3]; } Mat;
 typedef struct Svec { s16 x, y, z, pad; } Svec;

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_PadInitIntrHandler @ 0x8004B1E8 (SLUS_009.24) [confirmed]
  * Read: sets the two pointers (0x8006BFAC = Lib_PadVSyncHandler, 0x8006BFB0) of the RP handler; only caller
  * PadInitDirect.
  */
-#include "common.h"
 
 extern void *D_8006BFAC[];
 extern s32 Lib_PadVSyncHandler(void);

@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_InitAll @ 0x800D6690 (GAME.OVL) [confirmed]
  * Called by Game_Main (8006cfec) at startup: zeroes g8011e104 and g8011e0e0 (load-lightening timers, see
  * Fx_DrawAll), then calls 14 inits in order: Weapon_InitRaceTemplates, Trail_Init, Flash_Init,
@@ -5,7 +6,6 @@
  * Fx_InitShockwaves, Fx_InitSortGroups, Fx_InitImpactFlashes, Fx_InitFlares, Fx_InitHitBursts (verified in the
  * decompiled code).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

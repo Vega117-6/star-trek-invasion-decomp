@@ -1,8 +1,8 @@
+#include "common.h"
 /** Borg_DrawCoreAssembly @ 0x80109214 (GAME.OVL) [confirmed]
  * Draw +0x40 of +0x5C8: frees ext+0x160 of 5C8/5CC, animates lights 0..2 (direction rotated from 801206E4, color
  * 801206D0..D4, off if 80117FC8&2) and draws 5C8, 5CC, the core +0x5D0 and the 6 pods, restoring matrices.
  */
-#include "common.h"
 
 extern void ApplyMatrixLV(s32 *, s32 *, s32 *);
 extern void Light_SetColor(s32, s16, s16, s16);

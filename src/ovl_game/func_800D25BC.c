@@ -1,9 +1,9 @@
+#include "common.h"
 /** Borg_UpdateStateExitTubeEnd @ 0x800D25BC (GAME.OVL) [confirmed]
  * State 6 on tube 8011dd58: at node 0x2e Obj_SetNodeSpin(ship,0,1,0x200) if part data is missing, at node 0x2f
  * Mission_PostShipEvent(event 0x25), frees the objects +0x594/+0x598 (callback +0x4c), deactivates the elements,
  * Borg_EmptyHook and ->1; ->1 also if 8011ddb2==-1.
  */
-#include "common.h"
 
 extern void BorgTube_UpdatePlayerNode(void *node);
 extern s32 Obj_GetFirstPartData(void *obj);

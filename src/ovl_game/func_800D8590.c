@@ -1,3 +1,4 @@
+#include "common.h"
 /** Trail_DrawAll @ 0x800D8590 (GAME.OVL) [confirmed]
  * For the 30 trails with flag 1 and length>0: if no owner or flag 2, only in the first viewport
  * (DAT_80058dcc==0) and with +0 free, length-1 and color -= step +0x24; if owner dead or no longer linked ->
@@ -10,7 +11,6 @@
  * flare with Fx_DrawFlareSprite (colors x|0x2e000000 and 0x2e808080, scale 0x1ae), flag 8 head quad with
  * Fx_DrawScreenLineQuad (scale 300, 2 segments). Maximum 30*14=420 GT4.
  */
-#include "common.h"
 
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;
 typedef struct { s32 vx, vy, vz, pad; } VECTOR;

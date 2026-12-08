@@ -1,9 +1,9 @@
+#include "common.h"
 /** Weapon_SelectNearestHardpoints @ 0x8009550C (GAME.OVL) [confirmed]
  * Read: among the hardpoints of the ship type (+0x28, n +0x2C) whose flag matches param_3, sorts by distance
  * from obj+0xD8 (Ship_GetHardpointPosAnimated + Math_ApproxDistance3) and returns the mask of up to 4 nearest (1
  * if param_3&0x80000; count >>param_4, cap 4).
  */
-#include "common.h"
 
 typedef struct Hardpoint {
     u32 mask;

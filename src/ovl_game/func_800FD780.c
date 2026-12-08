@@ -1,10 +1,10 @@
+#include "common.h"
 /** Vortex_Detonate @ 0x800FD780 (GAME.OVL) [confirmed]
  * State +0x166 = 3, timer +0xB8 = 0x3C; for ships within the radius weapon[2]+0x26 (8011C308+0x8E) without
  * +0x100&0x200000 calls Ship_ApplyDamage with damage weapon[2]+0x1E/+0x1C, pushes them away (vel +=
  * dir<<4>>size) and makes them spin, then flash 0x70, Fx_SpawnSparkBurst, Fx_SpawnDetonationFlash and
  * Snd_PlayExplosion.
  */
-#include "common.h"
 
 typedef struct Ship {
     u8 pad0[0xE];

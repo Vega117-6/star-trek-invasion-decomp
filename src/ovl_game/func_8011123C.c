@@ -1,3 +1,4 @@
+#include "common.h"
 /** Carrier_Update @ 0x8011123C (GAME.OVL) [confirmed]
  * Callback +0x48 of the controller: if the ship dies or the player is missing calls Obj_Destroy/Ai_FinishOrder;
  * state machine on +0x71 (opening of bays with Obj_SetNodeSpin and levels 4000/0, wait 5, fighter launch 6 with
@@ -5,7 +6,6 @@
  * Carrier_FireBayBeam and Beam_FireAtTarget) and, without fighters (+0x76), Tractor_CreateLink within 40000 or
  * Ai_FireWeaponWithSpread weapon 0x13; event 0x2E when fighters are finished.
  */
-#include "common.h"
 
 typedef struct {
     s16 m[3][3];

@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_UpdateAttachedSparkJets @ 0x80027744 (SLUS_009.24) [confirmed]
  * draw callback +0x40 (run by Obj_RenderAll per viewport): if the parent (+0x9C)[0] has +0xC==0, calls the
  * destructor; for each jet, at timer 0, picks a direction = Z axis of the parent's matrix (obj+0x10C, or
@@ -6,7 +7,6 @@
  * rotated offset (offset +4 if cam+0x98==1, otherwise constant 0,1000,2000 from 0x80017E14); initial size 0x1E
  * growing by 5; colour fading (accumulating shorts); emits no primitives of its own.
  */
-#include "common.h"
 
 typedef struct Body {
     u8 pad00[0xC];

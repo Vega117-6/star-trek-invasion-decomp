@@ -1,9 +1,9 @@
+#include "common.h"
 /** Obj_UpdateAll @ 0x80031084 (SLUS_009.24) [confirmed]
  * For each active object (list 0x80065F4C, link +0x130): saves pos +0x14 to +0x20 if (+0xFC&0x60000)==0,
  * Trail_Register, update callback +0x48, integrates rotation deltas +0xE/+0x10/+0x12 into MATRIX +0x10C
  * (RotMatrixYXZ/MulMatrix0), counter +0x162. Called from Game_Main.
  */
-#include "common.h"
 
 typedef struct Owner {
     u8 pad00[0x4C];

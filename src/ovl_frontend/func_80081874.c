@@ -1,7 +1,7 @@
+#include "common.h"
 /** DualAiMenu_StepForward3 @ 0x80081874 (FRONTEND.OVL) [guessed]
  * RENAMED from StepAnimE: forward step of state 4 (called by the handler 0x800809A4).
  */
-#include "common.h"
 
 #define FIELD(T, p, off) (*(T *)((u8 *)(p) + (off)))
 

@@ -1,7 +1,7 @@
+#include "common.h"
 /** MemCardSync @ 0x800928D4 (FRONTEND.OVL) [confirmed]
  * PsyQ libmcrd: with mode 0 waits for the command to end, otherwise polls; returns command and result
  */
-#include "common.h"
 
 typedef struct { volatile s32 cmd; volatile s32 result; volatile s32 done; } McState;
 extern McState D_800AFBC8;

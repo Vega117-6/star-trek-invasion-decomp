@@ -1,9 +1,9 @@
+#include "common.h"
 /** Borg_DrawInterior @ 0x800D5514 (GAME.OVL) [confirmed]
  * From Game_Main if DAT_80058de4!=0 and state != 9: saves light/color matrices, animates the lights and draws
  * according to 80117144+0x678 (state 2 doors of the two tubes with Model_DrawNode, state 1 three nodes, states
  * 3-5 BorgTube_DrawVisibleNodes on 8011de08, 6-8 on 8011dd58), BorgTube_UpdateDoors, restores the matrices.
  */
-#include "common.h"
 
 typedef struct Vec3l Vec3l;
 typedef struct Matrix Matrix;

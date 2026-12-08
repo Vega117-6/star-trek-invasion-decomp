@@ -1,7 +1,7 @@
+#include "common.h"
 /** MotionLockMenu_InitItemWidgetDelayed @ 0x8007BAB8 (FRONTEND.OVL) [confirmed]
  * Read: like MotionLockMenu_InitItemWidget but with delay 0x14; third entry (widget 153).
  */
-#include "common.h"
 
 /* identical to AudioMenu_InitRowLabelWidget (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

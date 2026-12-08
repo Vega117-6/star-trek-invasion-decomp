@@ -1,10 +1,10 @@
+#include "common.h"
 /** Fx_SpawnDebrisPieces @ 0x8010CCB8 (GAME.OVL) [confirmed]
  * Param (obj, N, pos*, scale). N times: direction toward player 0x80115ED4 (player pos - pos), reduced >>2 until
  * <= 0x2000, normalized, + noise Rand(-3000,3000) per axis, * Rand(10,0x20) >> 5, and Fx_SpawnDebrisPiece.
  * Callers: Fx_SpawnShipExplosion, Fx_SpawnExplosionAt, Fx_SpawnRandomExplosionNear, Model_DrawNode,
  * Player_UpdateDeathSequence. The rain of pieces is thus launched toward the player.
  */
-#include "common.h"
 
 typedef struct Ship { u8 pad[0x14]; s32 x; s32 y; s32 z; } Ship;
 typedef struct { s32 vx, vy, vz; } Vec3;

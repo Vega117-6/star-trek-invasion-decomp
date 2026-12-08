@@ -1,7 +1,7 @@
+#include "common.h"
 /** StarMap_IsSharedEdge @ 0x8008B15C (FRONTEND.OVL) [confirmed]
  * Returns 1 if the edge (param_1,param_2) also belongs to another quad of the mesh (excluding param_3)
  */
-#include "common.h"
 
 typedef struct StarEdge {
     s16 p0;

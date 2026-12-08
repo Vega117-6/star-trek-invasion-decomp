@@ -1,7 +1,7 @@
+#include "common.h"
 /** Lib_McrdWriteFileEvent @ 0x80092558 (FRONTEND.OVL) [confirmed]
  * Read: same structure as Lib_McrdReadFileEvent with Lib_McrdWriteEvent; callback of MemCardWriteFile.
  */
-#include "common.h"
 
 extern s32 D_800AA940;
 extern s32 D_800AFBCC;

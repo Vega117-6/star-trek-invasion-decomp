@@ -1,8 +1,8 @@
+#include "common.h"
 /** Cd_Resume @ 0x8003FE7C (SLUS_009.24) [confirmed]
  * Read: if the head request (0x80056C48) is not in state 1, resets it to 0 and calls Cd_StartNext. Called from
  * the pause menu and after the memory card.
  */
-#include "common.h"
 
 typedef struct CdReq {
     u8 pad0[9];

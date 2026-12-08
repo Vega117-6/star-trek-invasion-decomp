@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_StartTransfer @ 0x8003E328 (SLUS_009.24) [confirmed]
  * Read: state 2, SpuSetTransferMode(0), SpuSetTransferStartAddr and SpuWrite or SpuRead depending on type (+9).
  * Called from Snd_OnTransferDone and the queues.
  */
-#include "common.h"
 
 /* SPU transfer: the first status field is 2, then write or read is chosen from the mode. */
 typedef struct SndTransfer {

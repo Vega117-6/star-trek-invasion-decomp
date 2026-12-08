@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_UpdateShockwave @ 0x80091D54 (GAME.OVL) [confirmed]
  * Verified: state machine at +0x68: 0 = amplitude growth +0x6E up to +0x6C=0x7800 (Math_ApproachClamped), writes
  * ship angle +0xE and flag +0x104|=0x200000, raises pitch of the two sounds (+10/frame from 100); at end of
@@ -8,7 +9,6 @@
  * drops, at 0 clears flags 0x800000/0x200000 from the ship, Fx_StopShockwaveSounds, restores Obj_DrawModel,
  * Ai_FinishOrder and +0x4C.
  */
-#include "common.h"
 
 #define F(p, t, o) (*(t *)((u8 *)(p) + (o)))
 

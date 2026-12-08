@@ -1,8 +1,8 @@
+#include "common.h"
 /** Fx_ShutdownFlares @ 0x8010F304 (GAME.OVL) [confirmed]
  * Empty body (no useful instruction), called by Fx_FreeAll in place of a shutdown: the ring 0x801206F8 is
  * static.
  */
-#include "common.h"
 
 /* identical to func_80023524 (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

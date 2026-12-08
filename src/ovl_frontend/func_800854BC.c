@@ -1,9 +1,9 @@
+#include "common.h"
 /** Text_DrawScrolling @ 0x800854BC (FRONTEND.OVL) [confirmed]
  * Draws the text 0x800AB2F4 character by character (0x8003237C) with line breaks, progressive reveal
  * (0x800AAB04), up/down scrolling and arrows 0x7F/0x80 formatted with %c; used by briefing, debriefing and
  * databank
  */
-#include "common.h"
 
 extern s32 D_800AAB00;
 extern s32 D_800AAB04;

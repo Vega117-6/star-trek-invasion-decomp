@@ -1,8 +1,8 @@
+#include "common.h"
 /** Pickup_ApplyDecoy @ 0x800F70AC (GAME.OVL) [confirmed]
  * Effect of entry 9 (TRK 170, message 87 PICKUP: DECOY): Weapon_BuildSecondaryList with mask 0x4000000 (id 26
  * DECOY CRAFT, the one of Weapon_DeployDecoy) and Ship_ScanHardpointsForWeapon.
  */
-#include "common.h"
 
 typedef struct { u8 pad[0x2C]; } WeaponSlot;
 typedef struct { u8 pad[0x1A]; u8 shipType; } ShipDef;

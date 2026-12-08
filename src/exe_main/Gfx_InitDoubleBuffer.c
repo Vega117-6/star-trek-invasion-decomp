@@ -1,8 +1,8 @@
+#include "common.h"
 /** Gfx_InitDoubleBuffer @ 0x8002978C (SLUS_009.24) [confirmed]
  * ResetGraph(1) and SetDefDrawEnv/SetDefDispEnv for two buffers (0x8005C378 at y=0 and 0x8005C3F0 at y=0x100,
  * step 0x78); PAL height if 0x8005C372==1; then SetDrawEnv in the DR_ENVs at +0x1C; 0x8005C468 = current buffer.
  */
-#include "common.h"
 
 typedef struct { s16 x, y, w, h; } RECT;
 typedef struct {

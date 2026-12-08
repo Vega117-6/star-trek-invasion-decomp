@@ -1,7 +1,7 @@
+#include "common.h"
 /** Fx_FreeShockwaves @ 0x8010CF34 (GAME.OVL) [confirmed]
  * Sole caller Fx_FreeAll: Mem_Free(*0x8012097C).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

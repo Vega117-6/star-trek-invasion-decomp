@@ -1,8 +1,8 @@
+#include "common.h"
 /** Pad_SetVibrationForced @ 0x8003812C (SLUS_009.24) [confirmed]
  * Identical to Pad_SetVibration (writes 0x80056B94/0x80056B98[port*2+motor] and 0x80056A7A=1) but without the
  * check on option 0x8005BD56; called from the frontend vibration menu (FE 0x8007B298) as a test.
  */
-#include "common.h"
 
 s8 D_80056A7A;
 s8 D_80056B94[2][2];

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_OrderSetInvulnerable @ 0x800A9A68 (GAME.OVL) [confirmed]
  * Order 17: arg1 != 0 sets obj+0xFC 0x800000 (arg2 != 0 also 0x20), arg1 == 0 clears both; Ship_ApplyDamage
  * skips damage if (+0xFC & 0x800020) == 0x800000 (previous line of game_b_r2.md).
  */
-#include "common.h"
 
 typedef struct OrderArgs {
     s32 unused0;

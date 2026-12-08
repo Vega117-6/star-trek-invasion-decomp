@@ -1,8 +1,8 @@
+#include "common.h"
 /** PauseMenu_OnAbortMission @ 0x800C3C30 (GAME.OVL) [confirmed]
  * Entry 'Abort Mission' (index 0x85) of the pause menu 0x80116e00: after PauseMenu_DrawYesNoConfirm sets
  * 0x8005bd10 = 0xe (or 0xf in versus, 0x8011daf6).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

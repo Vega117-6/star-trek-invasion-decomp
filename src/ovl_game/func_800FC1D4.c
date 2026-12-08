@@ -1,10 +1,10 @@
+#include "common.h"
 /** Weapon_AcquireNearestTarget @ 0x800FC1D4 (GAME.OVL) [confirmed]
  * Read: zeroes the target +0x74 and searches for the nearest (Manhattan) among objects with
  * +0xFC&0x8010010==0x8010000, (+0x100&0x2000 or ship type category 0 or 0xD), different owner, without
  * +0xFC&0x800000; then guidance state +0x7A=0x14; callers Proj_UpdateClass9 and
  * Collision_ProjectilesVsShip/Part.
  */
-#include "common.h"
 
 typedef struct ShipType {
     u8 pad0[0xA];

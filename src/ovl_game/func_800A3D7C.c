@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_FadeVortexColors @ 0x800A3D7C (GAME.OVL) [confirmed]
  * Cmd 94, 5 args: on the object 0x80058db4 (vortex) duration +0x96=a4*30, starting RGB colours (a0,a2) in
  * +0x98..+0xac and 16-bit steps toward a1/a3 in +0xb0..+0xba. 1 use (MISS13A, 90).
  */
-#include "common.h"
 
 typedef struct Vortex {
     u8 pad[0x96];

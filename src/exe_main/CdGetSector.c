@@ -1,7 +1,7 @@
+#include "common.h"
 /** CdGetSector @ 0x80044818 (SLUS_009.24) [confirmed]
  * CD_getsector()==0
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

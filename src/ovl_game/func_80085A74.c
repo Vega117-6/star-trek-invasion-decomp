@@ -1,7 +1,7 @@
+#include "common.h"
 /** Vec3_Zero @ 0x80085A74 (GAME.OVL) [confirmed]
  * Zeroes the three int components of vector param_1
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

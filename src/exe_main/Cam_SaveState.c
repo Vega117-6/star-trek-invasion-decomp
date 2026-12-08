@@ -1,8 +1,8 @@
+#include "common.h"
 /** Cam_SaveState @ 0x8001F328 (SLUS_009.24) [confirmed]
  * copies target, mode (+0x98), pos, offset, up and matrix of camera param_1 into 0x8005B474+param_1*0x5C (+0x4
  * pos, +0x14 offset, +0x24 up, +0x34 matrix); does not write flag 0x8005B470, which is set elsewhere.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

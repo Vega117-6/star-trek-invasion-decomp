@@ -1,8 +1,8 @@
+#include "common.h"
 /** Gfx_PresentEmptyFrame @ 0x80029F28 (SLUS_009.24) [confirmed]
  * Gfx_BeginFrame, then Gfx_SubmitFrame(0x8005C46C,0,0) without OT, and Gfx_WaitIdle (0x8003DA4C): presents an
  * empty frame; called from Game_Main, Game_PauseMenu, Frontend_RunScreens.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

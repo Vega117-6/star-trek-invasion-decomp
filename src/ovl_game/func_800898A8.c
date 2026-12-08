@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ship_BreakApart @ 0x800898A8 (GAME.OVL) [confirmed]
  * Read: checks 8005ca10[type*100], pool, creates the controller with Obj_Create (+0x48
  * Ship_UpdateBreakApartController, +0x4c Ship_FreeBreakApartController), copies state with
  * Ship_CopyStateToWreck, allocates 0x44, one fragment per node with flag 4 (+0x34); called by Ship_SpawnWreck.
  */
-#include "common.h"
 
 #define FIELD(p, t, o) (*(t *)((u8 *)(p) + (o)))
 

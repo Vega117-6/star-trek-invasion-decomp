@@ -1,8 +1,8 @@
+#include "common.h"
 /** MotionLockMenu_InitItemWidget @ 0x8007BA04 (FRONTEND.OVL) [confirmed]
  * Read: Tween_InitSlideFromLeft(delay 10,10) + highlight + WidgetAnim_PositionSelectable; entries (widgets
  * 151/152).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

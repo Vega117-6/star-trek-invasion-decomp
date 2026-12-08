@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_EngageNearestEnemy @ 0x800A99CC (GAME.OVL) [confirmed]
  * Renamed: it does not receive a target but searches Ship_FindNearestEnemy(ship, filter 0/1/2) and assigns the
  * nearest enemy (opposite side, bit +0xFC&0x4000) with Ai_AssignLargeTarget (capital) or Ai_AssignTarget; if
  * none, Ai_FinishOrder and returns 0. Callers Ai_OrderEngage and Ai_TryRetargetFromOrder.
  */
-#include "common.h"
 
 typedef struct { u8 pad[0xFC]; s32 flags; } Ship;
 typedef struct { u8 pad[0x1C]; Ship *ship; } PlacedObject;

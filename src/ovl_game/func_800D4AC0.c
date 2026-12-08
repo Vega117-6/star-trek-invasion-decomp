@@ -1,10 +1,10 @@
+#include "common.h"
 /** Model_DrawNode @ 0x800D4AC0 (GAME.OVL) [confirmed]
  * Node position relative to camera (DAT_80058C98+8) with scale shift, test Model_IsInView (node radius +6)
  * unless param_5, sets 8005B3C0/B430/98A0 and SetLightMatrix, draws the meshes (node list +0x28) with
  * Model_DrawMeshDepthCued or Obj_DrawSubMesh and, if param_6, with probability 1/11 per mesh a lightning bolt
  * Fx_DrawLightningBolt + particles + explosion; callers Borg_DrawInterior and BorgTube_DrawVisibleNodes.
  */
-#include "common.h"
 
 typedef struct {
     s16 m[3][3];

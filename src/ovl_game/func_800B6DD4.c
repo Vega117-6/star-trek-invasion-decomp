@@ -1,9 +1,9 @@
+#include "common.h"
 /** Collision_ObjectVsShips @ 0x800B6DD4 (GAME.OVL) [confirmed]
  * List 3 object against ships with flag +0xFC&4: if the ship lacks 0x100000, sphere test (max(+0xF8,0x9C4)) with
  * push pos+0x2C += dir*8 and Ship_ApplyImpactSpin; otherwise Collision_SegmentVsShip and bounce with
  * Math_ReflectVector and Collision_StartKnockback; in both cases sound 0x86 and return 1.
  */
-#include "common.h"
 
 typedef struct Quad {
     s32 a, b, c, d;

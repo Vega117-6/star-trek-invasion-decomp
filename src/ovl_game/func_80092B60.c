@@ -1,9 +1,9 @@
+#include "common.h"
 /** Gfx_UpdateLightTransition @ 0x80092B60 (GAME.OVL) [confirmed]
  * Adds the steps to direction +0x54..+0x5c and color +0x7c..+0x84, calls Light_SetDirection/Light_SetColor
  * (color>>12), copies the normalized direction into light+0x298..+0x29c (table 8005bbc0); when the duration runs
  * out calls +0x4c.
  */
-#include "common.h"
 
 typedef struct LightObj {
     u8 pad[0x298];

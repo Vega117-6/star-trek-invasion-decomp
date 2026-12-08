@@ -1,7 +1,7 @@
+#include "common.h"
 /** Ship_DrawWarpStretch @ 0x8008B208 (GAME.OVL) [confirmed]
  * Read: copies matrix +0x10c, adds to +0x110/+0x116/+0x11c its own value*+0x54>>12, Obj_DrawModel, restores.
  */
-#include "common.h"
 
 extern void Math_CopyMatrixRot(void *, void *);
 extern void Obj_DrawModel(void *);

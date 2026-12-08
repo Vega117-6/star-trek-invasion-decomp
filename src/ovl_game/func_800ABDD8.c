@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_OrderSetGlowTarget @ 0x800ABDD8 (GAME.OVL) [confirmed]
  * Order 47 (F039): writes only the target level ext+0x18+2*channel (arg1 0..5 or 9 = all), arg2 clamped to
  * 0..0xFFF; Obj_DrawModels reaches the level in steps of 0x88.
  */
-#include "common.h"
 
 extern void Ai_FinishOrder(s32 *, s32);
 extern s32 Ai_IsPlacedObjectAlive(void *);

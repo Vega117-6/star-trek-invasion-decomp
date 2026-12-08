@@ -1,8 +1,8 @@
+#include "common.h"
 /** Fx_InitImpactFlashes @ 0x8010DF48 (GAME.OVL) [confirmed]
  * Sole caller Fx_InitAll: Mem_Alloc(0x514) = 25 flashes of 0x34 bytes at 0x80120978 (0x514 = 25*0x34), zeroes
  * life (short +0x20) of each, the ring index 0x80121168 and the activity flag 0x801206EC.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

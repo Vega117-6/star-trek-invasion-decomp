@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_Play @ 0x8003E7D8 (SLUS_009.24) [confirmed]
  * Read: Snd_FindSample(bank 0x80069980, id), Pool_Alloc(5), sets type/volume, Snd_ApplyPan and starts with the
  * driver from table 0x8004FA50[type]; returns the handle. Many callers.
  */
-#include "common.h"
 
 extern void *D_80069980[];
 extern s32 (*D_8004FA50[])(void *, void *, void *);

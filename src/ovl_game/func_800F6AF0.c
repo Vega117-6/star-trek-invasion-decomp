@@ -1,8 +1,8 @@
+#include "common.h"
 /** Pickup_Create @ 0x800F6AF0 (GAME.OVL) [confirmed]
  * Creates the object with x03064c using the pickup entry model (+0x10) and sets callback 0x800F6B64, which shows
  * the texts 'PICKUP:  SPEED'..'PICKUP:  INVINCIBILITY' (string table 0x8004F6E8, indices 78-89).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

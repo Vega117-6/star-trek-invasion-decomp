@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_PickGroupMemberInRange @ 0x800B5208 (GAME.OVL) [confirmed]
  * (group, reference ship, radius): members (+9 count, +0xc first index in 0x80115f94) with active ship,
  * Ship_GetDistance < radius and +0xfc&0x10==0 (not hidden) go to 0x80059ad8; returns one at random
  * (Math_RandRange), 0 if none.
  */
-#include "common.h"
 
 struct Group {
     u8 pad0[9];

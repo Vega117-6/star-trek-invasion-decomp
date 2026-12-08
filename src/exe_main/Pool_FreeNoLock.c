@@ -1,7 +1,7 @@
+#include "common.h"
 /** Pool_FreeNoLock @ 0x8003C434 (SLUS_009.24) [confirmed]
  * Same as Pool_Free without the critical section; used by Cd_FreeRequest, Snd_OnTransferDone, Movie_Stop.
  */
-#include "common.h"
 
 typedef struct PoolNode { s16 unk0; s16 tag; struct PoolNode *next; } PoolNode;
 PoolNode *D_80056C00;

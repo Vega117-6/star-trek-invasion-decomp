@@ -1,8 +1,8 @@
+#include "common.h"
 /** Debris_ExplodeChunk @ 0x80085DAC (GAME.OVL) [confirmed]
  * Verified: 2 x (Snd_PickExplosionLarge + Snd_PlayAtPosition on +0x14), Fx_SpawnShipExplosion(object), then
  * +0x4C; installed in +0x50 by Ship_BreakApart (r.137 and r.262) and by 80089250 (r.90)
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

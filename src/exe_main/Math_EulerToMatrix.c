@@ -1,8 +1,8 @@
+#include "common.h"
 /** Math_EulerToMatrix @ 0x8001C550 (SLUS_009.24) [confirmed]
  * builds a 3x3 rotation matrix from three angles (rsin/rcos of x, y, z & 0xFFF) and writes it into the 9 shorts
  * of param_1.
  */
-#include "common.h"
 
 s32 rsin(s32 a);
 s32 rcos(s32 a);

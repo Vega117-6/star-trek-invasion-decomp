@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_PadPrepareCmd @ 0x8004D3C4 (SLUS_009.24) [confirmed]
  * Read: depending on +0x46 chooses the command (Lib_PadCmd43 to enter/exit configuration, otherwise
  * Lib_PadQueryStep); function pointer in 0x800563A0.
  */
-#include "common.h"
 
 typedef struct PadPort {
     u8 pad0[0x14];

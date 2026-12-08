@@ -1,9 +1,9 @@
+#include "common.h"
 /** Obj_DrawEngineMeshes @ 0x80038ECC (SLUS_009.24) [confirmed]
  * Moves the 6 intensities +8..+0x12 towards 3000*speed/max(+0x30) (step 0x249), or towards the targets +0x18
  * (step 0x88 if obj+0x100 flag 0x4000000 is set), then calls Trk_DrawEngineMeshes on the list 0x80066988. Called
  * from Game_Main.
  */
-#include "common.h"
 
 #define F(p, t, o) (*(t *)((u8 *)(p) + (o)))
 

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Cd_AllocRequest @ 0x80040174 (SLUS_009.24) [confirmed]
  * Read: if the free nodes (200 - 0x80056C04) are fewer than 2 returns 0, otherwise two Pool_Alloc(1): request
  * with type in +8 and parameter block in +0x10. Called from Cd_ReadStart, Movie_Open, Snd_StreamSamples,
  * Xa_Play.
  */
-#include "common.h"
 
 void *Pool_Alloc(s32);
 extern s32 D_80056C04;

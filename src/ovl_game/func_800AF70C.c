@@ -1,9 +1,9 @@
+#include "common.h"
 /** Weapon_InitMineEntity @ 0x800AF70C (GAME.OVL) [confirmed]
  * Sets update +0x48=800afd9c, draw +0x40=800b0288, detonation +0x50=800b039c, weapon id +0x168, +0xF8 from table
  * 8011C308 (+0x0A, or +0x24 if 0x80000), state +0x166 (0 moving, 1 stopped), life +0x60 default 0x708, flashing
  * lights unless model 8011A18A; callers: Weapon_SpawnProjectileEntity and NamedObj_SetupPMine.
  */
-#include "common.h"
 
 typedef struct MineOwner {
     void **vtbl;            /* 0x00 */

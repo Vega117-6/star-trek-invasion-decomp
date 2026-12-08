@@ -1,8 +1,8 @@
+#include "common.h"
 /** Movie_DrvInit @ 0x80042984 (SLUS_009.24) [confirmed]
  * Pointer to +8 of the MOVIE driver struct 0x8004FAC8: SetLineF2 on the 8 border lines in 0x800699E0 (grey
  * 0x18), volume 0x80056C88 = 0x7FFF, clears request/active 0x80056C8C/0x80056C90.
  */
-#include "common.h"
 
 typedef struct MovieLine {
     u32 tag;

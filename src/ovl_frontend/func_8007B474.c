@@ -1,8 +1,8 @@
+#include "common.h"
 /** VibrationMenu_Close @ 0x8007B474 (FRONTEND.OVL) [confirmed]
  * Read: scans list 0x80093950 and sets bit 1 and the exit translation of the widgets; called from
  * Screen_Vibration_Handler with Triangle and after VibrationMenu_Apply.
  */
-#include "common.h"
 
 typedef struct VibAnim {
     u8 pad00[4];

@@ -1,8 +1,8 @@
+#include "common.h"
 /** PadSelectMenu_InitItemWidget @ 0x80083E58 (FRONTEND.OVL) [confirmed]
  * Init of widgets 110/111 = entries 0x6E/0x6F (controller 1/2) of screen 11: slide from the left + highlight,
  * WidgetAnim_PositionSelectable.
  */
-#include "common.h"
 
 /* identical to MotionLockMenu_InitItemWidget (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

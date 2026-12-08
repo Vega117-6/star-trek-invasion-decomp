@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Execute @ 0x8009ED84 (GAME.OVL) [confirmed]
  * Interpreter loop: reads a byte at pc +0x10 and calls the handler from opcode table 0x80116150 until it returns
  * 0.
  */
-#include "common.h"
 
 typedef struct ScriptCtx { u8 pad0[8]; s32 *args; u8 pad1[4]; u8 *pc; u8 pad2[0x79]; u8 active; u8 flags; } ScriptCtx;
 extern u8 D_8011D584;

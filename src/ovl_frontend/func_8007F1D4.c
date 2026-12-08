@@ -1,7 +1,7 @@
+#include "common.h"
 /** ModelScreen_AnimateIn @ 0x8007F1D4 (FRONTEND.OVL) [confirmed]
  * Read: for each label in list 0x80093C28 Tween_InitPulse with delay and WidgetAnim_Pulse.
  */
-#include "common.h"
 
 extern void Tween_InitPulse(s32, s16);
 extern s32 WidgetAnim_Pulse;

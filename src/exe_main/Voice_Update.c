@@ -1,8 +1,8 @@
+#include "common.h"
 /** Voice_Update @ 0x800340A4 (SLUS_009.24) [confirmed]
  * Read: if no voice is playing and the queue is not empty (and the CD has no priority requests), extracts the id
  * and plays it with Xa_Play (volume 0x8005BD20); with an empty queue calls Music_Play.
  */
-#include "common.h"
 
 s32 Cd_ReadStatus(s32);
 void Music_Play(s16);

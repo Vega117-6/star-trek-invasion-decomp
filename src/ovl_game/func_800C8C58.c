@@ -1,8 +1,8 @@
+#include "common.h"
 /** Versus_SpawnPlayerShips @ 0x800C8C58 (GAME.OVL) [confirmed]
  * Read: for each player sprintf('TRK\%s.TRK') to find the chosen ship (0x8005BD34), Mission_SpawnPlayer and
  * Versus_PlacePlayerShip(p); called by Game_Main.
  */
-#include "common.h"
 
 typedef struct VsShip {
     u8 pad0[0x40];

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Cmd_KillTriggerThread @ 0x800A47C4 (GAME.OVL) [confirmed]
  * Cmd: 3 args (node, event code, ordinal): finds the trigger as command 4 does, gets the index with
  * Script_GetTriggerIndex and frees the thread with flag 4 (started by trigger) and matching tag +0x8f; always
  * returns 1. 60 uses in 21 files, ordinal 0 x55.
  */
-#include "common.h"
 
 typedef struct ThreadSlot {
     u8 key;

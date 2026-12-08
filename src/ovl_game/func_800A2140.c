@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_SetEnergyBarrierActive @ 0x800A2140 (GAME.OVL) [confirmed]
  * Command 87 (2 args): EnergyBarrier_SetActive(entity arg0, arg1!=0): for each barrier with one end on that
  * entity writes +0x56 and, if it changes, Fx_AddScreenFlash(200). 3 uses in MISS5, always arg1=1.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Weapon_FindAiSecondarySlot @ 0x800BFAF4 (GAME.OVL) [confirmed]
  * Searches the secondaries of loadout 2 (8011AC28+2*0x294=8011B150, step 0x2C, count DAT_8005C1B4) for the entry
  * with +8 == (param_1-8011C308)/0x34; callers Ai_FireWeapon, Ai_FireWeaponWithSpread, Ai_ExecuteAction,
  * Ai_RunRandomActionByMask.
  */
-#include "common.h"
 
 typedef struct WeaponSlot2 {
     s32 field00;

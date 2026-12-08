@@ -1,10 +1,10 @@
+#include "common.h"
 /** Flash_Spawn @ 0x800D91B0 (GAME.OVL) [confirmed]
  * Takes slot g8011881c (circular index %16, no free check) of pool g8011de6c: +0=1, +0x10 frame=0, +4 initial
  * scale=param_4, +8 final scale=param_5, +0x2c initial color=param_2, +0x30 final color=param_3, +0x1c..0x28
  * position (4 words copied from param_1). Only caller Proj_UpdateClass9 (type 0x10 with bit 8, every 3 frames)
  * with color 0xf0b060->0 and scale 10->0x9c4 (2500).
  */
-#include "common.h"
 
 extern s32 D_8011881C;
 extern s32 D_8011DE6C;

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Screen_YesNoPrompt_Handler @ 0x8008A068 (FRONTEND.OVL) [confirmed]
  * Handler of the SELECT LANGUAGE screen (0x8009816C). Widgets 501 and 502 use sprites 280 and 281. In NTSC-U
  * widgets 499 and 500 use the YES/NO crops of sprite 35 assigned by Frontend_LoadSprites. Up and down alternate
  * the choice; X or Triangle update option +0 and open screen 0.
  */
-#include "common.h"
 
 extern s32 Frontend_ReadMenuInput(void);
 extern void Snd_Play(s32, s32);

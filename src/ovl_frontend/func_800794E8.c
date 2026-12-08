@@ -1,8 +1,8 @@
+#include "common.h"
 /** Tween_ApplyPosition @ 0x800794E8 (FRONTEND.OVL) [confirmed]
  * Tween_Step and writes the 4 vertices of the primitive (POLY_F4 or POLY_FT4 layout depending on bit 4 of the
  * code)
  */
-#include "common.h"
 
 struct TweenState {
     s32 x;

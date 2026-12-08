@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_TurnTowardTarget @ 0x800BDC8C (GAME.OVL) [confirmed]
  * If the ship has speed and the target is ahead (dot >= 3000, or 500 if obj+0x100&8 is off) blends the forward
  * axis and the 'up' axis toward the target in steps >>5 and rebuilds matrix obj+0x10C (Math_LookAtMatrix): an
  * aiming aid that turns the nose. Callers Ai_FindObstacle and Ai_UpdateCombat.
  */
-#include "common.h"
 
 typedef struct ShipDef { u8 pad[0x2C]; s32 f2C; } ShipDef;
 typedef struct Ship {

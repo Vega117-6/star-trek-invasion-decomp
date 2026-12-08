@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_Op_PushArgRef @ 0x8009EAF8 (GAME.OVL) [confirmed]
  * Opcode 65: like opcode 49 but saves the address of the argument in 0x8011d57c.
  */
-#include "common.h"
 
 extern s32 *D_8011D558;
 extern s32 *D_8011D57C;

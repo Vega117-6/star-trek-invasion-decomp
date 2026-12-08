@@ -1,9 +1,9 @@
+#include "common.h"
 /** Campaign_RecordMissionResult @ 0x80079C24 (FRONTEND.OVL) [confirmed]
  * On return from the game (0x8005BD10 1-3) marks mission 0x8005BCF8-0xD9 as completed in 0x8005BD6C (or
  * 0x8005BD70 for Dual Play), sets a bit in 0x8005BD68 and plays the movies (Movie_Play) after missions 0xE1,
  * 0xFB and 0xF6 (ending)
  */
-#include "common.h"
 
 typedef struct Mv {
     s32 id;

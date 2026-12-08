@@ -1,10 +1,10 @@
+#include "common.h"
 /** Fx_SetFlashLight @ 0x80026B5C (SLUS_009.24) [confirmed]
  * if suns are <3 (0x800569A4), activates the flash light: 0x8005B6F8=1, duration 0x8005B6FA=30, position
  * 0x8005B6E8/EC/F0, channel colours 0x8005B6FC/FE/0x8005B700 (param_2 BGR), decay steps 2/2/2 at
  * 0x8005B702/704/706; Obj_RenderAll reads them and sets Light_SetColor(2,...) (light index 2, the same as the
  * third sun: hence the <3 guard); only caller Fx_SpawnExplosionFlash.
  */
-#include "common.h"
 
 s32 D_800569A4;
 extern s32 D_8005B6E8;

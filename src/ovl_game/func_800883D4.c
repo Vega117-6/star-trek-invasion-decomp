@@ -1,3 +1,4 @@
+#include "common.h"
 /** Debris_UpdateChunk @ 0x800883D4 (GAME.OVL) [confirmed]
  * Verified, previous note corrected (does not call Debris_UpdateDrift: Ship_UpdateBreakApartController does):
  * each seam has 4 states: 0 = the two cursors advance (Fx_StepSeamCrawler) and widths grow +0xF/frame (max 800)
@@ -8,7 +9,6 @@
  * follows the parent (+0xD0, copies matrix and offset +0x7C..+0x84) or moves with +0xAC..*(+0x70>>8). Installed
  * in +0x48 by Ship_BreakApart (r.139)
  */
-#include "common.h"
 
 typedef struct {
     s32 x, y, z;

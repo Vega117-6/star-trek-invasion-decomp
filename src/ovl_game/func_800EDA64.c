@@ -1,7 +1,7 @@
+#include "common.h"
 /** Shield_FreeHits @ 0x800EDA64 (GAME.OVL) [confirmed]
  * Mem_Free(8011e54c) = hit pool allocated by Shield_InitHits; called in Game_Main shutdown.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

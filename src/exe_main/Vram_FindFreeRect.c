@@ -1,8 +1,8 @@
+#include "common.h"
 /** Vram_FindFreeRect @ 0x8003C92C (SLUS_009.24) [confirmed]
  * Walks the free list by width (+0xC, from 0x80056C10) and by height (+0xE, from 0x80056C14) and picks the
  * smallest sufficient free rectangle. Only caller: Vram_Alloc.
  */
-#include "common.h"
 
 #define FIELD(p, t, off) (*(t *)((u8 *)(p) + (off)))
 

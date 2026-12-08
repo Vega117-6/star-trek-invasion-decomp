@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_StartCutscene @ 0x800A12C4 (GAME.OVL) [confirmed]
  * Command 13 (5 args): a0 path or camera-object, a1 target (-1->0), a2 seconds, a3 anchor (-1->0, used only with
  * a path), a4 follow (1 mode 2, 0 mode 3). 325 uses in 38 files: 228 fixed cameras, 97 paths.
  */
-#include "common.h"
 
 extern s32 Cutscene_Start(s32, s32, s32, s32, s32);
 

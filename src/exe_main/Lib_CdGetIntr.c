@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_CdGetIntr @ 0x80044A20 (SLUS_009.24) [confirmed]
  * Read: accesses the CDROM_REG0/REG3 registers (0x1F801800/03) and prints 'DiskError:', 'CDROM: unknown intr';
  * called by CD_cw, CD_ready, CD_sync (getintr of libcd).
  */
-#include "common.h"
 
 extern char D_80018C2C[], D_80018C38[], D_80018C54[], D_80018C68[];
 extern s32 D_8004FBF0;

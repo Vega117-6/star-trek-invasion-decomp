@@ -1,9 +1,9 @@
+#include "common.h"
 /** Arena_CreateBoundary @ 0x801151C8 (GAME.OVL) [confirmed]
  * Obj_Create with callback +0x40=80114FF8, center rounded to multiples of 22000 in +0x54/+0x58/+0x5C, half-side
  * rounded in +0x64 and param_2-0x8000 in +0x68, pointer saved in 80121198; sole caller Versus_SetArenaRadius
  * 800CB014 (command 60 SetArenaBoundary, radius*3000).
  */
-#include "common.h"
 
 typedef struct {
     u8 pad0[0x40];

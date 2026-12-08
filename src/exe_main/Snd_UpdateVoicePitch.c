@@ -1,7 +1,7 @@
+#include "common.h"
 /** Snd_UpdateVoicePitch @ 0x8003ECD0 (SLUS_009.24) [confirmed]
  * Read: writes the frequency (channel +4) to the voice's VOICE_00_ADPCM_SAMPLE_RATE.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

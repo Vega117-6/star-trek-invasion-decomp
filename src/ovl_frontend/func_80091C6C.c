@@ -1,7 +1,7 @@
+#include "common.h"
 /** MemCardOpen @ 0x80091C6C (FRONTEND.OVL) [confirmed]
  * PsyQ libmcrd: open('bu00:'+name, flag); string 'Access Denied. : file already open.'
  */
-#include "common.h"
 
 typedef struct McFile { s32 busy; s32 result; s32 step; s32 chan; s32 fd; s32 offset; s32 size; void *buf; char path[64]; } McFile;
 extern char D_80075D74[], D_80075E1C[];

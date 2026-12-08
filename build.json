@@ -3037,7 +3037,7 @@
    "asm": "asm/nonmatchings/exe_main/Text_DrawInteger.s",
    "c": "src/exe_main/Text_DrawInteger.c",
    "own": {
-    ".sdata": 2147854840
+    ".sdata": 2147838456
    }
   },
   {
@@ -3464,7 +3464,7 @@
    "vram": 2147711252,
    "rom": 164116,
    "asm": "asm/nonmatchings/exe_main/Pad_Init.s",
-   "c": "src/exe_main/Pad_Init.c",
+   "c": "src/exe_main/Pad_Init_game.c",
    "own": {}
   },
   {
@@ -4913,7 +4913,7 @@
    "asm": "asm/nonmatchings/exe_main/Res_Init.s",
    "c": "src/exe_main/Res_Init.c",
    "own": {
-    ".sdata": 2147855028
+    ".sdata": 2147838644
    }
   },
   {
@@ -6209,7 +6209,7 @@
    "vram": 2147769192,
    "rom": 222056,
    "asm": "asm/nonmatchings/exe_main/CD_init.s",
-   "c": "src/exe_main/CD_init.c",
+   "c": "src/exe_main/CD_init_libcd.c",
    "own": {}
   },
   {

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Frontend_LoadSprites @ 0x8007737C (FRONTEND.OVL) [confirmed]
  * Res_Load(0x131) of a TIM archive: for 0x11A sprites does LoadImage of CLUT and pixels, GetTPage/GetClut and
  * writes the 10-byte sprite table (tpage, clut, w, h, u, v) into ctx+8; then hand-adjusts some entries
  */
-#include "common.h"
 
 typedef struct {
     s16 x, y, w, h;

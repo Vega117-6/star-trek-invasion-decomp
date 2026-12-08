@@ -1,7 +1,7 @@
+#include "common.h"
 /** Lib_McrdIsIdle @ 0x80093120 (FRONTEND.OVL) [confirmed]
  * libmcrd internal: returns 1 if the event stack is empty
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

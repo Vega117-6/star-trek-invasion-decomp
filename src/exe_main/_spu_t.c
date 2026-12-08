@@ -1,8 +1,8 @@
+#include "common.h"
 /** _spu_t @ 0x8004DE84 (SLUS_009.24) [confirmed]
  * Read: modes 0..3 (param_1) of SPU transfer control: waits on register 0x1A6, modes of register 0x1AA (0x20
  * write, DMA), uses _spu_FsetDelayR/W; called by SpuWrite0, _spu_read, _spu_write.
  */
-#include "common.h"
 
 typedef struct {
     volatile u16 vol_l;

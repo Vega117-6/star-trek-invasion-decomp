@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_Op_PushConst8 @ 0x8009E460 (GAME.OVL) [confirmed]
  * Opcode 40: pushes the constant at the byte index of the constant block 0x8011d554.
  */
-#include "common.h"
 
 extern s32 *D_8011D558;
 extern u8 *D_8011D578;

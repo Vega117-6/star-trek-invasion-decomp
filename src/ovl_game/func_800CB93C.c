@@ -1,9 +1,9 @@
+#include "common.h"
 /** Snd_RestartAllLoops @ 0x800CB93C (GAME.OVL) [confirmed]
  * Read: calls in order Snd_StartEngineLoops, Beam_RestartSounds, Borg_ResumeBeamSound, Tractor_RestartSounds,
  * Weapon_ResumeLoopSounds, Snd_RestartWreckageLoops, Snd_UpdateNearbyEngines, Snd_UpdatePlayerEngine,
  * Fx_ResumeShockwaveSounds, Snd_KeyOnWarbleVoices.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

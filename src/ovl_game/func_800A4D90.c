@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_ForceSpawnNow @ 0x800A4D90 (GAME.OVL) [confirmed]
  * Callback: if Ai_IsOrderTargetAlive is false calls Mission_ActivateObject(object); then if the ship has
  * +0xfc&0x400000 (arrival from warp) calls Ship_EndWarpIn, which in turn raises the ShipReached event.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

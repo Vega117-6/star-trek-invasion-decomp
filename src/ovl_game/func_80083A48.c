@@ -1,10 +1,10 @@
+#include "common.h"
 /** Ai_ComputeAvoidPoint @ 0x80083A48 (GAME.OVL) [confirmed]
  * Direction from the obstacle (param_2) toward the ship, rotated by a random angle (&0x1FF, sign per side) with
  * Math_RotateMatrixY, escape point = position + Z*param_6 written to param_5 (ext+0x128); height corrected with
  * type+0x30 for capitals or +-4*radius if the obstacle is a capital. Callers Ai_UpdateCollisionAvoidance,
  * Ai_UpdateAttack, Ai_StartEvade.
  */
-#include "common.h"
 
 typedef struct { u8 pad[0xC8]; s16 typeIndex; } ShipModel;
 typedef struct { u8 pad[0x30]; s16 avoidScale; } ShipType;

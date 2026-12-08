@@ -1,8 +1,8 @@
+#include "common.h"
 /** Gfx_UpdateAmbientColorFade @ 0x8006FADC (GAME.OVL) [confirmed]
  * Adds the 8.8 steps of 0x80058cd0/d4/d8 to the accumulators 0x80058cc4/c8/cc and the carry to 0x8005c484/86/88,
  * then SetBackColor (GTE ambient color); decrements 0x80058df6; caller Game_Main
  */
-#include "common.h"
 
 extern void SetBackColor(s16, s16, s16, s32);
 extern s32 D_80058CC4[];

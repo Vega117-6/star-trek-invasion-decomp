@@ -1,9 +1,9 @@
+#include "common.h"
 /** Player_OnTurretDestroyed @ 0x800DF434 (GAME.OVL) [confirmed]
  * Callback +0x50 installed by Mission_SpawnPlayerTurret (formerly SpawnPlayerSpecial, category 0xD turret): sets
  * update +0x48=800DF4B0, zeroes draw +0x40 and +0x50 (LAB_80030514 = empty return), +0xB8=0, sets 80058E14=1,
  * Pad_StopVibration(0) and 8005BE72=1.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

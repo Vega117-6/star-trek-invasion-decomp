@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_ClearCurrentGate @ 0x800A4398 (GAME.OVL) [confirmed]
  * Cmd: 0 args: Gate_SetCurrent(0) clears the current gate (the old gate's fields are wiped by Gate_SetCurrent);
  * returns 1. 0 uses in the DSMs.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

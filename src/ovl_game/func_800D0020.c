@@ -1,9 +1,9 @@
+#include "common.h"
 /** Model_IsPointInNodeBox @ 0x800D0020 (GAME.OVL) [confirmed]
  * Node = 8005c9c8[model+0x160]+idx*0x30; center = node+8..+0x10 plus short (sub+4,+6,+8) with sub=*(node+0x2c),
  * rotated with +0x10c; half-side = short sub+2; cube test |d|<half-side; callers BorgTube_UpdatePlayerNode and
  * Element.
  */
-#include "common.h"
 
 typedef struct NodeBox {
     s16 pad0;

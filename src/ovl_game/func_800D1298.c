@@ -1,8 +1,8 @@
+#include "common.h"
 /** BorgTube_OnElementShipDestroyed @ 0x800D1298 (GAME.OVL) [confirmed]
  * Callback +0x50 of SpawnElementShip: flag 0x40 on element+0x48, RemoveActiveElement, sparks, flash 0xA0/0/0x40,
  * Fx_SpawnShipExplosion, particles, Snd_PlayExplosion, then destructor +0x4c.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

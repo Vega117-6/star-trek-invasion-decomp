@@ -1,8 +1,8 @@
+#include "common.h"
 /** ScreenAdjust_InitPanelWidget2 @ 0x8007E694 (FRONTEND.OVL) [confirmed]
  * Read: OT depth 17999, Tween_InitGrow(4,0x18), Widget_SetAnchor(1,0), WidgetAnim_Size; second panel (widget
  * 107).
  */
-#include "common.h"
 
 typedef struct Widget {
     u8 pad0[6];

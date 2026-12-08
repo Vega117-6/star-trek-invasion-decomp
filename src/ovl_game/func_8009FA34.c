@@ -1,8 +1,8 @@
+#include "common.h"
 /** Mission_FindPlayerObject @ 0x8009FA34 (GAME.OVL) [confirmed]
  * Scans the objects 0x8011C2DC (count 0x8011C2D6, step 0x24) and returns the first whose node (0x8011C29C +
  * obj[+0]*8) has bit 1 of byte +4, i.e. the player object. Otherwise returns 0. No jal caller (dead code).
  */
-#include "common.h"
 
 typedef struct PlayerObject { u16 typeIndex; u8 unk2[34]; } PlayerObject;
 typedef struct TypeEntry { u8 a[4]; u8 flags; u8 b[3]; } TypeEntry;

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Cam_ApplySavedStates @ 0x8001F16C (SLUS_009.24) [confirmed]
  * The flag 8005B470+i*0x5C is set by Cutscene_Start and Cutscene_End (and other functions that use
  * Cam_SaveState); it answers open item 4 in docs/engine.md. Applies the saved target, pos, up, matrix and mode
  * to camera 8005B538+i*0xB0 and clears the flag.
  */
-#include "common.h"
 
 typedef struct CamOwner {
     u8 pad0[0x14];

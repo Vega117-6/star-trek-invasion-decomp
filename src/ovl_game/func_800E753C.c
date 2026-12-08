@@ -1,9 +1,9 @@
+#include "common.h"
 /** Math_VectorLength @ 0x800E753C (GAME.OVL) [confirmed]
  * Normalizes the three components below 0x3FFF with a common shift, sum of squares, Math_Sqrt and reapplies the
  * shift: exact length; callers Beam_HitTestObjects, Fx_SpawnExplosionAt, Fx_SpawnShipExplosion,
  * NamedObj_UpdateSteam.
  */
-#include "common.h"
 
 s32 Math_Sqrt(s32);
 

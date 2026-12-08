@@ -1,10 +1,10 @@
+#include "common.h"
 /** Fx_SpawnShockwave @ 0x8010CF5C (GAME.OVL) [confirmed]
  * Param (obj, color, radius shift). Callers: Fx_SpawnShipExplosion (color 0x404040, shift 0) and Vortex_Activate
  * (0x800FDB14). Picks the slot with minimum life among the 5 of 0x8012097C and writes: +0 pos = obj+0x14 (4
  * words), +0x10 scale = obj+0xD, +0x12 life 0x1E, +0x14 radius 0, +0x18 growth 0x100000, +0x1C shift = param_3,
  * +0x20 color = param_2 with high byte 0x2E (semi-transparent FT4, set at +0x23).
  */
-#include "common.h"
 
 typedef struct { u8 r, g, b, cd; } ShockColor;
 typedef struct { s32 v[4]; } Vec4W;

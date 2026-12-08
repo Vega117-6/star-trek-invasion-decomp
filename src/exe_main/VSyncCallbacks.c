@@ -1,8 +1,8 @@
+#include "common.h"
 /** VSyncCallbacks @ 0x800485E4 (SLUS_009.24) [confirmed]
  * Official libetc name VSyncCallbacks(ch,f). Registers the callback in the VBlank slot given by the caller.
  * MemCardStart and MemCardStop use index 7.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

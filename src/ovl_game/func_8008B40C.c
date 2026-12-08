@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ship_DrawWarpStretchModel @ 0x8008B40C (GAME.OVL) [confirmed]
  * Read: copies matrix, stretches columns like 8008b208 but draws with Model_DrawAt(+0x160,pos +0x14,copied
  * matrix,-2,...).
  */
-#include "common.h"
 
 extern void Math_CopyMatrixRot(void *, void *);
 extern void Model_DrawAt(s32, void *, void *, s32, s32, s32, s32);

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Carrier_InitController @ 0x801111F0 (GAME.OVL) [confirmed]
  * Zeroes +0x70,+0x71 (state),+0x73,+0x76,+0x8E,+0x8F of the controller, saves the ship +0x64, the ship's mission
  * records (+0x68) and player (+0x6C = ext+0x50 of the ship at DAT_80058C98+4) and installs Carrier_Update in
  * +0x48; sole caller Carrier_StartController.
  */
-#include "common.h"
 
 extern void Carrier_Update(void);
 

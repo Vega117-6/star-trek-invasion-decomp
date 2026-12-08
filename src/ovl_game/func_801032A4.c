@@ -1,8 +1,8 @@
+#include "common.h"
 /** BorgTube_UpdateElementNode @ 0x801032A4 (GAME.OVL) [confirmed]
  * If the element leaves the box of the current node (Model_IsPointInNodeBox) it tries the linked nodes (node
  * byte +2 +3 and +4 if flag 4) and does Unlink then Link; only caller UpdateSphere.
  */
-#include "common.h"
 
 /* If the point leaves the node's box, moves the element to the first linked node that contains it */
 typedef struct BorgTubeEntry {

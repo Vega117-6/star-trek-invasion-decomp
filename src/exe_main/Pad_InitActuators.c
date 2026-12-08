@@ -1,8 +1,8 @@
+#include "common.h"
 /** Pad_InitActuators @ 0x80037980 (SLUS_009.24) [confirmed]
  * Read: for ports 0x00 and 0x10 PadInfoMode, PadSetAct, wait until PadGetState==6, PadSetActAlign(0x80056A74)
  * with VSync(0x1E) in between; also called from MemCard_Stop and the memory card screens.
  */
-#include "common.h"
 
 s16 PadGetState(s32);
 s32 PadInfoMode(s32, s32, s32);

@@ -1,7 +1,7 @@
+#include "common.h"
 /** Versus_DrawScoreOnly @ 0x800C9234 (GAME.OVL) [confirmed]
  * Read: Text_SetFont(2), Text_SetColor and Versus_DrawScore if 0x80059072 == 0.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,3 +1,4 @@
+#include "common.h"
 /** Backdrop_InitRingTables @ 0x80032BD8 (SLUS_009.24) [confirmed]
  * Verified: if 0x80056B5C==0 allocates Mem_Alloc(0x800) = 256 SVECTOR of 8 bytes: 128 inner points
  * (x=sin*0x555>>10, y=cos*0x555>>10, z=0; real amplitude 0x1554 because rsin reaches 0x1000) and 128 outer at
@@ -6,7 +7,6 @@
  * 128+i, 128+i+1) mod 128 inside the SXY buffer 0x80056B60 (not allocated here). Only caller:
  * Backdrop_CreateRingPrims. Renamed: belongs to the background-object rings.
  */
-#include "common.h"
 
 typedef struct {
     s16 x;

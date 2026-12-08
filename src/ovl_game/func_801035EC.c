@@ -1,8 +1,8 @@
+#include "common.h"
 /** BorgTube_InitSphereMotion @ 0x801035EC (GAME.OVL) [confirmed]
  * Calls InitElementMotion and sets in the motion block +0x2c=0, +0x2d=0x10+rand&0x3f (speed), +0x2e=1, +0x4b=1,
  * +0x30=sphere Y; caller UpdateSphere state 0
  */
-#include "common.h"
 
 typedef struct {
     u8 pad0[0x18];

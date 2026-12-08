@@ -1,8 +1,8 @@
+#include "common.h"
 /** Trk_FreeEngineMeshes @ 0x80038A78 (SLUS_009.24) [confirmed]
  * Frees only the ENGI records in part+0x38 (+0xC,+0x10,+0x14, record, vertex buffer at +0x20 if outside the
  * scratchpad). Called from Model_FreeSlot.
  */
-#include "common.h"
 
 typedef struct Mesh {
     u8 pad0[0xC];

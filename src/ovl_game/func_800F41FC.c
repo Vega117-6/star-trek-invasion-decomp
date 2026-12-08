@@ -1,9 +1,9 @@
+#include "common.h"
 /** Reticle_Render @ 0x800F41FC (GAME.OVL) [confirmed]
  * Called per viewport from Game_Main: exits if 80058DD2, 80058E14[view], 8011C36C, 80058DCE or 8011C53A are non-
  * zero, otherwise on context 0x8011E650+view*200 calls ValidateTarget, CrosshairAndPointer, UpdateTargetMarker
  * (only with target +0x18), DrawLeadIndicator, DrawWeaponCharge.
  */
-#include "common.h"
 
 extern void Reticle_DrawCrosshairAndPointer(void *slot);
 extern void Reticle_DrawLeadIndicator(void *slot);

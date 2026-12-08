@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Cmd_StopMovie @ 0x800A4940 (GAME.OVL) [confirmed]
  * The 'stream' is the FMV movie: 0x80056c90 = open movie (Movie_Open at 0x80041e10), 0x80056c8c = Movie_Request
  * pending; the command clears the request and calls Movie_SignalStop 0x80041f08. 27 uses in 17 files in the
  * clear_text_audio_movies functions.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

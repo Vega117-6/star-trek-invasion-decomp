@@ -1,9 +1,9 @@
+#include "common.h"
 /** Weapon_FireChargedType10Phaser @ 0x800FA628 (GAME.OVL) [confirmed]
  * Read: player only: creates a vortex object (Obj_Create) with +0x50=Vortex_TriggerCollapse, weapon id +0x168,
  * random RotMatrixYXZ rotation, Z-axis speed viewport*20000>>8 in +0x2C.., Vortex_AttachParticles(9999), life
  * +0xB8=0x3C, sounds 0x33/0x35.
  */
-#include "common.h"
 
 typedef struct Dir {
     u8 pad0[4];

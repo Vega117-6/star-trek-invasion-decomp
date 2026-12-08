@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Op_PushEventParam @ 0x8009E848 (GAME.OVL) [confirmed]
  * Opcode 75: operands u8 event, u8 argument, u8 node; pushes *(0x8011614C + node*0x28 + desc[event].slot*0x14 +
  * arg*4), the last argument of the ShotAt/Destroyed event of the node (disassembled at 0x8009E848, F039).
  * Previously: Script_Op_PushTableField.
  */
-#include "common.h"
 
 typedef struct { u8 pad[8]; u8 group; u8 pad9[15]; } EventDef;
 typedef struct { s32 v[10]; } Row;

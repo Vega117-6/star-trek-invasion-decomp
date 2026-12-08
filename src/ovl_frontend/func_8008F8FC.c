@@ -1,9 +1,9 @@
+#include "common.h"
 /** Databank_Open @ 0x8008F8FC (FRONTEND.OVL) [confirmed]
  * Scans entry table 0x80098910 (stride 0x24, end -1), marking as unlocked (+0x26) those whose masks in
  * 0x8005BD74/78/7C/0x8005C364 are satisfied or that have cheats; counts in 0x800AFAF8 and loads current entry
  * 0x80099748
  */
-#include "common.h"
 
 typedef struct Row { s32 v; u8 pad[32]; } Row;
 typedef struct RowB { s8 v; u8 pad[35]; } RowB;

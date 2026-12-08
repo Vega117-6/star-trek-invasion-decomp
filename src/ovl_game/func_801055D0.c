@@ -1,9 +1,9 @@
+#include "common.h"
 /** Borg_UpdateLinkBeams @ 0x801055D0 (GAME.OVL) [confirmed]
  * For the even pods moves the beams 80120614 toward the neighbors (i+1 and i-1 mod 6): mode 0 interpolates the
  * end point with factor 0..0x1000, mode 1 moves the origin (+0x1C..0x24 of the beam) toward the neighbor; used
  * by states 4 and 5 of UpdateBeamPhase.
  */
-#include "common.h"
 
 typedef struct Beam { u8 pad[0x1C]; s32 v[3]; } Beam;
 typedef struct Ship {

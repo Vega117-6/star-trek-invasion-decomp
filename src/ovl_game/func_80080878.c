@@ -1,3 +1,4 @@
+#include "common.h"
 /** Ai_FollowPath @ 0x80080878 (GAME.OVL) [confirmed]
  * Read: follows the 32 path samples (ext+0x7C), brakes (obj+0x54+0x5A/0x59), approaches <0x5DC (6000 for
  * capitals) and moves to the next sample; at the end of a node finds the linked one (Path_FindLinkedNode) and
@@ -5,7 +6,6 @@
  * to states 3/4 of the strafe order. Called by Ai_UpdateAttack, Ai_UpdateFollowPathOrder,
  * Ai_UpdateStrafeTargetOrder.
  */
-#include "common.h"
 
 typedef struct { s32 x,y,z,pad; } V;
 typedef struct Node { u8 pad[4]; u16 link; } Node;

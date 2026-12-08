@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_StartWarbleLoop @ 0x800CD108 (GAME.OVL) [confirmed]
  * Read: if the object 0x80117140 does not exist creates it (Obj_Create) with callback Snd_UpdateWarbleLoop and
  * calls Snd_KeyOnWarbleVoices; called by Borg_StartCoreBattle.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

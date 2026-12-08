@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ship_Destroy @ 0x800C113C (GAME.OVL) [confirmed]
  * Ship destructor (called by Backdrop_Destroy): if +0xfc&0x1000 removes it and posts event 0x1b for the player
  * link 8011e1e8 (step 200); if hostile 0x4000 and hull>0 DAT_8005bd28++ (hypothesis: counter); clears mission
  * record +0x1c and finally Obj_Destroy.
  */
-#include "common.h"
 
 typedef struct Q {
     u8 pad[0x1C];

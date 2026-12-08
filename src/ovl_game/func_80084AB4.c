@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_StartCapitalAttack @ 0x80084AB4 (GAME.OVL) [confirmed]
  * Clears obj+0x54+0x6C and installs Ai_UpdateCapitalAttack in obj+0x48. Sole caller Ai_StartAttack, for
  * attackers with +0xFC&0x100000 against non-capital targets.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

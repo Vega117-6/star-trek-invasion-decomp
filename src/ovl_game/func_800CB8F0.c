@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_KeyOffAllVoices @ 0x800CB8F0 (GAME.OVL) [confirmed]
  * Read: Snd_StopEngineLoops, SPU_VOICE_KEY_OFF = 0xFFFF/0xFFFF (all 24 voices), Snd_StopAll,
  * Snd_KeyOffWarbleVoices; called by the pause menu and Snd_RecoverVoices.
  */
-#include "common.h"
 
 void Snd_StopEngineLoops(void);
 void Snd_StopAll(void);

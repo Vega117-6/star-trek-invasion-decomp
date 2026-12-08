@@ -1,8 +1,8 @@
+#include "common.h"
 /** BorgTube_UpdateDrone @ 0x80104560 (GAME.OVL) [confirmed]
  * Update (+0x48) of the drone: state +0x96 (0 InitElementMotion, 1 rotates and checks UpdateSweepBeams, if it
  * hits Ship_ApplyDamage 0x14 on the player, green flash and message, 2 UpdateSweepBeams and Ai_TryFireAtPlayer)
  */
-#include "common.h"
 
 typedef struct Motion {
     u8 pad[0x2C];

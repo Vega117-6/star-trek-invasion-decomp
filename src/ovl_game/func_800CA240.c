@@ -1,7 +1,7 @@
+#include "common.h"
 /** Versus_DestroyBot @ 0x800CA240 (GAME.OVL) [confirmed]
  * Read: sole instruction Obj_Destroy(); callback of the bot ship.
  */
-#include "common.h"
 
 /* identical to CdFlush (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

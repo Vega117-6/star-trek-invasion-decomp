@@ -1,8 +1,8 @@
+#include "common.h"
 /** Beam_ProjectChargeQuad @ 0x800E97B0 (GAME.OVL) [confirmed]
  * Like Beam_ProjectQuad but max width 0x80 and minimum 4, and also writes the vertices +0x4C/+0x54/+0x70/+0x78
  * of the primitive; used by Beam_UpdateShipBeams in the delay phase +0xA0/+0xA4 only on odd frames (800569BC&1).
  */
-#include "common.h"
 
 typedef union P2 {
     s32 w;

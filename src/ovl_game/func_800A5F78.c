@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ship_StartAppear @ 0x800A5F78 (GAME.OVL) [confirmed]
  * Read: closes 0x20000 effects with +0x54==0, creates effect +0x54=1 with +0x48=Ship_UpdateAppear (+0xb8 from
  * 0), clears flag 0x10, sets +0xfc|=0x400000; callers Ai_OrderSetCloak, Ai_OrderSuspendShip.
  */
-#include "common.h"
 
 typedef struct ShipObj {
     u8 pad0[0xC];

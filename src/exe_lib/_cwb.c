@@ -1,7 +1,7 @@
+#include "common.h"
 /** _cwb @ 0x80013344 (SLUS_009.24) [confirmed]
  * PsyQ signature (ghidra_psx_ldr)
  */
-#include "common.h"
 
 extern volatile unsigned long *D_8001406C, *D_80014070;
 int _cwb(unsigned long *p, int n)

@@ -1,7 +1,7 @@
+#include "common.h"
 /** Databank_InitTitleWidget @ 0x8007DB38 (FRONTEND.OVL) [confirmed]
  * Read: Tween_InitSlideFromLeft(10,0) + highlight + WidgetAnim_Position; title (widget 146).
  */
-#include "common.h"
 
 /* identical to AudioMenu_InitTitleWidget (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

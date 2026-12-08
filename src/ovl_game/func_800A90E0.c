@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_SpawnVentedDebris @ 0x800A90E0 (GAME.OVL) [confirmed]
  * Obj_Create model 8011A18E at the ship position plus rotated/scaled offset (obj+0xD), flag +0xFC |= 0x12000,
  * and motion with Obj_StartDrift.
  */
-#include "common.h"
 
 typedef struct Debris {
     u8 pad0[0xD];

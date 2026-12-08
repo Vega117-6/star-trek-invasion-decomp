@@ -1,8 +1,8 @@
+#include "common.h"
 /** BorgTube_UpdateActiveElements @ 0x800D1EFC (GAME.OVL) [confirmed]
  * Called by Borg_UpdateLevel: if param_3==-1 deactivates everything; if the player's node changes collects
  * nearby nodes (depth 2, g80117144+0xa8/+0xf8) and calls Deactivate/Activate.
  */
-#include "common.h"
 
 typedef struct BorgTubeState {
     u8 pad0[0xA8];

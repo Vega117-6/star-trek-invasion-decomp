@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Cmd_SetNodeTriggerEnabled @ 0x8009F87C (GAME.OVL) [confirmed]
  * Command 4 (4 args): arg0 node reference (obj/grp/comp), arg1 event code, arg2 enable 0/1, arg3 ordinal among
  * the node's triggers with the same code. Writes +0x14 via Script_SetTriggerEnabled; for codes 5/6 also
  * Script_SetProximityWatchEnabled. 987 uses/36 files. Renamed for convention only.
  */
-#include "common.h"
 
 extern s32 Mission_FindNodeRecord(void *);
 extern s32 Script_DerefArg(s32, void *);

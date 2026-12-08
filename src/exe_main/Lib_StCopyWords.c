@@ -1,7 +1,7 @@
+#include "common.h"
 /** Lib_StCopyWords @ 0x800480CC (SLUS_009.24) [confirmed]
  * Read: copies n words from param_2 to param_1; only caller Lib_StReadyCallback.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

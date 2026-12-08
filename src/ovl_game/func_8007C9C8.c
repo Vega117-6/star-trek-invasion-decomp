@@ -1,7 +1,7 @@
+#include "common.h"
 /** Math_LowestSetBit @ 0x8007C9C8 (GAME.OVL) [confirmed]
  * Returns the index of the first set bit (0..31) scanning param_1 >> 1
  */
-#include "common.h"
 
 s32 Math_LowestSetBit(u32 x) {
     s32 i;

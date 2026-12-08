@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_StartTimedTurn @ 0x800A7B80 (GAME.OVL) [confirmed]
  * Ai_ComputeBearing toward param_2: obj+0x54 = yaw*256/param_3, obj+0x58 = pitch*256/param_3, fractions
  * obj+0x5C/0x60 cleared, duration obj+0x64; installs Ai_UpdateTimedTurn.
  */
-#include "common.h"
 
 #define FIELD(p, t, off) (*(t *)((u8 *)(p) + (off)))
 

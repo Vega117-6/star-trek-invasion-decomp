@@ -1,7 +1,7 @@
+#include "common.h"
 /** Str_ToUpper @ 0x8002E274 (SLUS_009.24) [confirmed]
  * Converts the string to uppercase in place with toupper. Called from Res_FindByName.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

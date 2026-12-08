@@ -1,8 +1,8 @@
+#include "common.h"
 /** Game_ResetGlobals @ 0x8006EABC (GAME.OVL) [confirmed]
  * Only writes: clears over a hundred game globals (80058dca=player count, 80058dcc=current viewport, 80115ed4/8
  * player ships), sets 8005c484..88=(0x60,0x60,0x80) and saves 8005bd60/62 in 8005906c/6e; caller Game_Main
  */
-#include "common.h"
 
 #define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
 typedef s32 M2C_UNK;

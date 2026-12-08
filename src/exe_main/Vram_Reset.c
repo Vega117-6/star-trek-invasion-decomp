@@ -1,8 +1,8 @@
+#include "common.h"
 /** Vram_Reset @ 0x8003C594 (SLUS_009.24) [confirmed]
  * Walks the free list by width from 0x80056C10 and the used-rectangle list 0x80056C20, freeing nodes
  * (Vram_UnlinkFree/Used + Pool_Free), then zeroes counters and mask 0x80056C18.
  */
-#include "common.h"
 
 void Pool_Free(void *);
 void Vram_UnlinkFree(void *);

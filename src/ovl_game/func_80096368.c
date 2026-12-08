@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_DerefArg @ 0x80096368 (GAME.OVL) [confirmed]
  * Returns *param_1: reads the value behind an argument passed by reference. Used only by
  * Script_CmdSetNodeTriggerEnabled (cmd 4) and Script_Cmd_KillTriggerThread (cmd 111) on *param_2 (arg0 = node
  * index, then *8 + 8011c29c). Not 'the first argument' in general.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

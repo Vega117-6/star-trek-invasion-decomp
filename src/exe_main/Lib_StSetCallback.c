@@ -1,7 +1,7 @@
+#include "common.h"
 /** Lib_StSetCallback @ 0x800482B4 (SLUS_009.24) [confirmed]
  * Read: swaps the global 0x8006BF8C and returns the old value; called by StUnSetRing (which zeroes it).
  */
-#include "common.h"
 
 /* identical to func_800482A0 (matched), with its names changed by decomp.wtf */
 extern s32 D_8006BF8C[];

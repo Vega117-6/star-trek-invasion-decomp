@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ship_AddForwardOffset @ 0x8008151C (GAME.OVL) [confirmed]
  * Read: param_2 += (+0x110,+0x116,+0x11c)*param_3>>12; callers Ai_SetPointBehindShip, Ai_StartPathToRandomNode,
  * Ai_StartRangePathLeg.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

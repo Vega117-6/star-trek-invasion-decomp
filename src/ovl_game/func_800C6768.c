@@ -1,8 +1,8 @@
+#include "common.h"
 /** Asteroid_HandleNamedObject @ 0x800C6768 (GAME.OVL) [confirmed]
  * Compares with strcmp the object name with the table 0x80116ef0 ('ASTA', 'ASTB', 'ASTC') and calls the handler
  * 800c691c.
  */
-#include "common.h"
 
 typedef struct Entry { char *name; void (*fn)(void *); } Entry;
 typedef struct Rec { char *name; u8 pad[0x40]; } Rec;

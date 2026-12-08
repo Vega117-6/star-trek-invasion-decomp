@@ -1,8 +1,8 @@
+#include "common.h"
 /** Score_StoreRecordEntry @ 0x8009B238 (GAME.OVL) [confirmed]
  * Read in part: writes initials and value into the records 0x8005C300..324 and inserts them in order into the
  * top 5 (0x8005C330, step 0xC) with strcpy; called by Score_UpdateEnterInitials.
  */
-#include "common.h"
 
 extern char *strcpy(char *, const char *);
 

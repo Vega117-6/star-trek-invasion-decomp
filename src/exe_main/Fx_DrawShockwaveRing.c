@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_DrawShockwaveRing @ 0x80028BA0 (SLUS_009.24) [confirmed]
  * draw +0x40: flattened ring (y halved) of 16 POLY_FT4 (Gfx_AddPrimByDepthLen with tag 0x09000000, template code
  * 0x2E, colour Gfx_ScaleColor(template)), with vertices from the CPU (rsin/rcos, step 0x100) around the centre
@@ -5,7 +6,6 @@
  * radius = outer*(1 - life/30/2) (a thick ring that thins); life and radius advance only in viewport 0; discards
  * quads outside 512x256; at life 0 calls +0x4C.
  */
-#include "common.h"
 
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;
 typedef struct { s16 vx, vy, vz, pad; } SVECTOR;

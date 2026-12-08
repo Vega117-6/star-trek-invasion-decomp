@@ -1,7 +1,7 @@
+#include "common.h"
 /** PadInfoMode @ 0x8004AD8C (SLUS_009.24) [guessed]
  * called with (port,2,0) before configuring the actuators: returns non-zero if the pad has extended mode.
  */
-#include "common.h"
 
 typedef struct {
     u16 *table;         /* 0x00 */

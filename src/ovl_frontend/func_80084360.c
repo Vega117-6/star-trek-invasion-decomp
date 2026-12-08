@@ -1,8 +1,8 @@
+#include "common.h"
 /** Debrief_DestroyRevealSprites @ 0x80084360 (FRONTEND.OVL) [confirmed]
  * Installed in obj+0x4C by handler 24 (0x800845C8) next to 0x80083F0C: Mem_Free of obj+0x9C and Obj_Destroy. In
  * Ghidra the function wrongly extends above the handler 0x8008439C.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

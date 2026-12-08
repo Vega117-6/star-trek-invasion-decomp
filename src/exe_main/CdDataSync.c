@@ -1,7 +1,7 @@
+#include "common.h"
 /** CdDataSync @ 0x8004487C (SLUS_009.24) [confirmed]
  * wrapper of CD_datasync (string 'CD_datasync')
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

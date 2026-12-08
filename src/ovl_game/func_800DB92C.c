@@ -1,8 +1,8 @@
+#include "common.h"
 /** MuzzleFlash_Init @ 0x800DB92C (GAME.OVL) [confirmed]
  * Mem_Alloc(0xb0)=4 entries x 0x2c in g8011e0fc; zeroes the active field (short at +4) of each. Called from
  * Fx_InitAll.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

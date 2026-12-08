@@ -1,7 +1,7 @@
+#include "common.h"
 /** Databank_Close @ 0x8007D84C (FRONTEND.OVL) [confirmed]
  * Read: exit animation of six screen 8 widgets with delays 0,10,20,30.. (offsets 0x92C..0x1FCC).
  */
-#include "common.h"
 
 #define FIELD(p, T, off) (*(T *)((u8 *)(p) + (off)))
 

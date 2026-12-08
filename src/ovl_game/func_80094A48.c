@@ -1,9 +1,9 @@
+#include "common.h"
 /** Weapon_UpdateTurretBurst @ 0x80094A48 (GAME.OVL) [confirmed]
  * Read: every +0x64 frames computes the muzzle with ApplyMatrixLV(obj+0x10C) and fires with
  * Proj_FireGlowingShot(source,pos,dir,0x1A,0x17); random spread +-(10-skill)*50 on the vector; when the shots
  * are done calls +0x4C; stops if source or target is dead, delays if target is hidden (+0xFC&0x10).
  */
-#include "common.h"
 
 typedef struct Ship {
     u8 pad0[0xC];

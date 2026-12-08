@@ -1,10 +1,10 @@
+#include "common.h"
 /** Projectile_SpawnHardpointMissile @ 0x800B122C (GAME.OVL) [confirmed]
  * All 3 callers (Weapon_FireAllHardpoints, FireChargedPhotonicMissile, FireChargedPolaronBeam) pass class 9 to
  * Proj_Alloc 80071fdc with position from Ship_GetHardpointPos; switch on weapon id 6/0x10/0x12/0x13 installs
  * trail, sound and callback +0x54 (Weapon_OnPhotonicMissileHit, OnWarheadHitSplit, OnWarheadHitArea); damage
  * from table 8011C308+id*0x34 at +0x50/+0x52.
  */
-#include "common.h"
 
 typedef struct Homing {
     s32 target;

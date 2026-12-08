@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_ExplodeOrRemoveShip @ 0x800A2374 (GAME.OVL) [confirmed]
  * Callback for cmd 36: args [mode, notify]. If the ship is alive: notify!=0 -> Mission_OnShipDestroyed (event 1
  * Destroyed Trigger); mode 1 -> Obj+0x50 (death with explosion, Ship_OnDestroyed), otherwise Obj+0x4c (silent
  * removal). The old note had the arguments swapped.
  */
-#include "common.h"
 
 extern s32 Ai_IsPlacedObjectAlive(void *);
 extern void Mission_OnShipDestroyed(void *, void *, s32);

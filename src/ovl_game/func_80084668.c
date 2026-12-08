@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ship_GetHardpointLocalPosUnscaled @ 0x80084668 (GAME.OVL) [confirmed]
  * Read: like Ship_GetHardpointPos (8005c9ec stride 0x14, node +0x144) but without the scale shift +0xd and
  * without ship matrix/position: returns the point in model space; callers Boss_GetEmitterPositions,
  * EnergyBarrier_Update, Ship_GetNthHardpointOfType.
  */
-#include "common.h"
 
 typedef struct HP { s16 x, y, z; u8 pad[0xA]; s16 bone; u8 pad2[2]; } HP;
 typedef struct Bone { s32 a; u8 *mtx; s32 b; s32 c; } Bone;

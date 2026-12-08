@@ -1,8 +1,8 @@
+#include "common.h"
 /** Movie_DrvCallback @ 0x800424EC (SLUS_009.24) [confirmed]
  * Pointer to +0x10 of the MOVIE driver struct 0x8004FAC8: CdGetSector into 4 buffers of 0x2000, sector skip
  * according to table 0x8004FAE8 (cycle of 40), SetMode/ReadS on error, ends with state 2.
  */
-#include "common.h"
 
 typedef struct Ring {
     u8 pad[0xC];

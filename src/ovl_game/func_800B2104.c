@@ -1,8 +1,8 @@
+#include "common.h"
 /** WeaponCharge_TickSecondary @ 0x800B2104 (GAME.OVL) [confirmed]
  * Callback +0x20 of the chargeable secondary slots (Weapon_BuildSecondaryList, GRAVITIC/TRILITHIUM MINES,
  * PHOTONIC MISSILE, TORPEDO): like 0x800B21AC but divides by slot+0x1C.
  */
-#include "common.h"
 
 s32 Ship_GetHardpointPos(s32, s32 *, s32 *);
 s32 WeaponCharge_Update(s32, s32 *, s32);

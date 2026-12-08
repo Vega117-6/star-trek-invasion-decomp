@@ -1,7 +1,7 @@
+#include "common.h"
 /** Math_DotProduct @ 0x8001C378 (SLUS_009.24) [confirmed]
  * returns (a.x*b.x + a.y*b.y + a.z*b.z) >> 12 on two int VECTORs.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

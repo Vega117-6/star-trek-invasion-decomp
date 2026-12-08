@@ -1,7 +1,7 @@
+#include "common.h"
 /** Snd_StartBorgAmbience @ 0x800CCFAC (GAME.OVL) [confirmed]
  * Read: Obj_Create, random timer 0..0x1E, callback Snd_UpdateBorgAmbience; sole caller Borg_UpdateState3.
  */
-#include "common.h"
 
 typedef struct Obj { u8 pad[0x48]; void (*update)(struct Obj *); u8 pad2[8]; s32 timer; } Obj;
 Obj *Obj_Create(s32 a, s32 b, s32 c, s32 d, s32 e);

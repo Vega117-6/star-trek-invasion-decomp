@@ -1,7 +1,7 @@
+#include "common.h"
 /** NamedObj_SetupWarpGate @ 0x800C6B90 (GAME.OVL) [confirmed]
  * Handler for the name 'WGATE' (0x80116f30): Fx_CreateWarpGate at the position and orientation of the object.
  */
-#include "common.h"
 
 extern void Math_CopyMatrixRot(void *, void *);
 extern void Math_SetIdentityMatrix(void *);

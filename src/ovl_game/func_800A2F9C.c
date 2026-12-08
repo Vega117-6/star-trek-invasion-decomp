@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_Flash @ 0x800A2F9C (GAME.OVL) [confirmed]
  * Cmd 59, 4 args: position of object a0 (or of point 0x9c nearest to the ship a3); a1=0 Fx_SpawnWhiteFlash(pos,
  * a2), a1=1 Fx_SpawnExplosionAtPoint(pos, a2*0x32>>8, 0x808080). 101 uses in 18 DSMs (a1=1 x72, a2=255 x64).
  */
-#include "common.h"
 
 struct Pos3 { s32 x, y, z; };
 struct Owner { u8 pad0[0x14]; s32 x, y, z; };

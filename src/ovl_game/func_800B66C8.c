@@ -1,7 +1,7 @@
+#include "common.h"
 /** Game_StopMediaStreams @ 0x800B66C8 (GAME.OVL) [confirmed]
  * Calls Game_StopMovie (Movie_Stop) and Cd_CancelAll; callers Game_Main, Mission_Complete, Mission_Fail.
  */
-#include "common.h"
 
 /* identical to StopCARD (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

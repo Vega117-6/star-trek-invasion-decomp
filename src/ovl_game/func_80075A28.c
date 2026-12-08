@@ -1,9 +1,9 @@
+#include "common.h"
 /** Proj_UpdateTargetProxy @ 0x80075A28 (GAME.OVL) [confirmed]
  * Read: the proxy's +0x48; if projectile +0x74==0 clears 0x8000 of +0xfc; if projectile dead Obj_Destroy,
  * otherwise saves previous pos in +0x20..28, copies +0x2C..34 to +0x14..1C and alternates color +0x140
  * 0xff8080/0x101010 with DAT_800569bc&1.
  */
-#include "common.h"
 
 extern void Obj_Destroy(void *, void *, void *);
 extern s32 g_FrameCounter;

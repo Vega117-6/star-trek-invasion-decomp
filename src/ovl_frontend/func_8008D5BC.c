@@ -1,7 +1,7 @@
+#include "common.h"
 /** Campaign_IsMissionUnlocked @ 0x8008D5BC (FRONTEND.OVL) [confirmed]
  * Mission <30: bit in 0x8005BD68; Dual Play: index-30 < completed missions/6
  */
-#include "common.h"
 
 extern s32 D_8005BD68;
 

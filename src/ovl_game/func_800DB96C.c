@@ -1,7 +1,7 @@
+#include "common.h"
 /** MuzzleFlash_Free @ 0x800DB96C (GAME.OVL) [confirmed]
  * Mem_Free(g8011e0fc); called from Fx_FreeAll.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

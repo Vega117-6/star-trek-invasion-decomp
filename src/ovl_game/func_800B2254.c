@@ -1,7 +1,7 @@
+#include "common.h"
 /** Weapon_FireStunWeapon @ 0x800B2254 (GAME.OVL) [confirmed]
  * Fire handler assigned to slot 'STUN WEAPON' by Weapon_BuildSecondaryList.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

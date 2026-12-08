@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_PlayStockVoice @ 0x800A4F74 (GAME.OVL) [guessed]
  * Arg 1 -> Voice_Queue(0x12), arg 2 -> Voice_Queue(0x8A), otherwise nothing: the mechanism is clear but the
  * content of the voices is not proven.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

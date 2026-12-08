@@ -1,9 +1,9 @@
+#include "common.h"
 /** Asteroid_DrawBackdropSprites @ 0x800C613C (GAME.OVL) [confirmed]
  * Zeroes the translation of camera matrix 8005B400, SetRotMatrix/SetTransMatrix, empties buffer da80 and calls
  * Fx_DrawSpinningSpriteList on list da30/da3c with the angle +0x12 of the camera ship; called by
  * Asteroid_DrawAll if da40!=0.
  */
-#include "common.h"
 
 /* Resets the asteroid background counters, prepares the matrices and draws the sprite list */
 typedef struct CameraInfo {

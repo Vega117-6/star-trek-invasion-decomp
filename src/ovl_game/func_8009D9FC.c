@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_Op_InGroup @ 0x8009D9FC (GAME.OVL) [confirmed]
  * Opcode 20: replaces a,b with Mission_IsObjectInGroup(a, b).
  */
-#include "common.h"
 
 extern s32 *D_8011D558;
 extern s32 *D_8011D57C;

@@ -1,8 +1,8 @@
+#include "common.h"
 /** WidgetAnim_PositionBrightness @ 0x80078C88 (FRONTEND.OVL) [confirmed]
  * Tween_ApplyPosition on the tween and Tween_ApplyBrightness on the second tween at +0x20, decrementing
  * desc+0x12 for each.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Obj_GetPartWorldMatrix @ 0x80103858 (GAME.OVL) [confirmed]
  * Math_EulerToMatrix of the part angles (0x8005C9C8[type+0x160 *0x19]+part*0x30, +0x18..0x1C) then MulMatrix0
  * with the object matrix +0x10C; only caller Obj_TransferPointBetweenParts.
  */
-#include "common.h"
 
 extern u8 D_8005C9C8[];
 

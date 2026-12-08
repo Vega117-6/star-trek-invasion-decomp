@@ -1,10 +1,10 @@
+#include "common.h"
 /** Ai_OrderBeamBarrage @ 0x800A9278 (GAME.OVL) [confirmed]
  * Order 13: slot+8 = target ship, slot+0xC*30 = period, slot+0x10..0x18 = beam parameters; creates object
  * Ai_UpdateBeamBarrage (sender obj+0xD0, target obj+0xD8, with serials), mode obj+0x64 = 1 unless the sender is
  * hostile (+0xFC&0x4000) against a target with +0xFC&0x100. Corrects the previous note (arg1 is the target, not
  * a number of bursts).
  */
-#include "common.h"
 
 typedef struct Ent { u8 pad0[0x164]; s16 id164; } Ent;
 typedef struct Placed { u8 pad0[0x1C]; struct EntW *ent; } Placed;

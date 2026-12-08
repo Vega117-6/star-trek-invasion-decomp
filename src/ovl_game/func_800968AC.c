@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_FindTriggerNode @ 0x800968AC (GAME.OVL) [confirmed]
  * Node of 8 bytes: +1 = trigger count, +2 u16 = first trigger in 8011c2a0 (step 0x30). Returns the node whose
  * trigger series contains the given pointer, 0 if none. Callers Script_BuildProximityWatches and
  * Script_KillDuplicateThread.
  */
-#include "common.h"
 
 typedef struct TriggerEntry {
     u8 pad0;

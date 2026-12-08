@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_UpdateRiftEmitterMarker @ 0x800F9FC0 (GAME.OVL) [confirmed]
  * Callback +0x48 of the marker objects created by Fx_DrawRift: if the rift (+0xd0) is dead (+0xc==0) or the life
  * +0xb8 (150) reaches 0 it calls +0x4c (destruction). Otherwise it places the marker on hardpoint +0x54 of the
@@ -6,7 +7,6 @@
  * origin near the player so it is visible. Sole purpose: anchor for Beam_FireBolt/Beam_FireBetweenShips of
  * Fx_DrawRift.
  */
-#include "common.h"
 
 typedef struct Vec3 {
     s32 x, y, z;

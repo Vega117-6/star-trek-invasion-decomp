@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_InitHandlerTablesCopy @ 0x800A03B4 (GAME.OVL) [confirmed]
  * Byte-for-byte duplicate of Script_InitHandlerTables. Dead code: no jal and no pointer to 0x800a03b4 in the
  * whole GAME.OVL (scan).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

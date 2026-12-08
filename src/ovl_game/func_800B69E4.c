@@ -1,10 +1,10 @@
+#include "common.h"
 /** Collision_UpdateAll @ 0x800B69E4 (GAME.OVL) [confirmed]
  * Per frame: Beam_CheckCollisions, for each ship in list 1 (ship+0x100&0x8000 off, +0xFC&0x10010==0x10000)
  * Collision_ProjectilesVsShip(8011A1E4), Collision_ShipVsObjects, ShipVsShip against the players,
  * Shield_TestPoint; then asteroids, list 3 objects (Collision_ObjectVsShips) and list 4 objects destroyed by
  * player projectiles within 3000; finally Proj_FlushDeleted.
  */
-#include "common.h"
 
 typedef struct Obj Obj;
 typedef struct Proj Proj;

@@ -1,10 +1,10 @@
+#include "common.h"
 /** Ai_FindObstacle @ 0x80083784 (GAME.OVL) [confirmed]
  * Collects nearby ships (Ship_CollectNearbyWithDistance into 80059AD8), discards those without +0xFC&0x10000,
  * and returns the first one on course: small ones with Ai_CanHitTarget/dot<2000, capitals with
  * Ai_CheckCollisionCourse; writes the avoidance radius (Ai_GetAvoidRadius) and point. Uses Ai_TurnTowardTarget
  * to turn fighters toward nearby ships.
  */
-#include "common.h"
 
 typedef struct Entry {
     u8 *obj;

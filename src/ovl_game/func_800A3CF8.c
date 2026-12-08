@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_AnimateRift @ 0x800A3CF8 (GAME.OVL) [confirmed]
  * Cmd 92, 4 args: 0x8011e8ec=a0 (rift visible), scale 0x8011e8f0=a1<<8 with step (a2-a1)*256/(a3*30) in e8f4 and
  * counter e8f8; read by Fx_DrawRift (0x800f9930 l.71-76). 2 uses in MISS16 (1,0,255,80).
  */
-#include "common.h"
 
 extern s16 D_8011E8EC;
 extern s32 D_8011E8F0;

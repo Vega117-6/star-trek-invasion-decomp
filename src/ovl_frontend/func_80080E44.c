@@ -1,7 +1,7 @@
+#include "common.h"
 /** DualAiMenu_Close @ 0x80080E44 (FRONTEND.OVL) [confirmed]
  * Read: exit animation of widgets 0x105-0x107 of screen 20.
  */
-#include "common.h"
 
 void DualAiMenu_Close(void *arg0, void *arg1) {
     void *temp_a2;

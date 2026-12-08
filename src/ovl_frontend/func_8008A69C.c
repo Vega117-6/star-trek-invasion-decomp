@@ -1,7 +1,7 @@
+#include "common.h"
 /** MissionSelect_Free @ 0x8008A69C (FRONTEND.OVL) [confirmed]
  * Mem_Free of the four models loaded by MissionSelect_Init; called from Frontend_Shutdown
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

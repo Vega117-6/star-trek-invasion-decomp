@@ -1,8 +1,8 @@
+#include "common.h"
 /** CD_initintr @ 0x80045B1C (SLUS_009.24) [confirmed]
  * Read: zeroes the CD callbacks (0x8004FBE8/EC/F4/F8), ResetCallback, InterruptCallback(2,...) (IRQ2 = CD-ROM);
  * called by Lib_CdResetMode.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

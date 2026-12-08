@@ -1,7 +1,7 @@
+#include "common.h"
 /** MDEC_status @ 0x8009129C (FRONTEND.OVL) [confirmed]
  * PsyQ libpress: returns MDEC_REG1
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

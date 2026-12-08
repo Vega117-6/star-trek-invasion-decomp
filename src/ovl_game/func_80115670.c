@@ -1,9 +1,9 @@
+#include "common.h"
 /** Player_UpdateEvasiveAction @ 0x80115670 (GAME.OVL) [confirmed]
  * Per frame in mode 3: moves camera 0x80058C98+8 along the saved direction, sets roll/pitch (+0xE/+0x10/+0x12)
  * from state 8011ABC8/CA/CC according to buttons (0x80/0x20/0x40/0x10 -> direction 1..4), Proj_BreakHomingLocks
  * at step 0x1E, ends beyond 0x13EB or with button and restores Cam_SaveState and +0x0C=0.
  */
-#include "common.h"
 
 #define CAMPOS(i) (*(volatile s32 *)((u8 *)g_CurrentCamera + 8 + (i) * 4))
 #define CAMSHIP (*(Ship **)((u8 *)g_CurrentCamera + 4))

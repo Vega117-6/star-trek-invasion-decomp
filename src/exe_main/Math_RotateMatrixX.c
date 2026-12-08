@@ -1,7 +1,7 @@
+#include "common.h"
 /** Math_RotateMatrixX @ 0x80019534 (SLUS_009.24) [confirmed]
  * builds a rotation matrix around X (m00=0x1000, m11=m22=cos, m21=sin, m12=-sin) and calls MulMatrix0.
  */
-#include "common.h"
 
 void MulMatrix0(s32, void *, s32);
 s16 rcos(s32);

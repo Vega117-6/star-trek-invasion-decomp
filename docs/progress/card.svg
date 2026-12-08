@@ -288,7 +288,7 @@
 <text x="68" y="404" fill="#ffb000" font-size="132" font-weight="800" filter="url(#glow)">95.1%</text>
 <text x="76" y="446" fill="#8a94b8" font-size="22">of the code rebuilt as C, byte for byte</text>
 <rect x="760" y="284" width="4" height="44" rx="2" fill="#ffb000"/>
-<text x="780" y="314" fill="#e8ecf8" font-size="30" font-weight="700">2,726</text>
+<text x="780" y="314" fill="#e8ecf8" font-size="30" font-weight="700">2,725</text>
 <text x="780" y="336" fill="#8a94b8" font-size="17">of 2,920 functions in C</text>
 <rect x="760" y="346" width="4" height="44" rx="2" fill="#ffb000"/>
 <text x="780" y="376" fill="#e8ecf8" font-size="30" font-weight="700">2,795</text>
@@ -302,7 +302,7 @@
 <rect x="87.5" y="496" width="3" height="22" fill="#0b1020"/>
 <rect x="89.0" y="496" width="186.6" height="22" fill="#ffb000"/>
 <rect x="325.1" y="496" width="3" height="22" fill="#0b1020"/>
-<rect x="326.6" y="496" width="130.2" height="22" fill="#c792ea"/>
+<rect x="326.6" y="496" width="130.0" height="22" fill="#c792ea"/>
 <rect x="456.4" y="496" width="3" height="22" fill="#0b1020"/>
 <rect x="457.9" y="496" width="747.0" height="22" fill="#4fd6be"/>
 <rect x="1206.5" y="496" width="3" height="22" fill="#0b1020"/>
@@ -315,7 +315,7 @@
 <text x="376.0" y="576" fill="#8a94b8" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="14">SLUS_009.24 · 78.5%</text>
 <circle cx="647.0" cy="546" r="6" fill="#c792ea"/>
 <text x="660.0" y="552" fill="#e8ecf8" font-size="18" font-weight="700">Frontend</text>
-<text x="660.0" y="576" fill="#8a94b8" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="14">FRONTEND.OVL · 99.2%</text>
+<text x="660.0" y="576" fill="#8a94b8" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="14">FRONTEND.OVL · 99.0%</text>
 <circle cx="931.0" cy="546" r="6" fill="#4fd6be"/>
 <text x="944.0" y="552" fill="#e8ecf8" font-size="18" font-weight="700">Game</text>
 <text x="944.0" y="576" fill="#8a94b8" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="14">GAME.OVL · 99.6%</text>

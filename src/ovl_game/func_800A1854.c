@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_Cmd_ScreenFlash @ 0x800A1854 (GAME.OVL) [confirmed]
  * Native command 20 (3 args): forwards to Fx_AddScreenFlash.
  */
-#include "common.h"
 
 void Fx_AddScreenFlash(s32 a, s32 b, s32 c);
 

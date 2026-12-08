@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_Op_InComposite @ 0x8009EB9C (GAME.OVL) [confirmed]
  * Opcode 69: Mission_IsInComposite(b, a, 0xff).
  */
-#include "common.h"
 
 extern s32 *D_8011D558;
 extern s32 *D_8011D57C;

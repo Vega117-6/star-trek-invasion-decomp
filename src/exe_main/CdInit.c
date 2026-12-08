@@ -1,7 +1,7 @@
+#include "common.h"
 /** CdInit @ 0x80044130 (SLUS_009.24) [confirmed]
  * string 'CdInit: Init failed', 4 CdReset attempts, sets the default callbacks
  */
-#include "common.h"
 
 extern s32 CdReset();
 extern int printf(const char *, ...);

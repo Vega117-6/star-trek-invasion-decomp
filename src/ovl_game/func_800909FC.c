@@ -1,8 +1,8 @@
+#include "common.h"
 /** Fx_FreeSpaceDebris @ 0x800909FC (GAME.OVL) [confirmed]
  * Verified: Mem_Free(0x8011B7E0) if DAT_80058E04!=0 (set by Fx_CreateSpaceDebrisField); called by Game_Main at
  * shutdown; does not clear the flag.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_PadModeCallback @ 0x8004C61C (SLUS_009.24) [confirmed]
  * Read: if +0x53==0 calls the callback 0x8005638C, otherwise +0x46=0xFE (or returns 1 if +0x46==2); callback of
  * PadSetMainMode.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

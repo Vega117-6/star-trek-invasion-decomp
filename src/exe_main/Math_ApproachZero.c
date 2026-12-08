@@ -1,7 +1,7 @@
+#include "common.h"
 /** Math_ApproachZero @ 0x80029690 (SLUS_009.24) [confirmed]
  * reduces the value param_2 towards zero (subtracts sign*step) and returns 0 if the sign would change.
  */
-#include "common.h"
 
 s32 Math_ApproachZero(s32 v, s32 step) {
     s32 s;

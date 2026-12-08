@@ -1,10 +1,10 @@
+#include "common.h"
 /** Hud_ShowMessage @ 0x8008D7D4 (GAME.OVL) [confirmed]
  * Generic on-screen message (not just the three texts): replaces 80058cc0 by calling its +0x4C, creates
  * Obj_Create with draw 8008dc30 and destructor Hud_DestroyMessage, text param_1/param_2 (+0x54/+0x58), duration
  * param_3*0x1e+8, Y position depending on mode and weapons (80058dca, 8005be30/34), sound 0x2f; also called by
  * Pickup_UpdateObject, Hazard_UpdatePropulsionField, Player_CheckFriendlyFire.
  */
-#include "common.h"
 
 typedef struct HudMsg {
     char *text0;

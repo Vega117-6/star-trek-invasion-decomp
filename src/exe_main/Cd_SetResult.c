@@ -1,8 +1,8 @@
+#include "common.h"
 /** Cd_SetResult @ 0x800408B8 (SLUS_009.24) [confirmed]
  * Read: clears the state if the request is null, otherwise stores the error flag (param & 0x10) and
  * increments/clears the error counter +0xA of the request.
  */
-#include "common.h"
 
 s32 D_80056C40;
 volatile s32 D_80056C70;

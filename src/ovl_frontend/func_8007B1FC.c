@@ -1,7 +1,7 @@
+#include "common.h"
 /** AudioMenu_InitVoiceBar @ 0x8007B1FC (FRONTEND.OVL) [confirmed]
  * Init of widget 97: like 0x8007B0C4 but with options+0x0E (voice volume) / 0x7FFF.
  */
-#include "common.h"
 
 /* Initializes the voice volume bar: max background, max index and fade */
 typedef struct VoiceSet {

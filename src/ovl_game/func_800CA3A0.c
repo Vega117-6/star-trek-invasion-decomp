@@ -1,8 +1,8 @@
+#include "common.h"
 /** Hazard_UpdatePropulsionField @ 0x800CA3A0 (GAME.OVL) [confirmed]
  * Field callback: if a player is within radius +0x54 it shows 'Motion Propulsion' (Hud_ShowMessage), plays sound
  * 0x7e and sets the timer 0x8005be5c/0x8005c01c = 150.
  */
-#include "common.h"
 
 typedef struct Ship {
     u8 pad0[0x14];

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_FinishOrderIfQueued @ 0x800A15CC (GAME.OVL) [confirmed]
  * Called by Script_Cmd_SkipOrder (command 76, game_b_r2.md): if alive and ext+0x70 != 0, Ai_FinishOrder (skips
  * the current order).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

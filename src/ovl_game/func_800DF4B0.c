@@ -1,8 +1,8 @@
+#include "common.h"
 /** Player_UpdateTurretDeath @ 0x800DF4B0 (GAME.OVL) [confirmed]
  * Callback of Player_OnTurretDestroyed. Shows "Typhon Destroyed" at y=30 during the first 90 frames if the
  * mission is still active. Increments Obj+0xB8 and after 120 frames calls Mission_Fail(6).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

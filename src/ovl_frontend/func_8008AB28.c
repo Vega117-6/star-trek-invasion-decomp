@@ -1,8 +1,8 @@
+#include "common.h"
 /** StarMap_BuildSphere @ 0x8008AB28 (FRONTEND.OVL) [confirmed]
  * Computes with rcos/rsin a 33x32 spherical grid of SVECTOR in 0x800ABF58 and loads the UVs from the param
  * resource (0x8002E808 into 0x800AE070)
  */
-#include "common.h"
 
 extern s16 D_800ABF58;
 extern s16 D_800ABF5A;

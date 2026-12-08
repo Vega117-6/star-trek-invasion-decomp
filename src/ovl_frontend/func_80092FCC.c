@@ -1,7 +1,7 @@
+#include "common.h"
 /** Lib_McrdMakePath @ 0x80092FCC (FRONTEND.OVL) [confirmed]
  * libmcrd internal: writes 'bu00:' with the two channel digits
  */
-#include "common.h"
 
 typedef struct { s8 c[6]; } McrdPath6;
 extern McrdPath6 D_80075EE4;

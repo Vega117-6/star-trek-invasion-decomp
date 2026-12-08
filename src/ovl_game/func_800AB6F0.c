@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_OrderAddWeakSpot @ 0x800AB6F0 (GAME.OVL) [confirmed]
  * Order 42: the receiver (slot+4) becomes the weak spot of ship arg1: obj+0x100|=0x100 and an Ai_UpdateWeakSpot
  * object with the position relative to the matrix of ship arg1 (obj+0x54..0x5C) and the ship in obj+0x64.
  */
-#include "common.h"
 
 typedef struct Ship { u8 pad0[0x14]; s32 x; s32 y; s32 z; u8 pad1[0xE0]; u32 flags; u8 pad2[8]; u8 matrix[1]; } Ship;
 typedef struct Placed { u8 pad0[8]; s32 x; s32 y; s32 z; u8 pad1[8]; Ship *ship; } Placed;

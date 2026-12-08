@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Cmd_HudBrightenIcons @ 0x800A37A0 (GAME.OVL) [hot]
  * Cmd 114: icon colour 0x8011E5F4 += 0x303030, flag 0x8011E56A = 0. Hud_Draw adds the 0x404040 overlay to the
  * icon in the one-player HUD and skips the conditional one in the two-player HUD. Tested in MISS1 for the
  * transition 0x923850->0xC26880 by invoking the command from the VM.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** NamedObj_SetupPMine @ 0x800C6A6C (GAME.OVL) [confirmed]
  * Handler for the name 'PMINE' in the object name table 0x80116f18: makes the object a mine
  * (Weapon_InitProjectileEntity with weapon 0x11) and removes the radar flags 0x8000/0x8000000/0x80000000.
  */
-#include "common.h"
 
 typedef struct { u8 pad[0xFC]; s32 flags; } ShipState;
 typedef struct { u8 pad[0x1C]; ShipState *state; } NamedObj;

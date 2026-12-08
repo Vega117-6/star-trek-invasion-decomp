@@ -1,8 +1,8 @@
+#include "common.h"
 /** Math_MatrixFromTwoVectors @ 0x80081954 (GAME.OVL) [confirmed]
  * Normalizes the two vectors, Z=v1, Y=normal(v1 x v2), X=normal(v1 x Y) with OuterProduct12/VectorNormal and
  * writes the 3x3 short matrix (columns X,Y,Z); sole caller Path_InitSegment.
  */
-#include "common.h"
 
 extern void OuterProduct12(s32 *a, s32 *b, s32 *out);
 extern void Math_NormalizeVector(s32 *src, s32 *dst);

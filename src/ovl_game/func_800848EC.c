@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_SpawnObjectByTypeName @ 0x800848EC (GAME.OVL) [confirmed]
  * a0=type name. Allocates an object record of 0x24 (memset 0, node +0=0xFFFF, +0x1a=type index, +0x1b=0xFF no
  * group), activates it with Mission_ActivateObject, sets flag +0x20|=8 (hostile) and RETURNS the record ($v0).
  * Callers: Boss_LaunchParasites('NAV POINT'), Mission_SpawnObjectAt.
  */
-#include "common.h"
 
 typedef struct ShipType { u8 pad[0x44]; } ShipType;
 typedef struct MObj {

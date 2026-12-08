@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_OrderApplyDamage @ 0x800AB4E4 (GAME.OVL) [confirmed]
  * Order 38: subtracts arg1 from obj+0x38 (shields) and the remainder from obj+0x3C (hull); if hull < 1:
  * Mission_OnShipDestroyed + destruction callback obj+0x50, otherwise Ai_FinishOrder.
  */
-#include "common.h"
 
 s32 Ai_IsPlacedObjectAlive(void *);
 void Ai_FinishOrder(void *);

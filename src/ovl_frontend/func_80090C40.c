@@ -1,8 +1,8 @@
+#include "common.h"
 /** Movie_StartCdRead @ 0x80090C40 (FRONTEND.OVL) [confirmed]
  * Repeats CdControl(2=CdlSetloc) and CdControl(0xE=CdlSetmode 0x80), then CdRead2 (0x800472D0) until the read
  * starts
  */
-#include "common.h"
 
 s32 CdControl(s32, s32, s32);
 s32 CdControlB(s32, u8 *, s32);

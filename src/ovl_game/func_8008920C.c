@@ -1,8 +1,8 @@
+#include "common.h"
 /** Debris_RandomizeSpin @ 0x8008920C (GAME.OVL) [confirmed]
  * Verified: +0x74 and +0x78 = Math_RandRange(1,5) (angular increment per frame on angles +0xE and +0x12 used by
  * Debris_UpdateDrift); called by Ship_BreakApart and Ship_SpawnDebrisPieces
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

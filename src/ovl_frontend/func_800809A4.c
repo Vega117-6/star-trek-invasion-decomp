@@ -1,8 +1,8 @@
+#include "common.h"
 /** Screen_DualAi_Handler @ 0x800809A4 (FRONTEND.OVL) [confirmed]
  * Handler of screen 20 (descriptor 0x80097FF0): step machine in 0x800AAAE0/0x800AAAE4 that opens/closes the rows
  * with DualAiMenu_OpenRow/CloseRow/StepAnimA..F; entries 0x106/0x107 = AI off/on (option +0x34), returns to 14.
  */
-#include "common.h"
 
 typedef struct DualAiObj {
     u8 pad00[0x34];

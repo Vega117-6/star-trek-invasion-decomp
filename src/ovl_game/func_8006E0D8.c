@@ -1,10 +1,10 @@
+#include "common.h"
 /** Player_UpdateShieldDomeContact @ 0x8006E0D8 (GAME.OVL) [confirmed]
  * Reads player state +0x184 (object with Shield_TestPoint true, written by Collision_UpdateAll) and +0x188
  * (previous): on change triggers Fx_AddScreenFlash(0xd0) and Shield_SpawnHit; while inside Beam_KillByOwner,
  * Player_ApplyDamageTick if class+0x2D, ship event 0x2f if different from 0x8011e544; caller Game_Main, does not
  * handle the camera
  */
-#include "common.h"
 
 typedef struct Inner { u8 pad0[0x27]; u8 f27; } Inner;
 typedef struct Ent { u8 pad[0x1A]; u8 kind; } Ent;

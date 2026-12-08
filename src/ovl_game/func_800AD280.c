@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_OnShipDestroyed @ 0x800AD280 (GAME.OVL) [confirmed]
  * (record, killer, force): if the ship is missing or alive and bit0 of +0x20 is free (or force!=0), sets the bit
  * and raises event 1 Destroyed (arguments killer, victim) with Script_RaiseEvent + Script_DispatchEvent to the
  * group. Callers: Ship_ApplyDamage, Script_DestroyShip, Player_Update, Ai_OrderApplyDamage, Ship_UpdateWarpOut.
  */
-#include "common.h"
 
 typedef struct {
     u8 pad0[0xC];

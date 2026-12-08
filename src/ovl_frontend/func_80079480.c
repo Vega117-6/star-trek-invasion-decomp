@@ -1,7 +1,7 @@
+#include "common.h"
 /** Tween_StepAxis @ 0x80079480 (FRONTEND.OVL) [confirmed]
  * Moves value toward target (16.16) by one step without overshooting; returns 1 when it arrives
  */
-#include "common.h"
 
 typedef struct { s32 cur; s32 target; s32 step; } Tween;
 

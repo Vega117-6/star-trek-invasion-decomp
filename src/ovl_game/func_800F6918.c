@@ -1,8 +1,8 @@
+#include "common.h"
 /** Pickup_UpdateSpawner @ 0x800F6918 (GAME.OVL) [confirmed]
  * From Game_Main in the 8011A170==2 branch inside the per-viewport loop (so twice per frame): if e7ec<e7ee
  * decrements e7f4 and at zero calls Pickup_SpawnRandom and reloads from e7f6 (900).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

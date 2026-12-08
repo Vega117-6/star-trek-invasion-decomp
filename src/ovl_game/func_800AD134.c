@@ -1,7 +1,7 @@
+#include "common.h"
 /** Ai_OrderIgnoreVortex @ 0x800AD134 (GAME.OVL) [confirmed]
  * Order 62: obj+0x100 |= 0x200000; Vortex_PullShips 800FC7EC (line 25) excludes ships with that bit.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

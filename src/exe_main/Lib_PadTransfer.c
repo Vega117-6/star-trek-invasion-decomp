@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_PadTransfer @ 0x8004B50C (SLUS_009.24) [confirmed]
  * Read: writes JOY_MCD_DATA (0x1F801040) offset 0xA/8/0xE (ctrl 0x1003/0x3003, baud 0x88) and starts the
  * exchange with a timer; called by the vsync handler and Lib_PadOnTransferDone.
  */
-#include "common.h"
 
 typedef struct {
     volatile u8 data;   /* 0x0 */

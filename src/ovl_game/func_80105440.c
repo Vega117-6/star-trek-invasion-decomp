@@ -1,9 +1,9 @@
+#include "common.h"
 /** Borg_OnRingPodDestroyed @ 0x80105440 (GAME.OVL) [confirmed]
  * Callback +0x50 of the pods (SpawnRingPods): kills the beams 80120614 of index i+-1 and the 3 sweep beams
  * 8012062C+(i>>1)*3 if i is odd, zeroes 8011FDA0[i], if no pod is alive removes 0x20 from +0xFC of the core
  * +0x5D0, then Ship_OnDestroyed.
  */
-#include "common.h"
 
 typedef struct Flags { u8 pad[0xFC]; s32 flags; } Flags;
 typedef struct Game { u8 pad[0x5D0]; Flags *ship; } Game;

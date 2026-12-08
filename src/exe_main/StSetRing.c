@@ -1,7 +1,7 @@
+#include "common.h"
 /** StSetRing @ 0x80044100 (SLUS_009.24) [confirmed]
  * Saves ring_addr and ring_size (0x80069B20/24) and calls StClearRing, like StSetRing of libcd.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

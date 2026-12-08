@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_PadEndFrame @ 0x8004D714 (SLUS_009.24) [confirmed]
  * Read: increments +0x4C and, depending on +0x46, zeroes the user buffer (0xFF,0) if the pad does not respond;
  * called by Lib_PadOnTransferDone.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

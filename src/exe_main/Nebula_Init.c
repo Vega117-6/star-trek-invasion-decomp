@@ -1,10 +1,10 @@
+#include "common.h"
 /** Nebula_Init @ 0x8002E398 (SLUS_009.24) [confirmed]
  * Verified: zeroes the buffer pointers 0x8005FA24 (colours) and 0x8005D900 (frame buffer), the angles
  * 0x8005FA36/3A/3E and flags 0x8005FA4A/54/80/84/86; Math_SetIdentityMatrix on 0x8005FA58 and 0x8005FA88; min
  * row 0x8005FA4C=0x20, max 0x8005FA4E=0; 0x8005FA88 = (m00<<3)/5 and, if 0x8005C372==1 (PAL), 0x8005FA90 =
  * m11*0x100/0xF0 (same aspect correction as Cam_Update). Called only from Game_Main (OVL 0x8006CFEC).
  */
-#include "common.h"
 
 void Math_SetIdentityMatrix(s16 *);
 extern s16 D_8005C372;

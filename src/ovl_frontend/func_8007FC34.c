@@ -1,7 +1,7 @@
+#include "common.h"
 /** DualRounds_AnimateIn @ 0x8007FC34 (FRONTEND.OVL) [guessed]
  * RENAMED (see DualRounds_InitCursor): entry from the top with frame for the 4 entries of list 0x80093C6E.
  */
-#include "common.h"
 
 extern s16 D_80093C6E[];
 extern u8 WidgetAnim_PositionSelectable[];

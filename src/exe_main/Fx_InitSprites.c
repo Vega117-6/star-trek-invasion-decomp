@@ -1,10 +1,10 @@
+#include "common.h"
 /** Fx_InitSprites @ 0x80025D1C (SLUS_009.24) [confirmed]
  * loads three sprites with Gfx_GetSpriteInfo (16-byte descriptor at *0x80056B68 + index*0x10; writes tpage,
  * clut, 4 UV words): index 0xE3 into 0x8005BBD0 (halo/glow used by Fx_DrawGlowSprite, Fx_DrawWorldSprite,
  * Fx_DrawGlows), 0xE2 into 0x8005B6B8 (no reader found in the decompile), and 0x11E into 0x8005B6D0 (used by
  * Obj_DrawLightPoints, not 0xE3); called from Game_Main.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

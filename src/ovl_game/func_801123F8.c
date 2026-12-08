@@ -1,8 +1,8 @@
+#include "common.h"
 /** Carrier_CheckBaysDestroyed @ 0x801123F8 (GAME.OVL) [confirmed]
  * Called by Carrier_Update: if Ship_HasHardpointAmmo(ship,9,i) is false for i=0..3 writes 1 into byte +0x22 of
  * the controller.
  */
-#include "common.h"
 
 s32 Ship_HasHardpointAmmo(void *ship, s32 type, s32 index);
 

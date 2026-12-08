@@ -1,8 +1,8 @@
+#include "common.h"
 /** Path_EvalPoint @ 0x80093598 (GAME.OVL) [confirmed]
  * Evaluates point param_3 (0..31) of the Hermite segment using the precomputed tables
  * 0x8011c048/0x8011c0c8/0x8011c148.
  */
-#include "common.h"
 
 extern s32 D_8011BFC8[];
 extern s32 D_8011C048[];

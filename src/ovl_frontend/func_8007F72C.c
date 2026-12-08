@@ -1,8 +1,8 @@
+#include "common.h"
 /** DualTimeLimit_AnimateIn @ 0x8007F72C (FRONTEND.OVL) [confirmed]
  * Partly read: for the 4 entries of list 0x80093C5A, Tween_InitSlideFromTop with increasing delay and
  * Widget_AddHighlight.
  */
-#include "common.h"
 
 extern s16 D_80093C5A[];
 extern u8 WidgetAnim_PositionSelectable[];

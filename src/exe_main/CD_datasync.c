@@ -1,7 +1,7 @@
+#include "common.h"
 /** CD_datasync @ 0x80045D48 (SLUS_009.24) [confirmed]
  * string 'CD_datasync', waits on DMA3 CHCR bit 24
  */
-#include "common.h"
 
 s32 VSync(s32 mode);
 s32 CD_flush(void);

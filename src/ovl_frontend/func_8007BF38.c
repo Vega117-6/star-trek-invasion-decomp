@@ -1,7 +1,7 @@
+#include "common.h"
 /** EnergyMenu_InitPanelWidget2 @ 0x8007BF38 (FRONTEND.OVL) [confirmed]
  * Read: Tween_InitGrow(10,0x14), Widget_SetAnchor(1,1), WidgetAnim_Size; second panel (widget 135), delayed.
  */
-#include "common.h"
 
 /* identical to DifficultyMenu_InitPanelWidget2 (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

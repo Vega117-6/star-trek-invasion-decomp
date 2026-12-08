@@ -1,9 +1,9 @@
+#include "common.h"
 /** Beam_UpdateBolts @ 0x800EAB9C (GAME.OVL) [confirmed]
  * List type 3 (8011E520): kills at life +0x9C==0 or on detach (+0xB8) with +0x98<=2*+0xB4; while growing +0x94
  * += +0xB4 up to +0xB0 then +0xB8=1 and the segment advances along +0x40 by +0xB4>>12; draws Beam_ProjectBolt
  * and Fx_DrawGlowSprite 0xFF8080 if +0x90.
  */
-#include "common.h"
 
 typedef struct BoltOwner {
     u8 pad0[0x14];

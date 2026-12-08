@@ -1,8 +1,8 @@
+#include "common.h"
 /** Obj_DestroyAll @ 0x800302C8 (SLUS_009.24) [confirmed]
  * Walks the active list (head 0x80065F4C, link +0x130) calling the destructor callback +0x4C (Obj_Destroy by
  * default), then Obj_FlushPendingFrees. Called from Game_Main and Frontend_Main.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

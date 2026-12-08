@@ -1,9 +1,9 @@
+#include "common.h"
 /** Tractor_DrawBeamStrip @ 0x8008CCD8 (GAME.OVL) [confirmed]
  * Draws with Gfx_DrawWorldQuadSubdivided two side strips and animated stripes (short offsets +0x44/+0x54, speed
  * +0x64, colors +0x14..); tints the target (DAT_80056964 0x803080, or 0x308030 if source +0xfc&0x4000) and calls
  * its draw param_3[3]; called by Ai_UpdateCaptureBeam, Tractor_DrawShipLink and UpdateLink.
  */
-#include "common.h"
 
 typedef struct {
     s32 vx, vy, vz, pad;

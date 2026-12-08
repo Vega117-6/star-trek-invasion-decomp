@@ -1,7 +1,7 @@
+#include "common.h"
 /** _spu_read @ 0x8004E188 (SLUS_009.24) [confirmed]
  * Read: _spu_t(2), _spu_t(0), _spu_t(3): SPU read via DMA; sole caller SpuRead.
  */
-#include "common.h"
 
 extern u16 D_80056448;
 extern s32 D_80056458;

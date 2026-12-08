@@ -1,8 +1,8 @@
+#include "common.h"
 /** BorgTube_DrawDisabledSpinner @ 0x800D14BC (GAME.OVL) [confirmed]
  * Draw (+0x40) of the switched-off bgtutu spinner: if the entry 8005c9bc has 2 variants (8005c9f4==2) forces the
  * value 10 in the first field during Obj_DrawModel and then restores it.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

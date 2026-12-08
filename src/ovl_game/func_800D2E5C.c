@@ -1,8 +1,8 @@
+#include "common.h"
 /** BorgTube_InitElementFromNode @ 0x800D2E5C (GAME.OVL) [confirmed]
  * Identity in element+4, position from node+0x10..0x14 into +0x24..+0x2c, params at 80117148+node[8]*0xc (or
  * 80117160 for drone with flag 1) in +0x68, and +0x34/+0x38 from Borg_GetShipTypeByFlag: not just the transform.
  */
-#include "common.h"
 
 void *Borg_GetShipTypeByFlag(void *);
 void Math_SetIdentityMatrix(void *);

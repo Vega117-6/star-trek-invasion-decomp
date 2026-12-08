@@ -1,10 +1,10 @@
+#include "common.h"
 /** Model_FreeSlot @ 0x8002AB1C (SLUS_009.24) [confirmed]
  * If the slot's in-use flag (+0x58, 0x8005CA08) is 1, clears it and frees: Trk_FreeModel, blocks at
  * +0x08/0x0C/0x38/0x3C/0x5C, tables +0x4C/+0x4A/+0x50/+0x60, meshes (count +0x12, array +0x18 stride 0x30,
  * zeroing collisions +0x2C shared with other meshes or slots), parts (count +0x10, array +0x14 stride 0x3C via
  * Model_FreePart) and collision +0x1C. Finally Model_ClearSlot.
  */
-#include "common.h"
 
 typedef struct ModelMesh {
     u8 pad0[0x2C];

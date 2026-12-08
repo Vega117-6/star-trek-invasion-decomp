@@ -1,8 +1,8 @@
+#include "common.h"
 /** Path_ResolveRandomNode @ 0x80081AA4 (GAME.OVL) [confirmed]
  * If the pointer falls in the group table 0x8011C25C (stride 0xC, count 0x8011C258) it randomly picks, with seed
  * 0x8005695C, a member from list 0x8011C270 and returns the node in 0x8011C250 or 0x8011C278 (stride 0x44).
  */
-#include "common.h"
 
 extern u32 D_8011C25C;
 extern u16 D_8011C258;

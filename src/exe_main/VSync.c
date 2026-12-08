@@ -1,7 +1,7 @@
+#include "common.h"
 /** VSync @ 0x80048300 (SLUS_009.24) [confirmed]
  * returns the counter with -1, reads GPUSTAT and timer 1 (hretrace), calls v_wait ('VSync: timeout')
  */
-#include "common.h"
 
 extern s32 Lib_VSyncWait(s32 count, s32 timeout);
 extern volatile s32 *D_80050028;

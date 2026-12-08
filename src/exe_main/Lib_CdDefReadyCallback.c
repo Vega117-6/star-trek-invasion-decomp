@@ -1,7 +1,7 @@
+#include "common.h"
 /** Lib_CdDefReadyCallback @ 0x80044224 (SLUS_009.24) [confirmed]
  * Read: DeliverEvent(0xF0000003, 0x40); default ready callback installed by CdInit.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

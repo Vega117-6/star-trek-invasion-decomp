@@ -1,9 +1,9 @@
+#include "common.h"
 /** Gfx_AddSpriteRect @ 0x8008A168 (FRONTEND.OVL) [confirmed]
  * Builds a POLY_FT4 (len 9, code 0x2C or 0x2E if param_8 is semi-transparent) from a sprite descriptor
  * (u,v,w,h,clut) at the given x,y,w,h coordinates and appends it with AddPrim to OT 0x80056b1c+param_7*4; no
  * caller in the decompiled code
  */
-#include "common.h"
 
 typedef struct SpriteDef {
     u16 w0;

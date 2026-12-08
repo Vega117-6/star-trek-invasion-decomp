@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_OrderClearEffects @ 0x800ABE8C (GAME.OVL) [confirmed]
  * Order 48: arg1 == 1 closes the class 'e' (0x65) objects linked to the ship (obj+0x54 == object) with their
  * close function +0x4C; arg2 == 1 frees the emitter list ext+0x9C with Mem_Free.
  */
-#include "common.h"
 
 typedef struct AiBuffer {
     u8 unk00[0x48];

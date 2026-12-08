@@ -1,8 +1,8 @@
+#include "common.h"
 /** Obj_UnlinkActive @ 0x800303D4 (SLUS_009.24) [confirmed]
  * Removes the object from the active doubly linked list (prev +0x12C, next +0x130, head 0x80065F4C, tail
  * 0x80065F50).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

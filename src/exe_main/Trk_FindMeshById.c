@@ -1,8 +1,8 @@
+#include "common.h"
 /** Trk_FindMeshById @ 0x8002BBE8 (SLUS_009.24) [confirmed]
  * Scans the global mesh table 0x8005C4D8 (8-byte entries, count 0x800569E8) comparing the absolute value of
  * short +0xE with the parameter. Returns the entry or 0. Called from Trk_Parse.
  */
-#include "common.h"
 
 extern u8 D_8005C4D8[];
 s32 D_800569E8;

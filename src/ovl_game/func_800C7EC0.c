@@ -1,8 +1,8 @@
+#include "common.h"
 /** NamedObj_SetupHColA @ 0x800C7EC0 (GAME.OVL) [confirmed]
  * Handler for the name 'HCOLA' (0x80116f48): saves the entity in 0x80058db8, turns off two parts, sets 0x800000
  * in +0x104 and calls 0x80112838.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

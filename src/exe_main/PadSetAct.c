@@ -1,8 +1,8 @@
+#include "common.h"
 /** PadSetAct @ 0x8004B080 (SLUS_009.24) [confirmed]
  * Attaches the actuator buffer and its length to the state returned by Lib_PadResolvePort. Called by
  * Pad_InitActuators and Pad_UpdateVibration, both observed running.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

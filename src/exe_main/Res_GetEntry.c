@@ -1,7 +1,7 @@
+#include "common.h"
 /** Res_GetEntry @ 0x80040E60 (SLUS_009.24) [confirmed]
  * Returns TOC + index*8 (sector, byte entry).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

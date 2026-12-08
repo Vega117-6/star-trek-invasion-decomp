@@ -1,8 +1,8 @@
+#include "common.h"
 /** PauseMenu_OnSfxVolume @ 0x800C3910 (GAME.OVL) [confirmed]
  * Entry 'SFX Volume' (index 0x25) of the audio menu 0x80116e38: bar with Menu_DrawSliderBar, Snd_SetMasterVolume
  * and Snd_SetChannelVolume.
  */
-#include "common.h"
 
 extern s32 Menu_DrawSliderBar(s32, s32, s16, s32, s32, s32, s32);
 extern void Snd_SetChannelVolume(s32, s32, s32);

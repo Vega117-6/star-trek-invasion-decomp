@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_Op_And @ 0x8009DCF0 (GAME.OVL) [confirmed]
  * Opcode 31: logical and (a != 0 and b != 0).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

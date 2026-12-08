@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_FindNearbyCapitalShip @ 0x80083D48 (GAME.OVL) [confirmed]
  * Ship_CollectNearbyWithDistance(ship, 80059AD8) and returns the first ship with +0xFC&0x100000 (capital,
  * ships.md §5.1). Sole caller Ai_StartEvade 800BFD18 (flee toward a large ally).
  */
-#include "common.h"
 
 #define FIELD(p, t, off) (*(t *)((u8 *)(p) + (off)))
 

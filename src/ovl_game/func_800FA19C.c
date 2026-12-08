@@ -1,9 +1,9 @@
+#include "common.h"
 /** Weapon_FireChargedPulseDisruptor @ 0x800FA19C (GAME.OVL) [confirmed]
  * Read: WeaponCharge_Stop and Beam_Alloc(ship,4,0) with length 40000 (+0x94/+0x98), table duration +0x18*30
  * (+0x9C), damage +0x1E/+0x1C in +0x10/+0x12, color 0x209090, sounds 0x25 (player) or 0x2E; matches the type 4
  * beam of docs/ships.md 3.5.
  */
-#include "common.h"
 
 struct V4 { s32 v[4]; };
 struct Beam {

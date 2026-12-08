@@ -1,8 +1,8 @@
+#include "common.h"
 /** Text_SplitTokens @ 0x800AED28 (GAME.OVL) [confirmed]
  * Skips tabs and spaces, stores in param_2 the pointer to each token and terminates it with NUL; returns the
  * number of tokens.
  */
-#include "common.h"
 
 extern char D_8006C8CC[];
 

@@ -1,8 +1,8 @@
+#include "common.h"
 /** BorgTube_DisableSpinner @ 0x800D15B4 (GAME.OVL) [confirmed]
  * Kills the beam of element+0x60, installs UpdateDisabledSpinner (+0x48) and DrawDisabledSpinner (+0x40) and
  * removes flag 0x4000 from +0xfc; callers ActivateElement (if flag 0x40) and OnSpinnerHit.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

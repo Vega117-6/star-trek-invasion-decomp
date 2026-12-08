@@ -1,3 +1,4 @@
+#include "common.h"
 /** Debris_DrawChunk @ 0x80087CA8 (GAME.OVL) [confirmed]
  * Verified: Obj_DrawModel, then (only if the visibility flag of the current viewport obj+DAT_80058dcc+10 is on)
  * scans the seam list from +0x54 (linked by seam+0x58): state 0/1 -> Fx_DrawSeamStrip(0)+Fx_DrawSeamDoubleStrip
@@ -7,7 +8,6 @@
  * +0x40 by Ship_BreakApart (r.128). Sparks are born inside the draw, so in split screen they are generated per
  * viewport
  */
-#include "common.h"
 
 #define NULL ((void *)0)
 

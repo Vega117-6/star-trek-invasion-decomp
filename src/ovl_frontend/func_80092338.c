@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_McrdReadFileEvent @ 0x80092338 (FRONTEND.OVL) [confirmed]
  * Read: state 0 queues Lib_McrdExistEvent, state 10 open(path,0x8001) and Lib_McrdReadEvent, close; callback of
  * MemCardReadFile.
  */
-#include "common.h"
 
 extern s32 D_800AA93C;
 extern s32 D_800AFBCC;

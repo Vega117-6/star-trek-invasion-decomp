@@ -1,8 +1,8 @@
+#include "common.h"
 /** Path_GetLastNode @ 0x8007F570 (GAME.OVL) [confirmed]
  * Follows Path_FindLinkedNode(.., flag 1) (true successors only) to the end; used by Player_CheckCinematicSkip
  * to find the end_obj to inspect for trigger 0x28.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_UpdateMoveTo @ 0x800A6268 (GAME.OVL) [confirmed]
  * Update of order 0 / 63: steers (Ai_SteerTowards) toward obj+0xAC, or Ai_MoveToWaypoint if obj+0x104&0x8000000;
  * slows down (obj+0x5C, ext+0x28 = obj+0x58>>2) within 0x8000; ends at distance <0x5DC (or 0x5DC..6000 if the
  * distance starts rising again): Ai_FinishOrder + Script_RaiseEventType4(object, ext+0x54) = arrival event.
  */
-#include "common.h"
 
 typedef struct Body {
     u8 pad0[0x28];

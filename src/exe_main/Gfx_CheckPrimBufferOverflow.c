@@ -1,8 +1,8 @@
+#include "common.h"
 /** Gfx_CheckPrimBufferOverflow @ 0x80029A2C (SLUS_009.24) [confirmed]
  * if the sentinel 0x06031769 at the end of either primitive buffer has been overwritten, paints all visible VRAM
  * green (ClearImage 0,0xFF,0) and deliberately causes a division by zero (trap 0x1C00).
  */
-#include "common.h"
 
 typedef struct {
     s16 x, y, w, h;

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_OrderWanderAndPulse @ 0x800AC494 (GAME.OVL) [confirmed]
  * Order 54: anchor arg1 (none if it is the ship) in ext+0x54, radius arg2 in obj+0x54, pulse range arg3*3000 in
  * obj+0x58, probability arg4 in obj+0x5C, state obj+0x60 = 0, rotation 0xC00 in obj+0x6C; installs
  * Ai_UpdateWanderAndPulse and the draw Ai_DrawWanderAndPulse.
  */
-#include "common.h"
 
 typedef struct ShipData {
     u8 pad0[0x28];

@@ -1,10 +1,10 @@
+#include "common.h"
 /** Ai_UpdateScriptedFire @ 0x80093E78 (GAME.OVL) [confirmed]
  * Read: every frame (Game_Main 8006CFEC), for the ships of list 1 that are not hidden (+0xFC&0x10 off) it scans
  * list ext+0x94 (entries 0x18: radius, target set, period +0x10, variation +0x14); when the timer expires it
  * picks a target (Mission_PickRefTargetInRange) and calls Ai_FireBeamAtTarget; then ext+0x98 with
  * Ai_FireTurretAtSet. Fed by orders 23 and 36.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

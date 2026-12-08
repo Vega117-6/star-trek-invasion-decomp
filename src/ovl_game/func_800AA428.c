@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_UpdateSpinDown @ 0x800AA428 (GAME.OVL) [confirmed]
  * Decrement callback: mode obj+0x60==0 brings obj+4/6/8 to zero with Math_ApproachZero(.., 0x19); angle mode
  * waits for ext+0x17E/0x180/0x182; closes at zero rotations or when the ship dies.
  */
-#include "common.h"
 
 typedef struct Inner {
     u8 pad0[0x178];

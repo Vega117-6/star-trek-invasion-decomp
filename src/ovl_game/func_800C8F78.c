@@ -1,8 +1,8 @@
+#include "common.h"
 /** Versus_DrawRoundIntro @ 0x800C8F78 (GAME.OVL) [confirmed]
  * Strings 'Round' and '%s: %d' with g8011dae4; when the g8011daf2 timer expires goes to state 1 and calls
  * 800c93d0.
  */
-#include "common.h"
 
 extern void Text_SetFont(s32);
 extern void Text_SetColor(s32);

@@ -1,7 +1,7 @@
+#include "common.h"
 /** SplitScreenMenu_Close @ 0x800801F8 (FRONTEND.OVL) [confirmed]
  * Partly read: exit animation of six screen 15 widgets (offsets 0xF1C..0xF6C) with counter +0x12.
  */
-#include "common.h"
 
 typedef struct Slot {
     s32 pad0;

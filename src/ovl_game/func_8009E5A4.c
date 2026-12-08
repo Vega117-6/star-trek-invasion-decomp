@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_Op_PushObject8 @ 0x8009E5A4 (GAME.OVL) [confirmed]
  * Opcode 44: pushes the reference to the object at the byte index of table 0x8011c2dc (step 0x24).
  */
-#include "common.h"
 
 extern s32 *D_8011D558;
 extern u8 *D_8011D578;

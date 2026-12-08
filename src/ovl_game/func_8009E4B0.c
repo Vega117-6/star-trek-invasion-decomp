@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_Op_PushConst16 @ 0x8009E4B0 (GAME.OVL) [confirmed]
  * Opcode 41: like opcode 40 with a big-endian u16 index.
  */
-#include "common.h"
 
 extern s32 *D_8011D558;
 extern s32 *D_8011D554;

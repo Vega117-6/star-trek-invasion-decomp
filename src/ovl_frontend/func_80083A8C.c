@@ -1,8 +1,8 @@
+#include "common.h"
 /** PadConfig_InitModeWidget @ 0x80083A8C (FRONTEND.OVL) [confirmed]
  * Starts the slide from the bottom for widgets 112–114 (DIGITAL, ANALOG and CONFIG) with
  * Tween_InitSlideFromBottom, Widget_AddHighlight and WidgetAnim_Position.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

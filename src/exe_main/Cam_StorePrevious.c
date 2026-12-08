@@ -1,7 +1,7 @@
+#include "common.h"
 /** Cam_StorePrevious @ 0x8001EF94 (SLUS_009.24) [confirmed]
  * Math_CopyMatrixRot(cam+0x58 -> +0x78) and copy of pos (+8..+0x10) into +0x18..+0x20: previous-frame state.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

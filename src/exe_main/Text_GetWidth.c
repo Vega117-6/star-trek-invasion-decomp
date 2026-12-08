@@ -1,7 +1,7 @@
+#include "common.h"
 /** Text_GetWidth @ 0x800322F8 (SLUS_009.24) [confirmed]
  * Sums the glyph widths (table 0x80056B68 + (font+c-0x21)*16 + 0xC) plus spacing; the space width is 0x80065FBA.
  */
-#include "common.h"
 
 typedef struct {
     s16 pad0[6];

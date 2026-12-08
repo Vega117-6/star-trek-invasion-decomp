@@ -1,3 +1,4 @@
+#include "common.h"
 /** HiScores_LoadFromCard @ 0x80089178 (FRONTEND.OVL) [confirmed]
  * Re-read in full: up to 7 attempts, MemCard_CheckSlot, MemCardOpen and MemCardReadData(buffer, offset 0x1F80,
  * 0x80 bytes) into 0x800ABC18, sum of the first 0x7F bytes compared with byte 0x7F, signature 'SAVE', copies
@@ -5,7 +6,6 @@
  * bytes (that is the size of the cleared buffer, not of the read). Called from Frontend_Main,
  * Screen_Databank_Handler, Screen_DualVessel_Handler.
  */
-#include "common.h"
 
 typedef struct { u8 b[104]; } Blob;
 

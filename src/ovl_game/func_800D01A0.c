@@ -1,9 +1,9 @@
+#include "common.h"
 /** Projectile_SpawnTurretShot @ 0x800D01A0 (GAME.OVL) [confirmed]
  * Proj_Alloc(0,5,2), i.e. class 5 (sprite shot) weapon 2 without owner record; writes +0x10 owner, position and
  * speed direction*param_3>>12, lifetime weapon 2 table +0x14*15, descriptor +0x6C=0 and zeroes ShipExt+0x144;
  * sole caller Turret_FireLeadShotAtPlayer 800D0AEC.
  */
-#include "common.h"
 
 void *Proj_Alloc(s32, s32, s32);
 extern void *D_8011C308;

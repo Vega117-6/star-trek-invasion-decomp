@@ -1,7 +1,7 @@
+#include "common.h"
 /** MDEC_reset @ 0x80090F68 (FRONTEND.OVL) [confirmed]
  * PsyQ libpress: resets the MDEC and DMA registers; string 'MDEC_rest:bad option(%d)'
  */
-#include "common.h"
 
 extern volatile u32 *D_800998F0; /* MDEC1 */
 extern volatile u32 *D_800998C4; /* DMA chcr0 */

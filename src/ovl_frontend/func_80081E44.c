@@ -1,8 +1,8 @@
+#include "common.h"
 /** DualArenaMenu_Apply @ 0x80081E44 (FRONTEND.OVL) [confirmed]
  * Read: index of the entry in list 0x80093CAA -> option +0x30 (0x8005BD4C); 4 = random (read by
  * DualVessel_Commit, which picks arena 0xFC..0xFF).
  */
-#include "common.h"
 
 extern s16 Fx_DrawAttachedGlowPair[];
 

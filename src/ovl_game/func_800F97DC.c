@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_CreateRift @ 0x800F97DC (GAME.OVL) [confirmed]
  * Called from Script_Cmd_CreateRift (800a3818, command 74, 8 args). param_5 = limit frame (arg4 in seconds *30
  * if >0), saved in g8011e8ee; if it is -0x29a it does not load the model, otherwise Trk_LoadByIndex(0x93,1) =
@@ -7,7 +8,6 @@
  * Fx_CreateWormhole(param_1,5,2,x,y,z,800,0) for the RIFTHOLE.TIM hole (type 5) and initializes g8011e8e4=0xb4,
  * e8e6=e8e8=0x118, e8f0..e900=0. Correction to the previous note: the *30 is not a duration.
  */
-#include "common.h"
 
 void *Ship_Create(s32, s32, s32, s32, s32);
 s32 Trk_LoadByIndex(s32, s32);

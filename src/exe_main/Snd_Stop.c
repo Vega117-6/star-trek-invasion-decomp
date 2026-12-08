@@ -1,7 +1,7 @@
+#include "common.h"
 /** Snd_Stop @ 0x8003E8CC (SLUS_009.24) [confirmed]
  * Read: Pool_FromHandle and bit 0x10 in +0xE. Many callers.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

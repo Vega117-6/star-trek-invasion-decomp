@@ -1,8 +1,8 @@
+#include "common.h"
 /** BorgTube_DeactivateAllElements @ 0x800CE7A0 (GAME.OVL) [confirmed]
  * Cycles the 15 slots of tube+0x14 and calls BorgTube_DeactivateElement on the non-empty ones; callers the
  * states 800d252c 800d25bc 800d28e8.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

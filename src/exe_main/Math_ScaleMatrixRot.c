@@ -1,7 +1,7 @@
+#include "common.h"
 /** Math_ScaleMatrixRot @ 0x800199F0 (SLUS_009.24) [confirmed]
  * multiplies the 9 rotation shorts by param_3 and divides by 256 (8.8 scale).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

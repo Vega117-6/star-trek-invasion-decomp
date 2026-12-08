@@ -1,7 +1,7 @@
+#include "common.h"
 /** Ai_OrderSetNodeSpin @ 0x800A9B0C (GAME.OVL) [confirmed]
  * Order 18: Obj_SetNodeSpin(ship, arg1, arg2, arg3) and Ai_FinishOrder.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

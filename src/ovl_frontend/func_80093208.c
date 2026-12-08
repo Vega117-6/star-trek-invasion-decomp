@@ -1,7 +1,7 @@
+#include "common.h"
 /** Lib_McrdOpenEvents @ 0x80093208 (FRONTEND.OVL) [confirmed]
  * libmcrd internal: OpenEvent/EnableEvent of the 8 card events (SwCARD/HwCARD) in 0x800AFC70-0x800AFC8C
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

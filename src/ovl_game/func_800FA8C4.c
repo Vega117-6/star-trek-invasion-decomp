@@ -1,8 +1,8 @@
+#include "common.h"
 /** Weapon_FireChargedPulsePhaser @ 0x800FA8C4 (GAME.OVL) [confirmed]
  * Read: WeaponCharge_Stop, ShieldBubble_Start(ship,viewport), bubble reserve 8005BF20[p] = table +0x28
  * (docs/ships.md 3.1), sounds 0x7E x3 and 0xAE.
  */
-#include "common.h"
 
 typedef struct Ship { u8 pad0[0xFC]; u32 flags; } Ship;
 typedef struct Slot { s32 f0; u8 pad[0x1BC]; } Slot;

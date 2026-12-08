@@ -1,8 +1,8 @@
+#include "common.h"
 /** Mission_CollectGroupAlive @ 0x800B56C8 (GAME.OVL) [confirmed]
  * (group, array): writes the member records (index via 0x80115f94, +0xc first) with ship +0x1c non-null and
  * active (+0xc) into the array, returns the count; callers Mission_CollectSetAlive and Mission_CollectRefAlive.
  */
-#include "common.h"
 
 typedef struct Inner { u8 pad[0xC]; s8 alive; } Inner;
 typedef struct Member { u8 pad[0x1C]; Inner *inner; } Member;

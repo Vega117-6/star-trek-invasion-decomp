@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_CreatePropulsionField @ 0x800A340C (GAME.OVL) [confirmed]
  * Cmd 65, 1 arg: Hazard_CreatePropulsionField(position of object a0, 0x1964, 0x2d). Used only in the versus DSMs
  * (DEATH1/3/4) on MOTION_* objects. 6 uses in 3 DSMs.
  */
-#include "common.h"
 
 extern void Hazard_CreatePropulsionField(s32 *, s32, s32);
 

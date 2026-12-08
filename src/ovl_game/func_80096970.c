@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_GetRefKind @ 0x80096970 (GAME.OVL) [guessed]
  * Classifies a pointer: 0 object (8011C2DC, 0x24), 1 group (8011C2E4, 0x14), 2 composite (8011C288, 0xC), 0xFFFF
  * other (= a path segment). Only caller Cutscene_Start (distinguishes path from fixed camera). A more generic
  * name is proposed.
  */
-#include "common.h"
 
 extern u16 D_8011C284;
 extern u32 D_8011C288;

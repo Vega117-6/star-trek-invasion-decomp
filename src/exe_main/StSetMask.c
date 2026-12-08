@@ -1,7 +1,7 @@
+#include "common.h"
 /** StSetMask @ 0x80047790 (SLUS_009.24) [confirmed]
  * saves mask/start/end in 3 globals, called by StSetStream
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

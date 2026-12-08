@@ -1,8 +1,8 @@
+#include "common.h"
 /** VibrationMenu_InitItemWidget @ 0x8007B5B8 (FRONTEND.OVL) [confirmed]
  * Read: Tween_InitSlideFromLeft + highlight + WidgetAnim_PositionSelectable; vibration entries (widgets
  * 155/156).
  */
-#include "common.h"
 
 /* identical to MotionLockMenu_InitItemWidget (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

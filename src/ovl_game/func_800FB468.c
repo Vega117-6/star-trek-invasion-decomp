@@ -1,8 +1,8 @@
+#include "common.h"
 /** Weapon_FireChargedTrilithiumMines @ 0x800FB468 (GAME.OVL) [confirmed]
  * Read: identical to FireChargedGraviticMines but model 8011A18A: loaded mine via Weapon_SpawnProjectileEntity
  * (param_7=1), life table +0x18*30, sounds 0x94/0xD4.
  */
-#include "common.h"
 
 typedef struct Ship {
     u8 pad0[0x14];

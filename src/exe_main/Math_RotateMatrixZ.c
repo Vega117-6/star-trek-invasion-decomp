@@ -1,7 +1,7 @@
+#include "common.h"
 /** Math_RotateMatrixZ @ 0x8001964C (SLUS_009.24) [confirmed]
  * rotation matrix around Z (m22=0x1000, m00=m11=cos, m01=sin, m10=-sin), passed to MulMatrix0.
  */
-#include "common.h"
 
 s32 MulMatrix0();
 s16 rcos(s32);

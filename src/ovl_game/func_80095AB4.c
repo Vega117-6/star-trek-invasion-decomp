@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_EventAllResult @ 0x80095AB4 (GAME.OVL) [confirmed]
  * Callback +0x14 of event descriptors 1, 0x10 and 0x11 (pointers to 0x80119A10/0x80119B78/0x80119B90): returns
  * 0x8011C2D8, which Script_DispatchEvent copies into 0x8011C2D4. With 0 only triggers with mode == descriptor+9
  * (1) fire.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

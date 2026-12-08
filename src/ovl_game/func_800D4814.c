@@ -1,8 +1,8 @@
+#include "common.h"
 /** Model_NodeDistanceToPoint @ 0x800D4814 (GAME.OVL) [confirmed]
  * Node offset (8005C9C8[model]+n*0x30+8) rotated with matrix obj+0x10C, << scale obj+0xD, + obj+0x14, minus
  * point param_3, then Math_ApproxDistance3; sole caller BorgTube_UpdatePlayerNode.
  */
-#include "common.h"
 
 #define FIELD(p, t, off) (*(t *)((u8 *)(p) + (off)))
 

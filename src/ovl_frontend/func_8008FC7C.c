@@ -1,8 +1,8 @@
+#include "common.h"
 /** Databank_Update @ 0x8008FC7C (FRONTEND.OVL) [confirmed]
  * Fade between entries (0x800AAAD4 state, 0x800AAAA0 level); left/right jumps to unlocked entries with sound
  * 0xD5, reloads the model and calls Databank_DrawEntry
  */
-#include "common.h"
 
 extern s32 D_800AAAD4;
 extern s32 D_800AAAA0;

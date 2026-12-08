@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_ClearOrderFlags @ 0x8009D078 (GAME.OVL) [confirmed]
  * obj+0x100 &= 0xFFFFFFA7 (clears 0x58), obj+0x104 &= 0x7BFFFFFF (clears 0x84000000), ext+0xDA = 0. Called by
  * Ai_PushOrder and Ai_FinishOrder.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Weapon_BuildPrimaryList @ 0x8007C24C (GAME.OVL) [confirmed]
  * For each bit of the weapon flags fills a slot with callback and name: strings TYPE-10 PHASER, TYPE-9 PHASER,
  * POLARON BEAM, DISRUPTOR, PRESSOR BEAM...
  */
-#include "common.h"
 
 typedef struct WeaponSlot {
     void *fire;

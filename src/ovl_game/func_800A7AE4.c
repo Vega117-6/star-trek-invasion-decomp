@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_OrderFaceObject @ 0x800A7AE4 (GAME.OVL) [confirmed]
  * Order 10: slot+8 = object to face, slot+0xC = duration; duration 0 -> Ship_FaceTowards immediately +
  * Ai_FinishOrder, otherwise Ai_StartTimedTurn(ship, target, duration*3 frames). Both objects must be alive.
  */
-#include "common.h"
 
 typedef struct ObjectData {
     u8 pad0[0x1C];

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_StoreLockModeSetting @ 0x800A4F34 (GAME.OVL) [confirmed]
  * 0 args: global[6] = (0x8005bd54 != 0). 0x8005bd54 is the settings option (default 2, menu +6) that enables
  * lock mode in Player_UpdateTargeting 0x80076b7c; MISS1A MAIN tests global[6] to call ON_MOTION_LOCK. 1 use.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

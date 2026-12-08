@@ -1,3 +1,4 @@
+#include "common.h"
 /** Proj_UpdateClass9 @ 0x80073FC0 (GAME.OVL) [confirmed]
  * Class 9 list (g8011a4c0): byte timer +0x78 (-1 every 2 frames); at zero Trail_Release and, for type +1==0x13,
  * Weapon_ApplyAreaDamage (or zeroes g80116a1c/a20 if the owner has +0xfc&0x20000/0x40000) and for type 6
@@ -5,7 +6,6 @@
  * +0x7c up to +0x7e) and draws per type 6/0x10/0x12/0x13/0x15/0x18 with Projectile_DrawModel (descriptors
  * g80118b58..c58).
  */
-#include "common.h"
 
 typedef struct Vec4 {
     s32 x, y, z, pad;

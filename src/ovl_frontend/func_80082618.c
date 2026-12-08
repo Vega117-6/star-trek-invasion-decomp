@@ -1,8 +1,8 @@
+#include "common.h"
 /** DualVessel_Cycle @ 0x80082618 (FRONTEND.OVL) [confirmed]
  * Read: next/previous ship (modulo 3) for player param_4 according to bit 0x80, then DualVessel_HideName and
  * HideStatBars.
  */
-#include "common.h"
 
 typedef struct { s32 hidden[2]; s32 cur[2]; s32 next[2]; } DVState;
 typedef struct { s32 pad; DVState *st; } DVMenu;

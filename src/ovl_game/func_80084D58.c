@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_CountShipsOnSide @ 0x80084D58 (GAME.OVL) [confirmed]
  * Counts the ships of list 80065F4C with +0xFC&0x4000 (hostile) and without +0x100&0x4000, excluding capitals if
  * param_1 != 0. Callers Script_Cmd_IsSideEmpty and Carrier_Update. The meaning of +0x100&0x4000 remains unknown.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

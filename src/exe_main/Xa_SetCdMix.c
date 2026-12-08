@@ -1,7 +1,7 @@
+#include "common.h"
 /** Xa_SetCdMix @ 0x80041754 (SLUS_009.24) [confirmed]
  * CdMix with L/R volumes equal, clamped to 0x7F.
  */
-#include "common.h"
 
 s32 CdMix(s8 *);
 

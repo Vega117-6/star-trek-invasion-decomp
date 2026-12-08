@@ -1,7 +1,7 @@
+#include "common.h"
 /** Ai_OrderStopMotion @ 0x800A7334 (GAME.OVL) [confirmed]
  * Handler for type 7: if obj+0xFC&0x800 (free motion) installs Ai_UpdateStopMotion, otherwise Ai_FinishOrder.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

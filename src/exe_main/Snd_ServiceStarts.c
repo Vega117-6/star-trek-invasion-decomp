@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_ServiceStarts @ 0x8003EE6C (SLUS_009.24) [confirmed]
  * Read: for active sounds with flag 2 and not 8 calls the callback +0x18; if flag 1 is set, frees with the
  * function from table 0x8004FA5C. Called from the vsync handler.
  */
-#include "common.h"
 
 typedef struct SndNode SndNode;
 struct SndNode {

@@ -1,7 +1,7 @@
+#include "common.h"
 /** Game_EmptyFrameHook @ 0x8006FC14 (GAME.OVL) [confirmed]
  * Empty body (only return), called every frame by Game_Main
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

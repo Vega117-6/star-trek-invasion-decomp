@@ -1,8 +1,8 @@
+#include "common.h"
 /** Reticle_UpdateTargetMarker @ 0x800F4EC4 (GAME.OVL) [confirmed]
  * Advances the angle +0x36 by +0x34 (&0xFFF), decrements the timers +0x30/+0x2C/+0x28 if >0, with +0x30<1 calls
  * Hud_DrawTargetHealthBars(0x808080) and saves the screen position (from 0x8011E3AC/3B0 or +0x24) in +0x80.
  */
-#include "common.h"
 
 extern void Hud_DrawTargetHealthBars(void *, s32, u16 *);
 extern s16 D_80058DCC;

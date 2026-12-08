@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_Cmd_StopVoice @ 0x800A4634 (GAME.OVL) [confirmed]
  * Native command 105 (0 args): Voice_Stop(1,1).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

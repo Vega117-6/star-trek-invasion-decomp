@@ -1,7 +1,7 @@
+#include "common.h"
 /** Lib_McrdTestSwEvents @ 0x80093770 (FRONTEND.OVL) [confirmed]
  * libmcrd internal: mask of the 4 software event flags, without waiting
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

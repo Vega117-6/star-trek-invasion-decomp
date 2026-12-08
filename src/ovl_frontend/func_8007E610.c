@@ -1,7 +1,7 @@
+#include "common.h"
 /** ScreenAdjust_InitLabelWidget @ 0x8007E610 (FRONTEND.OVL) [confirmed]
  * Read: Tween_InitSlideFromTop(4,0x14) + highlight + WidgetAnim_Position; label (widget 106).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Widget_Unload @ 0x80078220 (FRONTEND.OVL) [confirmed]
  * Frees the primitives (Mem_Free) of the widget's graphics object and its child (+0x18), returns it to the pool
  * (0x8003C3BC) and clears bit 1 of the flags
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

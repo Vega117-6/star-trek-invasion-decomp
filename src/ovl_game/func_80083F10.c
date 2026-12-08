@@ -1,10 +1,10 @@
+#include "common.h"
 /** Ai_InitFaceTargetManeuver @ 0x80083F10 (GAME.OVL) [confirmed]
  * Prepares the maneuver struct param_3 (duration param_4, shift param_5, current forward/up axes
  * obj+0x110/0x116/0x11C, direction toward the target with random perturbation, relative roll from
  * Ai_GetRollToTarget). Callers: Ai_UpdateFaceTargetManeuver and Boss_Update 800FE778: used by the boss, not by
  * common ships.
  */
-#include "common.h"
 
 typedef struct FaceManeuver {
     u16 t;          /* 0x00 */

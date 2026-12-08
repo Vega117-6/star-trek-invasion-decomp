@@ -1,9 +1,9 @@
+#include "common.h"
 /** Fx_SpawnScreenFlare @ 0x8010FA90 (GAME.OVL) [confirmed]
  * Param (screen xy*, color A, color B, viewport). Called 3 times by Weapon_FireProjectilePrimary (0x800B3790,
  * 0x800B380C, 0x800B3888). Ring slot like Fx_SpawnMuzzleFlash but flag +0 = 0 (screen mode): copies 4 bytes from
  * param_1 to +0x24 (xy shorts), size +8 = 0x8C, viewport +6 = param_4, life 4, random angle, colors with 0x2E.
  */
-#include "common.h"
 
 typedef struct {
     u8 bytes[4];

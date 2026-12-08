@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_SetCurrentGate @ 0x800A4354 (GAME.OVL) [confirmed]
  * Cmd: 1 arg (object): if Ai_IsOrderTargetAlive, calls Gate_SetCurrent(ship +0x1c), which makes the gate current
  * (docking rings); returns 1. 40 uses, all in MISS1 with 'Training Hoop2' inside the 'Docked Trigger' triggers.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

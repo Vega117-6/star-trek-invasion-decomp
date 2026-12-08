@@ -1,7 +1,7 @@
+#include "common.h"
 /** Snd_KeyOffWarbleVoices @ 0x800CD1AC (GAME.OVL) [confirmed]
  * Read: if the object 0x80117140 exists stops the 4 voices in 0x8011DD20 with Snd_Stop.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,10 +1,10 @@
+#include "common.h"
 /** Fx_UpdatePulseRing @ 0x80027454 (SLUS_009.24) [confirmed]
  * callback +0x48: with life <0x40 scales colour +0x54 by life/64; calls Fx_DrawGlowRing(obj pos +0x14, colour,
  * 0x20 segments, radius +0x58>>8, radius +0x5C>>8) (semi-transparent POLY_G4, see that function); only with
  * 0x80058DCC==0 adds +0x60/+0x64 to the radii, decrements life and at <=0 calls destructor +0x4C; as an update
  * callback it draws once per frame; no direct caller.
  */
-#include "common.h"
 
 typedef struct PulseMotion {
     u32 color;   /* 0x54 */

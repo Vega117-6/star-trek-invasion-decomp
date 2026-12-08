@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_UpdateCapitalAttack @ 0x80084AC8 (GAME.OVL) [confirmed]
  * Read: state obj+0xC0 0 picks a random point (Y/X rotation +-0x100) at 4*radius from the target obj+0xBC and
  * writes it to obj+0x8C; state 1 flies there with Ai_SteerTowards/Ai_MoveShip and fires
  * Ai_TryFireAtTarget(9999999,150); at distance <= 2*radius picks a new point.
  */
-#include "common.h"
 
 typedef struct Vec3 {
     s32 x;

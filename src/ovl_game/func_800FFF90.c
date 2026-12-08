@@ -1,8 +1,8 @@
+#include "common.h"
 /** AiGroup_FreeGuide @ 0x800FFF90 (GAME.OVL) [confirmed]
  * Obj_Destroy of the entity at +0x1C of the record (if it exists) and Mem_Free of the record; only caller
  * AiGroup_Destroy, which applies it to the group's guide +0x54 (the NAV POINT created by Boss_LaunchParasites).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

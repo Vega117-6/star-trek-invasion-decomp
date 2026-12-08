@@ -1,10 +1,10 @@
+#include "common.h"
 /** Trk_ParseColl @ 0x8002B23C (SLUS_009.24) [confirmed]
  * Copies the COLL header (2 shorts at +0/+2, two unaligned words at +4 and +8), allocates the 0x28-byte root
  * (+0xC) with 16 bytes of unaligned bounding and node count at +0x10. If 0, reads the lists with
  * Trk_ReadCollLists; otherwise allocates nodes of 0x28 (+0x14) and reads bounding and lists for each. Only
  * caller: Trk_LoadColl.
  */
-#include "common.h"
 
 typedef struct B8 { u8 b[8]; } B8;
 typedef struct CollItem { B8 a; B8 c; s32 pad[1]; } CollItem;

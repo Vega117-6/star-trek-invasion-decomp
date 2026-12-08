@@ -1,8 +1,8 @@
+#include "common.h"
 /** Hud_AdjustIconOffset @ 0x800F3174 (GAME.OVL) [confirmed]
  * With 80058DCA==2 moves x by -10 (ship with byte +0x2D==1) or -8 and y by -5; otherwise, if 80059046==0 and
  * layout of type 4 (8011E5E4+0x17) x+0x12 and y-3; callers Hud_Draw and Radar_Draw.
  */
-#include "common.h"
 
 extern s16 D_80058DCA;
 extern s16 D_80059046;

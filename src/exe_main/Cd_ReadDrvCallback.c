@@ -1,8 +1,8 @@
+#include "common.h"
 /** Cd_ReadDrvCallback @ 0x80040A34 (SLUS_009.24) [confirmed]
  * Pointer to +0x10 of the READ driver struct 0x8004FA88 (read from the executable): at command end calls the
  * request's sector handler (+0x10)->+0xC; on error SetMode/0x1B and Cd_SetResult; on resume Cd_ReadDrvStart.
  */
-#include "common.h"
 
 /* CD reader callback: handles read events and drive control events */
 typedef struct CdDriveOps {

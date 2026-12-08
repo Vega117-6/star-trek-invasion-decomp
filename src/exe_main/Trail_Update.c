@@ -1,3 +1,4 @@
+#include "common.h"
 /** Trail_Update @ 0x80024F2C (SLUS_009.24) [confirmed]
  * for each trail in the chain (+0x28): only in viewport 0 (0x80058DCC==0) writes into the circular buffer
  * (points of 0x20 bytes: VECTOR + RGB colour at +0x10) the object position (param_1) or a rotated offset via
@@ -6,7 +7,6 @@
  * the next point, normalised, scaled by shift (0xC-+0x14) or by +0x22/+0x24; calls Trail_DrawSegments
  * 0x8003594C; camera matrix DAT_8005B400 with zero translation; called only from Trail_UpdateAll.
  */
-#include "common.h"
 
 typedef struct TrailPoint {
     s32 x;

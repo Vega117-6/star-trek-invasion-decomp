@@ -1,9 +1,9 @@
+#include "common.h"
 /** Msg_Push @ 0x800339D8 (SLUS_009.24) [confirmed]
  * If 0x80058DCE==0 and queue<5: saves duration (0x80066642), tag (0x80066638), param_4 (0x8006664C) per slot and
  * strcpy of the text into 0x80066656+slot*0x50, circular write mod 5. Callers: Script_Cmd_ShowMessage and
  * Player_*.
  */
-#include "common.h"
 
 void *strcpy(void *, void *);
 extern s16 D_80058DCE;

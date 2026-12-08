@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_PickRefTargetInRange @ 0x800B5F08 (GAME.OVL) [confirmed]
  * (ship, reference, radius): single object -> itself if alive, within distance <= radius and not hidden (0x10);
  * set -> Mission_PickSetMemberInRange; otherwise group -> Mission_PickGroupMemberInRange. Sole caller
  * Ai_UpdateScriptedFire.
  */
-#include "common.h"
 
 typedef struct ObjData {
     u8 pad0[0xFC];

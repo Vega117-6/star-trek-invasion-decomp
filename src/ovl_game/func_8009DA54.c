@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_Op_NotInGroup @ 0x8009DA54 (GAME.OVL) [confirmed]
  * Opcode 21: negation of Mission_IsObjectInGroup(a, b).
  */
-#include "common.h"
 
 extern s32 *D_8011D558;
 extern s32 *D_8011D57C;

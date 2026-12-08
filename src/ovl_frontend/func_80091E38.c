@@ -1,7 +1,7 @@
+#include "common.h"
 /** MemCardReadData @ 0x80091E38 (FRONTEND.OVL) [confirmed]
  * PsyQ libmcrd: asynchronous read; strings 'file not open', 'invalid data size align'
  */
-#include "common.h"
 
 typedef struct { s32 busy; s32 result; s32 step; s32 chan; s32 fd; s32 ofs; s32 size; s32 buf; } McCtl;
 extern s32 D_800AFBD8;

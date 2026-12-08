@@ -1,7 +1,7 @@
+#include "common.h"
 /** Lib_McrdInitCard @ 0x800931D8 (FRONTEND.OVL) [confirmed]
  * libmcrd internal: InitCARD (0x80043920), StartCARD (0x8004398C), _bu_init
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,9 +1,9 @@
+#include "common.h"
 /** DualKillLimit_InitCursor @ 0x80080768 (FRONTEND.OVL) [confirmed]
  * Looks up the tag limit per round (option 0x8005BD48) in table 0x80093C8C (1, 3, 5, 10, 0).
  * Versus_UpdateDestroyedPlayer applies the limit after the death sequence. Versus_DrawScore shows the limit or,
  * if it is 0, the opponent's score.
  */
-#include "common.h"
 
 extern s8 D_80093C8C[];
 extern s8 D_80093C8D;

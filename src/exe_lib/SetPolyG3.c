@@ -1,7 +1,7 @@
+#include "common.h"
 /** SetPolyG3 @ 0x80010928 (SLUS_009.24) [confirmed]
  * PsyQ signature (ghidra_psx_ldr)
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

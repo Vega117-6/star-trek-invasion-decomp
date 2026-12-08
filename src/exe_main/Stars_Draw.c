@@ -1,3 +1,4 @@
+#include "common.h"
 /** Stars_Draw @ 0x8003BEE8 (SLUS_009.24) [confirmed]
  * Verified: if 0x80056A9C!=0 reads free space with Gfx_GetPrimBufferFree: if > 0x80056BEA (dust budget) calls
  * Stars_DrawDust; if space minus dust budget > 0x80056BE8 (star budget) zeroes translation, sets
@@ -7,7 +8,6 @@
  * len 2, 3 words), 1 pixel (types 2/3 become crosses of 5/9 points, per Fx_DrawStarfield); positions from the
  * GTE (gte_rtps). Called from Game_Main and Game_PauseMenu.
  */
-#include "common.h"
 
 extern void Stars_DrawDust(void);
 extern s32 Gfx_GetPrimBufferFree(void);

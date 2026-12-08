@@ -1,3 +1,4 @@
+#include "common.h"
 /** Trail_Spawn @ 0x800D7FD4 (GAME.OVL) [confirmed]
  * Searches from the circular index g8011e0e4 for the first entry with +0==0 (reserved ones from AllocUnowned are
  * skipped); if it still has flag 1 it detaches it from the old owner with Trail_Detach (reuse/eviction), then
@@ -9,7 +10,6 @@
  * Projectile_SpawnFromHardpoint, Weapon_FireChargedPhotonicMissile, Weapon_OnWarheadHitSplit,
  * Weapon_SplitClusterMissile.
  */
-#include "common.h"
 
 typedef struct {
     s32 x, y, z, w;

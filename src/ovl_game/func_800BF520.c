@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_FireWeapon @ 0x800BF520 (GAME.OVL) [confirmed]
  * With param_3 == 0 uses the secondary list (param_2+8, Weapon_FindHandlerB), otherwise the primary (param_2+4,
  * Weapon_FindHandlerA; falls back to Ai_FireRandomWeapon); weapons 0x11/0x14 are replaced by
  * Ai_GetAdjacentWeapon if obj+0x104&0x10, or almost always for non-capital ships; calls the fire handler (+0).
  */
-#include "common.h"
 
 typedef struct Slot { void (*fn)(void *, struct Slot *); } Slot;
 typedef struct WeaponSet {

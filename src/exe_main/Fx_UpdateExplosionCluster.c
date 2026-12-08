@@ -1,10 +1,10 @@
+#include "common.h"
 /** Fx_UpdateExplosionCluster @ 0x800262A8 (SLUS_009.24) [confirmed]
  * callback +0x48 (per-frame update): if Math_RandRange(0,100)<+0x58 plays Snd_PlayExplosion (0x800CC83C) and
  * calls Fx_SpawnExplosionAtPoint at a point +-radius(+0x54) per axis; the two Math_RandRange(2,0x1e)/(10,0x28)
  * and the colour 0x808080 are passed but ignored by the wrapper; decrements +0xB8 and at <=0 calls destructor
  * +0x4C; no direct caller (function pointer).
  */
-#include "common.h"
 
 typedef struct ExplosionCluster {
     s32 unk00[5];                                 /* 0x00 */

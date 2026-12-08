@@ -1,8 +1,8 @@
+#include "common.h"
 /** Cd_IncBcdPos @ 0x80040914 (SLUS_009.24) [confirmed]
  * Read: increments an MSF position in BCD (frame 0x74->0 with carry to seconds 0x59, minutes). Called from
  * Cd_ReadOnSector, Movie_DrvCallback, Snd_StreamOnSector.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

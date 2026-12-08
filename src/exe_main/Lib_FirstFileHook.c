@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_FirstFileHook @ 0x80042D7C (SLUS_009.24) [confirmed]
  * Read: forces *param_1=1 if 0, puts back into the DCB the function saved in 0x80069A60 and calls it with the
  * same arguments (this is the hook installed by Lib_FirstFilePatched).
  */
-#include "common.h"
 
 typedef struct DevEntry {
     char *name;

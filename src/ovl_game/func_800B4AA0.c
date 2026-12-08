@@ -1,9 +1,9 @@
+#include "common.h"
 /** Collision_StartKnockback @ 0x800B4AA0 (GAME.OVL) [confirmed]
  * Obj_Create list 3 with callback +0x48=Collision_UpdateKnockback, +0xD0=ship, +0xD4=short ship+0x164, +0xAC
  * normalized direction, +0x54 speed param_3, +0x58 decrement param_4, +0x5C accumulator; sole caller
  * Collision_ObjectVsShips (with speed distance>>2 and decrement 300).
  */
-#include "common.h"
 
 extern void *Obj_Create(s32, s32, s32, s32, s32);
 extern void Math_NormalizeVector(void *, void *);

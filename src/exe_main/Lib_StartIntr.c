@@ -1,7 +1,7 @@
+#include "common.h"
 /** Lib_StartIntr @ 0x800486B4 (SLUS_009.24) [confirmed]
  * libetc startIntr: I_MASK=0, DPCR=0x33333333, setjmp + HookEntryInt, installs VSync and DMA
  */
-#include "common.h"
 
 typedef struct {
     u16 initialized;

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Text_Draw @ 0x8003237C (SLUS_009.24) [confirmed]
  * Font = 0x80056B68+font*0x10 (tpage +0,+2; clut +8,+10): Text_BuildSprites, then GetTPage + SetDrawMode
  * (DR_MODE from 0x80056B18) + AddPrim into OT index 0x80065FC0. Many callers.
  */
-#include "common.h"
 
 extern u8 *D_80056B68;
 extern u8 *D_80056B18;

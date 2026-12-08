@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_UpdateDetonationFlash @ 0x8010EA78 (GAME.OVL) [confirmed]
  * Draw callback of the object created by Fx_SpawnDetonationFlash (pointer in obj+0x40, hence no direct callers).
  * Object fields: +0xB8 frame (0..0x14, Obj_Destroy when >0x14), +0x54 size, +0x58 delay (only decrements),
@@ -8,7 +9,6 @@
  * the first 3 frames opaque white (0x30FFFFFF/0x38FFFFFF), then Gfx_ScaleColor of white and of the two colors
  * +0x5C/+0x60 with factor (0x1000 - frame*0x1000/0x14)/2. Manual clipping 0xFE00/0xFF00.
  */
-#include "common.h"
 
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;
 typedef struct { s16 vx, vy, vz, pad; } SVECTOR;

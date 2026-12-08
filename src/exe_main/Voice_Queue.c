@@ -1,8 +1,8 @@
+#include "common.h"
 /** Voice_Queue @ 0x80034008 (SLUS_009.24) [confirmed]
  * Read: if the queue (max 5) is not full writes the id to 0x80066608[index], advances circularly and counts. 13+
  * callers from missions/HUD/script (radio voices).
  */
-#include "common.h"
 
 typedef struct { s32 vx, vy, vz; } SVEC3;
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;
@@ -33,24 +33,7 @@ extern MATRIX D_8005B400;
 extern s16 D_8005C370;
 extern VoiceState D_80066608;
 
-void Fx_DrawGlowDiscQueue(void) {
-    void *list;
-    s32 count;
-
-    if (D_80056B84 != 0) {
-        D_8005B400.t[0] = 0;
-        D_8005B400.t[1] = 0;
-        D_8005B400.t[2] = 0;
-        SetRotMatrix(&D_8005B400);
-        SetTransMatrix(&D_8005B400);
-        count = D_80056B84;
-        list = D_80056B80;
-        if (count != 0) {
-            Fx_DrawGlowDiscList(list, count, g_CurrentCamera + 8, D_8005C370);
-        }
-        D_80056B84 = 0;
-    }
-}
+void Fx_DrawGlowDiscQueue(void);
 
 void Voice_Queue(s32 id) {
     if (D_80066608.busy == 0 && D_80066608.count < 5) {
@@ -62,13 +45,4 @@ void Voice_Queue(s32 id) {
     }
 }
 
-s32 Obj_GetDistance(Obj *a, Obj *b) {
-    s32 dx;
-    s32 dy;
-    s32 dz;
-
-    dx = b->pos.vx - a->pos.vx;
-    dy = b->pos.vy - a->pos.vy;
-    dz = b->pos.vz - a->pos.vz;
-    return Math_ApproxDistance3(dx, dy, dz);
-}
+s32 Obj_GetDistance(Obj *a, Obj *b);

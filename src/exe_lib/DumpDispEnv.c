@@ -1,7 +1,7 @@
+#include "common.h"
 /** DumpDispEnv @ 0x80010E0C (SLUS_009.24) [confirmed]
  * PsyQ signature (ghidra_psx_ldr)
  */
-#include "common.h"
 
 typedef struct { short x, y, w, h; } RECT_;
 typedef struct { RECT_ disp; RECT_ screen; unsigned char isinter, isrgb24, pad0, pad1; } DISPENV_;

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Borg_UpdateSphere @ 0x80106310 (GAME.OVL) [confirmed]
  * Update (+0x48) of the spheres: advances by dir(+0xAC..B4)*3000>>12 per frame, timer +0xB8 (90); within 80000
  * of the player Ship_ApplyDamage 30, flash, sparks, explosion cluster, shake, then +0x50; when the timer expires
  * calls +0x50 with no effects.
  */
-#include "common.h"
 
 typedef struct Obj {
     u8 pad0[0x14];

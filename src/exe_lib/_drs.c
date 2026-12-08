@@ -1,7 +1,7 @@
+#include "common.h"
 /** _drs @ 0x80013084 (SLUS_009.24) [confirmed]
  * PsyQ signature (ghidra_psx_ldr)
  */
-#include "common.h"
 
 typedef struct { short x, y, w, h; } RECT_;
 extern short D_80013FA0, D_80013FA2;

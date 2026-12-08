@@ -1,8 +1,8 @@
+#include "common.h"
 /** Fx_DestroyShockwave @ 0x800923F4 (GAME.OVL) [confirmed]
  * Verified: frees +0x58 (pool of 440 particles) and +0x5C (Color fade of 0x18 bytes) with Mem_Free, then
  * Obj_Destroy; installed in +0x4C by Fx_StartShockwave.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ship_FaceTowards @ 0x800B47FC (GAME.OVL) [confirmed]
  * Read: Math_LookAtMatrix(direction toward the other, up = -(+0x10e,+0x114,+0x11a)) writes matrix +0x10c; caller
  * Ai_OrderFaceObject.
  */
-#include "common.h"
 
 void Math_LookAtMatrix(s32 *eye, s32 *angles, void *matrix);
 

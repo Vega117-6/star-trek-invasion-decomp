@@ -1,7 +1,7 @@
+#include "common.h"
 /** get_ce @ 0x800128A8 (SLUS_009.24) [confirmed]
  * PsyQ signature (ghidra_psx_ldr)
  */
-#include "common.h"
 
 typedef struct { short x, y, w, h; } RECT_;
 extern unsigned char D_80013F9C;

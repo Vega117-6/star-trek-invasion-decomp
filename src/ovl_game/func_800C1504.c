@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_FreeClassActionLists @ 0x800C1504 (GAME.OVL) [confirmed]
  * Called in the Game_Main shutdown: Mem_Free of the primary/secondary lists of each type and of the table
  * 8011D8B0.
  */
-#include "common.h"
 
 extern u16 D_8011C2F8;
 extern s32 D_8011D8B0;

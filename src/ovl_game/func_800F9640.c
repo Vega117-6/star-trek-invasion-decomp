@@ -1,9 +1,9 @@
+#include "common.h"
 /** Fx_DrawWarpGateOrbiters @ 0x800F9640 (GAME.OVL) [confirmed]
  * Draw callback of Fx_CreateWarpGate. Walks the orbiting points from 0x8011E804 (stride 0x14, count 0x8011E852),
  * builds the orientation from the gate center and local Z axis, applies the point's scale and draws the model
  * given at 0x8011E850.
  */
-#include "common.h"
 
 void Math_LookAtMatrix(s32 *, s32 *, s32 *);
 void Math_RotateMatrixZ(s32 *, s32 *, s16);

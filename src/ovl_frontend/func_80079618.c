@@ -1,8 +1,8 @@
+#include "common.h"
 /** Tween_ApplyPulse @ 0x80079618 (FRONTEND.OVL) [confirmed]
  * Tween_Step, then writes (value+0x8000)>>16 into r,g,b (prim+4..6); at end of run, if target != rest (+0x1C) it
  * resets it (flash and return), otherwise returns 1; caller WidgetAnim_Pulse
  */
-#include "common.h"
 
 s32 Tween_Step(void *);
 

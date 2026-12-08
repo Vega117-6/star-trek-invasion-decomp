@@ -1,7 +1,7 @@
+#include "common.h"
 /** Beam_EmptyHook @ 0x800DCBD4 (GAME.OVL) [confirmed]
  * Empty body (just return); only caller Beam_UpdateShipBeams when flag +8 & 0x10 is set.
  */
-#include "common.h"
 
 /* identical to func_80023524 (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

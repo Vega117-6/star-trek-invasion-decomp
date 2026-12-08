@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_SpawnMuzzleFlash @ 0x8010F960 (GAME.OVL) [confirmed]
  * Param (obj, pos4*, color A, color B). Callers: Projectile_SpawnTinted (0x800B1D10),
  * Weapon_FireProjectilePrimary (0x800B3664), Ship_UpdateHotspotTurrets (0x800C7D24),
@@ -6,7 +7,6 @@
  * (player 2 0x80115ED8) or -1, object +0x28, matrix +0x2C = 0x8005BDC4 / 0x8005BF84 / obj+0x10C, offset +0x30 (4
  * words), colors +0xC/+0x10 with high byte 0x2E. Returns the slot.
  */
-#include "common.h"
 
 typedef struct Quad {
     s32 v0;

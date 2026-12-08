@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_Op_Gt @ 0x8009D934 (GAME.OVL) [confirmed]
  * Opcode 4: (a > b) unsigned (sltu b, a).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Borg_EndCoreBattle @ 0x80109948 (GAME.OVL) [confirmed]
  * Called by Borg_UpdateState5/State8: Borg_DestroyRingPods, restores default draw and update 80030514 on
  * 5CC/5C8, clears 0x10000 from +0xFC, Snd_StopWarbleLoop.
  */
-#include "common.h"
 
 #define FIELD(p, t, off) (*(t *)((u8 *)(p) + (off)))
 

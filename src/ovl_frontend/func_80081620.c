@@ -1,7 +1,7 @@
+#include "common.h"
 /** DualAiMenu_StepForward2 @ 0x80081620 (FRONTEND.OVL) [guessed]
  * RENAMED from StepAnimC: forward step of state 3 (frames +-0x200000 on widgets 0x10D-0x10F).
  */
-#include "common.h"
 
 #define FIELD(T, p, off) (*(T *)((u8 *)(p) + (off)))
 

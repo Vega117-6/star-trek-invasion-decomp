@@ -1,9 +1,9 @@
+#include "common.h"
 /** EnergyBarrier_InitTrails @ 0x800DD110 (GAME.OVL) [confirmed]
  * First callback +0x48: 6 calls to Trail_AllocUnowned, pointer saved in obj+0x60+4*i, colors
  * +0x1c/+0x20=0x3e20a020, +0x2c/+0x30=1500000, flag +0x28|=0x30, position +8/+0xc/+0x10 = midpoint of the two
  * ships, then sets +0x48=EnergyBarrier_Update and calls it.
  */
-#include "common.h"
 
 typedef struct Trail {
     u8 pad0[4];

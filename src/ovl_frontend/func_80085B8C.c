@@ -1,8 +1,8 @@
+#include "common.h"
 /** Screen_MainMenu_Handler @ 0x80085B8C (FRONTEND.OVL) [confirmed]
  * Handler of screen 0 (descriptor 0x800976E4): entries 0..3 -> 1 (Game_ResetSession, 0x8005BD5C=1), 13, 2, 22
  * (only with 2 pads); idle bit 0x200 -> demo (0x8005BCFC = 0x100 + Math_RandRange(0,2)); MainMenu_SlideInItem.
  */
-#include "common.h"
 
 typedef struct Widget {
     u8 pad0[4];

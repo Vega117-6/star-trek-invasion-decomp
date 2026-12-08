@@ -1,8 +1,8 @@
+#include "common.h"
 /** Borg_PlayerImpactFeedback @ 0x800CF0E0 (GAME.OVL) [confirmed]
  * If DAT_80056b99==0: Pad_SetVibration(0,1,min(255,speed*255/(ship type+0x10>>8)),15), stores DAT_800569bc in
  * 80116d98[DAT_80058dcc] and Snd_Play(0x86); called twice by Borg_CollidePlayerShip.
  */
-#include "common.h"
 
 s32 Obj_GetSpeed(void *);
 s32 Pad_SetVibration(s32, s32, s16, s32);

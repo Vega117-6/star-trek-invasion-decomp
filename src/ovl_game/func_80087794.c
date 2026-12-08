@@ -1,9 +1,9 @@
+#include "common.h"
 /** Fx_EmitSeamRandomSpark @ 0x80087794 (GAME.OVL) [confirmed]
  * Verified: picks a random index Rand(0,n-1) of the polyline; if the width +0x4C[i] is non-zero builds on the
  * stack a fake cursor (vertex, polyline +0x10, ship +0x14, index) and calls Fx_EmitSeamSparks; called by
  * Debris_DrawChunk in states 0 and 1
  */
-#include "common.h"
 
 typedef struct SeamInfo {
     s32 count;

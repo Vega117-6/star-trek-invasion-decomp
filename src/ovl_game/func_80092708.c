@@ -1,9 +1,9 @@
+#include "common.h"
 /** Fx_ApplyShockwavePush @ 0x80092708 (GAME.OVL) [confirmed]
  * Verified: viewport ship (*(DAT_80058C98+4)): unit vector (ship - wave origin +0x14..) * 10000 >> 12 added to
  * velocity +0x2C/+0x30/+0x34; with probability 1/16 (LFSR &0xF==0) applies Ship_ApplyImpactSpin(ship, random
  * point +-0x100 around the ship, vector), saving/restoring +0x2C. Called by Fx_UpdateShockwave in state 1.
  */
-#include "common.h"
 
 typedef struct Vec3 {
     s32 x, y, z;

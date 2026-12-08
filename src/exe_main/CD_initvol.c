@@ -1,7 +1,7 @@
+#include "common.h"
 /** CD_initvol @ 0x80045A2C (SLUS_009.24) [confirmed]
  * sets the SPU volumes (+0x180/+0x1B0) and the CD attenuation to 0x80
  */
-#include "common.h"
 
 extern void *D_8004FEC0;
 extern u8 *D_8004FEAC;

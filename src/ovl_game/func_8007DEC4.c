@@ -1,9 +1,9 @@
+#include "common.h"
 /** Cloak_End @ 0x8007DEC4 (GAME.OVL) [confirmed]
  * Verified: clears +0x130 of the player state, Mission_PostShipEvent(id,0x11,id,1,1) with id = *(*(+0x58 of
  * object)) +0x50, then destructor +0x4C; installed by Cloak_Start in +0x50, called by Cloak_Update at the end of
  * state 2
  */
-#include "common.h"
 
 typedef struct { u8 pad[0x50]; s32 id; } ShipInfo;
 typedef struct { ShipInfo *info; } ShipRef;

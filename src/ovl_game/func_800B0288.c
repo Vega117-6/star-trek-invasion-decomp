@@ -1,8 +1,8 @@
+#include "common.h"
 /** Weapon_DrawMineEntity @ 0x800B0288 (GAME.OVL) [confirmed]
  * Mine draw: Obj_DrawModel and, during detonation (+0x166==2), Fx_DrawGlowRing(pos, colour increasing with
  * +0xB8, 0x20, radius from +0x58*0x8C/100>>8); with +0x100&0x80000 calls the empty hook 800dd09c.
  */
-#include "common.h"
 
 void Fx_DrawGlowRing(void *, s32, s32, s32, s32); /* extern */
 void Obj_DrawModel();                              /* extern */

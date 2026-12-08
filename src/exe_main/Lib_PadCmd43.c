@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_PadCmd43 @ 0x8004C67C (SLUS_009.24) [confirmed]
  * Read: writes 0x43 to +0x36, parameter pointer +0x2C, parameter in +0x24, length 1; DualShock configuration
  * enter/exit command.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

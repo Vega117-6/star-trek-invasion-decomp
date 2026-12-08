@@ -1,9 +1,9 @@
+#include "common.h"
 /** Obj_StartDrift @ 0x800B4C8C (GAME.OVL) [confirmed]
  * Sole caller Ai_SpawnVentedDebris: update +0x48=800b4d68, normalized direction in +0xac, speed
  * +0x54=param_3<<8, decay +0x58, random rotations +0x60/+0x64/+0x68 with Math_RandRangeSigned and flag +0x94,
  * zeroes +0xa0..+0xa8.
  */
-#include "common.h"
 
 typedef struct DriftObj {
     u8 pad0[0x48];

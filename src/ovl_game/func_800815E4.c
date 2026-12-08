@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_ComputePathTurnRates @ 0x800815E4 (GAME.OVL) [confirmed]
  * Called only by Ai_FollowPath: for non-capital ships simulates turns with Ai_TurnAxis toward the point until
  * the distance drops below 0x5DC, reducing obj+0x54+0x24/0x26 by 9/8 up to 31 times; for capitals
  * (obj+0xFC&0x100000) computes angular steps obj+0x54+0x48/0x4C from bearings toward obj+0x54+0x38 and +0x28.
  */
-#include "common.h"
 
 #define FLD(t, p, o) (*(t *)((u8 *)(p) + (o)))
 

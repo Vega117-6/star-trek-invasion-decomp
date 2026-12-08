@@ -1,8 +1,8 @@
+#include "common.h"
 /** MemCardEnd @ 0x800916E4 (FRONTEND.OVL) [guessed]
  * libmcrd: wrapper of Lib_McrdStopCard, between MemCardInit (0x800916B8) and MemCardStart (0x80091704) as in the
  * libmcrd source order.
  */
-#include "common.h"
 
 /* identical to CdFlush (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

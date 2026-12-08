@@ -1,8 +1,8 @@
+#include "common.h"
 /** Vram_FreePage @ 0x8003CC74 (SLUS_009.24) [confirmed]
  * Until the free counter (byte +1 at 0x80069748+page*2) is exhausted, walks the list by width and does
  * Vram_UnlinkFree + Pool_Free on the nodes with +6 == page.
  */
-#include "common.h"
 
 typedef struct VramNode {
     s32 word0;

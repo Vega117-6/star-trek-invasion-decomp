@@ -1,8 +1,8 @@
+#include "common.h"
 /** MissionSelect_StartZoom @ 0x8008D05C (FRONTEND.OVL) [confirmed]
  * Read: state 3 (0x800AF570), camera parameters of the animation (0x800AF5AC..0x800AF540, 0x800AF518) and sound
  * 0xD5; called from Screen_MissionSelect_Handler when X is pressed.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

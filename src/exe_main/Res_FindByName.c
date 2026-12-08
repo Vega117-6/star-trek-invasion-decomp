@@ -1,7 +1,7 @@
+#include "common.h"
 /** Res_FindByName @ 0x8002E2C8 (SLUS_009.24) [confirmed]
  * strcmp over 0x209 names; sprintf 'Cant find file: %s' if missing; returns the index.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

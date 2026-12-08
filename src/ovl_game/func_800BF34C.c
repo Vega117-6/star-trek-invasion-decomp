@@ -1,10 +1,10 @@
+#include "common.h"
 /** Ai_ChooseWeaponIndex @ 0x800BF34C (GAME.OVL) [confirmed]
  * Read: rand&0xF == 0 (1/16, and for hostile ships with 8011B434 only half the time) picks at random from the
  * secondary list (*param_2 = 0), == 1 picks at random among the primaries, otherwise (14/16) the last one =
  * weakest of the primaries (lists are sorted by decreasing damage by Ai_BuildClassActionLists); weapons 1 and 3
  * step back to the previous index 7 times out of 8.
  */
-#include "common.h"
 
 typedef struct WeaponSet {
     u16 primaryCount;

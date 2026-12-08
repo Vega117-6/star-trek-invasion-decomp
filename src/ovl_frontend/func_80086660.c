@@ -1,8 +1,8 @@
+#include "common.h"
 /** WidgetAnim_FadeRect @ 0x80086660 (FRONTEND.OVL) [confirmed]
  * Read: Tween_Step and scales the base color channels (tween+0x1C..0x1E) by the value, saturating at 0xFF;
  * installed by Screen_FadeOutWidgets.
  */
-#include "common.h"
 
 extern void Tween_Step(void *tween);
 

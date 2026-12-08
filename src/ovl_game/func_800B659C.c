@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ship_CollectInFrontCone @ 0x800B659C (GAME.OVL) [confirmed]
  * Read: ships (+0xfc&0x14)==4 within param_3 (Ship_GetDistance) with dot(axis +0x110/+0x116/+0x11c, normalized
  * direction) >= param_4; (ship, distance) pairs in param_2; caller Ai_IsFrontClearOfCapitalShips.
  */
-#include "common.h"
 
 #define FIELD(p, t, off) (*(t *)((u8 *)(p) + (off)))
 

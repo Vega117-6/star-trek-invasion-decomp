@@ -1,9 +1,9 @@
+#include "common.h"
 /** Tractor_DestroyLink @ 0x800E38EC (GAME.OVL) [confirmed]
  * Destructor +0x4C installed by Tractor_CreateLink (800e3238): if the captured ship +0x68 is alive it clears
  * 0xFC&0x1000 and +0x100 bit0, zeroes 8005BEE4/8005C0A4 if it is player 1/2 (80115ED4/D8), Mem_Free(+0x6C),
  * Obj_Destroy, 8011AB94=0, 8012118C>>=1.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

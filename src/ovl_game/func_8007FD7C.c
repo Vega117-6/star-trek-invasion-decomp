@@ -1,10 +1,10 @@
+#include "common.h"
 /** Path_BuildSplineControls @ 0x8007FD7C (GAME.OVL) [confirmed]
  * From the node (record 0x44: pos +8, tangents +0x28/+0x34) and the chain from Path_FindLinkedNode derives the
  * tangents, brings them into path space (ApplyTransposeMatrixLV with matrix +0x70, ApplyMatrixLV with +0xd0),
  * scales them with Math_ScaleVectorMulDiv, writes points/tangents into the path buffer (+0..+0x3c) and
  * Path_ComputeLength in +0xF0.
  */
-#include "common.h"
 
 typedef struct Vec4 {
     s32 x, y, z, w;

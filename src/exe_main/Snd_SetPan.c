@@ -1,7 +1,7 @@
+#include "common.h"
 /** Snd_SetPan @ 0x8003EBA0 (SLUS_009.24) [confirmed]
  * Read: Snd_ApplyPan(sound, pan) and flag 0x20. Called from Snd_SetVoice3D and Snd_UpdateWarbleLoop.
  */
-#include "common.h"
 
 void *Pool_FromHandle(s32 handle);
 void Snd_ApplyPan(void *obj, s32 pan);

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Anim_UpdateNode @ 0x8001A19C (SLUS_009.24) [confirmed]
  * node: +0 flags, +4 time 16.16, +8 step, +0xC animation index, +0x10 matrix, +0x30 position; with flag 0x20
  * calls Anim_InterpolateKeyframe, Math_EulerToMatrix(+0x46,+0x48,+0x4A), MulMatrix0 and ApplyMatrixLV; then
  * advances time: 1 forward-stop, 2 backward-stop, 4 loop, 8 ping-pong, 0x10 hold, 0x40 becomes hold.
  */
-#include "common.h"
 
 typedef struct AnimNode {
     s32 flags;

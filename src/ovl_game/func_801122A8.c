@@ -1,9 +1,9 @@
+#include "common.h"
 /** Carrier_FireBayBeam @ 0x801122A8 (GAME.OVL) [confirmed]
  * If the piece of the n-th hardpoint with type 9 bit has life > 0 (Ship_HasHardpointAmmo) gets its muzzle
  * (Ship_GetNthHardpointOfType) and world point (Ship_LocalToWorldScaled) and fires Beam_FireAtPoint(-1,0xFF),
  * returning the beam handle; called 4 times by Carrier_Update (state 9) with index 0..3.
  */
-#include "common.h"
 
 s32 Beam_FireAtPoint(s32, void *, void *, s32, s32, s32, s32);
 void Ship_GetNthHardpointOfType(s32, s32, s32, void *, s32, s32);

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_FireTimer @ 0x800970A4 (GAME.OVL) [confirmed]
  * Timer from the 0x10-byte Script_CmdStartTimer (+0 function in 80116138, +4 seconds, +6 repeats, +0xa id):
  * starts the thread with delay +4*30 frames (thread+0x94) and id in +0x8c. With a1!=0 (re-fire from
  * Script_StepThread) repeats if +6==0 or decrements; at the end Script_CancelTrigger.
  */
-#include "common.h"
 
 void *Script_StartThread(s32, s32, s32, s32, s32, s32);
 s32 Script_Cmd_CancelTimer(s32, s32 *);

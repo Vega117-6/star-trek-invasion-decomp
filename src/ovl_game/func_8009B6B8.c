@@ -1,3 +1,4 @@
+#include "common.h"
 /** Cutscene_Start @ 0x8009B6B8 (GAME.OVL) [confirmed]
  * Command 13. If there is no cutscene: clears Cutscene_FramesSinceStart (empty queue), SetGeomOffset(cx,cy-30),
  * Gfx_SetLetterbox(30), saves the players' camera target/mode (only with an empty queue), Cam_SaveState(0),
@@ -7,7 +8,6 @@
  * running it queues (max 8, ring 8011C384..C404), beyond that the entry is lost. CORRECTS the note:
  * Path_FindNextMarker here looks for time markers (never present), not the path. docs/cutscenes.md 3.1-3.2
  */
-#include "common.h"
 
 typedef struct CsLink {
     u8 unused0[0x14];

@@ -1,8 +1,8 @@
+#include "common.h"
 /** DualRounds_Apply @ 0x8007F9FC (FRONTEND.OVL) [guessed]
  * RENAMED (see DualRounds_InitCursor): from the chosen entry (list 0x80093C6E) writes the value (table
  * 0x80093C78) to option +0x24.
  */
-#include "common.h"
 
 extern s16 Fx_DrawAttachedGlowPair[];
 

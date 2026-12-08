@@ -1,9 +1,9 @@
+#include "common.h"
 /** Pickup_StartSpawner @ 0x800F685C (GAME.OVL) [confirmed]
  * From Script_Cmd_StartPickupSpawner 800A2DF4 (opcode 56, radius=arg*3000): e7ee=max, e7f4=first countdown (e7f6
  * stays 900 from Pickup_Reset), e7e8=radius; loads with Trk_LoadByIndex the model of each entry in entry+0x10
  * and calls Pickup_SpawnRandom while e7ec<e7ee.
  */
-#include "common.h"
 
 typedef struct SpawnCounter {
     s16 count;               /* 0x00 */

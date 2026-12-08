@@ -1,8 +1,8 @@
+#include "common.h"
 /** Databank_DrawEntry @ 0x8008EBC8 (FRONTEND.OVL) [confirmed]
  * Draws the databank entry model: automatic or manual rotation with arrows/L1/L2/R2 ('Interactive Mode', 'Use
  * Controller To Rotate View'), text and 'Unlocked %s %d/%d'
  */
-#include "common.h"
 
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;
 typedef struct { s32 vx, vy, vz, pad; } VECTOR;

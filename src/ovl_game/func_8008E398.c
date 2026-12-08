@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_StartObjectEmitter @ 0x8008E398 (GAME.OVL) [confirmed]
  * Verified: if param_6!=0 Obj_Create (type 'e' 0x65 at +0xC, +0x48=Fx_UpdateObjectEmitter), +0x54=param_1
  * (object), +0x58=param_2 (particle count), +0x5C=param_3 (color), +0x60=Math_IntPow(param_4,2) (0 = burst mode,
@@ -5,7 +6,6 @@
  * +0x6C=param_7*30/100 (interval), +0x70=1, +0x74=param_8 (number of emissions, 0=infinite). Called by
  * Script_Cmd_StartEmitter (800a2680).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

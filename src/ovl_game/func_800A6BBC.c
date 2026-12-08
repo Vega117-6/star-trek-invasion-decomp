@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_OrderAttack @ 0x800A6BBC (GAME.OVL) [confirmed]
  * Handler for type 4: obj+0x104 |= 0x4000000 (after the attack it re-targets from the order, see Ai_EndAttack)
  * and Ai_AttackTargetInGroup(ship, arg1 = target set, arg2 = random choice).
  */
-#include "common.h"
 
 typedef struct AiOrderObj {
     s32 unk0;

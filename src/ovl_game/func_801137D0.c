@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_IsFrontClearOfCapitalShips @ 0x801137D0 (GAME.OVL) [confirmed]
  * Ship_CollectInFrontCone(ship, 80059AD8, 500000, 2000): returns 0 if one of the ships in the cone has
  * +0xFC&0x100000 (capital), otherwise 1. Callers Ai_TryArmCloakAttack and Ai_UpdateCloakAttack.
  */
-#include "common.h"
 
 typedef struct ShipState {
     u8 pad0[0xFC];

@@ -1,7 +1,7 @@
+#include "common.h"
 /** StSetStream @ 0x80047550 (SLUS_009.24) [confirmed]
  * 5 parameters (mode,start,end,func1,func2): saves the callbacks and zeroes the stream counters
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

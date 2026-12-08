@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_RestartWreckageLoops @ 0x800C0780 (GAME.OVL) [confirmed]
  * Read: scans the object list 6 (next +0x138) and for those with +0xC!=0 restarts sound 0x81 with
  * Snd_PlayAtPosition, saving the handle at +0x74; called by Snd_RestartAllLoops.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

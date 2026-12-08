@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_OrderMoveTo @ 0x800A68D4 (GAME.OVL) [confirmed]
  * Handler for type 0 (script 1): slot+8 = target object (entity position +0x14 or, if not created, placed
  * coordinates +8..+0x10) in obj+0xAC; ext+0x54 = target; slot+0xC = % speed of the type (0 = keep current
  * speed); slot+0x10 = slow-down flag in obj+0x5C; installs Ai_UpdateMoveTo in obj+0x48.
  */
-#include "common.h"
 
 typedef struct ShipType { u8 pad0[0x10]; s32 maxSpeed; u8 pad14[0x30]; } ShipType;
 typedef struct Body { u8 pad0[0x28]; s32 speed; s32 speedTarget; u8 pad30[0x24]; void *target; u8 pad58[0x70]; s16 type; } Body;

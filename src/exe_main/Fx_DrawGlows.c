@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_DrawGlows @ 0x80026C24 (SLUS_009.24) [confirmed]
  * for each of the 10 slots of 0x3C at 0x8005B960 (counter 0x8005BBB8): waits +0x38 (15) frames, then size +0xC
  * grows by +0x10 (0x41A) up to +0x14 (0x1E00), holds for +0x16 (11) frames, reverses (decrease 2.5 times faster)
@@ -8,7 +9,6 @@
  * colour >>8); not protected by viewport (with two players it animates twice); called from Game_Main
  * (0x80058E0C==0).
  */
-#include "common.h"
 
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;
 typedef struct { s16 vx, vy, vz, pad; } SVECTOR;

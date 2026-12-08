@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_FireAtSmallTarget @ 0x800BF26C (GAME.OVL) [confirmed]
  * Read: with hull obj+0x3C below half of the maximum (type+0xE/2) uses the strongest weapon (index 0) of the
  * primary (3/4) or secondary (1/4) list; otherwise Ai_ChooseWeaponIndex; bit ext+0x14A&1 forces the secondary
  * list; then Ai_FireWeapon. Called only by Ai_TryFireAtTarget.
  */
-#include "common.h"
 
 extern s32 Ai_ChooseWeaponIndex(s32, u8 *, void *);
 extern void Ai_FireWeapon(void *, s32, u8, s32, s32);

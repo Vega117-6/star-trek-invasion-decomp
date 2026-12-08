@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_UpdateDebrisVenting @ 0x800A8F28 (GAME.OVL) [confirmed]
  * Update of the debris vent: every obj+0x58 frames (first after +0x5C), obj+0x54 times, Ai_SpawnVentedDebris
  * along an axis of the ship with random direction; then closes.
  */
-#include "common.h"
 
 typedef struct Vec4 {
     s32 a, b, c, d;

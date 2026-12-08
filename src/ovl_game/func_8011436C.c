@@ -1,9 +1,9 @@
+#include "common.h"
 /** Arena_DestroyProjectilesOutside @ 0x8011436C (GAME.OVL) [confirmed]
  * Scans the active list 8011A1E4 (link +0x68, active +0, position +0x2C..0x34) and for those outside the cube
  * with center param_2 and half-side param_1 calls Proj_Kill 80072328, impact flash Fx_SpawnImpactFlash if class
  * is in 0x1FFE, and sound; called from callback 80114FF8 only with viewport 0.
  */
-#include "common.h"
 
 typedef struct Vec4 {
     s32 a, b, c, d;

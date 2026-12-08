@@ -1,8 +1,8 @@
+#include "common.h"
 /** Widget_SetAnchor @ 0x80079140 (FRONTEND.OVL) [confirmed]
  * Read: writes the anchor modes into tween+0x1C/+0x20 and the x/y point (0 = left/top edge, 1 = right/bottom, 2
  * = center) from position and size; called by all panel inits.
  */
-#include "common.h"
 
 void Widget_SetAnchor(void *arg0, void *arg1, s32 arg2, s32 arg3) {
     void *gfx;

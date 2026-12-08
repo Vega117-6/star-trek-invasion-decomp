@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_DrawBreakupChunks @ 0x801102DC (GAME.OVL) [confirmed]
  * Renamed as above. Called by Game_Main (0x8006DB20) for each viewport. For the 36 debris of 0x80120980 with
  * life +0x30 != 0: SetBackColor(+0x34 bytes R/G/B, or ambient color 0x8005C484..88 if 0), Model_DrawAt(model
@@ -7,7 +8,6 @@
  * Math_RotateMatrixYXZ with angles depending on index, every 8 frames (or in the last 15) Math_TransformInverse
  * and scaling of the matrix by +0x32 >>12, life--. The exact shrinking mechanism is partly a hypothesis.
  */
-#include "common.h"
 
 typedef struct Chunk {
     s16 mat[9];

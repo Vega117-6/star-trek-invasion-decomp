@@ -1,10 +1,10 @@
+#include "common.h"
 /** Ai_UpdateAttack @ 0x80082118 (GAME.OVL) [confirmed]
  * Read: obj+0xC0=0 attack on a target point (hardpoint/subobject/node) with obj+0xC1 states 0 approach+fire
  * (Ai_SteerTowards+Ai_TryFireAtTarget at 6x range), 1 evasion (Ai_StartAvoidance/path), 2 Ai_FollowPath, 3
  * avoidance point, 4 new Ai_StartAttack; obj+0xC0=1 pass mode (modes 4/5) with states 0..7 on orbit points at 4x
  * radius. Ends with Ai_EndAttack.
  */
-#include "common.h"
 
 typedef struct { s32 vx, vy, vz, pad; } VECTOR;
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;

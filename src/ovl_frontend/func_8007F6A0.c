@@ -1,7 +1,7 @@
+#include "common.h"
 /** DualTimeLimit_InitPanelWidget @ 0x8007F6A0 (FRONTEND.OVL) [confirmed]
  * Read: Tween_InitGrow(8,8), Widget_SetAnchor(0,0), WidgetAnim_Size; panel (widget 292).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Vortex_ApplyPull @ 0x800FC518 (GAME.OVL) [confirmed]
  * Adds to the velocity param_2 a tangential component (vx -= dy>>(s-1), vy += dx>>(s-1)) and, if the reduced
  * distance exceeds 10, a radial normalized <<4 >> s toward param_3 (+0x14); only caller Vortex_PullShips with s
  * = size class + 5.
  */
-#include "common.h"
 
 extern void Math_NormalizeVector(s32 *, s32 *, s32);
 int abs(int);

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Proj_SavePrevPositions @ 0x8006EF20 (GAME.OVL) [confirmed]
  * Scans the active global list g8011a1e4 (next +0x68) and for each projectile with byte +0 != 0 copies pos
  * +0x2c..0x34 to +0x38..0x40 (previous position); called by Game_Main.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

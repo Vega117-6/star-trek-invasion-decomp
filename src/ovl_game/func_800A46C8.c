@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Cmd_SetVortexImmune @ 0x800A46C8 (GAME.OVL) [confirmed]
  * Cmd: 1 arg (object): if alive sets bit 0x40000 of +0x104; Vortex_PullShips 0x800fc7ec line 26 skips ships with
  * the bit. Ship_StartWarpJump and Ai_OrderWarpOut also set the same bit, and Ship_EndWarpIn clears it. 2 uses
  * MISS5 AsteroidsGravBombOff.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

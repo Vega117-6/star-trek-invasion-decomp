@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_OrderStrafeTarget @ 0x8007E5F8 (GAME.OVL) [confirmed]
  * Handler of type 16 (table 801168F4 entry 80116934, see game_b_r2.md): writes obj+0xBC = arg4 (table row index
  * 80115F0C), clears +0xBD and +0x64, Ai_StartPathToRandomNode, installs Ai_UpdateStrafeTargetOrder in obj+0x48.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

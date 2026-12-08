@@ -1,8 +1,8 @@
+#include "common.h"
 /** Obj_LinkToClassList @ 0x80030264 (SLUS_009.24) [confirmed]
  * Head insertion into the doubly linked list for the class (head 0x80065F54+class*8, object link +0x134 = next,
  * +0x138 = prev). Called from Obj_AllocFromPool.
  */
-#include "common.h"
 
 extern u8 D_80065F54[];
 

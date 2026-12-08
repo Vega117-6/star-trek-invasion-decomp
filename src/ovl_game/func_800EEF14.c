@@ -1,9 +1,9 @@
+#include "common.h"
 /** Shield_ActivateDomeScaled @ 0x800EEF14 (GAME.OVL) [confirmed]
  * Doubles the X and Y half-axes (8005c9d4/d6 + idx*100) and halves the reciprocals (8005c9dc/de) of the object,
  * then 8011e544=obj 8011e540=1 8011e548=0 and Model_TagPolysByHeight; only caller NamedObj_SetupSpine 800c6c48
  * (name SPINE).
  */
-#include "common.h"
 
 s32 Model_TagPolysByHeight(void *dome, s32 height);
 typedef struct DomeRow {

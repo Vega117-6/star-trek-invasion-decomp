@@ -1,9 +1,9 @@
+#include "common.h"
 /** Shield_TestPoint @ 0x800EE258 (GAME.OVL) [confirmed]
  * Point against the object's ellipsoid (half-axes 8005c9d4+idx*100, reciprocals +8, radius rec+0x18): 1 if d2 <
  * r2-8*t2, 2 if |sqrt(d2)-r| < thickness param_3, 0 outside; writes the world normal to 8011e558/5c/60; callers
  * Collision_UpdateAll, Shield_CheckDomeHit, Shield_UpdateDome.
  */
-#include "common.h"
 
 typedef struct ShieldParams {
     u8 pad0[0x18];

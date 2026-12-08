@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ship_UpdateDelayedFlash @ 0x800896B8 (GAME.OVL) [confirmed]
  * Read: increments +0xb8, at value 0x1e Fx_SpawnWhiteFlash(pos +0x14,0x32) and calls +0x4C; installed by
  * Ship_ExplodeSimple.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

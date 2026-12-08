@@ -1,8 +1,8 @@
+#include "common.h"
 /** Fx_ShutdownWreckSeams @ 0x800865B0 (GAME.OVL) [confirmed]
  * Verified: scans the 10 entries of 0x5C of pool 0x8011B438 and for those with state != 5 calls
  * Fx_FreeWreckSeam; called by Game_Main at shutdown
  */
-#include "common.h"
 
 void Fx_FreeWreckSeam(void *seam);
 extern s16 D_8011B438[];

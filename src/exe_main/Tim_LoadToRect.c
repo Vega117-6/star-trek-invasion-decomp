@@ -1,8 +1,8 @@
+#include "common.h"
 /** Tim_LoadToRect @ 0x80029F74 (SLUS_009.24) [confirmed]
  * GsGetTimInfo reads the TIM header (param_1); LoadImage copies pixels into RECT (param_2..param_5);
  * DrawSync(0). Called from Frontend_Main and Gfx_ClearAllVram.
  */
-#include "common.h"
 
 extern void GsGetTimInfo(void *tim, void *info);
 extern void LoadImage(void *rect, s32 addr);

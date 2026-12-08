@@ -1,9 +1,9 @@
+#include "common.h"
 /** MissionSelect_Update @ 0x8008B7DC (FRONTEND.OVL) [confirmed]
  * Frame of screen 1: left/right changes mission 0x800ABF4C among the unlocked ones, X launches (music res
  * 0x472), prints 'Insert Controller' for Dual Play, mission name, 'Cheats On', 'Completed'; returns 1 when the
  * launch is finished
  */
-#include "common.h"
 
 typedef struct CamLike {
     u8 pad0[8];

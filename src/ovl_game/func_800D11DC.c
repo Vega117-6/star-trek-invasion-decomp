@@ -1,8 +1,8 @@
+#include "common.h"
 /** BorgTube_RemoveActiveElement @ 0x800D11DC (GAME.OVL) [confirmed]
  * Finds param_2 among the 15 slots tube+0x14..+0x3c, zeroes +0x38, Unlink, kills the beams +0x60/+0x64, zeroes
  * the slot and decrements tube+0x10; callers OnElementShipDestroyed, DestroyHazard, OnNodeShipDestroyed.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

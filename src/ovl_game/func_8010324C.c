@@ -1,8 +1,8 @@
+#include "common.h"
 /** Obj_GetPartOriginWorld @ 0x8010324C (GAME.OVL) [confirmed]
  * Calls Model_NodeToWorld(obj, null vector Vec3_Zero, part, out): world origin of the part's node; callers
  * BorgTube_InitElementMotion and Obj_TransferPointBetweenParts.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

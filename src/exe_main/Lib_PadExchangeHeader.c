@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_PadExchangeHeader @ 0x8004C910 (SLUS_009.24) [confirmed]
  * Read: sends one byte via Lib_PadRecvByte (byte given by the callback 0x80056390), accepts 0x5A or 0, otherwise
  * -9.
  */
-#include "common.h"
 
 s32 Lib_PadRecvByte(void *, s32);
 extern s32 (*D_80056390)(void *, s32);

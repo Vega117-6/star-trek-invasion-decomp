@@ -1,3 +1,4 @@
+#include "common.h"
 /** Backdrop_DrawHalo @ 0x800324DC (SLUS_009.24) [confirmed]
  * Mechanics verified: param_1=background object (pos +0x14/18/1C, Y column +0x10E/114/11A), param_2=local
  * vertices, param_3=primitives from Fx_AllocPolyG4Pairs, param_4=scale (0x100=none). Builds a base facing the
@@ -9,7 +10,6 @@
  * caller in MISS1: Backdrop_Draw (GAME 0x8008ABDC, jal to 0x8008AD20). The two rings come from 0x800661D8 or
  * 0x800663E8, tables prepared by Frontend_BuildRingTables.
  */
-#include "common.h"
 
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;
 typedef struct { s32 vx, vy, vz, pad; } VECTOR;

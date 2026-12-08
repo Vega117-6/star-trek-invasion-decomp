@@ -1,8 +1,8 @@
+#include "common.h"
 /** BorgTube_OnPickupDestroyed @ 0x80104EA8 (GAME.OVL) [confirmed]
  * Callback +0x50 installed by SpawnPickup (like OnElementShipDestroyed for ships): only calls
  * RemoveActiveElement(+0x94 tube, +0x98 element)
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

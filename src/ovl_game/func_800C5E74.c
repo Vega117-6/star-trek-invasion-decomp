@@ -1,9 +1,9 @@
+#include "common.h"
 /** Asteroid_InitBackdropSprites @ 0x800C5E74 (GAME.OVL) [confirmed]
  * Mem_Alloc(N*0x18) in da3c and da40=N; per entry normalized direction (x,y,z short with y within +-param_2),
  * size 1..3, random angle, rotation speed +-1..3, 4 UVs from table 80116E4C (3 entries, resource 0x129) or
  * 80116E64 (17 entries) and tone 0..15 from ratan2.
  */
-#include "common.h"
 
 typedef struct BackdropSprite {
     s16 x;

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Frontend_UpdatePads @ 0x8007693C (FRONTEND.OVL) [confirmed]
  * Read: Pad_Read and ctx+0x30 = type of pad 2 (0x80056B92) if 0x80056B90 != 0, otherwise 0 (second controller
  * present).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Screen_Difficulty_Handler @ 0x8007EA6C (FRONTEND.OVL) [confirmed]
  * Handler of screen 9 (descriptor 0x80097B10): initial entry from 0x80093C02[options+4], Menu_CycleItem on
  * 0x80093C00, DifficultyMenu_Apply/Close, returns to 2.
  */
-#include "common.h"
 
 #define FIELD(p, t, off) (*(t *)((u8 *)(p) + (off)))
 

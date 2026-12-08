@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_ResolveScriptEntries @ 0x80095EC8 (GAME.OVL) [confirmed]
  * Called by Mission_ResolveReferences: walks the script function entries (step 0x1c) of 8011c2f4 (section 9,
  * count 8011c2f0) -> 80116138 and of 8011c2ec (section 12, count 8011c2e8) -> 8011613c, filling {ptr, argc}
  * pairs of 8 bytes with Mission_ResolveScriptEntry.
  */
-#include "common.h"
 
 typedef struct { u8 pad[0x1C]; } Entry1C;
 typedef struct { u8 pad[8]; } Entry8;

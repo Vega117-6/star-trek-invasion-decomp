@@ -1,8 +1,8 @@
+#include "common.h"
 /** Menu_CycleItem @ 0x80078A00 (FRONTEND.OVL) [confirmed]
  * Given a list {count, id...} finds the current id and returns the id moved by +/-n with wrap-around; used by
  * all menus (e.g. Options list 0x80093908)
  */
-#include "common.h"
 
 s32 Menu_CycleItem(s16 *list, s16 cur, s32 step) {
     s16 *p;

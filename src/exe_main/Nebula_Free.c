@@ -1,8 +1,8 @@
+#include "common.h"
 /** Nebula_Free @ 0x8002E558 (SLUS_009.24) [confirmed]
  * Verified: Mem_Free of buffers 0x8005FA24 and 0x8005D900 if non-null (not zeroed afterwards). Called from
  * Game_Main (OVL 0x8006CFEC).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

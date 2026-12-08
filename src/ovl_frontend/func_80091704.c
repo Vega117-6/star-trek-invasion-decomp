@@ -1,7 +1,7 @@
+#include "common.h"
 /** MemCardStart @ 0x80091704 (FRONTEND.OVL) [confirmed]
  * PsyQ libmcrd: clears the event stack and opens the card events (Lib_McrdOpenEvents)
  */
-#include "common.h"
 
 extern void Lib_McrdClearEventStack(void);
 extern void Lib_McrdOpenEvents(void);

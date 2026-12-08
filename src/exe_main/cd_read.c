@@ -1,7 +1,7 @@
+#include "common.h"
 /** cd_read @ 0x80046A9C (SLUS_009.24) [confirmed]
  * string 'Read error in cd_read(PVD)' in CD_newmedia; CdIntToPos + CdControl(Setloc) + CdRead + CdReadSync
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

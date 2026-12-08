@@ -1,8 +1,8 @@
+#include "common.h"
 /** Databank_LoadEntryModel @ 0x8008E688 (FRONTEND.OVL) [confirmed]
  * Frees previous models (0x8002AB1C), loads the entry model with Trk_LoadByIndex (0xB7 also loads 0xB8) into
  * 0x8009890C/0x80098910 and clears some of its mesh fields; string '%d: %s'
  */
-#include "common.h"
 
 typedef struct Cell { s32 pad[2]; struct Part *part; } Cell;
 typedef struct Sub { s32 count; Cell *cells; } Sub;

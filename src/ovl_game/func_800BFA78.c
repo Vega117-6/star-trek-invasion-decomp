@@ -1,9 +1,9 @@
+#include "common.h"
 /** Weapon_FindAiPrimarySlot @ 0x800BFA78 (GAME.OVL) [confirmed]
  * Searches the primaries of loadout 2 (8011A5E0+2*0x1E0=8011A9A0, step 0x20, count DAT_8005C1B0) for the entry
  * with +8 == (param_1-8011C308)/0x34 and returns its address; callers Ai_FireWeapon, Ai_FireRandomWeapon,
  * Ai_ExecuteAction.
  */
-#include "common.h"
 
 typedef struct WeaponSlot {
     s32 field00;

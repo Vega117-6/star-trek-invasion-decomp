@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_Cmd_EnableBossAttack @ 0x800A37CC (GAME.OVL) [confirmed]
  * Cmd 115, 0 args: 0x80121188 = 1; read by the IA routine 0x8011123c. 1 use (MISS6 MAIN).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

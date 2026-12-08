@@ -1,7 +1,7 @@
+#include "common.h"
 /** WeaponCharge_Init @ 0x800D9764 (GAME.OVL) [confirmed]
  * Read: Mem_Alloc(0x2b0)=2 entries of 0x158 in 8011E0F0, zeroes the ship pointer +0 of each; from Fx_InitAll.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

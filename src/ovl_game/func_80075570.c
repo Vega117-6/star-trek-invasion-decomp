@@ -1,7 +1,7 @@
+#include "common.h"
 /** Proj_ResetIncoming @ 0x80075570 (GAME.OVL) [confirmed]
  * Read: writes 0 to 8011a4d8 and 8011a4dc (per-player counters 0/1); caller Game_Main.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

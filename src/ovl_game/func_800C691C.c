@@ -1,9 +1,9 @@
+#include "common.h"
 /** Asteroid_SetupLargeAsteroid @ 0x800C691C (GAME.OVL) [confirmed]
  * Handler for the names ASTA/ASTB/ASTC/ASTD (table 80116EF0): +0xFC ^=4 |=0x4000000 with bit31 cleared, installs
  * Asteroid_OnDestroyed in +0x50, creates the pool if missing, da86 = model +0x160 of the object, +0x100|=0x1000
  * if +0xD<0; called by Asteroid_HandleNamedObject.
  */
-#include "common.h"
 
 void Asteroid_AllocPool(void);
 extern s32 D_8011DA30;

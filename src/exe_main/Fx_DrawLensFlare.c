@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_DrawLensFlare @ 0x80029030 (SLUS_009.24) [confirmed]
  * lens flare: only with fewer than 2 players (0x80058DCA<2) and sun SZ >100; distance d from the screen centre
  * (0x8005C36A/0x8005C36E) with Math_Sqrt; intensity = 0xFFF-(d*7) if 0<d*7<0xFFE; 7 calls to Gfx_DrawFanCircle
@@ -6,7 +7,6 @@
  * BGR reddish) or 0x0A0808/0x0A0606 (type !=0, bluish); position from GTE (RotTransPers) and CPU; caller
  * Fx_DrawSuns.
  */
-#include "common.h"
 
 typedef struct { s16 vx, vy, vz, pad; } SVECTOR;
 typedef struct { s16 vx, vy; } DVECTOR;

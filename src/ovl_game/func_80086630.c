@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_DrawSeamDoubleStrip @ 0x80086630 (GAME.OVL) [confirmed]
  * Verified: for each segment (i,i+1 with wrap) of the polyline with non-zero widths +0x4C, projects with GTE
  * (ldv0/rtps/stsxy/stszotz) the vertex and draws TWO POLY_GT4 strips (code 0x3C|2 = 0x3E semi-transparent, tag
@@ -7,7 +8,6 @@
  * Gfx_AddPrimByDepth with z << (DAT_80056ae0+2). Skips if z<=0. Called by Debris_DrawChunk for states 0/1/2
  * unless DAT_80058dca==2
  */
-#include "common.h"
 
 typedef struct { s16 vx, vy, vz, pad; } SVECTOR;
 typedef struct {

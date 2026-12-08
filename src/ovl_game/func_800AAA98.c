@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_OrderStartPeriodicPulse @ 0x800AAA98 (GAME.OVL) [confirmed]
  * Order 31: ext+0xCC = 1 (active), +0xD0 = period arg1*30, +0xCE = random phase, +0xD2 = size arg2, +0xD4 =
  * colour arg3; Player_Update creates the effect at each expiry.
  */
-#include "common.h"
 
 s32 Ai_IsPlacedObjectAlive(void *, s32);
 void Ai_FinishOrder(void *);

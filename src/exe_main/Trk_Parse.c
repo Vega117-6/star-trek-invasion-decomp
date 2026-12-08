@@ -1,8 +1,8 @@
+#include "common.h"
 /** Trk_Parse @ 0x8002BC50 (SLUS_009.24) [confirmed]
  * Checks the 'TREK' magic ('BAD .TRK -- %s') and scans the chunks MODL/TIMS/COLL/LODC/TEXS/ENGI/ARAY up to FINI.
  * Model slot at 0x8005C9B0, 100 bytes each.
  */
-#include "common.h"
 
 typedef struct { s16 x, y, z, w; } SVec;
 typedef struct { s32 a, b; } Pair;

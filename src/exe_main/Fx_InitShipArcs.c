@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_InitShipArcs @ 0x800284AC (SLUS_009.24) [confirmed]
  * initialises (in param_6, a struct of at least 0x164 bytes) a ship's electric arcs: count at +0x15C (if >10
  * becomes 9, so up to 10); colour at +4; duration at +0x15E (0 = infinite); segments at +0x160 (increased by 50%
@@ -6,7 +7,6 @@
  * at +8; callers Ai_OrderStartShipArcs, Borg_OnCoreDestroyed, Borg_SpawnRingPods, Fx_StartShipEnergyFlash,
  * Weapon_StunHit.
  */
-#include "common.h"
 
 extern u8 D_8005BDC4[];
 extern u8 D_8005BF84[];

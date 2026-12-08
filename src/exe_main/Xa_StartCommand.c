@@ -1,8 +1,8 @@
+#include "common.h"
 /** Xa_StartCommand @ 0x800412BC (SLUS_009.24) [confirmed]
  * Read: state 1, sets the XA level/volume (+5/+6) from +0xC and +0xA, Snd_SetCdVolume(0) and CdControl with the
  * command param_2. Called from Xa_DrvStart.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

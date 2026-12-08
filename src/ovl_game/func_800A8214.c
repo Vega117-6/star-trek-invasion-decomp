@@ -1,10 +1,10 @@
+#include "common.h"
 /** Ai_OrderStartCaptureBeam @ 0x800A8214 (GAME.OVL) [confirmed]
  * Order 12: creates two objects: debris vent (Ai_UpdateDebrisVenting: arg1 times, every arg2*30 frames,
  * parameters arg3/arg4) and capture beam (Ai_UpdateCaptureBeam, closing Ai_FreeCaptureBeam, buffer 0x98);
  * changes the part flags ext+0x144 (+0x10/0x20/0x30/0x40) and calls Fx_ExplodeAtPartPoints. Ai_FinishOrder
  * immediately.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

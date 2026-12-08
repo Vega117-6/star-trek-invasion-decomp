@@ -1,9 +1,9 @@
+#include "common.h"
 /** Weapon_SplitClusterMissile @ 0x800FBD14 (GAME.OVL) [confirmed]
  * Read: called from Proj_UpdateClass9; keeps the 5 nearest targets (Weapon_CollectSwarmTargets/DropFarthest) and
  * creates 5 projectiles Proj_Alloc(owner,9,6) with trail 0x804080, target +0x74, directions 8011A018 rotated by
  * the parent, damage table entry 6 +0x20/+0x22, velocity +0x2C.
  */
-#include "common.h"
 
 typedef struct Swarm {
     s32 target;

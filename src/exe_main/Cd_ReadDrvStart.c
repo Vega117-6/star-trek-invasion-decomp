@@ -1,8 +1,8 @@
+#include "common.h"
 /** Cd_ReadDrvStart @ 0x800409BC (SLUS_009.24) [confirmed]
  * Read: if the request is not cancelled (flag 8), sets state 1 and 0x80056C74=1 and sends CdControl(0x15 =
  * CdlSeekL) with the position +0xC; start of the 'READ' driver.
  */
-#include "common.h"
 
 extern s32 CdControl(s32, void *, u8 *);
 extern void Cd_SetResult(void *, u8);

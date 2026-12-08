@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_StopVoice @ 0x8003E614 (SLUS_009.24) [confirmed]
  * Read: writes SPU_VOICE_KEY_OFF for the voice bit and returns the voice to the free list
  * (Snd_VoiceFreePrepend/Unlink).
  */
-#include "common.h"
 
 extern void Snd_VoiceFreePrepend(void *voice);
 extern void Snd_VoiceFreeUnlink(void *voice);

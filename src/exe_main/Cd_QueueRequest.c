@@ -1,8 +1,8 @@
+#include "common.h"
 /** Cd_QueueRequest @ 0x800401E0 (SLUS_009.24) [confirmed]
  * Read: clears state/errors, writes the priority in +0xB and queues the request (at the tail, or at the head if
  * priority) in a critical section. Same callers as Cd_AllocRequest.
  */
-#include "common.h"
 
 /* Queued CD drive request: fields at 0x4 (next), 0x8 (type), 0xB (mode) */
 struct CdRequest {

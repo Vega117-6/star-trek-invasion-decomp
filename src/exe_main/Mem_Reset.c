@@ -1,8 +1,8 @@
+#include "common.h"
 /** Mem_Reset @ 0x8003D104 (SLUS_009.24) [confirmed]
  * Descriptor +8/+0xC = first block, +0x14 free = size-4 and header of the first block = size-4 (a single free
  * block). Only caller: Mem_Init.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

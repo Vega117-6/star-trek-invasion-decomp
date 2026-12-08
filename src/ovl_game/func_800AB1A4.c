@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_OrderSetNoDraw @ 0x800AB1A4 (GAME.OVL) [guessed]
  * Order that sets or clears bit 1 of obj+0x100 on the receiving object; no reader of the bit found in the
  * decompiled code.
  */
-#include "common.h"
 
 extern s32 Ai_IsPlacedObjectAlive(void *placed);
 extern void Ai_FinishOrder(void *obj);

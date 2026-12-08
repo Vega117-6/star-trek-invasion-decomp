@@ -1,7 +1,7 @@
+#include "common.h"
 /** Cd_OnQueueEmpty @ 0x80040820 (SLUS_009.24) [confirmed]
  * Read: calls the hook 0x80056C60 for a new request, otherwise CdControl(9 = CdlPause) with Snd_SetCdVolume(0).
  */
-#include "common.h"
 
 void *(*D_80056C60)(void);
 void *D_80056C48;

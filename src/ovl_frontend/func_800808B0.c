@@ -1,8 +1,8 @@
+#include "common.h"
 /** DualKillLimit_AnimateIn @ 0x800808B0 (FRONTEND.OVL) [guessed]
  * RENAMED (see DualKillLimit_InitCursor): Tween_InitSlideFromLeft and Widget_AddHighlight on the 5 entries of
  * list 0x80093C82.
  */
-#include "common.h"
 
 extern s16 D_80093C82[];
 extern void WidgetAnim_PositionSelectable();

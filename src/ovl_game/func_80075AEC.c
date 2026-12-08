@@ -1,8 +1,8 @@
+#include "common.h"
 /** Proj_DestroyProxy @ 0x80075AEC (GAME.OVL) [confirmed]
  * Read: if the projectile in +0x54 is alive, Proj_Kill + Fx_SpawnExplosionAt(object,pos +0x14,-2), then
  * Obj_Destroy; called by Beam_CheckCollisions and Collision_UpdateAll.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

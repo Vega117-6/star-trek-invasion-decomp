@@ -1,10 +1,10 @@
+#include "common.h"
 /** Ai_UpdateCombat @ 0x800BDFD4 (GAME.OVL) [confirmed]
  * Read and disassembled 800BEA6C..800BEE64: state machine ext+0x80 (jump table 8006CA14, 19 entries): 0 pursuit
  * (if distance 8011B408 < 25000, or 2*radius for capitals, Ai_ChooseEvasion), 6 break-off with random
  * perturbation, 0xC/0xD/0xE/0xF braking and avoidance, 0x10 behind the target (Ai_StartGetBehind), 0x11
  * approach, 0x12 roll (obj+0x7C/0x80); sub-timer ext+0x84, next state ext+0x86; fires with Ai_TryFireAtTarget.
  */
-#include "common.h"
 
 /* Ai_UpdateCombat (GAME.OVL 0x800BDFD4, 959 instructions).
  * - rotation matrix at +0x10C;

@@ -1,7 +1,7 @@
+#include "common.h"
 /** DualVessel_ShowStatBars @ 0x80082BEC (FRONTEND.OVL) [confirmed]
  * Read: stretches the 4 bars according to the ship's values (table 0x80093D1C, step 0x30) with delay param_4.
  */
-#include "common.h"
 
 extern s32 D_80093CD8[][4];
 extern s16 D_80093D1C[][24];

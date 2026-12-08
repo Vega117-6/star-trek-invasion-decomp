@@ -1,8 +1,8 @@
+#include "common.h"
 /** Tractor_Stop @ 0x800E0B2C (GAME.OVL) [confirmed]
  * Callback with +0x54=tractor structure: Snd_Stop(+0x14), closes object +0x10 with its +0x4c, zeroes +0x5c and
  * closes itself with +0x4c.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

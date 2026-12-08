@@ -1,7 +1,7 @@
+#include "common.h"
 /** ShieldBubble_Free @ 0x800DA320 (GAME.OVL) [confirmed]
  * Mem_Free(g8011e0e8), one-line body; only caller Fx_FreeAll 800d6860, mirror of Init.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

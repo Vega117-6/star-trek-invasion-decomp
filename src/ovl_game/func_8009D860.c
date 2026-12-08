@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_StartAutoThread @ 0x8009D860 (GAME.OVL) [confirmed]
  * param_1 = section 9 function entry (table 8011c2f4, step 0x1c), not an object: if u16 +0xa != 0xFFFF starts
  * 8011c2b0+off*2 with id = Mission_GetScriptEntryIndex. Script_Init calls it for entries with bit 0 of byte +0xc
  * set (automatic start, docs 3.4).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

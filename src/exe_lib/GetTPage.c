@@ -1,7 +1,7 @@
+#include "common.h"
 /** GetTPage @ 0x800105CC (SLUS_009.24) [confirmed]
  * PsyQ signature (ghidra_psx_ldr)
  */
-#include "common.h"
 
 extern int GetGraphType(void);
 #define getTPage(tp,abr,x,y) ((((tp)&0x3)<<7)|(((abr)&0x3)<<5)|(((y)&0x100)>>4)|(((x)&0x3ff)>>6)|(((y)&0x200)<<2))

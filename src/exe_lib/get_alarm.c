@@ -1,7 +1,7 @@
+#include "common.h"
 /** get_alarm @ 0x80013CD8 (SLUS_009.24) [confirmed]
  * PsyQ signature (ghidra_psx_ldr)
  */
-#include "common.h"
 
 extern volatile unsigned long *D_80014070, *D_80014074, *D_8001407C, *D_8001408C;
 extern volatile int D_800140A0, D_800140A4;

@@ -1,7 +1,7 @@
+#include "common.h"
 /** CheckCallback @ 0x80048674 (SLUS_009.24) [confirmed]
  * returns the flag 0x8005009A, set to 1 by the interrupt dispatcher
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

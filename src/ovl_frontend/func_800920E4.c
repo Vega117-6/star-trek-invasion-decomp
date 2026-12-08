@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_McrdWriteEvent @ 0x800920E4 (FRONTEND.OVL) [confirmed]
  * Read: state 10 lseek+write on file 0x800AFBD8, state 0x1E waits for a SW event; twin of Lib_McrdReadEvent for
  * writing.
  */
-#include "common.h"
 
 typedef struct { s32 fd; s32 off; s32 len; s32 buf; } McrdFile;
 typedef struct { s32 a; s32 result; } McrdState2;

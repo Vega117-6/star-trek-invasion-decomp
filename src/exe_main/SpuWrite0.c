@@ -1,7 +1,7 @@
+#include "common.h"
 /** SpuWrite0 @ 0x8004E690 (SLUS_009.24) [guessed]
  * Writes zeros in 0x400-byte blocks with WaitEvent; called from Snd_LoadBank with 0x80000
  */
-#include "common.h"
 
 extern u16 D_80056448;
 extern s32 D_8005644C;

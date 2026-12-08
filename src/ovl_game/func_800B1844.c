@@ -1,10 +1,10 @@
+#include "common.h"
 /** Projectile_SpawnTorpedo @ 0x800B1844 (GAME.OVL) [confirmed]
  * Proj_Alloc class 3 (homing missile, Proj_UpdateHoming) with index 0/1 of table 80116AEC passed by
  * Weapon_FirePhotonTorpedo and Weapon_FireQuantumTorpedo (and by Ship_FireHotspotSalvoAtPlayer 800C77CC);
  * colours +0x78..+0x80 tinted per race with Color_ScaleByIntensity on 80116B30; without a target it flies
  * straight, with a target it creates a Trail and guides via +0x88..+0x90.
  */
-#include "common.h"
 
 #define FIELD(p, t, o) (*(t *)((u8 *)(p) + (o)))
 

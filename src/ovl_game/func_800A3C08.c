@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_LightTransition @ 0x800A3C08 (GAME.OVL) [confirmed]
  * Cmd 90, 6 args: Gfx_StartLightTransition(light a0-1 (min 0), position of object a1, position of object a2, a3
  * colour, a4 colour, a5*30). 2 uses in MISS13A (light 1, SUN YELLOW/NAV_SUN_POINT).
  */
-#include "common.h"
 
 /* Script command: starts the light transition between two objects. */
 extern s32 Gfx_StartLightTransition(s32, void *, void *, s32, s32, s32);

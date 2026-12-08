@@ -1,10 +1,10 @@
+#include "common.h"
 /** Tractor_CreateShipLink @ 0x8008BCE4 (GAME.OVL) [confirmed]
  * Object type 0x69 with +0x48 update, +0x40 draw, +0x4c destroy; +0x54 source, +0x58 captured; saves callbacks
  * +0x48/+0x40 into +0x5c/+0x60 of the ship and replaces them with rest ones, flag +0xfc|=0x2001000, speed +0x2c;
  * distances/3000 if target is the player (width 0x398, 7 strips), otherwise /6000 (0xaf0, 8 strips); color
  * 0x600060 (0x53900 if hostile source 0x4000).
  */
-#include "common.h"
 
 typedef struct ShipModel {
     u8 pad0[0x28];

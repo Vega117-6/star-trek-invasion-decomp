@@ -1,9 +1,9 @@
+#include "common.h"
 /** Screen_ModelView_Handler @ 0x8007EF78 (FRONTEND.OVL) [hot]
  * Screen 10 (0x80097B7C). Fixed title CARDASSIAN FIGHTER from sprite 90. Loads 0x17 (VALK1A.TRK), rotates the
  * model every frame and frees it on exit. After opening via debug, observe the model drawing and the return to
  * Options with Triangle.
  */
-#include "common.h"
 
 void Model_ResetAll(void);
 void Vram_SetClutArea(s32, s32, s32);

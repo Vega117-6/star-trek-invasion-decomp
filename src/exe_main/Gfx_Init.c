@@ -1,10 +1,10 @@
+#include "common.h"
 /** Gfx_Init @ 0x800296CC (SLUS_009.24) [confirmed]
  * Gfx_Init(width, height, H): writes 0x8005C368/36C (resolution), 0x8005C36A/36E (centre = half), 0x8005C370
  * (H), clears the letterbox border 0x8005C48A and copies 0x8005BD50/52 into 0x8005C480/82; then InitGeom,
  * Gfx_InitDoubleBuffer, SetGeomOffset(centre), SetGeomScreen(H), Light_InitDefaults; called from main,
  * Frontend_Main, Gfx_SetResolution.
  */
-#include "common.h"
 
 void InitGeom(void);
 void Gfx_InitDoubleBuffer(void);

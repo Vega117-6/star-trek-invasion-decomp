@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_OrderStrafeTargetPassive @ 0x8007E648 (GAME.OVL) [confirmed]
  * Handler of type 22: +0x64 = 0x10 (no fire: Ai_UpdateStrafeTargetOrder skips it and at state 3 goes to 7 = end
  * of order), then like type 16: a pass without firing.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

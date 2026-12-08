@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_SetShipHidden @ 0x800A4C68 (GAME.OVL) [confirmed]
  * Callback for live ship: arg 0 = Ship_ForceVisible (restores drawing +0x44->+0x40, clears 0x400010 from +0xfc),
  * !=0 = Ship_ForceHidden (null drawing, flag 0x10, closes linked effects). Flag 0x10 excludes the ship from
  * targets in Mission_Pick*InRange.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

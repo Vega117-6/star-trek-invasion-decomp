@@ -1,8 +1,8 @@
+#include "common.h"
 /** Fx_CreateWarpGate @ 0x800F85C8 (GAME.OVL) [confirmed]
  * Creates an effect object (callbacks 0x800F8E14/0x800F9640/0x800F9794) and loads with Res_Load and Tim_Upload
  * GRAPHICS\WARPGATE.TIM (resource 302), with a vortex mesh built with rsin/rcos.
  */
-#include "common.h"
 
 typedef struct {
     s32 v[16];

@@ -1,7 +1,7 @@
+#include "common.h"
 /** Briefing_ResetSecretCodes @ 0x8008D668 (FRONTEND.OVL) [confirmed]
  * Read: resets 0x800AF628/0x800AF62C (indices of the two secret sequences); called from MissionSelect_Open.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

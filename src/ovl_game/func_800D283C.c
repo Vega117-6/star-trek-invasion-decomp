@@ -1,8 +1,8 @@
+#include "common.h"
 /** Borg_UpdateStateExitTubeMiddle @ 0x800D283C (GAME.OVL) [confirmed]
  * State 7 on tube 8011dd58: at node 0x1e Obj_SetNodeSpin(ship,0,0,0x400), at node 0x2d restores
  * +0x40=Obj_DrawModel, DAT_80056a9c=1, installs +0x48=Borg_UpdateCoreExplosions and ->6.
  */
-#include "common.h"
 
 extern u8 D_8011DD58[];
 extern s16 D_8011DDB2;

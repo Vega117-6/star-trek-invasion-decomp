@@ -1,8 +1,8 @@
+#include "common.h"
 /** Trail_Clear @ 0x800D7FC4 (GAME.OVL) [confirmed]
  * Zeroes +0 (reservation from Trail_AllocUnowned), +0x28 (flag) and +0x18 (length) of the trail, which
  * Trail_DrawAll then skips; only caller EnergyBarrier_Update (800dd260).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

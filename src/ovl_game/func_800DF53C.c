@@ -1,10 +1,10 @@
+#include "common.h"
 /** Player_UpdateTurretMode @ 0x800DF53C (GAME.OVL) [confirmed]
  * Mode 2 (Typhon turret, set by Mission_SpawnPlayerTurret with TRK 0x2A..0x30): aim angles 8011E11C/8011E120
  * with pad-driven acceleration (Math_ApproachClamped/Zero), primary fire Proj_FireGlowingShot from the model
  * hotspots 8011E14A and secondary Proj_FireHomingMissile (model 8011E14E/E150), sound
  * Snd_SetPitch/SetChannelVolume on channels 8011E1A0/E1A4, camera fixed on the ship's position.
  */
-#include "common.h"
 
 typedef struct {
     s16 m[3][3];

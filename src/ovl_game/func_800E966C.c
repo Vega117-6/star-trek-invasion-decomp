@@ -1,8 +1,8 @@
+#include "common.h"
 /** Beam_DrawChargeFlicker @ 0x800E966C (GAME.OVL) [guessed]
  * On odd frames appends two semi-transparent POLY_G4 after Beam_ProjectChargeQuad but with no callers and
  * parameters lost in the decompilation: dead code, name not verifiable.
  */
-#include "common.h"
 
 extern void Beam_ProjectChargeQuad(s32, s32, s32, s32, void *, s32 *, s32 *, s32 *);
 extern void Gfx_AddPrimByDepth(s32, void *);

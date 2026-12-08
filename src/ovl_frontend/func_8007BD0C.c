@@ -1,8 +1,8 @@
+#include "common.h"
 /** EnergyMenu_Close @ 0x8007BD0C (FRONTEND.OVL) [confirmed]
  * Read: scans list 0x80093960 setting bit 1 and exit translation, then widgets 0x85-0x87; called from
  * Screen_Energy_Handler.
  */
-#include "common.h"
 
 typedef struct UiData {
     u8 pad0[4];

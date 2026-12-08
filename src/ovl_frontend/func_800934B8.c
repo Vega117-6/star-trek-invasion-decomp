@@ -1,7 +1,7 @@
+#include "common.h"
 /** Lib_McrdClearEvents @ 0x800934B8 (FRONTEND.OVL) [confirmed]
  * libmcrd internal: TestEvent on the 8 events and clears flags 0x800AFC90-0x800AFCAC
  */
-#include "common.h"
 
 extern s32 TestEvent(s32);
 extern s32 D_800AFC70;

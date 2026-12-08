@@ -1,9 +1,9 @@
+#include "common.h"
 /** Gfx_SubmitFrame @ 0x8003D6B0 (SLUS_009.24) [confirmed]
  * Fills the current entry of the double buffer 0x800697B0 (stride 0x1C; ot at +8, env +0xC, param +0x10),
  * toggles 0x800697A4, sets bit 0 of 0x80069790 (waits if 0x8006978C==0) and returns VSync(1) minus the count
  * saved in +2.
  */
-#include "common.h"
 
 extern s32 VSync(s32);
 extern void EnterCriticalSection(void);

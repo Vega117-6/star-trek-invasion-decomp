@@ -1,8 +1,8 @@
+#include "common.h"
 /** Weapon_PatchDefinitions @ 0x80097760 (GAME.OVL) [confirmed]
  * Read: writes 3 into weapon table 8011C308+0x118 and 2000 into +0x108, i.e. entry 5 (base 0x104) fields +0x14
  * (duration 3 s) and +0x04 (speed 2000); consistent with docs/ships.md 3.1; called by Game_Main.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

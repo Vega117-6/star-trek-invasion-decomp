@@ -1,9 +1,9 @@
+#include "common.h"
 /** Borg_UpdateLevel @ 0x800D2960 (GAME.OVL) [confirmed]
  * From Game_Main if DAT_80058de4!=0: saves the previous state (+0x67c), switch on 80117144+0x678 (1..8,
  * 9=stopped) to 800d20c4/2030/2368/24b4/252c/25bc/283c/28e8, then projectile collisions, player ship and
  * BorgTube_UpdateActiveElements for tubes 8011de08 and 8011dd58.
  */
-#include "common.h"
 
 extern s16 D_80058DE4;
 extern u8 *D_80117144;

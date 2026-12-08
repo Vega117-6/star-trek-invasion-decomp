@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ship_ApplyImpactSpin @ 0x800BA03C (GAME.OVL) [confirmed]
  * Only if ship+0xd<=0 and +0x100&0x200008==0: thrust on +0x2c/+0x30/+0x34 = dir*((dot-3000)*0x50>>12 >>
  * (scale+3)), rotation matrix +0xe0..+0xf0 from OuterProduct12 and spin +0xf4 = (0x448-..)*0x32/0x448<<8; called
  * from damage, collisions and Tractor_UpdateHeldObject.
  */
-#include "common.h"
 
 typedef struct {
     u8 pad0[0xD]; s8 scale; u8 pad0E[6];

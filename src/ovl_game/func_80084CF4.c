@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_SpawnObjectAt @ 0x80084CF4 (GAME.OVL) [confirmed]
  * a0=type name, a1=pointer to 3 ints (x,y,z): creates the record with Mission_SpawnObjectByTypeName and writes
  * the position to record +8/+0xc/+0x10 and to the entity +0x14.. and +0x20.. (current and previous). Callers:
  * Boss_LaunchParasites('Parasite'), Ship_LaunchFighterFromBay('KJ FIGHTER 2').
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

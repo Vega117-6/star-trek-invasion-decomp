@@ -1,8 +1,8 @@
+#include "common.h"
 /** Beam_Kill @ 0x800E5900 (GAME.OVL) [confirmed]
  * If +0 != 0 calls WeaponType_OnProjectileFree(+0xC), Snd_Stop if +0xD8 != 0, zeroes +0 and queues the node in
  * 8011E470[8011E510++] (deferred removal by Beam_FlushDeadList); 15 callers (Borg, Carrier, Boss, Beam_Update*).
  */
-#include "common.h"
 
 typedef struct Beam {
     s32 active;

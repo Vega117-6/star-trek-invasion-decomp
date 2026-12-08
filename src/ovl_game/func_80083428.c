@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_ChooseNextOrbitPoint @ 0x80083428 (GAME.OVL) [confirmed]
  * Of the two adjacent angles (indices +-1 mod 4, signs from table 80115F18) at 4*radius, returns the one that is
  * NOT nearest the ship (continues the circuit). Called by Ai_UpdateAttack state 4.
  */
-#include "common.h"
 
 typedef struct { s32 vx, vy, vz, pad; } VECTOR;
 typedef struct Ship { u8 pad[0xF8]; s32 radius; } Ship;

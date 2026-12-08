@@ -1,9 +1,9 @@
+#include "common.h"
 /** Hud_GetWeaponIconColor @ 0x800F1F20 (GAME.OVL) [confirmed]
  * If state 80058DC4[weapon]==2 returns the pulsing green 0x20C020 (Hud_GetPulseColor), otherwise the triplet for
  * primary (0x96,0x5F,0xB4), secondary (0x50,0x50,0xA6) or for flag param_4!=0 (0x2E,0x8A,0x87); only caller
  * Hud_DrawWeapons.
  */
-#include "common.h"
 
 extern s16 *D_80058DC4;
 extern s32 Hud_GetPulseColor(s32 color);

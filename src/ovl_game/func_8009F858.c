@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_Cmd_WaitTime @ 0x8009F858 (GAME.OVL) [confirmed]
  * Native command 3 (1 arg): thread+0xc = mission time 0x80116148 + arg and returns 0 (suspends).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

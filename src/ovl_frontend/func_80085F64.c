@@ -1,8 +1,8 @@
+#include "common.h"
 /** Screen_CampaignMenu_Handler @ 0x80085F64 (FRONTEND.OVL) [confirmed]
  * Handler of screen 26 (descriptor 0x800976F8): like the main menu but with entries 0x1F1 (-> 1), 1 (-> 13), 2
  * (-> 2), 0x1F2 (-> 29, abandon).
  */
-#include "common.h"
 
 typedef struct Widget {
     u8 pad0[4];

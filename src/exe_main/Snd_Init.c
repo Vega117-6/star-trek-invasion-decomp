@@ -1,9 +1,9 @@
+#include "common.h"
 /** Snd_Init @ 0x8003E008 (SLUS_009.24) [confirmed]
  * Re-read in full: Pool_Init, SpuInit, effects volume 0x800697E8=0x3FFF and 0x800697EA=0x5000, free list of 24
  * descriptors of 0x10 bytes at 0x80069800, SPU: key off all voices, MAIN_VOL 0x3FFF, CD_VOL 0x5000, EXT_VOL 0,
  * SPUCNT |= 1 (CD audio on), SpuSetTransferCallback(Snd_OnTransferDone). Only caller: main.
  */
-#include "common.h"
 
 typedef struct Voice { u8 id; u8 pad; s16 flag; s32 f4; struct Voice *prev; struct Voice *next; } Voice;
 extern void Pool_Init(void); extern void SpuInit(void); extern void EnterCriticalSection(void); extern void ExitCriticalSection(void);

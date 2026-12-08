@@ -1,8 +1,8 @@
+#include "common.h"
 /** Frontend_BuildSphereTables @ 0x8008E08C (FRONTEND.OVL) [confirmed]
  * Partly read: 15x15 table of sphere points with rsin/rcos in 0x80069040 and 37 colors/primitive codes in
  * 0x80066F18; called from Frontend_InitMathTables.
  */
-#include "common.h"
 
 typedef struct SpherePoint {
     s16 x;

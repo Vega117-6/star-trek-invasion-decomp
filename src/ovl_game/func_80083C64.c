@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_RaiseChasedEvent @ 0x80083C64 (GAME.OVL) [confirmed]
  * Sole caller Ai_UpdateCombat (within 100000 of the target): raises event 0x20 'I'm Being Chased'
  * (docs/missions.md 3.3) with the AI ship and target object records, via Script_RaiseEvent and
  * Script_DispatchEvent (propagates to group/composites). There is no collision.
  */
-#include "common.h"
 
 typedef struct ScriptOwner {
     u8 pad0[0x50];

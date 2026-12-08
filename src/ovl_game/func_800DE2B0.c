@@ -1,10 +1,10 @@
+#include "common.h"
 /** Gate_SetCurrent @ 0x800DE2B0 (GAME.OVL) [confirmed]
  * Zeroes ext+8..+0x12 and ext+0x18..+0x22 and the counter +0x58 of the previous gate (8011E0EC), then installs
  * the new one: update +0x48 = 800DDE74, flag +0x100 |= 0x4000000, ext+8..+0x12 = 1, ext+0x18..+0x22 =
  * 4000,3000,2000,1000,0,0, ext+0 = -500, and saves the player's initial side in 8011DE68/8011E100 (second object
  * in 8011DE70/74); callers script commands 98 and 99.
  */
-#include "common.h"
 
 typedef struct { s32 dist; s32 pad4; s16 lit[8]; s16 delay[6]; } GateData;
 typedef struct { GateData *data; u8 pad4[0x44]; void (*update)(void); u8 pad4c[0xC]; s32 f58; u8 pad5c[0xA4]; s32 flags; } Gate;

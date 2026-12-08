@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_SpawnSparks @ 0x8010BAAC (GAME.OVL) [confirmed]
  * Param (obj, N). Callers: Fx_SpawnShipExplosion and Player_Update. N halved (min 1) if 0x8011E104/0x8011E0E0 !=
  * 0. For each spark: d = normalize((obj pos - player pos 0x80115ED4)>>4) (with DAT_80058DCA == 2 and N even uses
@@ -5,7 +6,6 @@
  * the line of sight, then Fx_SpawnSpark(obj,r). The reason for the cross product (sparks on the screen plane) is
  * a hypothesis.
  */
-#include "common.h"
 
 void Fx_SpawnSpark(void *, s32 *);
 void Math_NormalizeVector(s32 *, s32 *);

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Op_RandomJump @ 0x8009EC58 (GAME.OVL) [confirmed]
  * Opcode 81 (entry 0x80116294). Operands: u8 n, u16 default, n x {u16 offset, u8 threshold, pad}; jumps to the
  * first branch with rand()%100 < threshold (CUMULATIVE thresholds: 60/80/100), otherwise default. 67 uses in 15
  * DSMs. Renamed only for the Script_Op_ convention.
  */
-#include "common.h"
 
 s32 rand();
 

@@ -1,7 +1,7 @@
+#include "common.h"
 /** DifficultyMenu_InitPanelWidget2 @ 0x8007EE38 (FRONTEND.OVL) [confirmed]
  * Read: Tween_InitGrow(10,0x14), Widget_SetAnchor(1,1), WidgetAnim_Size; second panel (widget 144).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

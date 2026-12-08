@@ -1,7 +1,7 @@
+#include "common.h"
 /** Mission_MapHandleType @ 0x80096154 (GAME.OVL) [confirmed]
  * Translates the type code (0, 1, 0x16 -> 2); for unknown values prints 'oh dear dear' and returns 0xffff.
  */
-#include "common.h"
 
 extern void Debug_Print(char *message);
 extern char D_8006C630[];

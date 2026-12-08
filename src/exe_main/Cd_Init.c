@@ -1,7 +1,8 @@
-/** CD_init @ 0x80045B68 (SLUS_009.24) [confirmed]
- * strings 'CD_init:' and 'addr=%08x'
- */
 #include "common.h"
+/** Cd_Init @ 0x80040358 (SLUS_009.24) [confirmed]
+ * Read: Pool_Init, clears the table of 5 drivers and the flags 0x80056C3x..7x, then
+ * CdInit/CdSyncCallback/CdReadyCallback/CdDataCallback(0)/VSyncCallback. Only caller: main.
+ */
 
 void *Pool_Init(void);
 void CdInit(s32);

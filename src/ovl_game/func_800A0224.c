@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_IsNone @ 0x800A0224 (GAME.OVL) [confirmed]
  * Returns param_1 == -1.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

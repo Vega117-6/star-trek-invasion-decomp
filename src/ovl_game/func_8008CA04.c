@@ -1,8 +1,8 @@
+#include "common.h"
 /** Tractor_DrawShipLink @ 0x8008CA04 (GAME.OVL) [confirmed]
  * +0x40 callback: start point on the source (Ship_TransformHullPoint if +0xfc&0x100), end point interpolated by
  * +0xd0/+0xd2 toward +0x88..0x90, then Tractor_DrawBeamStrip with tint if +0xbc.
  */
-#include "common.h"
 
 typedef struct ShipDef {
     u8 pad0[0xBA];

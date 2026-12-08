@@ -1,7 +1,7 @@
+#include "common.h"
 /** Fx_InitSpaceDebris @ 0x80090278 (GAME.OVL) [confirmed]
  * Verified: clears 0x8011B7E0 (field pointer) and 0x8011B7E4 (count); called by Game_Main at init.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_InitGameAudio @ 0x800CB3A4 (GAME.OVL) [confirmed]
  * Read in part: zeroes the loop handles (0x80058D60 etc.) and variables 0x80115F88..90, then
  * Snd_ResetWarbleLoop, Borg_ClearBeamSound and Snd_ClearDelayedQueue; called by Game_Main.
  */
-#include "common.h"
 
 extern void Snd_ResetWarbleLoop(void);
 extern void Borg_ClearBeamSound(s32 a, void *b, s32 c);

@@ -1,7 +1,7 @@
+#include "common.h"
 /** Math_InitSinTable @ 0x800190AC (SLUS_009.24) [confirmed]
  * fills 0x1000 shorts at 0x80056C98 with rsin(i) for i=0..0xFFF; called only from main.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

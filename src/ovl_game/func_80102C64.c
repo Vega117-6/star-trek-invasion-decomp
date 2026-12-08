@@ -1,9 +1,9 @@
+#include "common.h"
 /** Borg_GetShipTypeByFlag @ 0x80102C64 (GAME.OVL) [confirmed]
  * From the element type *param_1 (0x40 drone +0x5e4, 0x80/0x100/0x200 sphere +0x5f0, 0x800 tutu +0x5fc; assigned
  * in Borg_InitLevel via the names bgdrne/bgsphr/bgtutu) reads the ship and returns the entry of 0x44 bytes of
  * table 8011c2fc indexed by ship+0x1a (0 if absent); caller BorgTube_InitElementTransform.
  */
-#include "common.h"
 
 extern u8 *D_80117144;
 extern u8 *D_8011C2FC;

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Frontend_LoadFontAndVerify @ 0x8008E3B0 (FRONTEND.OVL) [confirmed]
  * Partly read: Mem_Alloc(0x2840), Res_Load(3), sums 0x2EE words; if not 0xE007179A sets 0x80056AA4=1 (resource
  * tampered: the existing note says MissionSelect_Open limits unlocks and Cheat_CheckCodeInput does not activate
  * cheats) and clears the buffer; then LoadImage of the CLUT (0x2C0,0x1FF) and of the font image.
  */
-#include "common.h"
 
 typedef struct Rect {
     s16 x, y, w, h;

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Pad_SetRepeatA @ 0x80070010 (GAME.OVL) [confirmed]
  * Read: writes +0x20/+0x22 (repeat delays), clears counter +0x12 and bits +0x18/+0x1C; used by
  * Hud_DrawWeaponSelectList and Player_UpdateWeapons.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

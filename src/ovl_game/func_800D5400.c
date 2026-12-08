@@ -1,8 +1,8 @@
+#include "common.h"
 /** Borg_AnimateInteriorLights @ 0x800D5400 (GAME.OVL) [confirmed]
  * Each call increments the angles 80118790/80118792 (steps 80118794/80118798, &0xfff), rotates (0,0,1000) with
  * Math_EulerToMatrix and sets lights 0 and 1 (Light_SetDirection) with colors (0x28,0x3c,0) and (0x3c,0x28,0).
  */
-#include "common.h"
 
 extern u16 D_80118790[2];
 extern s32 D_80118794;

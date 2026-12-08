@@ -1,7 +1,7 @@
+#include "common.h"
 /** Lib_PadStopCom @ 0x8004B4C8 (SLUS_009.24) [confirmed]
  * Read: ChangeClearRCnt(3,1) and SysDeqIntRP(2,...); only caller PadStopCom.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

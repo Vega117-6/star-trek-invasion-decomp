@@ -1,8 +1,8 @@
+#include "common.h"
 /** Beam_RestartSounds @ 0x800E5990 (GAME.OVL) [confirmed]
  * For each active node with owner +0x14 and sound +0xD8 != 0 calls Snd_PlayAtPosition(node+0x70, +0xDC) again
  * and saves the handle in +0xD8; only caller Snd_RestartAllLoops.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Model_TagPolysByHeight @ 0x80039690 (SLUS_009.24) [confirmed]
  * Verified: writes into halfword 0 of each primitive (lists +0x10, +0x14, +0xC) a band 0..3 from the vertex Y
  * against -77% and +80% of the slot+0x28 radius; part 9 -> 4, part 17 -> 5; then mesh+0x2C/+0x38=0x238C and
  * +0x3C/+0x40=0x64C000. Called from Shield_ActivateDome and Shield_ActivateDomeScaled.
  */
-#include "common.h"
 
 typedef struct PolyA { s16 tag; s16 pad; u16 idx; u8 pad2[0x16]; } PolyA; /* 0x1C */
 typedef struct PolyB { s16 tag; s16 pad; u16 idx; u8 pad2[0x1E]; } PolyB; /* 0x24 */

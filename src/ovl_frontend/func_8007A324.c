@@ -1,7 +1,7 @@
+#include "common.h"
 /** Gfx_ClearAllVram @ 0x8007A324 (FRONTEND.OVL) [confirmed]
  * Mem_Alloc(0x40000) zeroed and loaded (0x80029F74) into the four 512x256 VRAM quadrants, then restores DISPENV
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

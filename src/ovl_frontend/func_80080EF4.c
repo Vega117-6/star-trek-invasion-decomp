@@ -1,7 +1,7 @@
+#include "common.h"
 /** DualAiMenu_InitPanelWidget @ 0x80080EF4 (FRONTEND.OVL) [confirmed]
  * Read: Tween_InitGrow(10,0), Widget_SetAnchor(0,0), WidgetAnim_Size; panel (widget 261).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

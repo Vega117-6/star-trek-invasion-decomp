@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_StepThread @ 0x8009D758 (GAME.OVL) [confirmed]
  * If +0xc !=0 waits until 80116148 (mission time) reaches it; if +0x94 >0 decrements it and at 0 with
  * +0x8c!=0xFF re-runs Script_FireTimer(Script_FindTimer(id),1); otherwise Script_Execute: return 0 = suspended
  * (saves stack/constants), !=0 = finished (pc=0, counter--).
  */
-#include "common.h"
 
 void *Script_FindTimer(s32);
 void Script_FireTimer(void *, s32);

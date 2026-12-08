@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_DrawWanderAndPulse @ 0x800AC9EC (GAME.OVL) [confirmed]
  * Draw of order 54: if obj+0x60 == 3 (rest) and frame DAT_800569BC&3 != 0 sets DAT_80056964 = 0xFFFFFF (white)
  * and Obj_DrawModel; then resets it to 0.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

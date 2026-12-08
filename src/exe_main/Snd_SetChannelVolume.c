@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_SetChannelVolume @ 0x8003EA0C (SLUS_009.24) [confirmed]
  * Read: Pool_FromHandle, driver 0x8004FA68[type](sound, channel) and writes the channel volume (cap 0x80) to
  * channel+1, flag 0x20.
  */
-#include "common.h"
 
 typedef struct Channel {
     s32 pad0[3];

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_DrawScaledClone @ 0x800ADBC8 (GAME.OVL) [confirmed]
  * Clone draw: Obj_CopyTransform from the original ship, copies the 6 colour levels ext+0x08.., flag 0x4000000
  * and the ext pointer, advances the scale obj+0x54 by obj+0x58 and draws with Math_ScaleMatrixRot +
  * Obj_DrawModel; closes if the original ship dies.
  */
-#include "common.h"
 
 extern void Obj_CopyTransform(void *, void *);
 extern void Math_ScaleMatrixRot(void *, void *, s32);

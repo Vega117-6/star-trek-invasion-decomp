@@ -1,7 +1,7 @@
+#include "common.h"
 /** Vec3_Add @ 0x80085B44 (GAME.OVL) [confirmed]
  * param_1 = param_2 + param_3 on the three int components
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

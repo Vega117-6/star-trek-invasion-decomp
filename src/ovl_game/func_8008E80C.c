@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_StartDriftCurrent @ 0x8008E80C (GAME.OVL) [confirmed]
  * From Script_Cmd_SetDriftCurrent (cmd 46) with (object position, direction = Z axis of arg0's orientation, set
  * arg1, strength arg2): creates 80058ce0 once, saves set +0x54, strength +0x58, thrust +0xAC = dir*strength>>12
  * and target point +0x14 = pos + dir*100000>>6. Strength 0 = off.
  */
-#include "common.h"
 
 typedef struct DriftObj {
     u8 pad0[0x14];

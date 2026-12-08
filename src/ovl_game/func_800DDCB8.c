@@ -1,9 +1,9 @@
+#include "common.h"
 /** Obj_SpinSubMeshes @ 0x800DDCB8 (GAME.OVL) [confirmed]
  * r=(obj+0x54 + obj+0x58)&0xFFF saved in +0x54, for 5 entries of table 80118860 (indices into the obj+0x144
  * parts array, stride 0x10) sets flag 0x10, identity and RotMatrixZ(r) with r alternating r / 0x1000-r (opposite
  * directions); only direct caller Obj_ResetSpinSubMeshes.
  */
-#include "common.h"
 
 void Math_SetIdentityMatrix(void *);
 void RotMatrixZ(s32, void *);

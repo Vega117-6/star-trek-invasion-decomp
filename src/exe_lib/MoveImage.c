@@ -1,7 +1,7 @@
+#include "common.h"
 /** MoveImage @ 0x80011704 (SLUS_009.24) [confirmed]
  * PsyQ signature (ghidra_psx_ldr)
  */
-#include "common.h"
 
 typedef struct { short x, y, w, h; } RECT_;
 typedef struct { char pad[8]; int (*f8)(); char pad2[0xC]; int f18; } GPUFN_;

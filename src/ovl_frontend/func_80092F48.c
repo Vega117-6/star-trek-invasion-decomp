@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_McrdPollCallback @ 0x80092F48 (FRONTEND.OVL) [confirmed]
  * Read: if the queue is not empty calls Lib_McrdPollEvent and at the end saves state/result in 0x800AFC10/14 and
  * calls the user callback 0x800AFC08; installed by MemCardStart.
  */
-#include "common.h"
 
 typedef struct { s32 a; s32 b; s32 busy; s32 pad[13]; void (*cb)(s32, s32); } McrdState;
 typedef struct { s32 a; s32 b; } McrdResult;

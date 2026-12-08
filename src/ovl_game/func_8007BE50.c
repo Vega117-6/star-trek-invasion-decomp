@@ -1,9 +1,9 @@
+#include "common.h"
 /** Weapon_SetupLoadout @ 0x8007BE50 (GAME.OVL) [confirmed]
  * Read: weapon mask = ship type 8011C2FC+class*0x44 +0x24 (0xFFFFFFFF for AI loadout 2; OR with 8005BD84[p] in
  * missions 0xD9..0xF6), then ClearSlots, BuildPrimaryList, BuildSecondaryList, ApplyFireRates, sets
  * 8005BF04/08/0C and hardpoint position 8005BF10.
  */
-#include "common.h"
 
 typedef struct ShipInfo {
     u8 pad00[0x1A];

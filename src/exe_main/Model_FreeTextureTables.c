@@ -1,8 +1,8 @@
+#include "common.h"
 /** Model_FreeTextureTables @ 0x8002E350 (SLUS_009.24) [confirmed]
  * If the pointers 0x800569E0 and 0x800569E4 are non-null, frees them with Mem_Free and zeroes them. Called from
  * Model_FreeAll and Game_Main.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

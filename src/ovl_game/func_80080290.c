@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_PlanPathBraking @ 0x80080290 (GAME.OVL) [confirmed]
  * Scans path samples from obj+0x54+0x12 to 0x1D: if the dot product of two consecutive segments is < 0xEE3
  * (tight curve) sets path+5 and reduces speed in proportion to the angle (minimum half of obj+0x54+0xC) and
  * calls Ai_ComputeBrakeIndex. Callers Ai_FollowPath, Ai_StartPathFlight, Ai_OrderFollowPath.
  */
-#include "common.h"
 
 int abs(int);
 typedef struct PathData { u8 pad[0x7C]; s32 path; } PathData;

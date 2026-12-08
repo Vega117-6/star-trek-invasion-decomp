@@ -1,7 +1,7 @@
+#include "common.h"
 /** Game_EmptyInitHook @ 0x80085D28 (GAME.OVL) [confirmed]
  * Empty body, called only by Game_Main in the init phase (jal to 8006d4fc).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

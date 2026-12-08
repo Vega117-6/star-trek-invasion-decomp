@@ -1,7 +1,7 @@
+#include "common.h"
 /** CdIntToPos @ 0x8004489C (SLUS_009.24) [confirmed]
  * LBA+150 into minutes/seconds/sectors (75 sectors, 60 seconds) BCD
  */
-#include "common.h"
 
 typedef struct { u8 minute; u8 second; u8 sector; u8 track; } CdlLOC;
 #define ENCODE_BCD(n) ((((n) / 10) << 4) + ((n) % 10))

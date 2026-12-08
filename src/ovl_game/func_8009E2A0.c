@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_Op_SpawnSharedThread @ 0x8009E2A0 (GAME.OVL) [guessed]
  * Opcode 78 (spawn2) starts a thread of a function2 (shared library, section 12); 0 uses in the files.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

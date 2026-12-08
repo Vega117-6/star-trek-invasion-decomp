@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_Cmd_SetPaused @ 0x800A1BB0 (GAME.OVL) [confirmed]
  * Native command 22 (1 arg): Game_SetPaused or Game_ClearPaused.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

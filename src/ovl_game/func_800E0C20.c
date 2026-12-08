@@ -1,9 +1,9 @@
+#include "common.h"
 /** Tractor_GetEmitterPos @ 0x800E0C20 (GAME.OVL) [confirmed]
  * Called from Tractor_UpdateBeamEnd: in inside view (80058c98+0x98==0) the camera matrix +0x58 onto 8011887c,
  * otherwise the matrix param_2+0x1c on structure offset +8; then adds the ship position (camera +8 or object
  * +0x14).
  */
-#include "common.h"
 
 typedef struct Vec3 { s32 x, y, z; } Vec3;
 typedef struct Info {

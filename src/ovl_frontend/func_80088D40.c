@@ -1,8 +1,8 @@
+#include "common.h"
 /** MemCard_CreateSaveFile @ 0x80088D40 (FRONTEND.OVL) [confirmed]
  * MemCardCreateFile and MemCardOpen of file 0x800AB318, then writes in 0x80-byte blocks (MemCardWriteData)
  * header, icon and data up to 0x40 blocks; returns 1 on success
  */
-#include "common.h"
 
 extern char D_800AB318[], D_800AB338[], D_800AB3B8[], D_800AB438[], D_800AB4B8[], D_800AB818[], D_800AB898[];
 extern s32 D_800ABF18, D_800ABF34;

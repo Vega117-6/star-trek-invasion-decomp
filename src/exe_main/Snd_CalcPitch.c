@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_CalcPitch @ 0x8003ECF4 (SLUS_009.24) [confirmed]
  * Read: note = base-root + (param>>7) + 0x3C; frequency from table 0x8004F984 with interpolation on the low 7
  * bits. Only caller: Snd_SetPitch.
  */
-#include "common.h"
 
 extern u16 D_8004F984[];
 extern u16 D_8004F986[];

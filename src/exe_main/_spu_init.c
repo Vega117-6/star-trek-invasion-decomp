@@ -1,7 +1,7 @@
+#include "common.h"
 /** _spu_init @ 0x8004D8E0 (SLUS_009.24) [confirmed]
  * strings 'SPU:T/O [%s]' and 'wait (reset)': SPU reset
  */
-#include "common.h"
 
 typedef struct {
     volatile u16 vol_l;

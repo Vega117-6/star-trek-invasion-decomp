@@ -1,8 +1,8 @@
+#include "common.h"
 /** Frontend_BuildDirectionTables @ 0x8008DED8 (FRONTEND.OVL) [confirmed]
  * Partly read: for a 32x32 grid computes normalized vectors in 4.12 with Math_Sqrt ((x<<12)/distance), rotated
  * by 45 degrees (constant 0xB5/256), into tables 0x80067040 and 0x80068040; called from Frontend_InitMathTables.
  */
-#include "common.h"
 
 typedef struct Pair {
     s16 a;

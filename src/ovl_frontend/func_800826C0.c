@@ -1,8 +1,8 @@
+#include "common.h"
 /** DualVessel_DrawModels @ 0x800826C0 (FRONTEND.OVL) [confirmed]
  * Draws the 3D models of the two chosen ships (0x8001B99C with rotated matrix) and the Vessel Selected text
  * (0x8003237C) once the player has confirmed
  */
-#include "common.h"
 
 extern s32 D_8005B538;
 extern s32 D_80098528;

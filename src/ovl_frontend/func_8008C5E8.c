@@ -1,7 +1,7 @@
+#include "common.h"
 /** Vram_RestoreTexturePage @ 0x8008C5E8 (FRONTEND.OVL) [confirmed]
  * LoadImage of a 64x256 page from a buffer and DrawSync
  */
-#include "common.h"
 
 typedef struct { s16 x, y, w, h; } VramRect;
 

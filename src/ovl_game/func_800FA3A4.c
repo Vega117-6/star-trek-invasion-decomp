@@ -1,9 +1,9 @@
+#include "common.h"
 /** Weapon_FireChargedEnhancedPolaron @ 0x800FA3A4 (GAME.OVL) [confirmed]
  * Read: player only: WeaponCharge_Stop, MuzzleFlash, screen flash 0x60, Ship_CollectInRange with table radius
  * +0x26 and Ship_ApplyDamage(+0x1E shields,+0x1C hull) to all ships except itself,
  * Cam_StartDecayingShake(10,30), sound 0x93.
  */
-#include "common.h"
 
 typedef struct Cam { u8 pad0[4]; void *target; u8 pad8[0x98 - 8]; s16 mode; } Cam;
 typedef struct Ship {

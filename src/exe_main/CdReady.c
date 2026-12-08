@@ -1,7 +1,7 @@
+#include "common.h"
 /** CdReady @ 0x800443F4 (SLUS_009.24) [confirmed]
  * wrapper of CD_ready (string 'CD_ready')
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

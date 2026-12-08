@@ -1,8 +1,8 @@
+#include "common.h"
 /** DualRounds_Close @ 0x8007FA4C (FRONTEND.OVL) [guessed]
  * RENAMED (see DualRounds_InitCursor): exit animation of the 4 entries (list 0x80093C74) and widgets
  * 0x117/0x118.
  */
-#include "common.h"
 
 typedef struct DualSub {
     s32 unk0;

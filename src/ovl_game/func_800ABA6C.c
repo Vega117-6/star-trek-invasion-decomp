@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_OrderStartShipArcs @ 0x800ABA6C (GAME.OVL) [confirmed]
  * Order 43: if ext+0x164 is empty it allocates it (0x164 bytes) and calls Fx_InitShipArcs(ship, arg1, arg3,
  * arg2*30, 8, block); then Ai_FinishOrder. Electric arcs on the ship.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

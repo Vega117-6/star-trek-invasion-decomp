@@ -1,9 +1,9 @@
+#include "common.h"
 /** Fx_SpawnHitDebris @ 0x8010E844 (GAME.OVL) [confirmed]
  * Param (ship, impact pos*). Sole caller Fx_TrySpawnHitDebris. Generates Rand(0,1) pieces (Fx_SpawnDebrisPiece
  * with scale -3, direction toward player 0x80115ED4 normalized + noise +-3000, halved) and 1 spark
  * (Fx_SpawnSpark, then position = impact, scale +0xFE = 0, velocity halved).
  */
-#include "common.h"
 
 typedef struct Ship { u8 pad[0x14]; s32 x; s32 y; s32 z; } Ship;
 typedef struct Spark {

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_IntRP1Remove @ 0x80043C1C (SLUS_009.24) [confirmed]
  * Read: SysDeqIntRP(1,0x80069A90) between Enter/ExitCriticalSection; inverse of Lib_IntRP1Install, called by
  * StopPAD.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

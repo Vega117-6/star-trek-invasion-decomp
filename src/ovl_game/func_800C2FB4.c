@@ -1,8 +1,8 @@
+#include "common.h"
 /** PauseMenu_DrawObjectives @ 0x800C2FB4 (GAME.OVL) [confirmed]
  * Called by Game_PauseMenu; draws 'MISSION OBJECTIVES' and DAT_80058e10 lines of text from g8011d938 (step
  * 0x30).
  */
-#include "common.h"
 
 extern void Text_SetColor(s32);
 extern void Text_DrawCentered(s32, s32);

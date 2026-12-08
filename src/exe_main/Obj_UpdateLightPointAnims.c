@@ -1,9 +1,9 @@
+#include "common.h"
 /** Obj_UpdateLightPointAnims @ 0x8001A54C (SLUS_009.24) [confirmed]
  * same flag 1/2/8 state machine as Obj_UpdateTextureAnims, on the array obj+0x150 (short value +4 between 0 and
  * 0x700, no rewrite); Obj_DrawLightPoints reads that value (>>8) as the light point intensity; the model count
  * is 0x8005C9F2.
  */
-#include "common.h"
 
 typedef struct LightAnim {
     s32 flags;

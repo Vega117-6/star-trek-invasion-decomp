@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_ResolveReferences @ 0x80096070 (GAME.OVL) [confirmed]
  * Called by Mission_LoadData after Mission_FixupPointers and Script_AllocStateTables, before Script_Init:
  * Mission_ResolveScriptEntries, Mission_BuildGroupMemberLists, Mission_ResolveNodes (order verified in the
  * decompilation).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

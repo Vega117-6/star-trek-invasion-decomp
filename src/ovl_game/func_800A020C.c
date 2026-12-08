@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_NopPostCommandHook @ 0x800A020C (GAME.OVL) [confirmed]
  * Empty body. Called after every native command (Script_OpCallNative jal 8009de48), after every order
  * (Script_Op_IssueOrder 8009df40) and at the end of Script_Init (8009f028): not an init hook. The Ghidra comment
  * 'SsUtVibrate' is a false match.
  */
-#include "common.h"
 
 /* identical to func_80023524 (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

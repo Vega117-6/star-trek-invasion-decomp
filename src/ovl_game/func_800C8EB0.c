@@ -1,9 +1,9 @@
+#include "common.h"
 /** Versus_DrawRoundState @ 0x800C8EB0 (GAME.OVL) [confirmed]
  * Draw callback of Versus_Init. In viewport 0 increments the elapsed timers of state 1. The table at 0x8006CC48
  * sends states 0, 1, 2, 3 to intro, timer and score, preparation and score only. States 4, 5 and out-of-range
  * values exit.
  */
-#include "common.h"
 
 extern s16 D_80058DCC;
 extern s16 D_8011DAF0;

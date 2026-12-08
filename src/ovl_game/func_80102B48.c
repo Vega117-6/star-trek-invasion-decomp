@@ -1,9 +1,9 @@
+#include "common.h"
 /** BorgTube_TryFireAtPlayer @ 0x80102B48 (GAME.OVL) [confirmed]
  * Renamed: callers only BorgTube_UpdateSphere/Drone/Spinner; with probability tied to the value +0x58->+0x68->+8
  * (rand % (0x200 - v << param_4) < 0x100) and, if BorgTube_AnyListedNodeFlagged/Borg_RaycastNearestHit do not
  * obstruct, Turret_FireLeadShotAtPlayer (radius 150000).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

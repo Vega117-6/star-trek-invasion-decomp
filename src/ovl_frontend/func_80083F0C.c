@@ -1,9 +1,9 @@
+#include "common.h"
 /** Debrief_DrawRevealSprites @ 0x80083F0C (FRONTEND.OVL) [hot]
  * Callback obj+0x48 of the failure debriefing. After an 8-byte header, the obj+0x9C block holds 11 entries of 16
  * bytes. Each adds a POLY_FT4 with a Borg sprite 0x8B–0x8F from VRAM/FE.TOP. Mode 0: vertical growth. Modes 1
  * and 2: growing width from the left or right, with UVs inverted in mode 2.
  */
-#include "common.h"
 
 typedef struct Reveal { s32 delay; s32 count; s16 posX; s16 posY; s16 duration; u8 mode; u8 sprite; } Reveal;
 typedef struct RevealState { s32 pad00; s32 timer; Reveal items[11]; } RevealState;

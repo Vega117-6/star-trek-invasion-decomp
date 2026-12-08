@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Op_IssueOrder @ 0x8009DE78 (GAME.OVL) [confirmed]
  * Opcode 79: reads the order index, pops the arguments according to the order table 0x801166bc (pointer
  * 0x8011c2cc) and calls Script_QueueOrderOnTarget(pc, arguments, type, argc).
  */
-#include "common.h"
 
 typedef struct { u32 fn; u8 argc; u8 pad5[3]; } NativeEntry;
 typedef struct { u8 pad[0x8E]; u8 flags; u8 pad8F; s32 result; } ScriptState;

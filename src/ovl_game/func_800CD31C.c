@@ -1,7 +1,7 @@
+#include "common.h"
 /** Math_CopyVec3 @ 0x800CD31C (GAME.OVL) [confirmed]
  * Copies three integers from param_1 to param_2.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

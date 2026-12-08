@@ -1,9 +1,9 @@
+#include "common.h"
 /** Gfx_AddSpriteFT4 @ 0x80071CF0 (GAME.OVL) [confirmed]
  * FT4 prim of 0x28 bytes at 80056b18: code 0x2c (0x2e if param_4, semi-transparent), len 9, UVs from the
  * descriptor (param_1[0]&0x3f)*4, param_5!=0 mirrors U, clut from [4]/[5], tpage from [0]/[1]; inserted with
  * Gfx_AddPrimByDepthLen; sole caller Reticle_DrawLeadMarker.
  */
-#include "common.h"
 
 typedef struct SpriteDef {
     u16 w0;

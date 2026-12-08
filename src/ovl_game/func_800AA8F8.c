@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_OrderBlinkOnRadar @ 0x800AA8F8 (GAME.OVL) [confirmed]
  * Order 28: obj+0xFC |= 0x40000000; Radar_Draw 800A5288 (line 50) reads it to make the ship blink/show. Then
  * Ai_FinishOrder.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

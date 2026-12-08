@@ -1,9 +1,9 @@
+#include "common.h"
 /** Boss_StartPartTumble @ 0x801000B8 (GAME.OVL) [confirmed]
  * Data+0x38=7 (timer), data+0x46=0xB (state obj+0x9A) and a random normalized direction (VectorNormal) saved in
  * data->+0x48 +4 (obj+0x9C+4); Obj_SetNodeSpin(boss,1,0,0x3FF); called from Boss_Update (states 1 and 10); used
  * by state 0xB to move the boss.
  */
-#include "common.h"
 
 void VectorNormal(s32 *, s32 *);
 void Obj_SetNodeSpin(void *, s32, s32, s32);

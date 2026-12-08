@@ -1,8 +1,8 @@
+#include "common.h"
 /** Game_Main @ 0x8006CFEC (GAME.OVL) [confirmed]
  * Entry of GAME.OVL (state 1 of main): subsystem init, per-frame loop while 0x8005BD10 == 0, shutdown; returns 0
  * (frontend); with exit code 8 restarts the mission
  */
-#include "common.h"
 
 typedef struct GameState {
     void *camera;

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_StartGetBehind @ 0x800C1B34 (GAME.OVL) [confirmed]
  * Sets ext+0x144 = 0, combat state ext+0x80 = 0x10, obj+0x104 |= 0x40 and computes the point behind the target
  * (param_2) in obj+0xA0 with Ai_SetPointBehindShip. Callers Ai_ChooseEvasion and Ai_UpdateCombat (state 6, only
  * if the target is the player).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

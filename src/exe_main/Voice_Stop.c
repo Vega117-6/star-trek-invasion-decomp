@@ -1,8 +1,8 @@
+#include "common.h"
 /** Voice_Stop @ 0x800341C4 (SLUS_009.24) [confirmed]
  * Read: if the voice is playing and not finished, cancels it with Cd_Cancel; with param_1 also empties Msg_Reset
  * and Voice_Reset. Called from Mission_Complete/Fail and from the script.
  */
-#include "common.h"
 
 typedef struct { s32 vx, vy, vz; } SVEC3;
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;
@@ -46,39 +46,11 @@ extern s16 D_8005C370;
 extern ObjList D_80065F4C[];
 extern VoiceState D_80066608;
 
-void func_80033854(void) {
-    Mem_Free(D_80056B80);
-}
+void func_80033854(void);
 
-void Fx_DrawGlowDiscQueue(void) {
-    MATRIX *m;
+void Fx_DrawGlowDiscQueue(void);
 
-    if (D_80056B84 != 0) {
-        m = (MATRIX *)((u8 *)&D_8005B414 - 0x14);
-        D_8005B414 = 0;
-        D_8005B418 = 0;
-        D_8005B41C = 0;
-        SetRotMatrix(m);
-        SetTransMatrix(m);
-        if (D_80056B84 != 0) {
-            Fx_DrawGlowDiscList(D_80056B80, D_80056B84, g_CurrentCamera + 8, D_8005C370);
-        }
-        D_80056B84 = 0;
-    }
-}
-
-void Voice_Queue(s32 id) {
-    VoiceState *v;
-
-    v = &D_80066608;
-    if (v->busy == 0 && D_80066608.count < 5) {
-        v->queue[D_80066608.writeIndex] = id;
-        if (++D_80066608.writeIndex >= 5) {
-            D_80066608.writeIndex = 0;
-        }
-        D_80066608.count++;
-    }
-}
+void Voice_Queue(s32 id);
 
 void Voice_Stop(s32 resetMessages, s32 force) {
     if (force != 0 || resetMessages != 0) {
@@ -95,13 +67,6 @@ void Voice_Stop(s32 resetMessages, s32 force) {
     }
 }
 
-s32 Obj_GetDistance(Obj *a, Obj *b) {
-    return Math_ApproxDistance3(b->pos.vx - a->pos.vx, b->pos.vy - a->pos.vy, b->pos.vz - a->pos.vz);
-}
+s32 Obj_GetDistance(Obj *a, Obj *b);
 
-void *Obj_GetListHead(u32 kind) {
-    if (kind < 2) {
-        return D_80065F4C[0].head;
-    }
-    return D_80065F4C[kind + 1].head;
-}
+void *Obj_GetListHead(u32 kind);

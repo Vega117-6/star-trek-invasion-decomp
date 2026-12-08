@@ -1,8 +1,8 @@
+#include "common.h"
 /** Borg_UpdateStateExitTubeStart @ 0x800D28E8 (GAME.OVL) [confirmed]
  * State 8 on tube 8011dd58: if 8011ddb2==-1 deactivates the elements and returns to 2; at node 4 calls
  * Borg_EndCoreBattle 80109948, BorgTube_CloseDoor(8011dd5c) and ->7.
  */
-#include "common.h"
 
 extern void BorgTube_UpdatePlayerNode(void *);
 extern void BorgTube_DeactivateAllElements(void *);

@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_EmitWreckEdgeSparks @ 0x80087870 (GAME.OVL) [confirmed]
  * Verified: param_2 = break edge entry (count +0, vertices +4, base/direction vector SVECTOR at +0x14, stride
  * 0x1C of table 0x8005CA10[type*25]+0xC); point = random vertex brought closer to vector +0x14 by a factor
@@ -6,7 +7,6 @@
  * Fx_SpawnDebris (8010b8d4) and always a discharge Fx_DrawLightningBolt (80028030, param 8,0x1FF,0x0FFFFFF0)
  * between the point and another random vertex. All CPU/matrices
  */
-#include "common.h"
 
 typedef struct {
     u8 pad00[0x6E];

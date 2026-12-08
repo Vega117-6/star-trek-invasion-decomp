@@ -1,9 +1,9 @@
+#include "common.h"
 /** Frontend_Main @ 0x80075F14 (FRONTEND.OVL) [confirmed]
  * Partly read: InitMathTables, Cd_CancelAll, Frontend_UpdatePads, Snd_LoadBank(0x135) (frontend SGD bank) with
  * wait, buffer 0x36000, double DRAWENV buffer, HiScores_LoadFromCard, Frontend_RunScreens, Movie_Play,
  * Snd_UnloadBank; entry point of FRONTEND.OVL (state 0 of main).
  */
-#include "common.h"
 
 typedef struct MovieEntry {
     s32 id;

@@ -1,7 +1,7 @@
+#include "common.h"
 /** Ship_GetNodeWorldPos @ 0x80083018 (GAME.OVL) [confirmed]
  * Read: ApplyMatrixLV(ship+0x10c, 8005c9c4[+0x160][node&0xff*0x3c+8]) + ship pos +0x14; caller Ai_UpdateAttack.
  */
-#include "common.h"
 
 void ApplyMatrixLV(void *m, void *in, void *out);
 void Vec3_AddInPlace(void *dst, void *src);

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ship_DamageComponent @ 0x800B8650 (GAME.OVL) [confirmed]
  * Called by Beam_HitTestObjects and Collision_ProjectilesVsShipPart: if DAT_80058df0==0 and the part with
  * flag&10==10 subtracts param_4 from points +8 (short), sets +10=2 (hit flash) and below 1 calls
  * Ship_DestroyComponent.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

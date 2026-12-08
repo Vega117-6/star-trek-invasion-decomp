@@ -1,8 +1,8 @@
+#include "common.h"
 /** Text_DrawSplitLine @ 0x800988B0 (GAME.OVL) [confirmed]
  * If players (80058dca) > 1 and 8005bd64==1 copies the string up to the first space into 8011c558 and centers it
  * at y-0x1b, then the rest at y-0xf, with Text_DrawCentered 80032294; otherwise a single line; no direct caller.
  */
-#include "common.h"
 
 extern s16 D_80058DCA;
 extern s16 D_8005BD64;

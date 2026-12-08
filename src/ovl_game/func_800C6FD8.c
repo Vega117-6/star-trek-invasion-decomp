@@ -1,10 +1,10 @@
+#include "common.h"
 /** Spine_UpdateTurret @ 0x800C6FD8 (GAME.OVL) [confirmed]
  * Installed in +0x48 by NamedObj_SetupSpine 800C6C48 on 2 turrets (Trk 0x6D, parent in +0xD0): moves along a
  * segment (+0x54/+0x60) with states +0x96 0 wait, 1 aim, 2 fire; fires 20 percent per frame with
  * Projectile_SpawnWithVelocity if the camera ship is within 150000 and aligned (dot>=0xBB9); self-destructs if
  * parent +0xC==0 or +0x169>1.
  */
-#include "common.h"
 
 typedef struct Turret {
     s32 from[3];      /* 0x00 */

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Gfx_DrawFullscreenTile @ 0x80023420 (SLUS_009.24) [confirmed]
  * SetTile + SetSemiTrans on a TILE from buffer 0x80056B18, colour r,g,b, size 0x8005C368 x 0x8005C36C
  * (resolution), added at the head of the OT 0x80056B1C.
  */
-#include "common.h"
 
 typedef struct {
     u32 addr : 24;

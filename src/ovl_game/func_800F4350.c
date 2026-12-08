@@ -1,9 +1,9 @@
+#include "common.h"
 /** Reticle_DrawCrosshairAndPointer @ 0x800F4350 (GAME.OVL) [confirmed]
  * Aim point = screen center 0x8005C36A/E or, in views 1 and 6, the RotTransPers projection of a point in front
  * of the ship; saves it in +0x44, calls Reticle_DrawCrosshair and draws a semi-transparent gouraud arrow (0x52,
  * 2 prims) toward the target with ratan2 on Ai_ComputeBearing.
  */
-#include "common.h"
 
 typedef struct { s32 vx, vy, vz, pad; } RVec;
 typedef struct { s16 vx, vy, vz, pad; } RSVec;

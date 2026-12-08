@@ -1,8 +1,8 @@
+#include "common.h"
 /** Tween_InitSlideFromLeft @ 0x8007920C (FRONTEND.OVL) [confirmed]
  * Copies widget w,h (+0x1C/+0x1E) into tween+0x1C/0x1E; x from -w to 0 (<<16) with step w/param_3, delay +0x18;
  * callers *_InitTitleWidget
  */
-#include "common.h"
 
 typedef struct Tween {
     s32 value;      /* 0x00 */

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Hud_DrawRect @ 0x800F1D70 (GAME.OVL) [confirmed]
  * Wrapper of 0x800F1DAC that passes the vertices (0,0),(w,0),(0,h),(w,h): filled rectangle with color, x, y, w,
  * h and semi-transparency flag.
  */
-#include "common.h"
 
 extern void Hud_DrawQuadF4(s32, s32, s32, s32, s32, s32, s32, s32, s32, s32);
 

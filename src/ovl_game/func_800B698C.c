@@ -1,7 +1,7 @@
+#include "common.h"
 /** Collision_FreeProbeDirections @ 0x800B698C (GAME.OVL) [confirmed]
  * Mem_Free of the three tables 8011D770, 8011D8A4, 8011D8A8; called in the Game_Main shutdown.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

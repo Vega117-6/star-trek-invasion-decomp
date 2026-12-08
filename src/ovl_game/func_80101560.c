@@ -1,9 +1,9 @@
+#include "common.h"
 /** Boss_FireEnergyNet @ 0x80101560 (GAME.OVL) [confirmed]
  * If 8011FCCC==0 turns it on, creates Ship_Create(0,position of hardpoint type 0x15) with the boss orientation,
  * model = the player's model, scale from the type table +0x10 (x3 if the player is immune/far <25001), flash,
  * net data 8011FCD0 (+4=1000, +9 mode), matrix in 8011FC9C+0x988.
  */
-#include "common.h"
 
 typedef struct Q4 {
     s32 a, b, c, d;

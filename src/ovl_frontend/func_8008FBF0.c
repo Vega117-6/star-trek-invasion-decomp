@@ -1,7 +1,7 @@
+#include "common.h"
 /** Databank_SetEntryNumberText @ 0x8008FBF0 (FRONTEND.OVL) [confirmed]
  * sprintf('%d\n') of the entry number in 0x800AF698 and sets it as text to reveal (0x800AB2F4)
  */
-#include "common.h"
 
 s32 sprintf(char *buf, const char *fmt, ...);
 extern char D_80075D08[];

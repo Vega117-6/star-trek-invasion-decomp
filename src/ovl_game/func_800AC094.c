@@ -1,7 +1,7 @@
+#include "common.h"
 /** Ai_OrderSetRadarColor @ 0x800AC094 (GAME.OVL) [confirmed]
  * Order 50: obj+0x140 = arg1; Radar_Draw 800A5288 (line 127) uses it as the point colour, 0 = default colour.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

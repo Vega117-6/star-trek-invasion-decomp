@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_DrawSeamStrip @ 0x80086CF8 (GAME.OVL) [confirmed]
  * Verified: like Fx_DrawSeamDoubleStrip but a single strip per segment, along normals poly[2], POLY_GT4 0x3C|2
  * (0x3E) tag 0xC, GTE (rtps) for projections, same UVs 0x8011DF20..2C and colors +0x50[i]/black; param_2!=0 adds
@@ -5,7 +6,6 @@
  * +0x28, indices [0xb] and width [0xe]) if not all widths are yet non-zero. Called by Debris_DrawChunk (jitter
  * only in state 2)
  */
-#include "common.h"
 
 typedef struct { s16 vx, vy, vz, pad; } SVECTOR;
 typedef struct {

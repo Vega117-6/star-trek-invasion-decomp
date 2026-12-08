@@ -1,9 +1,9 @@
+#include "common.h"
 /** Weapon_ClearSlots @ 0x8007BC8C (GAME.OVL) [confirmed]
  * Read: clears player state 8005BE2C..38, Tractor_Reset, initializes 15 primary slots 8011A5E0 (stride 0x20,
  * +0x1E0 per player, name TYPE-10 PHASER, nop handlers 80030514) and 15 secondary slots 8011AC28 (stride 0x2C,
  * +0x294 per player).
  */
-#include "common.h"
 
 typedef struct {
     void *cb0;

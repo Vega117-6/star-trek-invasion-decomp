@@ -1,7 +1,7 @@
+#include "common.h"
 /** ScreenAdjust_InitArrowFromTop @ 0x8007E850 (FRONTEND.OVL) [confirmed]
  * Read: like ScreenAdjust_InitArrowFromBottom but from the top (widget 103).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

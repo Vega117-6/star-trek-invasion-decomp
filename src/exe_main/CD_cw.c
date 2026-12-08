@@ -1,7 +1,7 @@
+#include "common.h"
 /** CD_cw @ 0x800454C4 (SLUS_009.24) [confirmed]
  * string 'CD_cw', writes the command and parameters to the CD registers
  */
-#include "common.h"
 
 extern char D_80018C00[], D_80018C10[], D_80018C9C[], D_80018CA4[], D_80018CB4[];
 extern void (*D_8004FBE8)(u8, u8 *);

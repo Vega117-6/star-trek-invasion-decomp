@@ -1,8 +1,8 @@
+#include "common.h"
 /** Mission_CountSetAlive @ 0x800B60F8 (GAME.OVL) [confirmed]
  * For a set (0x8011c2bc entries with set == Script_GetObjectIndex) sums the living members of the groups
  * (Mission_CountGroupAlive) and adds 1 for each single object with active ship.
  */
-#include "common.h"
 
 typedef struct MissionRef {
     u16 id;

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mem_AllocTop @ 0x8003D378 (SLUS_009.24) [confirmed]
  * Size aligned to 4, taken from the tail of the last free block (descriptor+0xC) with header |0x80000000; falls
  * back to Mem_Alloc if there is not enough room. Used by Pool_Init (0x1900), Gfx_LoadScreenImage,
  * Hud_LoadSprites.
  */
-#include "common.h"
 
 typedef struct {
     s32 unk0;

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Briefing_CheckSecretCode1 @ 0x8008D680 (FRONTEND.OVL) [confirmed]
  * Read: copies 20 button masks from 0x80074C88, compares the pressed button (0x80056BA4) with the mask at index
  * 0x800AF628, advances or resets; at end of sequence Movie_Play of the movies 0x800938E0;
  * Cd_CancelAllAndWait/Mem_Alloc.
  */
-#include "common.h"
 
 typedef struct MovieEntry {
     s32 sector;

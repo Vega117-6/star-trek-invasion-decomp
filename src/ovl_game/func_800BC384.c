@@ -1,8 +1,8 @@
+#include "common.h"
 /** Obj_FindInRadius @ 0x800BC384 (GAME.OVL) [confirmed]
  * Walks the list with next +0x138 (only live objects +0xc!=0): box pre-test |dx|,|dy|,|dz|<=r then
  * Math_ApproxDistance3<=param_3 from point param_2; sole caller Tractor_UpdateShipLink.
  */
-#include "common.h"
 
 s32 Math_ApproxDistance3(s32, s32, s32);
 typedef struct Obj { u8 p0[0xC]; s8 active; u8 pD[7]; s32 x, y, z; u8 p20[0x118]; struct Obj *next; } Obj;

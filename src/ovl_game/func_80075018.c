@@ -1,8 +1,8 @@
+#include "common.h"
 /** Proj_OnImpactClass11 @ 0x80075018 (GAME.OVL) [confirmed]
  * +0x54 callback installed by Proj_FireClass11 (80075364); only action is
  * Fx_SpawnSpriteBurst(projectile+0x2C,3,0) on impact.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

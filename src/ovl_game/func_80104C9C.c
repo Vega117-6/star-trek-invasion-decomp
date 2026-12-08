@@ -1,9 +1,9 @@
+#include "common.h"
 /** Obj_TestPartFaceDistance @ 0x80104C9C (GAME.OVL) [confirmed]
  * Face center (average of 3 or 4 short vertices), Model_NodeToWorld, Math_ApproxDistance3 from point param_8; if
  * smaller than the minimum *param_7 (initially -1) saves distance, world center and face index; only caller
  * Obj_FindNearestPartFace.
  */
-#include "common.h"
 
 typedef struct SVec {
     s16 x, y, z;

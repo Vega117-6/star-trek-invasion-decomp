@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_UpdateBorgAmbience @ 0x800CCE9C (GAME.OVL) [confirmed]
  * Read: object callback; when the timer expires plays a random sound (table 0x80117118) at a random point within
  * +-4000 of the player.
  */
-#include "common.h"
 
 s32 Math_RandRange(s32, s32);
 void Snd_PlayAtPosition(s32 *, s32);

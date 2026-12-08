@@ -1,10 +1,10 @@
+#include "common.h"
 /** Ai_OrderSetTractorTrigger @ 0x800AA9A0 (GAME.OVL) [confirmed]
  * Renamed (formerly SetAutoTarget): order 30, ext+0xB0 = reference (object or group) arg1, ext+0xB4 = radius
  * arg2*3000, ext+0xBC/0xBE = arg3/arg4; Player_Update 8006EF74 calls Tractor_UpdateShipBeamTrigger 8008BABC
  * which, when a live ship of the reference enters the radius, creates the tractor link (Tractor_CreateShipLink);
  * with radius 0 it clears and raises event 0x1B.
  */
-#include "common.h"
 
 typedef struct ShipData {
     u8 pad0[0xB0];

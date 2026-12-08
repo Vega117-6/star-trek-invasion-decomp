@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_Cmd_MissionComplete @ 0x800A0470 (GAME.OVL) [confirmed]
  * Native command 0 (table 0x801162ac, 1 arg): calls Mission_Complete(arg?3:2).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

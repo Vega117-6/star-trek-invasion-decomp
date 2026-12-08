@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_Fail @ 0x800A086C (GAME.OVL) [confirmed]
  * Arg = outcome code (4/5). Skips everything if mission 0xf6 (Mission 16) or 80058dce!=0. Stops firing,
  * Xa_Play(99), Voice_Queue(0x7f2), 80058dce=1, 8011d8fa=1, results screen (callback 8009899c) with defeat flag
  * +0x88/+0x8a=1. Does not increment won missions.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

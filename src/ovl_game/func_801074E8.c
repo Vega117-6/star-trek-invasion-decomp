@@ -1,9 +1,9 @@
+#include "common.h"
 /** Borg_UpdateWavePhase @ 0x801074E8 (GAME.OVL) [confirmed]
  * Wave phase: states 0..4 (green halo 801206C0, pod radius +0x58 up to 0xA000, rsin*0x5000 oscillation of radius
  * 80120658 and height 80120654, 300 and 180 frames); 1 time in 4 the nearest pod fires
  * Turret_FireLeadShotAtPlayer (radius 230000); returns 1 at end.
  */
-#include "common.h"
 
 typedef struct Obj {
     u8 p0[0x14];

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Trk_RemapTexture @ 0x8002DAC0 (SLUS_009.24) [confirmed]
  * For the 6 primitive lists of the mesh (counts +0x10..+0x1A, arrays +0x1C..+0x30) rewrites tpage, clut and UV
  * offsets of primitives with tpage==param_3|0x8000 to the position returned by Tim_Upload. In the last two lists
  * also forces colour 0x60 (0x80 if 0x80056AC8==5).
  */
-#include "common.h"
 
 typedef struct { u8 pad0[8]; u16 uv0; u16 clut; u16 uv1; u16 tpage; u16 uv2; u8 pad1[6]; } PrimA;
 typedef struct { u8 pad0[0xC]; u16 uv0; u16 clut; u16 uv1; u16 tpage; u16 uv2; u16 uv3; u8 pad1[4]; } PrimB;

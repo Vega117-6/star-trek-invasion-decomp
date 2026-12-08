@@ -1,7 +1,7 @@
+#include "common.h"
 /** Tween_ApplyBrightness @ 0x800795C4 (FRONTEND.OVL) [confirmed]
  * Tween_Step and copies the integer value into r,g,b of the primitive
  */
-#include "common.h"
 
 s32 Tween_Step(void *);
 

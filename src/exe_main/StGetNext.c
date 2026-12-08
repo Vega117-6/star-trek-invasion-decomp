@@ -1,7 +1,7 @@
+#include "common.h"
 /** StGetNext @ 0x800476D0 (SLUS_009.24) [confirmed]
  * (addr*, header*): finds the ready slot (state 2), marks it 4 and returns data and header
  */
-#include "common.h"
 
 extern s32 D_80069B0C;
 extern s32 D_80069B14;

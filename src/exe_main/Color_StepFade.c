@@ -1,8 +1,8 @@
+#include "common.h"
 /** Color_StepFade @ 0x800289B8 (SLUS_009.24) [confirmed]
  * subtracts the steps from the three components, decrements the counter and at zero reloads it inverting the
  * steps (ping-pong); returns true at the direction change.
  */
-#include "common.h"
 
 typedef struct ColorFade {
     s32 r;

@@ -1,7 +1,7 @@
+#include "common.h"
 /** DualArenaMenu_AnimateIn @ 0x80081FD4 (FRONTEND.OVL) [confirmed]
  * Read: Tween_InitSlideFromBottom/Right on the 5 widget pairs of list 0x80093CB4 with Widget_AddHighlight.
  */
-#include "common.h"
 
 extern s16 D_80093CB4[];
 extern u8 WidgetAnim_PositionSelectable[];

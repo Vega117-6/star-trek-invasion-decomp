@@ -1,10 +1,10 @@
+#include "common.h"
 /** Fx_SpawnSpark @ 0x8010BC2C (GAME.OVL) [confirmed]
  * Param (obj, dir*). vel = dir * Rand(3000,0x1068) >> 6; calls Fx_SpawnDebris(obj+0x14, vel, haveModel 0,
  * trailFlag 1, altIdx = Fx_UsesAltExplosionColor(obj), mode 1, scale 0, sortObj obj) and then sets life to
  * Rand(5,15)+0x10 = 0x15..0x1F; returns the slot. Callers: Fx_SpawnSparks, Fx_SpawnHitDebris. The spark is thus
  * a trail of puffs (no primitive of its own).
  */
-#include "common.h"
 
 extern s32 Math_RandRange(s32, s32);
 extern s16 Fx_UsesAltExplosionColor(void *);

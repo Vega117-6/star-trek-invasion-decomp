@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_SetShipLeash @ 0x800A2C14 (GAME.OVL) [confirmed]
  * Callback for cmd 52: AI +0x14c = anchor (a0=-1 -> 0), AI +0x148 = radius (a1); Ai_UpdateCombat (0x800bdfd4)
  * compares with Ship_GetDistanceInRadii and steers the ship back to the anchor (lines 120-141).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

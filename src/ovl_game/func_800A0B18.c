@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ship_StartWarpIn @ 0x800A0B18 (GAME.OVL) [confirmed]
  * Verified: flags +0xfc|=0x2000000 and +0x100|=0x400000, +0x48=Ship_UpdateWarpIn, pos = destination - Z
  * axis*800<<scale, Fx_SpawnGlow, Snd_Play(0x73); callers Script_WarpInObject and Ship_UpdateWarpJump.
  */
-#include "common.h"
 
 struct Ship;
 typedef struct Info { u8 pad[0x1A]; u8 type; } Info;

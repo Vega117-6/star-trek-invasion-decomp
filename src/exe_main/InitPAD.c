@@ -1,7 +1,7 @@
+#include "common.h"
 /** InitPAD @ 0x80043AAC (SLUS_009.24) [guessed]
  * Twin of 0x80043A1C that ends with InitPAD2(args) and 0x8004FB30=1: libapi wrapper of InitPAD.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_UpdateControlSchemeText @ 0x800A5070 (GAME.OVL) [confirmed]
  * Callback: text +0x58 if 0x8005bd2c[player +0x5c]==4, otherwise +0x54; Text_SetFont(2), Text_Draw(text, x
  * +0x68, y 0x2b) with fade (32 frames in, last 30 out); counts down only with DAT_80058dcc==0 and at the end
  * calls +0x4c.
  */
-#include "common.h"
 
 s32 Gfx_ScaleColor(s32, s32);
 void Text_Draw(s32, s32, s32);

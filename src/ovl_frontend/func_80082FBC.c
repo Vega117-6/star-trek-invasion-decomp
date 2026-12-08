@@ -1,8 +1,8 @@
+#include "common.h"
 /** Screen_PadSelect_Handler @ 0x80082FBC (FRONTEND.OVL) [confirmed]
  * Handler of screen 11 (descriptor 0x800977B4): entries 0x6E/0x6F, X writes the chosen pad to 0x80093DA0 and
  * goes to 12, Triangle -> 2; PadSelectMenu_Close.
  */
-#include "common.h"
 
 typedef struct PadSelectCtx {
     s32 pad0[5];

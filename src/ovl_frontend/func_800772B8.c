@@ -1,8 +1,8 @@
+#include "common.h"
 /** Frontend_Shutdown @ 0x800772B8 (FRONTEND.OVL) [confirmed]
  * Frees all loaded widgets (flag bit0), Mem_Free(ctx+8), calls Settings_StoreToGlobals and 0x80042A18 (voice
  * volume)
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

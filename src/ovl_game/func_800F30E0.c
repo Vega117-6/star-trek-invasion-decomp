@@ -1,7 +1,7 @@
+#include "common.h"
 /** Hud_FreeSprites @ 0x800F30E0 (GAME.OVL) [confirmed]
  * Mem_Free of the sprite table 0x8011E61C allocated by 0x800F2F58; called from Game_Main at shutdown.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

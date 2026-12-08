@@ -1,8 +1,8 @@
+#include "common.h"
 /** Path_FindAttackPathById @ 0x80096A64 (GAME.OVL) [confirmed]
  * Searches section 15 for the record whose byte +0x42 equals the id (in files 0 and 1, two records per file);
  * only caller Ai_UpdateAttack 80082118 (dodge, looks for id 1); consistent with Path_IsAttackPathRecord.
  */
-#include "common.h"
 
 extern u16 D_8011C26E;
 extern u8 *D_8011C278;

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_AllocTable @ 0x8009EEE8 (GAME.OVL) [confirmed]
  * Frees the old pointer *param_1 with Mem_Free and allocates param_2*param_3 bytes with Mem_Alloc; returns the
  * size.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

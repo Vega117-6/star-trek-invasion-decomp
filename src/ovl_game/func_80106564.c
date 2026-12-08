@@ -1,9 +1,9 @@
+#include "common.h"
 /** Borg_SpawnSphere @ 0x80106564 (GAME.OVL) [confirmed]
  * Ship_Create of model 80117144+0x5E8 ('bgsphr') at the given point, +0xFC|=0x8010000, shields and hull
  * (+0x38/+0x3C) 300, +0x48=UpdateSphere, +0x50=OnSphereDestroyed, timer +0xB8=90, direction +0xAC = Z axis of
  * the given matrix.
  */
-#include "common.h"
 
 typedef struct BorgState {
     u8 pad0[0x5E8];

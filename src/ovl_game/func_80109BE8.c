@@ -1,8 +1,8 @@
+#include "common.h"
 /** Fx_UpdateSortGroups @ 0x80109BE8 (GAME.OVL) [confirmed]
  * Called by Fx_DrawAll (0x800D6728) every frame: for the 29 slots of 0x80121180 clears flag +0; if int timer
  * +0xC is 0 clears counter +2 (free slot), otherwise decrements it.
  */
-#include "common.h"
 
 typedef struct SortGroup {
     s16 head;

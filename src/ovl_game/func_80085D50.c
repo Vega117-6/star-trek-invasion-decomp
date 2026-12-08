@@ -1,8 +1,8 @@
+#include "common.h"
 /** Debris_DestroyChunk @ 0x80085D50 (GAME.OVL) [confirmed]
  * Verified: Mem_Free of +0x68 and +0x6C (lists of indices/flags of the break edges, length +0x64) if not null,
  * then Obj_Destroy; installed in +0x4C by Ship_BreakApart (800898a8 r.138) on the sections
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Movie_SignalStop @ 0x80041F08 (SLUS_009.24) [confirmed]
  * Read: under the critical section, if the current request is type 1 (MOVIE) sets bit 1 in params+0x12 (stop
  * signal). Called from Script_Cmd_StopStream.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

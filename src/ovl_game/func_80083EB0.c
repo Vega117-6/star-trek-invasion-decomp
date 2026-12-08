@@ -1,7 +1,7 @@
+#include "common.h"
 /** Ship_UnscaleByModelShift @ 0x80083EB0 (GAME.OVL) [confirmed]
  * Inverse of Ship_ScaleByModelShift: shift right if ship+0xd is positive, left if negative
  */
-#include "common.h"
 
 void Ship_UnscaleByModelShift(void *ship, s32 *vec) {
     s32 shift = *(s8 *)((u8 *)ship + 0xD);

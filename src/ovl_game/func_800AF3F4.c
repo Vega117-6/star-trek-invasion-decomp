@@ -1,8 +1,8 @@
+#include "common.h"
 /** Weapon_DeployTrilithiumMine @ 0x800AF3F4 (GAME.OVL) [confirmed]
  * Fire handler assigned to slot 'TRILITHIUM MINES' by Weapon_BuildSecondaryList: like the gravitic mine but with
  * model 0x8011a18a.
  */
-#include "common.h"
 
 typedef struct Dir {
     u8 pad0[4];

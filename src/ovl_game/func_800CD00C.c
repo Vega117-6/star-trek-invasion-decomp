@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_UpdateWarbleLoop @ 0x800CD00C (GAME.OVL) [confirmed]
  * Read in part: for the 4 voices 0x8011DD20 advances two phases (0x8011DD10/0x8011DB18) with different steps
  * (0x80117120/0x80117130), uses rsin to modulate pitch (Snd_SetPitch) and pan (Snd_SetPan).
  */
-#include "common.h"
 
 extern s32 D_8011DD10[4];
 extern s32 D_80117120[4];

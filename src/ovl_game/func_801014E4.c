@@ -1,7 +1,7 @@
+#include "common.h"
 /** Fx_GetNetVertexWeight @ 0x801014E4 (GAME.OVL) [confirmed]
  * For a grid index of the 8x8 grid returns 8 on the edge, otherwise 2*max(|4-x|,|4-y|).
  */
-#include "common.h"
 
 s32 Fx_GetNetVertexWeight(s32 index) {
     s32 tmp;

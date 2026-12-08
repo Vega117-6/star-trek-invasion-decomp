@@ -1,9 +1,9 @@
+#include "common.h"
 /** Borg_UpdateStateAfterEntryTube @ 0x800D2030 (GAME.OVL) [confirmed]
  * State 2 of Borg_UpdateLevel (reached from 800d252c when the player leaves tube 8011de08): 800d1f9c, 1 in 31
  * Borg_QueueRandomVoiceLine, updates the player's node; ->5 if it re-enters tube 8011de08 (8011de62!=-1), ->8 if
  * it enters tube 8011dd58 (8011ddb2!=-1).
  */
-#include "common.h"
 
 extern u8 D_8011DD58[];
 extern u8 D_8011DE08[];

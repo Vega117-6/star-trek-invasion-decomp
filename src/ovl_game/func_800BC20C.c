@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ship_OnPartDestroyed @ 0x800BC20C (GAME.OVL) [confirmed]
  * Called only by Ship_UpdateComponentDestruction at timer end: part&=~3, ship counter +0x169++, activates (|3)
  * the short part +0xc and turns off the char part +0xe; for ship type +0xc=='d' at 2 and 3 destroyed parts posts
  * event 0x2a.
  */
-#include "common.h"
 
 typedef struct Slot {
     u32 flags;

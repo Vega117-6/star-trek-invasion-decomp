@@ -1,7 +1,7 @@
+#include "common.h"
 /** Widget_BuildRect @ 0x80078558 (FRONTEND.OVL) [confirmed]
  * Builds a colored POLY_F4 (SetPolyF4, SetSemiTrans) from an entry (color, w, h) of table 0x8009512C
  */
-#include "common.h"
 
 extern void SetPolyF4(void *poly);
 extern void SetSemiTrans(void *poly, s32 on);

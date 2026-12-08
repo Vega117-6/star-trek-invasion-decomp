@@ -1,9 +1,9 @@
+#include "common.h"
 /** LoadScreen_Stop @ 0x80034410 (SLUS_009.24) [confirmed]
  * Gfx_SetSyncMode(0), Gfx_SetLetterbox(0), SetGeomOffset, resolution 0x200x0xF0, Obj_Destroy(block
  * 0x80056B88+0x84), frees the slot's meshes (+0x88) and Model_FreeSlot, Mem_Free(0x80056B88), 0x80056988=1.
  * Called from Game_Main.
  */
-#include "common.h"
 
 /* Closes the loading screen: restores graphics and frees the model memory. */
 extern void Gfx_SetSyncMode(s32);

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Gfx_AddPauseOverlay @ 0x80029E0C (SLUS_009.24) [confirmed]
  * appends to the OT (ot+0x3074 and 0x3070, at the end) a DR_MODE (SetDrawMode) and a black TILE (code 0x60|2
  * semi-transparent) the size of the screen (0x8005C368 x 0x8005C36C); only caller Gfx_EndFrame when
  * 0x80058DDA!=0.
  */
-#include "common.h"
 
 extern void AddPrim(void *ot, void *prim);
 extern s32 GetTPage(s32, s32, s32, s32);

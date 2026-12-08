@@ -1,8 +1,8 @@
+#include "common.h"
 /** Gfx_SubmitLoadScreenFrame @ 0x80034348 (SLUS_009.24) [confirmed]
  * Adds a DR_MODE to the OT (0x306c in the buffer of 0x8005C468) and calls Gfx_SubmitFrame + Gfx_WaitPending
  * (0x8005C470/78). Only caller: LoadScreen_Start (twice, after Gfx_BeginFrame). The old name Scene was vague.
  */
-#include "common.h"
 
 typedef struct GfxCtx {
     u8 pad00[0x70];

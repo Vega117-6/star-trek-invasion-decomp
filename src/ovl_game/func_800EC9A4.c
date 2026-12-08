@@ -1,9 +1,9 @@
+#include "common.h"
 /** Beam_FireAtTarget @ 0x800EC9A4 (GAME.OVL) [confirmed]
  * Type 4 beam with flag 0x4005: end point = offset param_4 rotated by the target matrix +0x10C plus position
  * plus (pos-prev)*(table 80118890[class*6]+5); delays +0xA0/+0xA4 only if the target is a player; callers
  * Beam_FireBetweenShips, Boss_CreateBeam, Carrier_Update.
  */
-#include "common.h"
 
 typedef struct Vec4 { s32 x, y, z, w; } Vec4;
 typedef struct Sub { u8 pad[0x1A]; u8 idx; } Sub;

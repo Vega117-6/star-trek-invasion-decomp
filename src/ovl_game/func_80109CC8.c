@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_InsertSortGroup @ 0x80109CC8 (GAME.OVL) [confirmed]
  * Callers: Fx_UpdateExplosions and Fx_UpdateDebris. If slot != NULL and flag +0 == 0: position relative to the
  * camera (DAT_80058C98+8..0x10) rotated by camera matrix 0x8005B400 (ApplyMatrixLV), z' = max(z-6000,0),
@@ -6,7 +7,6 @@
  * with Gfx_AddPrimLen to *(slot+4) - k*4 (hypothesis: k shifts the faces of the same effect by a few depth
  * buckets).
  */
-#include "common.h"
 
 typedef struct Cam { u8 pad[8]; s32 x, y, z; } Cam;
 typedef struct Grp { s16 active; s16 pad; s32 prim; s32 pad8; s32 count; } Grp;

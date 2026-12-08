@@ -1,8 +1,8 @@
+#include "common.h"
 /** Vram_InsertFree @ 0x8003CE44 (SLUS_009.24) [confirmed]
  * Increments the free counter and inserts the node sorted by width (+0xC, then +0xE) in the list from
  * 0x80056C10, and by height (+0xE, then +0xC) in the one from 0x80056C14.
  */
-#include "common.h"
 
 typedef struct VramNode {
     u8 pad0[6];

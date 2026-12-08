@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_EmitSeamSparks @ 0x80086224 (GAME.OVL) [confirmed]
  * Verified: brings to world coordinates (ApplyMatrixLV with ship matrix +0x10c, shift for byte scale +0xd, +
  * position +0x14) the position [0..2] of the cursor and the normal (polyline+8, index [0xb]); if
@@ -6,7 +7,6 @@
  * Fx_SpawnDebris (8010b8d4) with speed x Rand(10,20), color -3, flag Rand(0,2)==0 and Rand(0,5)==0. Position
  * computed by CPU/matrices, no GTE. Called by Debris_DrawChunk and Fx_EmitSeamRandomSpark
  */
-#include "common.h"
 
 typedef struct Mdl { u8 pad[0x6E]; s16 kind; } Mdl;
 typedef struct Owner {

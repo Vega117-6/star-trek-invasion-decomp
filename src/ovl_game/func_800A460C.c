@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_ShowOtherPlayerMarker @ 0x800A460C (GAME.OVL) [confirmed]
  * Cmd: 1 arg: writes 0x80059042 (default 1 from Game_ResetGlobals); Hud_DrawOtherPlayerMarker 0x800cadf8 line 25
  * draws the arrow toward the other ship only if !=0. 6 uses (DMISS4, DMISS5), values 1 x4 / 0 x2.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

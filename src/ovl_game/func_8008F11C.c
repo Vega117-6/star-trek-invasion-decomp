@@ -1,9 +1,9 @@
+#include "common.h"
 /** Hud_UpdateControlIcon @ 0x8008F11C (GAME.OVL) [confirmed]
  * Callback: character = byte 0x80115f30[scheme 8005bd2c*10 + index +0x54] in 8005bbe8, font 2, Text_Draw at
  * obj+0x14/+0x18 (glyphs 0x85..0x89 shifted by -5,-6), fade in first 16 and last 16 frames; at end of duration
  * +0xB8 calls obj+0x4C.
  */
-#include "common.h"
 
 s32 Gfx_ScaleColor(s32, s32);
 void Text_Draw(u8 *, s16, s16);

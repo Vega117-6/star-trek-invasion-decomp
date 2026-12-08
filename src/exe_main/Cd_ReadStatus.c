@@ -1,8 +1,8 @@
+#include "common.h"
 /** Cd_ReadStatus @ 0x80040128 (SLUS_009.24) [confirmed]
  * Read: returns the state (byte+9 & 7) of the request (2 = none/finished). Polled by Res_Init, Res_Load,
  * Movie_*, Voice_Update.
  */
-#include "common.h"
 
 void *D_80056C48;
 

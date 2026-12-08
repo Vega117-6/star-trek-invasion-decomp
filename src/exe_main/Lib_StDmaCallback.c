@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_StDmaCallback @ 0x80047460 (SLUS_009.24) [confirmed]
  * Read: closes the ring slot (state 2), copies the header to 0x8006BF60/64, advances the index and calls the
  * user callback 0x8006BF70; called by Lib_StReadyCallback.
  */
-#include "common.h"
 
 typedef struct { u8 minute, second, sector, track; } CdlLOC;
 typedef struct {

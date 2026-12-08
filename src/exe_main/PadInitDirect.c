@@ -1,8 +1,8 @@
+#include "common.h"
 /** PadInitDirect @ 0x8004CD20 (SLUS_009.24) [confirmed]
  * Receives the two pad buffers from Pad_Init, initializes two states of 0xF0 bytes and installs the libpad
  * callbacks from 0x80056388. Entry from Pad_Init confirmed by the boot trace.
  */
-#include "common.h"
 
 typedef struct PadPort {
     u8 pad0[0xC]; s32 state; struct PadPort *self; u8 pad14[0x1C]; u8 *buf; u8 pad34[8];

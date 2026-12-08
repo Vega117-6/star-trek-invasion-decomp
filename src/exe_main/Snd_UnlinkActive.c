@@ -1,7 +1,7 @@
+#include "common.h"
 /** Snd_UnlinkActive @ 0x8003F0F8 (SLUS_009.24) [confirmed]
  * Read: removes a sound from the active list 0x800697F0/F4 and returns the next one.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

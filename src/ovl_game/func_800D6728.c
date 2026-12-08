@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_DrawAll @ 0x800D6728 (GAME.OVL) [confirmed]
  * Called by Game_Main (8006cfec) once per viewport: decrements the timers g8011e104/g8011e0e0 and sets them to
  * 10 if DAT_8005c478>0x200 (vsync elapsed) or DAT_80059068>0x50 (primitive buffer fill); then 5 draws
@@ -5,7 +6,6 @@
  * (Shockwaves, SortGroups, Explosions, Debris, ImpactFlashes, Flares, HitBursts) = 12 subsystems; Vortex is not
  * here. At the end an infinite loop if DAT_80056aa4!=0 && DAT_80058dca==2 && DAT_800569bc>600 (purpose unclear).
  */
-#include "common.h"
 
 void Flash_DrawAll(void);
 void Fx_UpdateDebris(void);

@@ -1,10 +1,10 @@
+#include "common.h"
 /** Vortex_PullShips @ 0x800FC7EC (GAME.OVL) [confirmed]
  * Ship_CollectInRange radius 50000 (unless 8011C36C != 0): for each non-owner ship (+0x78) without
  * +0x100&0x200000 nor +0x104&0x40000 (SetVortexImmune) applies Vortex_ApplyPull with shift size+5 and alters the
  * angles +0xE/+0x10/+0x12; returns 1 if a ship is within the radius of table 0x8005C9DA[+0x160*0x32] scaled by
  * +0xD; called from states 1 and 2 of 800FDB4C.
  */
-#include "common.h"
 
 int abs(int);
 #define ABS(x) abs(x)

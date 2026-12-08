@@ -1,10 +1,10 @@
+#include "common.h"
 /** Hazard_CreateGravityWell @ 0x800CA524 (GAME.OVL) [confirmed]
  * At the script record position (+8) or the living entity (+0x1C -> +0x14) creates a particle object
  * (Vortex_AttachParticles, state +0x166=1, update Vortex_UpdateParticles, draw Vortex_Draw) and an object with
  * model Trk_LoadByIndex(0xD7) with update Hazard_UpdateGravityWell and +0x5C = particle object; the script's 2nd
  * argument is not read; sole caller command 77.
  */
-#include "common.h"
 
 extern void *Obj_Create(s32, s32, s32, s32, s32);
 extern s32 Trk_LoadByIndex(s32, s32);

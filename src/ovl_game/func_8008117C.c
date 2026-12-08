@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_BankIntoTurn @ 0x8008117C (GAME.OVL) [confirmed]
  * If the ship's forward axis (obj+0x110/0x116/0x11C) diverges from the direction to the next sample
  * (|1-dot|>=100) adds ±0x80 to the target roll ext+0x48 and to obj+0x54+0x60 (limit 0x28B); obj+0x54+0x62 =
  * state (1 active, 2 stopped). Sole caller Ai_FollowPath.
  */
-#include "common.h"
 
 typedef struct Body { u8 pad[0x48]; s32 bank; } Body;
 typedef struct Ship {

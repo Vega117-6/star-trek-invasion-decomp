@@ -1,10 +1,10 @@
+#include "common.h"
 /** Ai_InitScriptedFireObject @ 0x800C1A60 (GAME.OVL) [confirmed]
  * Read: obj+0x60 = slot+0xC (arg2 = number of shots), obj+0x5C and obj+0x64 = slot+0x10 (arg3 = period in
  * frames, minimum 1), ship +0xD8 = target forced from slot+0x14 (arg4, -1 = none), update
  * Ai_UpdateScriptedFireObject, then Ai_FinishOrder: the arguments are shots (arg2) and period (arg3), not the
  * reverse as written in game_b_r2.md.
  */
-#include "common.h"
 
 #define FIELD(p, t, off) (*(t *)((u8 *)(p) + (off)))
 

@@ -1,7 +1,7 @@
+#include "common.h"
 /** PadSetMainMode @ 0x8004B038 (SLUS_009.24) [confirmed]
  * (port,offs,lock): saves mode (+0x51) and lock (+0x52)
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

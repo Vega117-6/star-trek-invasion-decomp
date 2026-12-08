@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Cmd_StartTimer @ 0x8009F67C (GAME.OVL) [confirmed]
  * Command 1 (4 args): arg0 timer id, arg1 function INDEX (table 80116138), arg2 period in seconds*30, arg3 runs
  * (0=infinite); 16-byte slot in 80116140 + Script_FireTimer. Verified on DMISS1 (1,3,1,1 -> STARDATE). 290
  * uses/31 files. game_b_r2.md has arg2/arg3 swapped.
  */
-#include "common.h"
 
 s32 Script_Cmd_CancelTimer(s32, s32 *);
 s32 Script_FireTimer(s32 *, s32);

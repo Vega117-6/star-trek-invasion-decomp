@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_McrdExistEvent @ 0x800917FC (FRONTEND.OVL) [confirmed]
  * Read: state machine (10/11) of libmcrd: _card_info, test and wait for SW events, Lib_McrdConvertResult;
  * retries up to 5 times; queued by MemCardExist.
  */
-#include "common.h"
 
 typedef struct McEvent { s32 busy; s32 result; s32 step; s32 chan; } McEvent;
 extern volatile McEvent D_800AFBC8;

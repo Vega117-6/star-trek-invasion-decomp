@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_GetRollToTarget @ 0x80085214 (GAME.OVL) [confirmed]
  * Brings the ship's -up vector into the target's matrix space (ApplyTransposeMatrixLV on param_2+0x10C),
  * ratan2(x,y) normalized to +-0x800 with sign from x. Caller Ai_InitFaceTargetManeuver.
  */
-#include "common.h"
 
 typedef struct RollActor {
     u8 pad0[0x10E];

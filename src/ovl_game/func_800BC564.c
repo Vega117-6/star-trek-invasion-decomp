@@ -1,3 +1,4 @@
+#include "common.h"
 /** Collision_RaycastShip @ 0x800BC564 (GAME.OVL) [confirmed]
  * Moves the segment to local coordinates (subtracts ship pos, scales by byte +0xd, ApplyTransposeMatrixLV with
  * +0x10c), intersects it with the box of half-axes 8005c9d4..d8 (stride 0x64 per ship) with
@@ -5,7 +6,6 @@
  * returns g8011d7b8..c0; callers Beam_HitTestObjects, Ai_CanHitTarget, Player_EnableLockMode,
  * Ship_FindVisibleAimPoint.
  */
-#include "common.h"
 
 typedef struct Ship {
     u8 pad0[0xD];

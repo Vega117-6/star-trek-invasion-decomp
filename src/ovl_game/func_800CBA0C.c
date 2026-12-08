@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_UpdatePlayerEngine @ 0x800CBA0C (GAME.OVL) [confirmed]
  * Read in part: updates the player's engine loop with Snd_SetPitch (Doppler from Math_DotProduct),
  * Snd_SetChannelVolume and Snd_SetVoice3D, then Snd_UpdateDelayedQueue.
  */
-#include "common.h"
 
 typedef struct PlayerModel {
     u8 pad0[0x2C];

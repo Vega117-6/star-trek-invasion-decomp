@@ -1,7 +1,7 @@
+#include "common.h"
 /** CD_cachefile @ 0x80046800 (SLUS_009.24) [confirmed]
  * strings 'CD_cachefile: dir not found' / 'searching...'
  */
-#include "common.h"
 
 typedef struct {
     u8 minute;

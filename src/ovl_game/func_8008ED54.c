@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_UpdateReinforcementWatch @ 0x8008ED54 (GAME.OVL) [confirmed]
  * Callback created by Script_Cmd_StartReinforcementWatch (cmd 49; not a trigger): countdown +0x6c; at 0, if
  * Mission_CountRefAlive(+0x58)<+0x64, starts function +0x68 (tab 80116138) with Script_StartThread and reloads
  * +0x5c+(+0x60)*(+0x5c>>3)*30. Renamed for consistency with the command.
  */
-#include "common.h"
 
 typedef struct Watch { u8 pad0[0x58]; s32 group; s32 base; s32 mult; s32 minAlive; s32 script; s32 timer; } Watch;
 extern s32 Mission_CountRefAlive(s32 g);

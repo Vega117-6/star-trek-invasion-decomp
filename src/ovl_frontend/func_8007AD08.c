@@ -1,8 +1,8 @@
+#include "common.h"
 /** AudioMenu_InitTitleWidget @ 0x8007AD08 (FRONTEND.OVL) [confirmed]
  * Read: Tween_InitSlideFromLeft, Widget_AddHighlight, WidgetAnim_Position and counter +0x12; init of the audio
  * menu title (widget 87).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

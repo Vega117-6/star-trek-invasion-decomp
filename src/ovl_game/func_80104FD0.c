@@ -1,8 +1,8 @@
+#include "common.h"
 /** BorgTube_AnyNearbyNodeHasThirdExit @ 0x80104FD0 (GAME.OVL) [confirmed]
  * Returns 1 if one of the nodes in the list g80117144+0xa8 (count +0xf8) has bit 4 in the node flag (bit 4 =
  * third link, see CollectNearbyNodes); caller Ai_TryFireAtPlayer
  */
-#include "common.h"
 
 typedef struct Node { u16 flags; u8 pad[0x1A]; } Node;
 typedef struct Tube { u8 pad[0xC]; Node *nodes; } Tube;

@@ -1,7 +1,7 @@
+#include "common.h"
 /** CD_flush @ 0x80045958 (SLUS_009.24) [confirmed]
  * clears pending CD interrupts (writes 7 to reg3/reg2 until bits 0-2 stay clear)
  */
-#include "common.h"
 
 extern u8 *D_8004FEAC;
 extern u8 *D_8004FEB4;

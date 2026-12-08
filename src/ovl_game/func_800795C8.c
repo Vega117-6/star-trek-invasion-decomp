@@ -1,10 +1,10 @@
+#include "common.h"
 /** Player_ReadFlightButtons @ 0x800795C8 (GAME.OVL) [confirmed]
  * Switch on scheme 8005bd2c: 0-2 digital, 3/5 analog (Player_ReadAnalogStick), 4 dual stick; masks state+0x48
  * and 0x4a yaw, 0x4c and 0x4e pitch, 0x54 and 0x56 roll, 0x50 accel, 0x52 brake, 0x68 and 0x6a maneuvers against
  * 80058c9c[0]/[2] (pressed/edge) written to the flags 8011ac24 b400 b3fe a5c0 b3e4 b3fc ab90 a5d8 ac12 ab80 b3fa
  * ac26 b402 b3f8; ac10/ac14 = active pitch/yaw.
  */
-#include "common.h"
 
 typedef struct PlayerPad {
     u8 pad0[0x48];

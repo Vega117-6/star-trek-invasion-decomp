@@ -1,7 +1,7 @@
+#include "common.h"
 /** CD_vol @ 0x800458D0 (SLUS_009.24) [confirmed]
  * writes the 4 CD attenuation registers (banks 2 and 3 of 0x1F801800) and 0x20 to apply them
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

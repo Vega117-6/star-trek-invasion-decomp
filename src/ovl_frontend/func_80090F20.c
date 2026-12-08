@@ -1,8 +1,8 @@
+#include "common.h"
 /** DecDCTinCallback @ 0x80090F20 (FRONTEND.OVL) [confirmed]
  * libpress: DMACallback(0, func), DMA channel 0 = MDEC in; the twin DecDCToutCallback (0x80090F44) uses channel
  * 1.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

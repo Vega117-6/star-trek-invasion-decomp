@@ -1,7 +1,7 @@
+#include "common.h"
 /** BorgTube_AlwaysFalse @ 0x801037B8 (GAME.OVL) [confirmed]
  * Body that only returns 0; callers UpdateSphere and UpdateDrone, which ignore its result
  */
-#include "common.h"
 
 /* identical to Stub_FileRead (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

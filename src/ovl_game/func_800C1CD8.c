@@ -1,8 +1,8 @@
+#include "common.h"
 /** PauseMenu_OnCheatScreen @ 0x800C1CD8 (GAME.OVL) [confirmed]
  * Entry 'Cheat Screen' (string index 0x28) of the pause menu table 0x80116e20: with the confirm key (0x4000)
  * opens the cheat screen loop with CheatMenu_Draw.
  */
-#include "common.h"
 
 typedef struct InputState {
     u8 pad00[8];

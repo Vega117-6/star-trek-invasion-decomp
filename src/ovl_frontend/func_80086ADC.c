@@ -1,8 +1,8 @@
+#include "common.h"
 /** MemCard_ScanDirectory @ 0x80086ADC (FRONTEND.OVL) [confirmed]
  * MemCardGetDirentry on channel 0 with filter 0x80074348, sums the blocks used in 0x80094ECC and sets
  * 0x80094EC8=1 if the game's file already exists (bcmp with name 0x800AB318)
  */
-#include "common.h"
 
 typedef struct {
     char name[20];

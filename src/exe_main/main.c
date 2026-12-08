@@ -1,7 +1,7 @@
+#include "common.h"
 /** main @ 0x80019188 (SLUS_009.24) [confirmed]
  * called from start; hardware and subsystem init, then a state machine on the table 0x8004F0F8.
  */
-#include "common.h"
 
 void Sys_Nop(void);
 void ResetCallback(void);

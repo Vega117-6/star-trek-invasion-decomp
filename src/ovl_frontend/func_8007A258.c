@@ -1,9 +1,9 @@
+#include "common.h"
 /** Campaign_ApplyUnlocks @ 0x8007A258 (FRONTEND.OVL) [confirmed]
  * Read: 0x8005BD68 |= 0x200 if 0x8005BD60 != 0, |= 0x400 if 0x8005BD62 != 0, and from the mission bits
  * 0x8005BD7C: index 1 -> |=4, index 6 -> |=0x80; called from Frontend_RunScreens. The meaning of the unlock bits
  * is still in fe.md.
  */
-#include "common.h"
 
 extern s32 D_8005BCF8;
 extern s16 D_8005BD60;

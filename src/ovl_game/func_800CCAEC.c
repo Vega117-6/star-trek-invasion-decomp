@@ -1,7 +1,7 @@
+#include "common.h"
 /** Snd_PickExplosionLarge @ 0x800CCAEC (GAME.OVL) [confirmed]
  * Read: LFSR, index %8 in the table at 0x80117078; used by Snd_PlayExplosion, Snd_PickExplosionHuge, debris.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

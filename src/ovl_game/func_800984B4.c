@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_FinishOrder @ 0x800984B4 (GAME.OVL) [confirmed]
  * Order finished: restores ext+0x184/0x186 from the type, frees the slot (+2=0), ext+0x70--; with an empty queue
  * (and not a stationary/cockpit player) sets ext+0x2C = current speed<<8, ext+0x28 = 0 and obj+0x48 =
  * Ai_UpdateIdle (the ship brakes and stops); otherwise walks the queue and sets 0x200000 again. 24+ callers.
  */
-#include "common.h"
 
 struct Slot { u8 p[2]; u8 f2; u8 q[0x21]; };
 typedef struct Ship { u8 pad0[0x28]; s32 f28; s32 f2C; u8 pad30[0x2C]; struct Slot *buf5C; u8 b60[0x10]; s16 count; u8 pad72[8]; s16 slot; u8 pad7C[0x4C]; s16 type; u8 padCA[0xBA]; u16 w184; u16 w186; } Ship;

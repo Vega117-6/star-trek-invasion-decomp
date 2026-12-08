@@ -1,9 +1,9 @@
+#include "common.h"
 /** Fx_DestroyWreckageChunk @ 0x800C0A70 (GAME.OVL) [confirmed]
  * Verified: Snd_PlayExplosion(+0x14, scale byte +0xD), Fx_SpawnSparkBurst(pos,20,0x80,0xFFFF,15) (color 0xFFFF =
  * R FF G FF, yellow), Fx_SpawnExplosionAtPoint(pos,0,0x808080), Snd_Stop of the loop +0x74, then +0x4C.
  * Installed in +0x50 by Fx_SpawnWreckageChunk; called by BorgTube_OnHazardHit.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

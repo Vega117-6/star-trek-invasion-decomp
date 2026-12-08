@@ -1,9 +1,9 @@
+#include "common.h"
 /** Weapon_ApplyAreaDamage @ 0x800B0FB4 (GAME.OVL) [confirmed]
  * Read: area damage of projectile id +1: Ai_FindShipsInRange with radius from table +0x0E and
  * Ship_ApplyDamage(ship,+0xC,pos,dir,+2 shields,+0 hull,id); flash type 0x13, Trail_Release +0x58,
  * Stats_CountPlayerHit; callers Proj_UpdateClass9 and Weapon_OnWarheadHitArea.
  */
-#include "common.h"
 
 typedef struct { s16 damage; s16 extra; u8 pad4[0xA]; u16 radius; u8 pad10[0x24]; } WeaponStats;
 typedef struct { u8 pad[0xFC]; s32 flags; } Owner;

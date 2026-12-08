@@ -1,8 +1,8 @@
+#include "common.h"
 /** Gfx_AddPolyG3 @ 0x80103DAC (GAME.OVL) [confirmed]
  * Fills a POLY_G3 (code 0x30, 0x32 if semi-transparent) in the primitive buffer 0x80056B18 with 3 colors and 3
  * xy and adds it to the OT with x01d06c.
  */
-#include "common.h"
 
 typedef struct PolyG3 {
     u32 link;               /* 0x00, the tag is not written here */

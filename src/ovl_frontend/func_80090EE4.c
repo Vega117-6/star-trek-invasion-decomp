@@ -1,7 +1,7 @@
+#include "common.h"
 /** DecDCToutSync @ 0x80090EE4 (FRONTEND.OVL) [confirmed]
  * libpress: mode 0 gives MDEC_out_sync, otherwise bit 24 of MDEC_status (output busy); follows DecDCTout.
  */
-#include "common.h"
 
 extern s32 MDEC_out_sync();
 extern u32 MDEC_status();

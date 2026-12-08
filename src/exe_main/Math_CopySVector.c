@@ -1,7 +1,7 @@
+#include "common.h"
 /** Math_CopySVector @ 0x800198A0 (SLUS_009.24) [confirmed]
  * copies three shorts (SVECTOR x,y,z) from param_1 to param_2.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

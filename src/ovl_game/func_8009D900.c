@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_Op_Ne @ 0x8009D900 (GAME.OVL) [confirmed]
  * Opcode 3: (a != b) on the script stack.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

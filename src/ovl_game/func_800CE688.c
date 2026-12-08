@@ -1,9 +1,9 @@
+#include "common.h"
 /** BorgTube_DeactivateElement @ 0x800CE688 (GAME.OVL) [confirmed]
  * Deactivates slot param_2 of the 15 at tube+0x14: saves the transform and matrix of object +0x5c into the
  * element (Obj_SaveTransform, Model_WorldToNode), destroys the object unless type 0x8000, zeroes +0x5c and the
  * slot, decrements tube+0x10; caller BorgTube_DeactivateElementsOutsideNodes 800d1e40.
  */
-#include "common.h"
 
 s32 Math_CopyMatrixRot(void *, void *);
 s32 Model_WorldToNode(void *, void *, s32, void *, void *);

@@ -1,7 +1,7 @@
+#include "common.h"
 /** MDEC_in_sync @ 0x80091174 (FRONTEND.OVL) [confirmed]
  * PsyQ libpress: wait with timeout on bit 29 of MDEC_REG1; string 'MDEC_in_sync'
  */
-#include "common.h"
 
 extern volatile u32 *D_800998F0;
 extern char D_80075D40[];

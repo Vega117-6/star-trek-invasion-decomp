@@ -1,10 +1,10 @@
+#include "common.h"
 /** Game_ResetSession @ 0x80029590 (SLUS_009.24) [confirmed]
  * for the 2 players (stride 0x1C0) sets to 1 the flags 0x80058E08+i*2 and 0x8005BDB6+i*0x1C0; 0x8005BD10=0xD
  * (exit code), 0x8005BCF8=0xD9 (mission id), clears 0x8005BCF0/BCEC/BCE8, BD00, etc., 0x8005BD68=9, 0x8005BDA4=7
  * and Game_ResetSessionFlags; called from Game_InitSettings, Game_QuitSession, Frontend_SelectStartScreen,
  * MissionSelect_CheckReset.
  */
-#include "common.h"
 
 extern void Game_ResetSessionFlags(void);
 extern s16 D_80058E08;

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Stub_FileGetSize @ 0x8002E26C (SLUS_009.24) [confirmed]
  * The body only returns 0. Only caller: Text_ParseMissionTextFile, which exits when the size is <1. Stub for the
  * host file size (hypothesis).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,7 +1,7 @@
+#include "common.h"
 /** CdReadyCallback @ 0x80044428 (SLUS_009.24) [confirmed]
  * swaps and returns the callback 0x8004FBEC (ready)
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

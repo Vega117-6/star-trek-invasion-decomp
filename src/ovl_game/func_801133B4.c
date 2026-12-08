@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_TryArmCloakAttack @ 0x801133B4 (GAME.OVL) [guessed]
  * If *(obj54+0x17)==0 and Ai_IsFrontClearOfCapitalShips gives the go-ahead writes +0x1A=1,+0x17=1,+0x18=0;
  * caller Ai_UpdateCloakAttack, meaning of the fields not proven.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

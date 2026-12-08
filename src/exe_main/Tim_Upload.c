@@ -1,9 +1,9 @@
+#include "common.h"
 /** Tim_Upload @ 0x8002D888 (SLUS_009.24) [confirmed]
  * GsGetTimInfo + Vram_Alloc + LoadImage of the pixel data (param_3); Vram_AllocClut + LoadImage of the CLUT with
  * STP bit 0x8000 adjusted (param_4/5/6). Writes the VRAM block to out[0] and CLUT x/y to out+4/+6. Six callers,
  * including Trk_Parse and OVL_GAME.
  */
-#include "common.h"
 
 typedef struct { s16 x, y, w, h; } RECT;
 typedef struct {

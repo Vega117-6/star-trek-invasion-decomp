@@ -1,9 +1,9 @@
+#include "common.h"
 /** Fx_InitSparkPool @ 0x800ADEE0 (GAME.OVL) [confirmed]
  * Verified: Mem_Alloc(DAT_8005905C*0x24) at 0x8011D61C (DAT_8005905C=0x14A=330 set in 8006eabc;
  * Script_Cmd_ReduceFxPools reduces it to 0x84=132) = 11880 bytes, index 0x80116A08=0, flag 0x8011D618=0, clears
  * the live byte +0x1F of each particle; called by Game_Main.
  */
-#include "common.h"
 
 s32 Mem_Alloc(s32);
 extern s16 D_8005905C[];

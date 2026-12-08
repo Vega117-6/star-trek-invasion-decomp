@@ -1,8 +1,8 @@
+#include "common.h"
 /** Vram_UnlinkFree @ 0x8003CDB8 (SLUS_009.24) [confirmed]
  * Decrements the free counter (byte +1 of 0x80069748+page*2) and unlinks the node from the two doubly linked
  * lists (heads 0x80056C10 and 0x80056C14).
  */
-#include "common.h"
 
 void *D_80056C10;
 void *D_80056C14;

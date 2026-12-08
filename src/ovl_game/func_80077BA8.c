@@ -1,10 +1,10 @@
+#include "common.h"
 /** Player_UpdateFlight @ 0x80077BA8 (GAME.OVL) [confirmed]
  * Mode 0 of state+0xC: reads input (Player_ReadFlightButtons), speed ext+0x2c toward max/min
  * (state+0x00/+0x04/+0x08), angular speeds ext+0x34/+0x38/+0x3c integrated into obj+0xE/+0x10/+0x12 (>>8);
  * double tap (<8 frames) activates maneuver slots +0xCC/+0xE0/+0xF4/+0x108 with events 0x16/0x14/0x13/0x15,
  * L1+R1 = Player_StartEvasiveAction (event 0x18); strings 'SPEEDUP OFF' and 'POWER PHASER OFF'.
  */
-#include "common.h"
 
 typedef struct {
     s32 pad0[0x2C / 4];

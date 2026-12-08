@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_OrderAllowSpecialWeapons @ 0x800AD98C (GAME.OVL) [confirmed]
  * Order 57: arg1 == 0 sets obj+0x104&0x10, otherwise clears it; Ai_FireWeapon 800BF520 (line 21) with the bit
  * replaces weapons 0x11 and 0x14 with Ai_GetAdjacentWeapon.
  */
-#include "common.h"
 
 extern s32 Ai_IsPlacedObjectAlive(void *placed);
 extern void Ai_FinishOrder(void *obj);

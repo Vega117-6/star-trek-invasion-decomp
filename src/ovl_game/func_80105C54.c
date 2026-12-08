@@ -1,9 +1,9 @@
+#include "common.h"
 /** Borg_UpdateSweepBeams @ 0x80105C54 (GAME.OVL) [confirmed]
  * Length 180000*f/4096 (8011A058), sets the 3 beams 8012062C of each odd pod in a fan (8011A05C=40000) along
  * +0x110/+0x116/+0x11C; if the player is within the length and dot>0xED8 Ship_ApplyDamage 25, red flash, camera
  * shake.
  */
-#include "common.h"
 
 typedef struct Ship {
     u8 pad0[0x14];

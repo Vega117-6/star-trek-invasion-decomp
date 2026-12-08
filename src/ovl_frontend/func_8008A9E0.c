@@ -1,7 +1,7 @@
+#include "common.h"
 /** MissionSelect_Close @ 0x8008A9E0 (FRONTEND.OVL) [confirmed]
  * Exit from screen 1: restores the saved texture pages and frees the buffers
  */
-#include "common.h"
 
 extern s32 D_800AF560;
 extern s32 D_800AF564[];

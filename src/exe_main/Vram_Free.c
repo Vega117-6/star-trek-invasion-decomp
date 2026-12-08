@@ -1,9 +1,9 @@
+#include "common.h"
 /** Vram_Free @ 0x8003C884 (SLUS_009.24) [confirmed]
  * Vram_UnlinkUsed; if the page has no more used nodes and has free rectangles: Pool_Free + Vram_FreePage +
  * Vram_AddPage (whole page), otherwise restores x and w with shift (+8,+0xC << +4) and Vram_InsertFree. No
  * direct caller in the decompile.
  */
-#include "common.h"
 
 typedef struct VramBlock {
     s16 x;

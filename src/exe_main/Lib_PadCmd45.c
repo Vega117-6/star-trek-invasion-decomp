@@ -1,7 +1,7 @@
+#include "common.h"
 /** Lib_PadCmd45 @ 0x8004C69C (SLUS_009.24) [confirmed]
  * Read: writes 0x45 to +0x36, no parameters; model query command.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

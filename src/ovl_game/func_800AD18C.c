@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_OnShipHit @ 0x800AD18C (GAME.OVL) [confirmed]
  * Raises script event 0 (ShotAt) with 5 arguments (attacker, shields %, hull %, victim, weapon) via
  * Script_RaiseEvent 0x8009F1F4 and Script_DispatchEvent 0x80096384; sets +0x104|=0x80 if the attacker is the
  * player. F039 correction: it is not event 5.
  */
-#include "common.h"
 
 s32 Mission_GetShieldDamagePercent(void *);
 s32 Mission_GetHullDamagePercent(void *);

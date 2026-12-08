@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_PadTimerElapsed @ 0x8004D840 (SLUS_009.24) [confirmed]
  * Read: difference between TMR_SYSCLOCK_VAL and the saved instant (with modulo and division by 8 depending on
  * the mode) >= timeout.
  */
-#include "common.h"
 
 extern u32 D_8006C248;
 extern u32 D_8006C24C;

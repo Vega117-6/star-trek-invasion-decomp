@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_UpdateThreads @ 0x8009D67C (GAME.OVL) [confirmed]
  * Game_Main per frame and Mission_PostLoadInit: runs the active threads (pc +0x10 !=0, in 24 slots, count
  * 8011d594) and calls Script_StepThread if bit 1 of +0x8e is off (1 = suspended waiting for an event).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

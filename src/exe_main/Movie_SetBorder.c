@@ -1,8 +1,8 @@
+#include "common.h"
 /** Movie_SetBorder @ 0x80042A5C (SLUS_009.24) [confirmed]
  * Read: computes the coordinates of the 4 frame lines around the movie rectangle (x-1, y-1, x+width...) and
  * writes them into primitives +0x14; called by Movie_Draw.
  */
-#include "common.h"
 
 void Movie_SetBorder(u8 *arg0) {
     s16 *p;

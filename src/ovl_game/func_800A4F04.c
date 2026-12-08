@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_StoreCheckpointIndex @ 0x800A4F04 (GAME.OVL) [confirmed]
  * Counts the significant bits of mask 0x801168e8 (= index of the highest checkpoint) and writes it to script
  * global variable 7 (12-byte record, value at 0x8011c294+0x58); sole caller Script_Cmd_RestoreCheckpoint.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

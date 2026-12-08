@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_FindSample @ 0x8003EE04 (SLUS_009.24) [confirmed]
  * Read: scans the (id, offset) pairs of the bank (0x80069998, count at bank+0xE) and returns the sample address.
  * Only caller: Snd_Play.
  */
-#include "common.h"
 
 extern void *D_8006998C;
 extern void *D_80069998[];

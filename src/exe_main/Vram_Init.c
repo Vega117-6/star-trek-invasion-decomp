@@ -1,8 +1,8 @@
+#include "common.h"
 /** Vram_Init @ 0x8003C50C (SLUS_009.24) [confirmed]
  * Pool_Init, Pool_Alloc(2) as sentinel (w=h=0x101, lists at 0), zeroes the per-page counters
  * 0x80069748..0x80069788 and the page mask 0x80056C18. Called from main.
  */
-#include "common.h"
 
 typedef struct Vram { s32 first; s32 pad; s32 pad2; s16 a; s16 b; s32 c; s32 d; s32 e; s32 f; } Vram;
 void Pool_Init(void);

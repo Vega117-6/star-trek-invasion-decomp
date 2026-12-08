@@ -1,8 +1,8 @@
+#include "common.h"
 /** Mem_Free @ 0x8003D470 (SLUS_009.24) [confirmed]
  * Frees the block (header bit 31 cleared), checks range and alignment, merges with the next and previous free
  * blocks and updates the first/last free pointers (descriptor +8/+0xC) and free bytes +0x14.
  */
-#include "common.h"
 
 typedef struct Heap {
     u32 *start;

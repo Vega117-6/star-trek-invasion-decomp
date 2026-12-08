@@ -1,8 +1,8 @@
+#include "common.h"
 /** Xa_Play @ 0x80041960 (SLUS_009.24) [confirmed]
  * Read: Cd_AllocRequest(2), .XAD table chosen by id&3 and index (id>>2) with mask, Cd_QueueRequest; used by
  * Voice_Update, Music_Play and the FE screens.
  */
-#include "common.h"
 
 typedef struct XaSource {
     u8 *base;

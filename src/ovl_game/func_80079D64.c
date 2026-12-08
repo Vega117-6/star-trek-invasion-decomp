@@ -1,10 +1,10 @@
+#include "common.h"
 /** Player_UpdateManeuverSlot @ 0x80079D64 (GAME.OVL) [confirmed]
  * RENAMED: advances the maneuver slot by 0x14 bytes (+0 active, +2 hold timer, +4 value, +6 ramp, +8 release,
  * +0xA duration, +0xC target, +0xE phase 0 rise 1 hold 2 release, +0x10 cost) and scales state+0x124 by +0x10
  * per frame, with voice warnings at 35/15/5% (0x3f6 0x14a 0x222); at zero calls Player_PlayNoEnergySound; called
  * 4 times by Player_UpdateFlight.
  */
-#include "common.h"
 
 typedef struct Maneuver {
     s16 active;

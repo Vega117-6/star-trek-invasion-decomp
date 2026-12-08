@@ -1,9 +1,9 @@
+#include "common.h"
 /** Borg_UpdateEscapeSequence @ 0x80108A78 (GAME.OVL) [confirmed]
  * Controller created by CoreRemnant: +0xB8 counts frames, +0x5C those with the player on a node >=0; at +0x5C>60
  * white flash, creates front 80108550, starts ambient explosions and destroys 5C8/5CC; with node -1 beyond
  * 330/450 frames damages the player (10000).
  */
-#include "common.h"
 
 typedef struct Vec4 {
     s32 a;

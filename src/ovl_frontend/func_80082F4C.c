@@ -1,7 +1,7 @@
+#include "common.h"
 /** DualVessel_HideName @ 0x80082F4C (FRONTEND.OVL) [confirmed]
  * Read: resets the position of the two name widgets of player param_3; counter +0x12 += 2.
  */
-#include "common.h"
 
 typedef struct { s32 unk0; s32 unk4; } Unk10;
 typedef struct { u8 pad[0x10]; Unk10 *gfx; } Unk0C;

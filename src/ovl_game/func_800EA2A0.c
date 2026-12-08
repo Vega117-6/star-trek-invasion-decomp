@@ -1,8 +1,8 @@
+#include "common.h"
 /** Beam_ProjectBolt @ 0x800EA2A0 (GAME.OVL) [confirmed]
  * Clips with Gfx_ClipSegmentToView (discards if shift>3), projects with RotTransPers, fades color with
  * Gfx_ScaleColor and appends with Gfx_AddPrimByDepthLen; only caller Beam_UpdateBolts with widths 45000/120000.
  */
-#include "common.h"
 
 typedef struct { s32 x,y,z,w; } BoltVector;
 typedef struct { s16 x,y,z,pad; } BoltShort;

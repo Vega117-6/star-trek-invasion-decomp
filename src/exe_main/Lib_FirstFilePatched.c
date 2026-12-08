@@ -1,9 +1,9 @@
+#include "common.h"
 /** Lib_FirstFilePatched @ 0x80042BE0 (SLUS_009.24) [confirmed]
  * Read the body: copies the device name up to ':' into 0x80069A68, searches the DCB table (0x150/0x154, entries
  * of 0x50), saves function +0x34 in 0x80069A60 and replaces it with Lib_FirstFileHook; then firstfile. Only
  * caller MemCardGetDirentry.
  */
-#include "common.h"
 
 struct DEVTAB { char *name; int pad[12]; void *firstfile; int pad2[6]; };
 extern int D_80069A60;

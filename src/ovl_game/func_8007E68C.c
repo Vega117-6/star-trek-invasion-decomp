@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_StartPathToRandomNode @ 0x8007E68C (GAME.OVL) [confirmed]
  * Point 3000 ahead of the ship (Ship_AddForwardOffset), random node with Path_ResolveRandomNode(slot+0xC),
  * target position slot+8 (obj+0x14, or +8 if it has no obj), then Ai_StartPathFlight with parameters from
  * 80115F10/14 indexed by obj+0xBC.
  */
-#include "common.h"
 
 typedef struct PathEntry {
     s32 unk0;

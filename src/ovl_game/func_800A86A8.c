@@ -1,10 +1,10 @@
+#include "common.h"
 /** Ai_UpdateCaptureBeam @ 0x800A86A8 (GAME.OVL) [confirmed]
  * Read: from the type 3 part point (table 8005C9EC), state 0 searches with Ai_FindShipInCone(50000), locks it
  * (empty callback, +0xFC|=0x1000) and starts Tractor_InitBeamStrip; state 1 pulls it in and draws
  * Tractor_DrawBeamStrip; state 2 (distance <3000): after a few frames Mission_PostShipEvent(0x2C) and destroys
  * the captured ship.
  */
-#include "common.h"
 
 typedef struct Obj Obj;
 typedef struct { s16 x; s16 y; s16 z; s16 pad6; s32 pad8; s32 padC; s16 idx; s16 kind; } Hp;

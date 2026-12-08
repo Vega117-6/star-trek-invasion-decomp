@@ -1,10 +1,10 @@
+#include "common.h"
 /** Shield_UpdateDomeFx @ 0x800EF090 (GAME.OVL) [confirmed]
  * If the dome is dead (+0xc==0) zeroes 8011e540, otherwise updates the turrets (Ship_UpdateHotspotTurrets if
  * *(+0x144)&1==0), decrements 8011e548 and generates Shield_SpawnHit hits: every 16 frames at the Z pole +-4000
  * (color 100,150,200 written to 80119248) and at frame&7==4 at a random point (color 10,50,100); from
  * Shield_UpdateDome.
  */
-#include "common.h"
 
 extern void Ship_UpdateHotspotTurrets(void *ship);
 extern void Shield_SpawnHit(void *ship, s32 *position, s32 kind);

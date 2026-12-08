@@ -1,8 +1,8 @@
+#include "common.h"
 /** Gfx_BeginFrame @ 0x80029B68 (SLUS_009.24) [confirmed]
  * alternates the current buffer 0x8005C374, updates 0x8005C468/0x8005C46C, ClearOTagR of the buffer's OT (size
  * 0x8005C48C) and appends DR_MODE (SetDrawMode/GetTPage); a second one for the bottom viewport if 0x80058DCA==2.
  */
-#include "common.h"
 
 void SetDrawMode(s32 prim, s32 mode, s32 tpage, s32 clut, s32 flags);
 s32 GetTPage(s32 a, s32 b, s32 c, s32 d);

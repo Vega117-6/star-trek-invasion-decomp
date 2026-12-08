@@ -1,8 +1,8 @@
+#include "common.h"
 /** Obj_SetAnimTrackMode @ 0x800AA168 (GAME.OVL) [confirmed]
  * Writes into the 8-byte entry the code at +0 (mode 0=0x21, 1=0x22 with +4=0x700, 2=0x28) and the value param_3
  * at +6; called only by Obj_SetAnimTrackA/B.
  */
-#include "common.h"
 
 typedef struct { s32 mode; s16 b; s16 c; } Track;
 void Obj_SetAnimTrackMode(Track *t, s32 kind, s16 v) {

@@ -1,8 +1,8 @@
+#include "common.h"
 /** AudioMenu_AnimSlider @ 0x8007AF5C (FRONTEND.OVL) [confirmed]
  * Partly read: animation callback that moves the widget with Tween_ApplyPosition/Brightness and attaches the
  * primitives of the linked bar; plays Snd_Play when it arrives.
  */
-#include "common.h"
 
 typedef struct Sprite {
     u8 pad0[8];

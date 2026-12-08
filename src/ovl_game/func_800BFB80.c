@@ -1,10 +1,10 @@
+#include "common.h"
 /** Ai_ChooseEvasion @ 0x800BFB80 (GAME.OVL) [confirmed]
  * Called by Ai_UpdateCombat state 0 (at 800BEA84, a jump the decompiler did not show) when the target is within
  * 25000: capitals -> Ai_StartEvade(.,2,1); others by rand&0x7F and distance (< 0x30D4): state ext+0x80 = 0xC
  * (brake), 0xD (slow down/turn), 6 (break-off), or Ai_StartGetBehind if the target is the player (1 time in 4,
  * only if 8011E164 == 0, i.e. outside turret mode) or Ai_StartEvade.
  */
-#include "common.h"
 
 typedef struct Ship { u8 pad0[0x28]; s32 f28; u8 pad2C[0x54]; s16 mode; } Ship;
 typedef struct Obj { Ship *ship; u8 pad4[0xD4]; struct Obj *target; u8 padDC[0x20]; s32 flags; } Obj;

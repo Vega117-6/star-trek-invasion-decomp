@@ -1,7 +1,7 @@
+#include "common.h"
 /** Cheat_ResetInput @ 0x8008D368 (FRONTEND.OVL) [confirmed]
  * Resets the state of the cheat code recognizer (0x800AF638/640/644)
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

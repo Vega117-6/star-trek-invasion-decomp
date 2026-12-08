@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_KillDuplicateThread @ 0x800A023C (GAME.OVL) [confirmed]
  * If the current thread has flag 4 (from trigger), searches 80116144 (24 x 0x98) for ANOTHER thread with flag 4,
  * same event code (trigger+0) and same node (Mission_FindTriggerNode), frees it (+0x10=0, 8011d594--) and
  * returns 1. Only caller Script_Cmd_WaitForEvent.
  */
-#include "common.h"
 
 typedef struct Thread { u8 pad0[0x10]; s32 active; u8 pad1[0x7A]; u8 flags; u8 node; u8 pad2[0x08]; } Thread;
 typedef struct Trigger { u8 kind; u8 pad[0x2F]; } Trigger;

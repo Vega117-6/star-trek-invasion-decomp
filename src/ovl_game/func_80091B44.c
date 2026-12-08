@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_StartShockwave @ 0x80091B44 (GAME.OVL) [confirmed]
  * Verified: Obj_Create with +0x48=Fx_UpdateShockwave, +0x40=Fx_DrawShockwave, +0x4C=Fx_DestroyShockwave,
  * +0x54=ship, Mem_Alloc(0x3DE0) = 440 (0x1B8) particles of 0x24 bytes in +0x58, Mem_Alloc(0x18) for
@@ -8,7 +9,6 @@
  * (LAB_80030514), two Snd_Play(0x81,0xF) (handles 0x80115F88/8C), 0x80115F90=1, 0x8011B7DC=100. Called by
  * Ai_OrderStartShockwave. Note: the previous note inverted the colors (0x4080ff is RGB FF,80,40).
  */
-#include "common.h"
 
 typedef struct Obj {
     u8 pad0[0x40];

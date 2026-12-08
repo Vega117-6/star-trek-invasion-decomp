@@ -1,8 +1,8 @@
+#include "common.h"
 /** PadConfig_LoadPadImages @ 0x80083BCC (FRONTEND.OVL) [confirmed]
  * LoadImage of 4 images 35x92 with CLUT (step 0x1968, group from 0x65A0 per layout) into the VRAM positions of
  * sprites 0x41-0x44 of the sprite table
  */
-#include "common.h"
 
 typedef struct { s16 x, y, w, h; } RECT_;
 typedef struct { u8 pad[0x14]; u8 clut[0x2C]; u8 pix[0x1968 - 0x40]; } PadImg;

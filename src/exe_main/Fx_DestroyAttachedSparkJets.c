@@ -1,7 +1,7 @@
+#include "common.h"
 /** Fx_DestroyAttachedSparkJets @ 0x80027AF0 (SLUS_009.24) [confirmed]
  * destructor +0x4C of Fx_CreateAttachedSparkJets: Mem_Free(obj+0x9C) and Obj_Destroy(obj); no direct caller.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

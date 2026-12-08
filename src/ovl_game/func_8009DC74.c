@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_Op_Mul @ 0x8009DC74 (GAME.OVL) [confirmed]
  * Opcode 29: a * b.
  */
-#include "common.h"
 
 extern s32 *D_8011D558;
 s32 Script_Op_Mul(s32 arg0, s32 arg1, s32 arg2) {

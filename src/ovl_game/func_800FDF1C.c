@@ -1,10 +1,10 @@
+#include "common.h"
 /** AiGroup_Update @ 0x800FDF1C (GAME.OVL) [confirmed]
  * Per-frame callback +0x48 of AiGroup_Create: rotates the members around the guide with the YXZ matrix of the
  * angles +0x58..0x60, fires with Proj_FireClass11 (1/256 per frame, 1/64 when locked, only if the guide's target
  * +0xD8 is within 80000), locks onto the target if distance < 30000 (timer +0x70 from 0x177 to 300), when the
  * group is empty it destroys itself and, with +0x94, posts event 0x2E to the owner.
  */
-#include "common.h"
 
 typedef struct { s32 a, b, c, d; } Quad;
 typedef struct Slot Slot;

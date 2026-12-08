@@ -1,7 +1,7 @@
+#include "common.h"
 /** DualVessel_HideStatBars @ 0x80082B84 (FRONTEND.OVL) [confirmed]
  * Read: moves the 4 bars off screen (widgets of table 0x80093CD8, 4 per player) and adds 4 to counter +0x12.
  */
-#include "common.h"
 
 extern u8 Fx_DrawAttachedGlowPair[];
 

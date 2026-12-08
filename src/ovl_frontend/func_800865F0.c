@@ -1,8 +1,8 @@
+#include "common.h"
 /** WidgetAnim_FadeSprite @ 0x800865F0 (FRONTEND.OVL) [confirmed]
  * Read: Tween_Step and writes the value as r=g=b of the primitive (+4/+5/+6); installed by Screen_FadeOutWidgets
  * (0x800864B8).
  */
-#include "common.h"
 
 typedef struct { s32 pad[2]; u8 *sprite[1]; } W;
 s32 Tween_Step(s32 *);

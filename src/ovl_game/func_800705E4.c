@@ -1,9 +1,9 @@
+#include "common.h"
 /** LoadScreen_VSyncDraw @ 0x800705E4 (GAME.OVL) [confirmed]
  * Passed to Gfx_SetSyncMode by LoadScreen_Start (0x8007168C). Rotates model 0x8005BD04 and draws 'Loading...'
  * (0x8004F88C), 'MISSION OBJECTIVES' (0x8004F888) with the objectives from the .BUL (0x8011D938, count
  * 0x80058E10), or 'DEATHMATCH ARENA' / demo. Ghidra does not define it.
  */
-#include "common.h"
 
 typedef struct Vec {
     s32 x;

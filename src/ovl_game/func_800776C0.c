@@ -1,9 +1,9 @@
+#include "common.h"
 /** Player_MoveShip @ 0x800776C0 (GAME.OVL) [confirmed]
  * Copies pos +0x14 to +0x20; velocity = state+0xE4 + state+0xD0 + (ext+0x2c>>8) forward along the Z column
  * (+0x110/+0x116/+0x11c) >>12; lateral state+0xF8 or +0x10C along the X column (+0x10c/+0x112/+0x118); skips if
  * obj+0x100 bit 0x400000; called by Game_Main and Decoy_Update.
  */
-#include "common.h"
 
 typedef struct ShipOwner {
     u8 pad[0x2C];

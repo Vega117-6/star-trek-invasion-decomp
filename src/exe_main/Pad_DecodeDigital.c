@@ -1,8 +1,8 @@
+#include "common.h"
 /** Pad_DecodeDigital @ 0x80038070 (SLUS_009.24) [confirmed]
  * Digital pad (type 4): buttons = ~halfword at buffer+2 (0x8006693A/0x80066962) masked 0xFFFF, zero if no button
  * is pressed.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Hazard_CreatePropulsionField @ 0x800CA260 (GAME.OVL) [confirmed]
  * Obj_Create(0,pos,1) with update +0x48 = Hazard_UpdatePropulsionField 800CA3A0 and radius param_2 in +0x54,
  * then param_3 nodes of 0x20 bytes (Mem_Alloc) chained from +0x154 via +0x10, color +0xC = 0xC03030, random
  * position within +-radius; sole caller Script_Cmd_CreatePropulsionField (command 65, args 0x1964 and 45).
  */
-#include "common.h"
 
 /* Creates the propulsion field object and its chain of linked particles. */
 void *Obj_Create(s32, s32, s32, s32, s32);

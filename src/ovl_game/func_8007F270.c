@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_TurnAxis @ 0x8007F270 (GAME.OVL) [confirmed]
  * Updates the turn rate ext+0x34/0x38/0x3C: accelerates by type+0x1A up to type+0x18 (or ext+0x184/0x186 if
  * obj+0x104&0x2000000, or obj+0x54+0x24/0x26) and brakes when v²/acc >= residual angle*256; then Math_ClampAbs
  * subtracts the step from the error. Called by Ai_TurnTowardsBearing, Ai_FollowPath, Ai_ComputePathTurnRates.
  */
-#include "common.h"
 
 typedef struct TurnState {
     u8 pad0[0x12];

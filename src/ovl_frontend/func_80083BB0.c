@@ -1,7 +1,7 @@
+#include "common.h"
 /** Widget_InitHidden @ 0x80083BB0 (FRONTEND.OVL) [confirmed]
  * Read: sets bit 2 (hidden) in the flag +4 of the widget object; init of widgets 119..122 and 390..395.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

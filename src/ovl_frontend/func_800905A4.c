@@ -1,8 +1,8 @@
+#include "common.h"
 /** Movie_StartStream @ 0x800905A4 (FRONTEND.OVL) [confirmed]
  * DecDCTReset, DMA end callback, StSetRing 0x80044100, StSetStream 0x80047550, CD volume 0x7FFF, 0x800447F8 and
  * Movie_StartCdRead
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

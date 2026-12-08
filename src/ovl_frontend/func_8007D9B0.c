@@ -1,7 +1,7 @@
+#include "common.h"
 /** Databank_HideWidgets @ 0x8007D9B0 (FRONTEND.OVL) [confirmed]
  * Read: sets bit 2 (hidden) on the six widgets of Databank_Close.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

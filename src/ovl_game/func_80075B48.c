@@ -1,8 +1,8 @@
+#include "common.h"
 /** Pad_ApplyControlConfig @ 0x80075B48 (GAME.OVL) [confirmed]
  * Read: copies the key mapping 0x8004F4F4 + idx*0x1E into the player fields 0x8005BDE8.. (stride 0x1C0); called
  * by Pad_UpdateControlConfig and Player_InitStates.
  */
-#include "common.h"
 
 typedef struct PadCfgSrc {
     u16 v[15];

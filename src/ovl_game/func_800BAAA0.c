@@ -1,9 +1,9 @@
+#include "common.h"
 /** Projectile_MarkPlayerHit @ 0x800BAAA0 (GAME.OVL) [confirmed]
  * If the owner +0x10 is player 1 (80115ED4) or player 2 (80115ED8 with 80058DCA==2) sets bit 0x80 in +8 and on
  * the second hit writes 80116DA0=1 (read by Stats_CountPlayerHit 800B85D0 to avoid double counting); callers
  * Collision_ProjectilesVsShip and VsShipPart; twin of Beam_MarkPlayerHit.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

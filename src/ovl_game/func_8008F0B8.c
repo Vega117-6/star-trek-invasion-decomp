@@ -1,8 +1,8 @@
+#include "common.h"
 /** Hud_ShowControlIcon @ 0x8008F0B8 (GAME.OVL) [confirmed]
  * Obj_Create(0,x=param_3,y=param_4,0,7) with update Hud_UpdateControlIcon, icon index in +0x54 (param_1),
  * duration in +0xB8 (param_2), counter +0x58; called by Script_Cmd_ShowControlIcon.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

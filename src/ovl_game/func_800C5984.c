@@ -1,10 +1,10 @@
+#include "common.h"
 /** Asteroid_DrawAll @ 0x800C5984 (GAME.OVL) [confirmed]
  * First draws the backdrop sprites if da40!=0 (scratchpad SetSp), then for each node accumulates rotation
  * (+0x3A..+0x44), rotates the matrix with Math_RotateMatrixYXZ, every +0x48 steps re-orthogonalizes it, selects
  * the LOD (Model_SelectLod) and draws with Model_DrawAt storing the result in +0x58; called per viewport by
  * Game_Main.
  */
-#include "common.h"
 
 typedef struct Asteroid {
     u8 pad0[0xC];

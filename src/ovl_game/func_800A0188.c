@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_CheckEventParam @ 0x800A0188 (GAME.OVL) [confirmed]
  * Args (param descriptor, trigger condition, event value, trigger): resolves the condition with
  * Mission_ResolveHandleIfValid (not if desc bit 0x80 = literal value); for codes 5/6 with bit 0x80 means
  * event_value <= threshold (distance), otherwise equality. Only caller 8009f43c.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

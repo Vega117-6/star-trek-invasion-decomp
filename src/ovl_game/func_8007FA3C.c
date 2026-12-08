@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_RollDecelerate @ 0x8007FA3C (GAME.OVL) [confirmed]
  * ext+0x13A -= param_3; while |13A|>|param_3| writes obj+0x12, at zero clears 0x13A/0x13C, recomputes ext+0x138
  * with Ai_GetRollMatchAngle and advances ext+0xD9.
  */
-#include "common.h"
 
 typedef struct RollShip {
     u8 pad0[0xD9];

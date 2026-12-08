@@ -1,7 +1,7 @@
+#include "common.h"
 /** WeaponCharge_Free @ 0x800D97A0 (GAME.OVL) [confirmed]
  * Read: Mem_Free(8011E0F0); from Fx_FreeAll.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

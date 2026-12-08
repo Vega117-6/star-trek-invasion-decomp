@@ -1,9 +1,9 @@
+#include "common.h"
 /** Tractor_ReleaseHeldObjectOfShip @ 0x800E39D4 (GAME.OVL) [confirmed]
  * Called at mission end and when the ship is destroyed (Mission_Complete, Mission_Fail, Player_OnShipDestroyed):
  * computes the final point of the beam of slot 8011E1D0[p] and calls Tractor_Release, which lets go of the held
  * object; not a periodic update.
  */
-#include "common.h"
 
 extern s32 D_80115ED8;
 extern u8 D_8011E1D0;

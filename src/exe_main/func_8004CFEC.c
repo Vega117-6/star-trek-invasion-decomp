@@ -1,9 +1,9 @@
+#include "common.h"
 /** Lib_PadGetTxByte @ 0x8004CFEC (SLUS_009.24) [confirmed]
  * Callback registered at 0x80056390. Chooses the byte to transmit using the counter at +0x45. In polling it
  * reads the enabled actuators from +0x28. In configuration it reads the parameters from +0x2C, padded with 0xFF
  * for command 0x4D and zero for the others.
  */
-#include "common.h"
 
 typedef struct {
     u8 pad0[0x28];

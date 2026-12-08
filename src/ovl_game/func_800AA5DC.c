@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_OrderFireByMode @ 0x800AA5DC (GAME.OVL) [confirmed]
  * Renamed (name swapped with order 41): order 27 writes obj+0x54 = -1 and obj+0x58 = arg1, and
  * Ai_UpdateScriptedFireObject reads obj+0x58 as the FIRE MODE (0..7, see the line for
  * Ai_UpdateScriptedFireObject); arg2 = shots, arg3 = period, arg4 = forced target (Ai_InitScriptedFireObject).
  */
-#include "common.h"
 
 typedef struct Fx { u8 pad[0x54]; s32 a; s32 b; } Fx;
 extern s32 Ai_IsPlacedObjectAlive(void *);

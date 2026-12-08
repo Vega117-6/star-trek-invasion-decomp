@@ -1,10 +1,10 @@
+#include "common.h"
 /** Obj_DrawBlinkLights @ 0x800257EC (SLUS_009.24) [confirmed]
  * walks the list obj+0x154: projects the position (ApplyMatrixLV with obj+0x10C, + obj+0x14, minus the camera
  * DAT_80058C98+8) with RotTransPers; oscillates intensity (+0x1A, step +0x18) with a random delay; draws
  * Fx_DrawSparkleLines (colour 0x808080) and Fx_DrawGlowSprite of radius 250000/z clamped to 4..0x13; called from
  * Player_Update.
  */
-#include "common.h"
 
 typedef struct Light {
     u8 pad0[0xC];

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Fx_FreeGlowDiscQueue @ 0x80033854 (SLUS_009.24) [confirmed]
  * Verified: Mem_Free(0x80056B80). Called from Game_Main. Renamed together with Fx_AllocSprites (a disc queue,
  * not sprites).
  */
-#include "common.h"
 
 typedef struct { s32 vx, vy, vz; } SVEC3;
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;
@@ -50,58 +50,12 @@ void func_80033854(void) {
     Mem_Free(D_80056B80);
 }
 
-void Fx_DrawGlowDiscQueue(void) {
-    MATRIX *m;
+void Fx_DrawGlowDiscQueue(void);
 
-    if (D_80056B84 != 0) {
-        m = (MATRIX *)((u8 *)&D_8005B414 - 0x14);
-        D_8005B414 = 0;
-        D_8005B418 = 0;
-        D_8005B41C = 0;
-        SetRotMatrix(m);
-        SetTransMatrix(m);
-        if (D_80056B84 != 0) {
-            Fx_DrawGlowDiscList(D_80056B80, D_80056B84, g_CurrentCamera + 8, D_8005C370);
-        }
-        D_80056B84 = 0;
-    }
-}
+void Voice_Queue(s32 id);
 
-void Voice_Queue(s32 id) {
-    VoiceState *v;
+void Voice_Stop(s32 resetMessages, s32 force);
 
-    v = &D_80066608;
-    if (v->busy == 0 && D_80066608.count < 5) {
-        v->queue[D_80066608.writeIndex] = id;
-        if (++D_80066608.writeIndex >= 5) {
-            D_80066608.writeIndex = 0;
-        }
-        D_80066608.count++;
-    }
-}
+s32 Obj_GetDistance(Obj *a, Obj *b);
 
-void Voice_Stop(s32 resetMessages, s32 force) {
-    if (force != 0 || resetMessages != 0) {
-        if (D_80066608.cdHandle != 0) {
-            if (Cd_ReadStatus(D_80066608.cdHandle) != 2) {
-                Cd_Cancel(D_80066608.cdHandle);
-            }
-            D_80066608.cdHandle = 0;
-        }
-        if (resetMessages != 0) {
-            Msg_Reset();
-            Voice_Reset();
-        }
-    }
-}
-
-s32 Obj_GetDistance(Obj *a, Obj *b) {
-    return Math_ApproxDistance3(b->pos.vx - a->pos.vx, b->pos.vy - a->pos.vy, b->pos.vz - a->pos.vz);
-}
-
-void *Obj_GetListHead(u32 kind) {
-    if (kind < 2) {
-        return D_80065F4C[0].head;
-    }
-    return D_80065F4C[kind + 1].head;
-}
+void *Obj_GetListHead(u32 kind);

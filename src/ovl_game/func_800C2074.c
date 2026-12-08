@@ -1,7 +1,7 @@
+#include "common.h"
 /** Cheat_OnPlayerCantDie @ 0x800C2074 (GAME.OVL) [confirmed]
  * Entry 'Player Can't Die' (index 0x31) of the cheat table 0x80116dd8: inverts 0x80058dee and writes YES/NO.
  */
-#include "common.h"
 
 extern s32 D_8004F904;
 extern s32 D_8004F908;

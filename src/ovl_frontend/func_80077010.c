@@ -1,9 +1,9 @@
+#include "common.h"
 /** Frontend_Init @ 0x80077010 (FRONTEND.OVL) [confirmed]
  * Initializes GPU/GTE (SetFogFar, SetBackColor, SetDrawEnv x2), loads sprites (Frontend_LoadSprites res 0x131),
  * fills the context: ctx[0]=screen table 0x80098220, ctx[1]=widgets 0x800955D4, ctx[3]=rectangles 0x8009512C,
  * ctx[4]=options 0x800937E8
  */
-#include "common.h"
 
 typedef struct DEnv { s32 pad0[6]; u8 tag; u8 pad1[3]; s32 pad2[0x5C / 4 - 7]; } DEnv;
 typedef struct Front {

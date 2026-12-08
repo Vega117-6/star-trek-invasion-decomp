@@ -1,9 +1,9 @@
+#include "common.h"
 /** Projectile_DrawModel @ 0x800D71B8 (GAME.OVL) [confirmed]
  * Only caller is Proj_UpdateClass9; reads 6 vertices from descriptor +0x6C (gte rtpt twice), draws 8 triangles
  * (nclip) with colors descriptor[6..7] scaled by param_2 (0x100 full) plus the glow Fx_DrawScreenLineQuad; jump
  * counter per viewport at +0x70+view*2 (5 if too close).
  */
-#include "common.h"
 
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;
 typedef struct { s32 vx, vy, vz, pad; } VECTOR;

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Backdrop_SpawnClass9 @ 0x8008A7FC (GAME.OVL) [confirmed]
  * Variant for category type 9 (Script_Cmd_SpawnBackdropObject 800a0f64: used if +0xa==9): distance = table
  * 8006c600[arg3] minus 0x3a728 (min 0), scale +0xd=0x10 (0xf if arg3==0), +0x5c=1 if arg3<3 else 2; G4 halo
  * without rings. Renamed for consistency with Backdrop_Spawn.
  */
-#include "common.h"
 
 typedef struct { s32 v[8]; } Table8;
 

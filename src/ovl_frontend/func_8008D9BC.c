@@ -1,8 +1,8 @@
+#include "common.h"
 /** MissionSelect_DrawMedals @ 0x8008D9BC (FRONTEND.OVL) [confirmed]
  * Partly read: for 5 missions (0x80074D3C) draws an icon with Gfx_AddSprite, filled if the bit (mission-0xD9) is
  * set in 0x8005BD7C, highlighted for the selected one (0x800ABF4C); called from MissionSelect_Update.
  */
-#include "common.h"
 
 typedef struct MedalIds {
     s32 v[5];

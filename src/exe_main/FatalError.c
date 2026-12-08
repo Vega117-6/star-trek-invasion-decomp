@@ -1,7 +1,7 @@
+#include "common.h"
 /** FatalError @ 0x8003D5F0 (SLUS_009.24) [confirmed]
  * printf 'Fatal error: %s', red 320x240 screen (DRAWENV r0=0x80).
  */
-#include "common.h"
 
 s32 SetSp(s32);
 s32 printf(void *, ...);

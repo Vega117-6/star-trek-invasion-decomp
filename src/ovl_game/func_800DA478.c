@@ -1,8 +1,8 @@
+#include "common.h"
 /** ShieldBubble_FlashHit @ 0x800DA478 (GAME.OVL) [confirmed]
  * Sets +10=1 (hit flag read by Draw) on the ship's entry only if the timer is below duration*30-20, i.e. outside
  * the final fade; called from Ship_ApplyDamage 800bab88 when ship+0xfc & 8 is set.
  */
-#include "common.h"
 
 typedef struct {
     s32 id;

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Gfx_DrawSpriteFT4 @ 0x800C48E8 (GAME.OVL) [confirmed]
  * Sole caller PauseMenu_DrawBackground: POLY_FT4 (len 9, code 0x2c or 0x2e semi-transparent if param_10) from a
  * 16-byte entry of 80056b68 (UV, CLUT, tpage) with flip param_6/param_7, written to 80056b18 (+0x28) and AddPrim
  * into ordering table 80056b1c+param_9*4.
  */
-#include "common.h"
 
 typedef struct SpriteDef {
     u16 tex;

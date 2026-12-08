@@ -1,10 +1,10 @@
+#include "common.h"
 /** Turret_FireLeadShotAtPlayer @ 0x800D0AEC (GAME.OVL) [confirmed]
  * If player 0 is within param_4, shifts the origin with matrix +0x10C and shift +0xD, computes the aim point
  * with Ai_ComputeLeadAim (if it fails uses ship speed +0x110/+0x116/+0x11C and projectile speed 0x9C4), orients
  * with Math_MatrixFromDirection and fires with Projectile_SpawnFromOwner (damage +0x50/+0x52 << param_3), sound
  * 0x1B if frame&7 != 0; callers Ai_TryFireAtPlayer (range 150000) and Borg_UpdateWavePhase.
  */
-#include "common.h"
 
 typedef struct Model {
     u8 pad[0x2C];

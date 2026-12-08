@@ -1,8 +1,8 @@
+#include "common.h"
 /** Fx_FreeExplosions @ 0x80109E38 (GAME.OVL) [confirmed]
  * Sole caller Fx_FreeAll: Mem_Free of the 7 sprite buffers (+0x48 of each explosion, stride 0x60) and then of
  * the pool 0x80121174.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

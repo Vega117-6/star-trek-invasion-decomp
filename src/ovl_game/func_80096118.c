@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_ResolveHandle @ 0x80096118 (GAME.OVL) [confirmed]
  * Handle = (type<<16)|index: type via Mission_GetHandleType, mapped by Mission_MapHandleType (0->0 object, 1->1
  * group, 0x16->2 composite, other 'oh dear dear' and 0xFFFF), then Mission_GetRecordByType(type,index) returns
  * the record.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

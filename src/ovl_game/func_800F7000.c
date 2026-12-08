@@ -1,8 +1,8 @@
+#include "common.h"
 /** Pickup_ApplyStun @ 0x800F7000 (GAME.OVL) [confirmed]
  * Effect of entry 8 (TRK 178, message 86 PICKUP: STUN): Weapon_BuildSecondaryList with mask 0x2000000 (id 25
  * STUN WEAPON according to ships.md) and Ship_ScanHardpointsForWeapon.
  */
-#include "common.h"
 
 typedef struct { u8 pad[0x2C]; } WeaponSlot;
 typedef struct { u8 pad[0x1A]; u8 shipType; } ShipDef;

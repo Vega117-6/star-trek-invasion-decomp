@@ -1,9 +1,9 @@
+#include "common.h"
 /** Obj_UpdateAttachments @ 0x8008B7AC (GAME.OVL) [confirmed]
  * Every frame from Game_Main: for each active entry, if child or parent has obj+0xC==0 frees the entry;
  * otherwise child+0x14 = parent position + ApplyMatrixLV(offset) and, if +2, MulMatrix0(parent matrix, +0x18)
  * into child+0x10c.
  */
-#include "common.h"
 
 extern void ApplyMatrixLV(void *, void *, void *);
 extern void MulMatrix0(void *, void *, void *);

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Hud_DrawShipDamage @ 0x800F12CC (GAME.OVL) [confirmed]
  * Hull and shield sprites colored: hull=ext+0x3C over the max short def+0xE (shield ext+0x38 over +0xC, or
  * ext+0x18C/0x190 if flag 0x80000), color (0xFF-v*0x98/max, v*0x71/max, v*0x7C/max); below 1/4 uses
  * Hud_StepAlertPulse with the color table param_4 (80119360), crops the sprite with ext+0x120; caller Hud_Draw.
  */
-#include "common.h"
 
 typedef struct HudShip {
     void *info;

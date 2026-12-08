@@ -1,8 +1,8 @@
+#include "common.h"
 /** Pickup_AddQuantumTorpedoAmmo @ 0x800F6F88 (GAME.OVL) [confirmed]
  * Effect of entry 7 (TRK 175, message 85 PICKUP: QUANTUM TORPEDO): adds 10 to the ammo of each secondary with id
  * 0xF = QUANTUM TORPEDOES in the name table 8004F6F8.
  */
-#include "common.h"
 
 typedef struct Weapon {
     u8 pad0[8];

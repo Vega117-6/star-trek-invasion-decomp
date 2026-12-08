@@ -1,7 +1,7 @@
+#include "common.h"
 /** BorgTube_GetNodeDoorFlags @ 0x800D50F8 (GAME.OVL) [confirmed]
  * Returns the first word of the door at tube+4 + byte(node+2)*0x38; caller Borg_DrawInterior.
  */
-#include "common.h"
 
 typedef struct BorgTubeLink {
     u8 unk00;

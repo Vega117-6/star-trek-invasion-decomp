@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_OrderStartShockwave @ 0x800ACA48 (GAME.OVL) [confirmed]
  * Order 58: obj+0xFC |= 0x800000 (no damage) and Fx_StartShockwave(ship, arg1*30, arg2*30). Does not call
  * Ai_FinishOrder (the order stays until the effect replaces the update).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

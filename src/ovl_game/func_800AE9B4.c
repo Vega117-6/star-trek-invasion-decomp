@@ -1,10 +1,10 @@
+#include "common.h"
 /** Fx_DrawSparkPool @ 0x800AE9B4 (GAME.OVL) [confirmed]
  * Verified: if 0x8011D618 clears the translation of matrix 0x8005B400 (+0x14..+0x1C),
  * SetRotMatrix/SetTransMatrix, clears the flag and calls Fx_DrawSparkLines(pool 0x8011D61C, viewport
  * DAT_80058DCC, camera DAT_80058C98+8, DAT_8005905C); the primitives are semi-transparent LINE_G2 (0x52) with
  * GTE projection (rtps), in the drawing of 80035004 (another batch). Called by Game_Main per viewport.
  */
-#include "common.h"
 
 typedef struct Mat { s16 m[10]; s32 t[3]; } Mat;
 extern Mat D_8005B400;

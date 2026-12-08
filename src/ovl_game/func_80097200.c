@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_ResetState @ 0x80097200 (GAME.OVL) [confirmed]
  * Game_Main, before Mission_LoadModels (line 127): clears the model cache 8011c570 (0xa0 bytes = 20 entries
  * {name, model}), counter 80115fa8, state 8011c36c..8011c372 and other counters (8011c53a, 8011c542,
  * 8011b3e8..8011b434, 8011fd94, 80121188).
  */
-#include "common.h"
 
 extern s32 D_80115FA8;
 extern s32 D_8011B3E8;

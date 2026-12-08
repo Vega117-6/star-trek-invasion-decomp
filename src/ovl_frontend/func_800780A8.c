@@ -1,8 +1,8 @@
+#include "common.h"
 /** Frontend_GetScreen @ 0x800780A8 (FRONTEND.OVL) [confirmed]
  * ctx+0x18=ctx+0x1C, takes ctx[0][id], sets the button mask ~desc+8, marks the widgets of list desc+0 (bit 2),
  * loads new ones and frees unused ones, calls handler(ctx,desc,0) and returns desc
  */
-#include "common.h"
 
 struct FrontScreen;
 

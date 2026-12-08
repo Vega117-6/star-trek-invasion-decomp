@@ -1,7 +1,7 @@
+#include "common.h"
 /** Lib_PadSetActBuffer @ 0x8004BDD0 (SLUS_009.24) [confirmed]
  * Read: writes param_2 to +0x28 and param_3 to +0x34 of the pad structure; only caller PadSetAct.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

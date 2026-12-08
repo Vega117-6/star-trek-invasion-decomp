@@ -1,8 +1,8 @@
+#include "common.h"
 /** AudioMenu_Open @ 0x8007A570 (FRONTEND.OVL) [confirmed]
  * Partly read: Pool_Alloc(6) for the context, copies the three current volumes (options +0xA/+0xC/+0xE) into
  * ctx+0x10/12/14 and starts the previews (Snd_Play, Xa_Play); called from Screen_Audio_Handler.
  */
-#include "common.h"
 
 typedef struct Hdr { u8 pad0[0xA]; u16 a; u16 b; u16 c; } Hdr;
 typedef struct Ent { u8 pad0[4]; u16 flags; u8 pad6[0xA]; struct Sub *sub; } Ent;

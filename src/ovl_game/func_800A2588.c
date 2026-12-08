@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_StartCountdown @ 0x800A2588 (GAME.OVL) [confirmed]
  * Cmd 40, 2 args: only if 0x80058e14==0 and 0x80058dce==0: a0=0 closes 0x80058cb8 (callback +0x4c), otherwise
  * Mission_StartCountdown(a0*30) and with a1!=0 Voice_Queue(0x8F2). 73 uses in 17 DSMs (a0=0 x31; a1=1 x49).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

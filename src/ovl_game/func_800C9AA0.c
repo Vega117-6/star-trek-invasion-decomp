@@ -1,9 +1,9 @@
+#include "common.h"
 /** Versus_PlacePlayerShip @ 0x800C9AA0 (GAME.OVL) [confirmed]
  * Read in part: chooses a random position between 0x8011DADC and 0x8011DAE0, repeats while
  * Versus_IsSpawnPointBlocked is false, random orientation, updates the camera; also called by
  * Versus_SetArenaRadius.
  */
-#include "common.h"
 
 typedef struct Ship {
     u8 pad00[0x14];

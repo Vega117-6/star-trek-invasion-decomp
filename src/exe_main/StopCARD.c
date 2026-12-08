@@ -1,7 +1,7 @@
+#include "common.h"
 /** StopCARD @ 0x800439C4 (SLUS_009.24) [confirmed]
  * StopCARD2, followed by restoring the kernel patch (0x80044080)
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

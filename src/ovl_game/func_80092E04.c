@@ -1,10 +1,10 @@
+#include "common.h"
 /** Fx_StartPeriodicWreckage @ 0x80092E04 (GAME.OVL) [confirmed]
  * Verified: Obj_Create with +0x48=Fx_UpdatePeriodicWreckage, +0x54=param_1 (ship set: +9 count, +0xC base index
  * in list DAT_80115F94), +0x58=param_2 (interval), +0x5C=param_3 (multiplier), +0x60=param_4 (pieces per burst),
  * +0x64=param_2>>1 (first timer), +0x68=param_5, +0x6C=param_6. Never terminated. Called by
  * Script_Cmd_StartPeriodicWreckage (800A4974).
  */
-#include "common.h"
 
 extern void *Obj_Create(s32, s32, s32, s32, s32);
 extern void Fx_UpdatePeriodicWreckage(void);

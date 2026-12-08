@@ -1,8 +1,8 @@
+#include "common.h"
 /** Light_SetColor @ 0x8002A56C (SLUS_009.24) [confirmed]
  * Stores r,g,b in the light table and writes them (<<4) into column param_1 of the colour matrix via
  * ReadColorMatrix/SetColorMatrix.
  */
-#include "common.h"
 
 extern s16 D_8005C490;
 extern s16 D_8005C492;

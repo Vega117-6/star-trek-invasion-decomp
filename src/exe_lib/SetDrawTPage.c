@@ -1,7 +1,7 @@
+#include "common.h"
 /** SetDrawTPage @ 0x80010AD4 (SLUS_009.24) [confirmed]
  * PsyQ signature (ghidra_psx_ldr)
  */
-#include "common.h"
 
 typedef struct { unsigned long tag; unsigned long code[1]; } DR_TPAGE_;
 extern int GetGraphType(void);

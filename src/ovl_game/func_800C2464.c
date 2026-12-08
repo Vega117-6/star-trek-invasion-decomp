@@ -1,9 +1,9 @@
+#include "common.h"
 /** Game_PauseMenu @ 0x800C2464 (GAME.OVL) [confirmed]
  * Called by Game_Main: if 80058e0c (pause requested) pauses audio/CD/vibration, loops with Pad_Update,
  * Sky_Draw/Stars_Draw, PauseMenu_DrawBackground/Main/Objectives, strings 'Confirm'/'Continue', exits at
  * 8011d8c0[2]&8 and restores volumes and Cd_Resume.
  */
-#include "common.h"
 
 typedef struct {
     s32 flags;

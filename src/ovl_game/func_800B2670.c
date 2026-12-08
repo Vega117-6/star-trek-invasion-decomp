@@ -1,8 +1,8 @@
+#include "common.h"
 /** Weapon_DetonateTorpedo @ 0x800B2670 (GAME.OVL) [confirmed]
  * Read and verified: installed as +0x50 by Weapon_DeployTorpedo; Fx_SpawnWhiteFlash(100), if target +0xD8
  * Stats_CountPlayerHit and Ship_ApplyDamage with table 8011C308+id*0x34 (+2 shields, +0 hull), then +0x4C.
  */
-#include "common.h"
 
 void Fx_SpawnWhiteFlash(void *, s32);
 void Math_NormalizeVector(s32 *, s32 *);

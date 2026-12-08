@@ -1,8 +1,8 @@
+#include "common.h"
 /** Weapon_DeployGraviticMine @ 0x800AF19C (GAME.OVL) [confirmed]
  * Fire handler assigned to slot 'GRAVITIC MINES' by Weapon_BuildSecondaryList: leaves behind the ship a mine
  * entity model 0x8011a188 with Weapon_SpawnProjectileEntity (sound 0x94, event 0x33 for players).
  */
-#include "common.h"
 
 typedef struct Ship {
     u8 *owner;

@@ -1,7 +1,7 @@
+#include "common.h"
 /** Gfx_FreeOrderingTables @ 0x8002A180 (SLUS_009.24) [confirmed]
  * Mem_Free of the two OTs 0x8005C3E8 and 0x8005C460.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

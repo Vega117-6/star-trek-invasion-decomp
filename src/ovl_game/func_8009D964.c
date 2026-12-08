@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_Op_Ge @ 0x8009D964 (GAME.OVL) [confirmed]
  * Opcode 5: (a >= b) unsigned.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

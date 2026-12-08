@@ -1,9 +1,9 @@
+#include "common.h"
 /** Fx_InitDirectionTables @ 0x800B03D4 (GAME.OVL) [confirmed]
  * Normalises 9 SVECTORs from 0x8006C8D4 and scales the components by 75/512. Writes +0x18 into the photon and
  * quantum torpedo configurations, selected from the table at 0x80116AEC. Proj_UpdateHoming transforms these
  * vectors to draw the glow segments.
  */
-#include "common.h"
 
 typedef struct { s16 v[36]; } Tbl;
 extern Tbl D_8006C8D4;

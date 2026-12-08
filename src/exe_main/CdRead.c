@@ -1,7 +1,7 @@
+#include "common.h"
 /** CdRead @ 0x800470E0 (SLUS_009.24) [confirmed]
  * (sectors, buf, mode): sector size 0x200/0x249/0x246 words from the mode, calls the body with 'CdRead:'
  */
-#include "common.h"
 
 typedef struct CdReadInfo {
     s32 cnt; s32 buf; s32 f08; s32 mode; s32 size; s32 f14; s32 f18; s32 timeout;

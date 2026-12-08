@@ -1,10 +1,10 @@
+#include "common.h"
 /** Fx_ExplodeAtPartPoints @ 0x800A808C (GAME.OVL) [confirmed]
  * Verified: two-point loop: index from table 0x80116A00, part = 0x8005C9C4[ship type +0x160 * 0x19] +
  * index*0x3C, position +8/+0xC/+0x10 with byte scale shift +0xD, ApplyMatrixLV with matrix +0x10C + ship
  * position; Fx_SpawnExplosionAt(0,pos,-1) and Snd_PlayExplosion(pos,-2). Called by Ship_BreakApart and
  * Ai_OrderStartCaptureBeam (800A8214).
  */
-#include "common.h"
 
 void ApplyMatrixLV(void *, s32 *, s32 *);
 void Fx_SpawnExplosionAt(s32, s32 *, s32);

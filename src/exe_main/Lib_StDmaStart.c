@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_StDmaStart @ 0x800480F8 (SLUS_009.24) [confirmed]
  * Read: string 'DMA STATUS ERROR %x', updates DICR/DPCR and writes MADR/BCR/CHCR of the channel (index*4);
  * programs a DMA channel for streaming.
  */
-#include "common.h"
 
 extern char D_80018F64[];
 extern volatile u8 *D_8004FFD0;

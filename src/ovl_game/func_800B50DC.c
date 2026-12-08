@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ship_CollectInRange @ 0x800B50DC (GAME.OVL) [confirmed]
  * Read: live ships with +0x3c>0, +0xfc&0x10==0, &0x4002004 !=0, side filter param_4 (0 all, 1 bit 0x4000 free, 2
  * set), distance (+12000 if 0x100) <= param_2; array param_3; callers Vortex_* and
  * Weapon_FireChargedEnhancedPol.
  */
-#include "common.h"
 
 #define FIELD(p, t, off) (*(t *)((u8 *)(p) + (off)))
 

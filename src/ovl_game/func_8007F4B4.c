@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_TurnTowardsBearing @ 0x8007F4B4 (GAME.OVL) [confirmed]
  * Calls Ai_TurnAxis for yaw (obj+0xE) and pitch (obj+0x10); if param_3 (path work area obj+0x54) has flag
  * obj+0x104&0x20000 and (param_3+0x12)!=0 copies instead the precomputed angles obj+0xB8/+0xBA written by
  * Ai_FollowPath (not a formation leader).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

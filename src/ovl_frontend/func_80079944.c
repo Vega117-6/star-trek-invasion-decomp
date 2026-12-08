@@ -1,8 +1,8 @@
+#include "common.h"
 /** Tween_FadeToDim @ 0x80079944 (FRONTEND.OVL) [confirmed]
  * Moves the value toward 0x300000 (brightness 0x30) with step +8 and sets target +4=0xF80000, copies into r,g,b;
  * callers WidgetAnim_Dim, DimOrHighlight, *Selectable
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

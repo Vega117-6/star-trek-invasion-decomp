@@ -1,7 +1,7 @@
+#include "common.h"
 /** Lib_RestartIntr @ 0x80048B44 (SLUS_009.24) [confirmed]
  * Read: HookEntryInt(0x800500D0), restores the saved I_MASK and DPCR, ExitCriticalSection; libetc restartIntr.
  */
-#include "common.h"
 
 typedef struct IntrState { u16 active; u8 pad[0x30]; u16 mask; s32 control; u8 entry[1]; } IntrState;
 extern IntrState D_80050098;

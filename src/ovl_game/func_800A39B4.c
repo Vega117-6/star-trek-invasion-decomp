@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Cmd_ShipSquashEffect @ 0x800A39B4 (GAME.OVL) [confirmed]
  * Cmd 78, 2 args: if ship a0 is alive, Fx_StartShipSquash(Obj, a1): object Fx_DrawShipSquash (0x80091520)
  * redraws the ship with a deformed scale and tint 0x90ff90->0xff00, then restores Obj_DrawModel. 116 uses in 2
  * DSMs (a1=1 x93).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

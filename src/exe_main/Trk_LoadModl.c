@@ -1,8 +1,8 @@
+#include "common.h"
 /** Trk_LoadModl @ 0x8002E00C (SLUS_009.24) [confirmed]
  * MODL chunk: allocates and copies; converts 7 offsets to pointers (vertices, normals, 6 primitive lists). If
  * the word at vert_off+6 is not 0, clears the lists.
  */
-#include "common.h"
 
 typedef struct ModlHdr {
     s32 pad0;

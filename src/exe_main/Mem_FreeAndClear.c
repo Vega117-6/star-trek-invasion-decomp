@@ -1,7 +1,7 @@
+#include "common.h"
 /** Mem_FreeAndClear @ 0x8002AFCC (SLUS_009.24) [confirmed]
  * If *param_1 is not null, frees it with Mem_Free and zeroes it.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

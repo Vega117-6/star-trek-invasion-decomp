@@ -1,9 +1,9 @@
+#include "common.h"
 /** Proj_UnregisterIncoming @ 0x80075588 (GAME.OVL) [confirmed]
  * Read: if flag +8&0x40 and target +0x74 == 80115ed4 (player 0) or 80115ed8 (player 1, only with
  * DAT_80058dca==2), removes the projectile from array 8011a4e0 (stride 8, interleaved player index) by swapping
  * with the last one.
  */
-#include "common.h"
 
 typedef struct Projectile {
     u8 pad00[8];

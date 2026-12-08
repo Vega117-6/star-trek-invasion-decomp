@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_PlayExplosion @ 0x800CC83C (GAME.OVL) [confirmed]
  * Read in part: chooses by size (<-1 tiny, -1..0 small, >=1 large/huge) random sounds with Snd_PickExplosion*
  * and plays or queues them; many callers (damage, debris, script).
  */
-#include "common.h"
 
 s32 Math_RandRange(s32 lo, s32 hi);
 s32 Snd_PickExplosionHuge();

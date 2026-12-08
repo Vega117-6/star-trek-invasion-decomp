@@ -1,8 +1,8 @@
+#include "common.h"
 /** CD_searchdir @ 0x8004675C (SLUS_009.24) [confirmed]
  * Read: scans the directory table (step 0x2C, max 128 entries, base 0x8006A164) for parent and name with strcmp;
  * only caller CdSearchFile.
  */
-#include "common.h"
 
 extern u8 D_8006A164[];
 extern u8 D_8006A16C[];

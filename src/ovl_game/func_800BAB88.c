@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ship_ApplyDamage @ 0x800BAB88 (GAME.OVL) [confirmed]
  * Shields +0x38 absorb param_5 (if +0xf6==0), then hull +0x3C -= param_6*weak-point multiplier; flags +0xfc
  * 0x800000 invincible, 0x20000/0x40000 player with cap 200/100; hull<1 calls Mission_OnShipDestroyed and
  * callback +0x50.
  */
-#include "common.h"
 
 typedef struct {
     u8 pad0[0xA];

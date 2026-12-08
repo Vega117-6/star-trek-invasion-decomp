@@ -1,9 +1,9 @@
+#include "common.h"
 /** Borg_StartCoreBattle @ 0x801095B4 (GAME.OVL) [confirmed]
  * Called by Borg_UpdateState4 when player node 8011DE62==0x67: configures 5CC/5C8 (draw, update 80107BBC,
  * 0x10000), creates core BGTUCC (hull 300, +0xFC|=0x20, update 80105334, +0x50=OnCoreDestroyed), SpawnRingPods,
  * sets pod flags of +0x5C4, Snd_StartWarbleLoop.
  */
-#include "common.h"
 
 typedef struct Ship Ship;
 typedef struct Owner { u8 pad[0x50]; s32 f50; } Owner;

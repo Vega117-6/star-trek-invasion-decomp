@@ -1,9 +1,9 @@
+#include "common.h"
 /** Obj_AttachTo @ 0x8008B6BC (GAME.OVL) [confirmed]
  * First free entry of 0x8011b800 (45 x 0x2c): +0 active, +2 matrix flag param_3, +4 local offset (child-parent
  * position difference +0x14 rotated with ApplyTransposeMatrixLV of the parent matrix +0x10c), +0x10 child, +0x14
  * parent, +0x18 relative matrix via Math_MulMatrixTransposeLeft.
  */
-#include "common.h"
 
 typedef struct Attach {
     s16 used;

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ship_StartWarpOut @ 0x8008AEA4 (GAME.OVL) [confirmed]
  * Read: speed ext+0x2c=max(param_2,0x32)<<8, +0x48=Ship_UpdateWarpOut, Snd_Play(0x72), ext+0x54=param_4; caller
  * Ai_OrderWarpOut.
  */
-#include "common.h"
 
 void Snd_Play(s32, s32);
 extern void Ship_UpdateWarpOut();

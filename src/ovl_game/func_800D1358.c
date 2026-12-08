@@ -1,8 +1,8 @@
+#include "common.h"
 /** BorgTube_UpdateDisabledSpinner @ 0x800D1358 (GAME.OVL) [confirmed]
  * Update (+0x48) of the switched-off bgtutu spinner: with 1/21 probability per frame takes a random vertex of
  * the model (Model_GetVertexWorld) and generates sparks and particles 0x114181; moves nothing.
  */
-#include "common.h"
 
 typedef struct { s32 vx, vy, vz; } Vec3;
 typedef struct { u8 pad0[0x8]; s16 count; } Mesh;

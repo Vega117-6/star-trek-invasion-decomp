@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_UpdateFollowObject @ 0x800A64B4 (GAME.OVL) [confirmed]
  * Update of order 63: copies every frame the position of the entity of object ext+0x54 (obj+0x1C -> +0x14..0x1C)
  * into obj+0xAC..0xB4 and calls Ai_UpdateMoveTo.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

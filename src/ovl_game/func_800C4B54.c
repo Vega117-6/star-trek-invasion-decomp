@@ -1,8 +1,8 @@
+#include "common.h"
 /** Asteroid_AllocPool @ 0x800C4B54 (GAME.OVL) [confirmed]
  * Mem_Alloc(0x5140)=200 nodes of 0x68 in da30, chains them into free list da38 (next +0x60, prev +0x64), active
  * list da34 and total da84 zeroed; called by Asteroid_InitField and Asteroid_SetupLargeAsteroid.
  */
-#include "common.h"
 
 void *Mem_Alloc(s32 n);
 extern void *D_8011DA30;

@@ -1,7 +1,7 @@
+#include "common.h"
 /** SetSemiTrans @ 0x800108B0 (SLUS_009.24) [confirmed]
  * PsyQ signature (ghidra_psx_ldr)
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

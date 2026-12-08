@@ -1,9 +1,9 @@
+#include "common.h"
 /** Fx_AllocSpark @ 0x800ADF9C (GAME.OVL) [confirmed]
  * Verified: returns 0x8011D61C + 0x80116A08*0x24, clears +0x12/+0x13 (previous-position valid flag for the
  * viewport) and +0x20, sets +0x1F=1, advances the index with wrap-around at DAT_8005905C (circular buffer,
  * overwrites the oldest), 0x8011D618=1. Callers: Fx_SpawnSparkBurst, Fx_SpawnSparkJet, Beam_SpawnSparks.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

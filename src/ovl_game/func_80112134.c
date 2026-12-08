@@ -1,9 +1,9 @@
+#include "common.h"
 /** Carrier_LaunchFighterFromBay @ 0x80112134 (GAME.OVL) [confirmed]
  * If Ship_HasHardpointAmmo(ship,9) creates with Mission_SpawnObjectAt the string KJ FIGHTER 2 at hardpoint point
  * type 9 N, assigns the player ship as target (80058c98+4), copies the ship matrix +0x10c..0x128 with
  * +0x110/+0x116/+0x11c negated and saves in 8011fce8[N].
  */
-#include "common.h"
 
 typedef struct V4 { s32 a, b, c, d; } V4;
 typedef struct Ship {

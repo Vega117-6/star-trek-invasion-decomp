@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_Op_DivAssign @ 0x8009DBBC (GAME.OVL) [confirmed]
  * Opcode 26: *lvalue /= top (divu).
  */
-#include "common.h"
 
 extern s32 *D_8011D558;
 extern u32 *D_8011D57C;

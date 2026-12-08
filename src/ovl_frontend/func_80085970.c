@@ -1,8 +1,8 @@
+#include "common.h"
 /** Text_CopyWhitespace @ 0x80085970 (FRONTEND.OVL) [confirmed]
  * Copies spaces, tabs and line breaks from the read cursor to the write cursor, updating the line width
  * (0x800322F8 on the space string); a line break resets the width
  */
-#include "common.h"
 
 extern s32 Text_GetWidth(void *font);
 extern u8 D_800740D8;

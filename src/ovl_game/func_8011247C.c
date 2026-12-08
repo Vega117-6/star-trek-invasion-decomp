@@ -1,9 +1,9 @@
+#include "common.h"
 /** Carrier_SpawnBoltSparkJets @ 0x8011247C (GAME.OVL) [confirmed]
  * Scans the projectile list of class 8 (8011A4BC, next +0x60) with owner +0xC equal to the ship's record and,
  * with 1/4 probability per shot, generates Fx_SpawnSparkJet (16 sparks, color 0x80) from the previous shot to
  * the current one; draws nothing; called by Carrier_Update state 8 between frames 0x169 and 0x21C.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Spine_OnTurretDestroyed @ 0x800C7778 (GAME.OVL) [confirmed]
  * Installed in +0x50 by NamedObj_SetupSpine 800C6C48: Fx_SpawnShipExplosion, Fx_SpawnSparkBurst(pos +0x14, 0x32,
  * 0x80, 0xFFFF) and destructor +0x4C.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

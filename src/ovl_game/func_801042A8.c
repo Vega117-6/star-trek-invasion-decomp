@@ -1,8 +1,8 @@
+#include "common.h"
 /** Gfx_DrawPolyG3Subdivided @ 0x801042A8 (GAME.OVL) [confirmed]
  * With param_8==0 a single Gfx_AddPolyG3 on 3 indices of projected points; otherwise 3 triangles from the
  * midpoints of sides 4-5 and 4-6 with averaged colors (&0xFEFEFE>>1); caller Fx_DrawBeamFan.
  */
-#include "common.h"
 
 typedef struct {
     s16 vx, vy;

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Versus_EndRound @ 0x800C9D60 (GAME.OVL) [confirmed]
  * Read: assigns the round (win A 0x8011DB0C, B 0x8011DB0E or tie 0x8011DB10) based on the scores (param 0) or
  * tie (param 1), zeroes the statistics, state 3 and decides the match end by comparing the remaining rounds
  * (option 0x8005BD40) with the lead.
  */
-#include "common.h"
 
 typedef struct Slot {
     s16 a;

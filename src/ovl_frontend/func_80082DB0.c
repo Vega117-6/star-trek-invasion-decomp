@@ -1,7 +1,7 @@
+#include "common.h"
 /** DualVessel_InitNameRightWidget @ 0x80082DB0 (FRONTEND.OVL) [confirmed]
  * Init of widgets 354/355 (second half of the pair in 0x80093D8C): slide from the right waiting, initial x 0.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

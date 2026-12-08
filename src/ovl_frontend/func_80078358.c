@@ -1,8 +1,8 @@
+#include "common.h"
 /** Widget_AllocGfx @ 0x80078358 (FRONTEND.OVL) [confirmed]
  * Takes a node from pool 6 (0x8003C2F0) and 0xC0 bytes for three primitive buffers (+8/+0xC/+0x10), OT depth +6
  * = 18000
  */
-#include "common.h"
 
 extern void *Pool_Alloc(s32);
 extern s32 Mem_Alloc(s32);

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_UpdateDelayedQueue @ 0x800CC748 (GAME.OVL) [confirmed]
  * Read: for queue entries with an expired frame calls Snd_PlayAtPosition (and Snd_Play if there is a second id)
  * and empties them; called by Snd_UpdatePlayerEngine.
  */
-#include "common.h"
 
 extern s32 D_8011DB28;
 extern s32 D_800569BC;

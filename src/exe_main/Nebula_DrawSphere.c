@@ -1,3 +1,4 @@
+#include "common.h"
 /** Nebula_DrawSphere @ 0x8002FB08 (SLUS_009.24) [confirmed]
  * Verified: animated nebula variant (0x8005FA4A==1), called only from Sky_Draw. MulMatrix0(camera 0x8005B400 x
  * 0x8005D904), Gte_TransformVertices of rows 0x8005FA4C..0x8005FA4E only (groups = ((end-start+1)*32/3+1)). For
@@ -10,7 +11,6 @@
  * +0xB580, duration +0xB582, index +0xB584, count +0xB586. On expiry copies the next key into the current
  * colours and zeroes the accumulators. The buffer is allocated by Nebula_LoadFrames/LoadBlended (another batch).
  */
-#include "common.h"
 
 typedef struct {
     u16 deltaR[3][1056];

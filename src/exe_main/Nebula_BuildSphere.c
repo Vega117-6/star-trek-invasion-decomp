@@ -1,3 +1,4 @@
+#include "common.h"
 /** Nebula_BuildSphere @ 0x8002E5A0 (SLUS_009.24) [confirmed]
  * Verified: 33 parallels (angle from -0x400 to +0x400, step 0x40) x 32 meridians (step 0x80) = 1056 SVECTOR
  * vertices of 8 bytes at 0x8005D924 (x=cos(lat)*sin(lon), y=sin(lat), z=cos(lat)*cos(lon), radius 0xFFF; table
@@ -7,7 +8,6 @@
  * D800/D880), used by the coloured sky in Sky_Draw. CORRECTION to the previous note: it IS called, by
  * Nebula_LoadSingle, Nebula_LoadFrames and Nebula_LoadBlended.
  */
-#include "common.h"
 
 extern u16 Math_RandRange(s32, s32);
 extern void Math_RotateMatrixYXZ(void *, s16, s16, s16);

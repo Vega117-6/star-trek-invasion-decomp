@@ -1,7 +1,7 @@
+#include "common.h"
 /** Versus_OnBotDestroyed @ 0x800CA218 (GAME.OVL) [confirmed]
  * Read: Ship_OnDestroyed then Versus_SpawnBotShip (bot respawn).
  */
-#include "common.h"
 
 /* identical to StopCARD (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

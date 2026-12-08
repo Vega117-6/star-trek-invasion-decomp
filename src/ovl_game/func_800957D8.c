@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_IsInComposite @ 0x800957D8 (GAME.OVL) [confirmed]
  * param_1 = composite record (+8 = first member in list 8011c2bc step 0xc: {u16 node, +4 u16 composite index, +8
  * byte filter}), param_2 = object record, param_3 = filter; true if node==*param_2 and filter equal, or by
  * recursion over groups (node type 1, Mission_IsObjectInGroup) and composites (type 2).
  */
-#include "common.h"
 
 typedef struct Comp { u8 pad[8]; u16 index; } Comp;
 typedef struct Link { u16 id; u16 pad0; u16 composite; u16 pad1; u8 flag; u8 pad2[3]; } Link;

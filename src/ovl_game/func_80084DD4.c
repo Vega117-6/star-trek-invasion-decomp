@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ship_HasHardpointAmmo @ 0x80084DD4 (GAME.OVL) [confirmed]
  * Read: n-th hardpoint with bit param_2 in the type (8011c2fc+(*ship+200)*0x44, masks +0x28, count +0x2c);
  * returns short [ship[0x51]+node*0x10+8] > 0 (node from 8005c9ec+idx*0x14+0x10); used by Carrier_*.
  */
-#include "common.h"
 
 typedef struct {
     s32 mask;

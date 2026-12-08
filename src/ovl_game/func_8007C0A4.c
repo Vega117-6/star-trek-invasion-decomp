@@ -1,8 +1,8 @@
+#include "common.h"
 /** Weapon_ApplyFireRates @ 0x8007C0A4 (GAME.OVL) [confirmed]
  * Read: for the selected primary and secondary (8005BE32 / 8005BE36) reads entry 8011C308+id*0x34 and passes
  * +0x10 (cooldown) and +6 (autofire period) to Pad_SetRepeatA/B; copies +0x10 to 8011A118/8011A11C.
  */
-#include "common.h"
 
 struct WeaponDef {
     u8 pad0[6];

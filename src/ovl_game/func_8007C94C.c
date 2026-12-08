@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ship_ScanHardpointsNoOp @ 0x8007C94C (GAME.OVL) [confirmed]
  * Math_LowestSetBit(param_3), then a loop up to the hardpoint number of the type (type+0x2C) with empty body: no
  * effect, original purpose lost; callers Pickup_ApplyCloak/Stun/Decoy
  */
-#include "common.h"
 
 extern u8 *D_8011C2FC;
 s32 Math_LowestSetBit(s32);

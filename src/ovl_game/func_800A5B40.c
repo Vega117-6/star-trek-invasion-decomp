@@ -1,9 +1,9 @@
+#include "common.h"
 /** Obj_CopyTransform @ 0x800A5B40 (GAME.OVL) [confirmed]
  * Copies position +0x14..+0x1c and rotation matrix into +0x10c (source +0x10c, or 8005bdc4 if flag
  * +0xfc&0x20000, or 8005bf84 if 0x40000), and +0xe0/+0xf4 if +0xf4!=0; callers Ship_DrawCloakFade,
  * Ai_DrawScaledClone.
  */
-#include "common.h"
 
 void Math_CopyMatrixRot(void *src, void *dst);
 extern u8 D_8005BDC4[];

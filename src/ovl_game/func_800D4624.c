@@ -1,8 +1,8 @@
+#include "common.h"
 /** BorgTube_OpenDoor @ 0x800D4624 (GAME.OVL) [confirmed]
  * If the door flags (struct 0x38) & 0x22 ==0 sets flag 4 (opening), clears 1, callback +0x34 = 800d44c8,
  * Snd_PlayAtPosition 0x50; callers CollectNearbyNodes, Borg_InitLevel, Borg_UpdateCoreDeathSequence
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

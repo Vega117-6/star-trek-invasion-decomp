@@ -1,8 +1,8 @@
+#include "common.h"
 /** Mission_SpawnDerelict @ 0x800A2D70 (GAME.OVL) [confirmed]
  * Mission_SpawnShip, then constant rotation +4/+6/+8 = 0x3c/-0x1d/-0x11, +0xfc|0x2000 and &~0x8000 (no radar),
  * +0x100|0x4000; callers Script_Cmd_SpawnDerelict and BorgTube_SpawnNodeShip (0x80104ed4).
  */
-#include "common.h"
 
 s32 Mission_NopPreSpawnHook(s32, s32);
 void *Mission_SpawnShip(s32);

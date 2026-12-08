@@ -1,9 +1,9 @@
+#include "common.h"
 /** LoadScreen_DrawSky @ 0x800346A0 (SLUS_009.24) [confirmed]
  * Sets matrix 0x8005B400 with zero translation, Gte_TransformVertices of 0x161 vertices from 0x80056B88+0x1530
  * and Sky_DrawStrips with colours +0x90 and +0x1110 of the same block. No direct caller (indirect call or dead
  * code).
  */
-#include "common.h"
 
 extern s32 SetRotMatrix(s32 *);
 extern s32 SetTransMatrix(s32 *);

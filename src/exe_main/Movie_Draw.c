@@ -1,8 +1,8 @@
+#include "common.h"
 /** Movie_Draw @ 0x80042298 (SLUS_009.24) [confirmed]
  * Read: exits if 0x8006978C; under the critical section takes the parameters of the current MOVIE request and
  * draws the frame with Movie_SetBorder. Called from Gfx_EndFrame.
  */
-#include "common.h"
 
 typedef struct MovieBuf {
     u8 pad0[4];

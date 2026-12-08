@@ -1,7 +1,7 @@
+#include "common.h"
 /** DualVessel_ShowName @ 0x80082E20 (FRONTEND.OVL) [confirmed]
  * Read: slides the two name widgets (table 0x80093D88) showing the current ship's name; counter +0x12 += 2.
  */
-#include "common.h"
 
 typedef struct NameObj {
     u8 pad0[4];

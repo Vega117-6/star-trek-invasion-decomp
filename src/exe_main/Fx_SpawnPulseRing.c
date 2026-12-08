@@ -1,9 +1,9 @@
+#include "common.h"
 /** Fx_SpawnPulseRing @ 0x800273A0 (SLUS_009.24) [confirmed]
  * Obj_Create with callback +0x48 = Fx_UpdatePulseRing, colour +0x54 (param_2), radii +0x58/+0x5C = 0x100 (8.8
  * fraction) growing by size*0x460>>8 (+0x60) and size*0x730>>8 (+0x64), duration +0x68 (param_4); only caller
  * Player_Update, when the timer obj+0xCE expires (colour obj+0xD4, duration 0x2D).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

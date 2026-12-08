@@ -1,9 +1,9 @@
+#include "common.h"
 /** Trk_AttachEngineMeshes @ 0x80038458 (SLUS_009.24) [confirmed]
  * For each part (+0x34 bit 8, stride 0x3C) takes an ENGI record into part+0x38, assigns transformed vertex
  * buffers (scratchpad 0x1F800000 or Mem_Alloc), converts indices to offsets (x4, x0xC) and frees surplus records
  * ('Freeing surplus engine...'). Called from Trk_Parse.
  */
-#include "common.h"
 
 typedef struct { u8 pad0[4]; s16 key; u16 u6; u8 pad8[0x10]; } Vtx;
 typedef struct { u8 pad0[4]; s16 k0; s16 i0; u8 *o0; s16 k1; s16 i1; u8 *o1; s16 k2; s16 i2; u8 *o2; } Tri;

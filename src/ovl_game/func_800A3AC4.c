@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_Cmd_Nop81 @ 0x800A3AC4 (GAME.OVL) [confirmed]
  * Cmd 81, 1 arg: empty body, returns 1. 0 uses in the DSMs.
  */
-#include "common.h"
 
 /* identical to func_800409B4 (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

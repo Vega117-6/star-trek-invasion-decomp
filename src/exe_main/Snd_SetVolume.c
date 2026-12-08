@@ -1,7 +1,7 @@
+#include "common.h"
 /** Snd_SetVolume @ 0x8003EAC4 (SLUS_009.24) [confirmed]
  * Read: writes the sound volume (<=0x2000) to +0x10 and flag 0x20. Only caller: AudioMenu_AdjustVolume.
  */
-#include "common.h"
 
 void *Pool_FromHandle(s32 handle);
 

@@ -1,8 +1,8 @@
+#include "common.h"
 /** StarMap_DrawRegionOutline @ 0x8008B258 (FRONTEND.OVL) [confirmed]
  * For regions neither selected nor completed adds semi-transparent LineG2 on the non-shared edges
  * (StarMap_IsSharedEdge), color according to Campaign_IsMissionUnlocked
  */
-#include "common.h"
 
 typedef struct Face {
     s16 v0;

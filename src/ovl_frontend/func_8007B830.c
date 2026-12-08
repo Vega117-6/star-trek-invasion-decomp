@@ -1,8 +1,8 @@
+#include "common.h"
 /** MotionLockMenu_Apply @ 0x8007B830 (FRONTEND.OVL) [hot]
  * Writes to option +6 the value 1 (DEFAULT, entry 0x97), 2 (LOCK 3RD PERSON, 0x99) or 0 (OFF, 0x98).
  * Player_UpdateControl uses the value copied to 0x8005BD54.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Tractor_Start @ 0x800E0980 (GAME.OVL) [confirmed]
  * Called from Weapon_FireTractorBeam: picks structure 8011e1d0+DAT_80058dcc*200, sets +0x5c=1, saves ship +4 and
  * emitter offset, 9 random strips (+0x8c/+0x9e/+0xb0, colors from 80116b10), Obj_Create with +0x40 draw 800e0d34
  * and +0x54 structure, sound 0x39.
  */
-#include "common.h"
 
 typedef struct TractorObj {
     u8 pad0[0x40];

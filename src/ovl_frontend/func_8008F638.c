@@ -1,7 +1,7 @@
+#include "common.h"
 /** Databank_FreeModels @ 0x8008F638 (FRONTEND.OVL) [confirmed]
  * Frees the models loaded in 0x8009890C/0x80098910 and restores the graphics state
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

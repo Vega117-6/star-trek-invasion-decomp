@@ -1,8 +1,8 @@
+#include "common.h"
 /** ModelScreen_Close @ 0x8007F110 (FRONTEND.OVL) [confirmed]
  * Partly read: for each label in list 0x80093C28 (terminated by 0xFFFF) schedules the exit with delay and widget
  * 0xA3; counter +0x12.
  */
-#include "common.h"
 
 typedef struct ModelScreenEntry {
     s16 index;

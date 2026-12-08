@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ship_StartWarpJump @ 0x8008B2C0 (GAME.OVL) [confirmed]
  * Read: speed from Obj_GetSpeed (min 0x32)<<8, +0x48=Ship_UpdateWarpJump, timer +0x58=param_3*30, +0x5c=param_4,
  * Snd_Play 0x72, draw Ship_DrawWarpStretch or ...Model if flag +0xfc&0x60000; caller Script_Cmd_WarpJump.
  */
-#include "common.h"
 
 typedef struct Link { u8 pad[0x12]; s16 flag; } Link;
 typedef struct Body {

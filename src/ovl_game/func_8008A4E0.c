@@ -1,7 +1,7 @@
+#include "common.h"
 /** Ship_SpawnWreck @ 0x8008A4E0 (GAME.OVL) [confirmed]
  * Read: if +0xc=='h' Ship_ExplodeSimple, otherwise Ship_BreakApart (returns !=0); caller Ship_OnDestroyed.
  */
-#include "common.h"
 
 s32 Ship_ExplodeSimple();
 s32 func_800898A8();

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_DispatchOrders @ 0x80098670 (GAME.OVL) [confirmed]
  * While obj+0xFC&0x200000: clears it, sets ext+0x7A = head slot (ext+0x60), ext+0x76 = old opcode, ext+0x78 =
  * opcode, calls the handler PTR[801168F4 + type*4] (indexed by order type); stops when a handler installs an
  * update without closing the order.
  */
-#include "common.h"
 
 typedef struct Order {
     u16 id;

@@ -1,7 +1,7 @@
+#include "common.h"
 /** ResetCallback @ 0x80048520 (SLUS_009.24) [confirmed]
  * calls slot +0xC of the interrupt table 0x80051120; called by main, ResetGraph, CD_init
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

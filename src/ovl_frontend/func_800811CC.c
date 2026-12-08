@@ -1,8 +1,8 @@
+#include "common.h"
 /** DualAiMenu_InitRowItemWidget @ 0x800811CC (FRONTEND.OVL) [confirmed]
  * Read: Tween_InitSlideFromRight waiting (0x80000000), Widget_AddHighlight, Tween_InitFadeIn on the second tween
  * and WidgetAnim_PositionBrightness (widgets 269/270/271).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

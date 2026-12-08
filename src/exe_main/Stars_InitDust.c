@@ -1,10 +1,10 @@
+#include "common.h"
 /** Stars_InitDust @ 0x8003B148 (SLUS_009.24) [confirmed]
  * Verified: 0x82 (130) points of 6 bytes (3 shorts x,y,z masked &0x7FFF, xorshift generator 0x8005695C) into
  * 0x80066AB8 (up to 0x80066DC4); sets the dust parameters: 0x80066EEC=0x82 and 0x80066EF0=0x82 (count),
  * 0x80066F00=0xB4, 0x80066F02=0x8C, 0x80066F08=0x78, 0x80066F04=0x3FFF, 0x80066F06=0x1FFF, 0x80066F0A=0x2000,
  * 0x80066EF8=0, 0x80066F12=0. Only caller: Stars_Init.
  */
-#include "common.h"
 
 typedef struct { s16 x; s16 y; s16 z; } Dust;
 extern s16 D_80066F0A;

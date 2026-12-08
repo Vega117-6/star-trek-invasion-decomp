@@ -1,7 +1,7 @@
+#include "common.h"
 /** SetVideoMode @ 0x80049000 (SLUS_009.24) [confirmed]
  * swaps the global 0x800511A0 read by SetDefDrawEnv; main calls it with 0 (NTSC)
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

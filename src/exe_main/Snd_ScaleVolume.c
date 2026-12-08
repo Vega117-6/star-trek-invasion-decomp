@@ -1,7 +1,7 @@
+#include "common.h"
 /** Snd_ScaleVolume @ 0x8003EB30 (SLUS_009.24) [confirmed]
  * Read: volume +0x10 = volume * factor >> 7, flag 0x20. Called from Snd_SetVoice3D.
  */
-#include "common.h"
 
 void *Pool_FromHandle(s32);
 

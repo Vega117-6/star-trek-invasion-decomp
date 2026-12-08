@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_SpawnDebris @ 0x8010B8D4 (GAME.OVL) [confirmed]
  * Param (pos*, vel*, haveModel, trailFlag, altIdx, mode, scaleShift, sortObj). Fills a slot from
  * Fx_AllocDebrisSlot: pos +4..+0xC and reference +0x28 = pos, vel +0x10..+0x18, model +0x1C = (haveModel ?
@@ -7,7 +8,6 @@
  * +0xF8 = Fx_AcquireSortGroup(sortObj), no attached object, life 0x1A. Callers: Fx_SpawnSpark,
  * Fx_SpawnDebrisPiece, Fx_EmitSeamSparks (0x80086224), Fx_EmitWreckEdgeSparks (0x80087870).
  */
-#include "common.h"
 
 extern s32 D_8011A060;
 extern s32 D_8011A064[];

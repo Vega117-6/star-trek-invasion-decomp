@@ -1,9 +1,9 @@
+#include "common.h"
 /** Tractor_DrawBeam @ 0x800E1334 (GAME.OVL) [confirmed]
  * Draws the tractor cone between two points with Gfx_DrawWorldQuadSubdivided (color 0x600060, 9 strips from
  * +0x8c/+0x9e bouncing at +-0x1003 with step +0xb0, colors +0x68), lateral width from OuterProduct12; length
  * scaled by +0x58*2000.
  */
-#include "common.h"
 
 typedef struct {
     s32 x, y, z, pad;

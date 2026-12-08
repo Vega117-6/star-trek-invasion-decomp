@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_PickSetMemberInRange @ 0x800B5348 (GAME.OVL) [confirmed]
  * Like the group version but for a set: members 0x8011c2bc (12 bytes, +0 index, +4 set) of the set (+8); type
  * from 0x8011c29c[i*8]: 0 object, 1 group (expanded); same distance filters and flag 0x10; returns one at
  * random.
  */
-#include "common.h"
 
 typedef struct MissionRef {
     u16 id;

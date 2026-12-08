@@ -1,8 +1,8 @@
+#include "common.h"
 /** Boss_DrawPartArc @ 0x800FFB04 (GAME.OVL) [confirmed]
  * With probability 1/8 (xorshift 8005695C) and if Boss_IsPartAlive(i) and (j) draws Fx_DrawLightningBolt between
  * emitters i and j (array with stride 0x10); 10 calls in state 8 of Boss_Update with color 0xBB3388.
  */
-#include "common.h"
 
 extern s32 D_8005695C;
 s32 Boss_IsPartAlive(void *boss, s32 part);

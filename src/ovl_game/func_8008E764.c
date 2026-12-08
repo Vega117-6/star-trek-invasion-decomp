@@ -1,8 +1,8 @@
+#include "common.h"
 /** Cam_UpdateShake @ 0x8008E764 (GAME.OVL) [confirmed]
  * Callback: SetGeomOffset(8005c36a+rand(+-amplitude +0x54), 8005c36e+rand) every frame (shakes the screen GTE
  * offset, not the camera), --+0xB8; at <0 restores the center, Obj_Destroy and clears 80058cbc.
  */
-#include "common.h"
 
 extern void *D_80058CBC;
 extern s16 D_8005C36A[];

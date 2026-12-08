@@ -1,8 +1,8 @@
+#include "common.h"
 /** Menu_DrawRestartPrompt @ 0x8009A424 (GAME.OVL) [confirmed]
  * Draws 'Restart Mission' or 'Restart Match' (if 0x8011daf6) with the Yes/No options (0x8004f90c/0x8004f910),
  * highlighting the selected one.
  */
-#include "common.h"
 
 typedef struct MenuState {
     u8 pad[8];

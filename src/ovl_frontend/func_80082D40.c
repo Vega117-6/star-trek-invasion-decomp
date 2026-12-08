@@ -1,8 +1,8 @@
+#include "common.h"
 /** DualVessel_InitNameLeftWidget @ 0x80082D40 (FRONTEND.OVL) [confirmed]
  * Init of widgets 352/353 (first half of the pair in 0x80093D88 used by DualVessel_ShowName): slide from the
  * left waiting, initial x 0.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

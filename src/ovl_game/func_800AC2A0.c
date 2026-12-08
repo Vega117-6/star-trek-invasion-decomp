@@ -1,10 +1,10 @@
+#include "common.h"
 /** Ai_OrderSuspendShip @ 0x800AC2A0 (GAME.OVL) [confirmed]
  * Order 53: arg1 == 1 saves obj+0x40 and the flags 0x10000/0x8000/0x8000000 of obj+0xFC into ext+0x168 (0x10
  * bytes) and clears them, and installs rest 0x80030514; with 0/2 restores them (Ship_ApplySpawnFlags) and with 2
  * also starts Ship_StartAppear; Ai_CollectAttackCandidate and Ship_FindNearestEnemy ignore ships with ext+0x168
  * != 0.
  */
-#include "common.h"
 
 typedef struct Saved { void *cb; s32 f8000; s32 f10000; s32 f8000000; } Saved;
 typedef struct ShipData { u8 pad[0x168]; Saved *saved; } ShipData;

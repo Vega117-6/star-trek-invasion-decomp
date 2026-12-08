@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_StartReinforcementWatch @ 0x800A2A3C (GAME.OVL) [confirmed]
  * Cmd 49, 6 args: Obj_Create with callback +0x48 Script_UpdateReinforcementTrigger, flags +0x100|0x200; +0x54=a0
  * id, +0x58=a1 set, +0x5C=a2*30 period, +0x60=a3, +0x64=a4 threshold, +0x68=a5 function. 6 uses in 4 DSMs.
  */
-#include "common.h"
 
 void *Obj_Create(s32, s32, s32, s32, s32);
 extern s32 Script_UpdateReinforcementWatch(void);

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Pad_UpdateControlConfig @ 0x80071914 (GAME.OVL) [confirmed]
  * Read: if the pad type (0x80056B90) is 7 (analog) and scheme 0x8005BD2C <3 shifts it by +3; if 4 (digital) and
  * scheme >2 shifts by -3; copies the configuration 0x8004F420 (stride 0x1E) and calls Pad_ApplyControlConfig.
  */
-#include "common.h"
 
 typedef struct { s16 b[15]; } PadCfg;
 extern s16 D_80056B90;

@@ -1,8 +1,8 @@
+#include "common.h"
 /** VSyncCallback @ 0x800485B0 (SLUS_009.24) [confirmed]
  * Official libetc name VSyncCallback(f). Registers the callback at index 4 of the VBlank table (0x80051150)
  * through the setter at slot +0x14. Called by Cd_Init, Gfx_InitFrameQueue and Movie_Save/RestoreCallbacks.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

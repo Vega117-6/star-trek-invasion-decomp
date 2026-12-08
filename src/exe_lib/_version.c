@@ -1,7 +1,7 @@
+#include "common.h"
 /** _version @ 0x80013E44 (SLUS_009.24) [confirmed]
  * PsyQ signature (ghidra_psx_ldr)
  */
-#include "common.h"
 
 extern volatile unsigned long *D_8001406C;
 extern volatile unsigned long *D_80014070;

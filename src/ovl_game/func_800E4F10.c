@@ -1,10 +1,10 @@
+#include "common.h"
 /** Player_EnableLockMode @ 0x800E4F10 (GAME.OVL) [confirmed]
  * String LOCKMODE ON, Snd_Play(0x83), sets +0x0C=1, raycast Collision_RaycastShip along the ship axis for 120000
  * units (matrix +0x110/+0x116/+0x11C) for the attach point, zeroes ext+0x2C and loads lockmode flight parameters
  * into 8011E360+player*0x80 (0x1A00, 400, 12000, 0x2000, 0x8700...), raises script event 0x26; only caller
  * Player_UpdateTargeting.
  */
-#include "common.h"
 
 #define F(p, t, o) (*(t *)((u8 *)(p) + (o)))
 

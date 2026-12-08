@@ -1,9 +1,9 @@
+#include "common.h"
 /** Arena_DrawBoundaryWall @ 0x8011450C (GAME.OVL) [confirmed]
  * With param_1=axis, param_2=half-side, param_3=center (obj+0x54): if the camera is less than 0x21388 from the
  * face it draws a grid of step 22000 (0xABE<<3) with semi-transparent lines code 0x52 color 0x5240C0C0 modulated
  * by rsin(800569BC<<7); callback 80114FF8 calls it for axes 0 1 2.
  */
-#include "common.h"
 
 typedef struct {
     s16 m[3][3];

@@ -1,7 +1,7 @@
+#include "common.h"
 /** Snd_UnloadBank @ 0x8003F224 (SLUS_009.24) [confirmed]
  * Read: waits for Snd_PollBankLoad and frees the bank 0x8006998C.
  */
-#include "common.h"
 
 s32 Snd_PollBankLoad(void);
 void Mem_Free(void *p);

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Asteroid_ClearState @ 0x800C4B04 (GAME.OVL) [confirmed]
  * Zeroes the asteroid global pointers and counters (pool da30, active list da34, backdrop da3c/da40, totals
  * da84/da88/da8a, large model da86, init flag da98); called once in Game_Main 8006CFEC.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

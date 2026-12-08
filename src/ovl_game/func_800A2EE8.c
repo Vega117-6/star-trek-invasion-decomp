@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_AnimateWormhole @ 0x800A2EE8 (GAME.OVL) [confirmed]
  * Cmd 58, 4 args: 0x8011e8ea=a0 (visible), ramp from a1<<8 to a2<<8 (0x8011e8d0/d4) over a3*30 frames (min 1,
  * 0x8011e8d8), step 0x8011e8e0, flag 0x8011e8e2=1; globals of Fx_CreateWormhole. 15 uses in 7 DSMs.
  */
-#include "common.h"
 
 extern s32 D_8011E8D0;
 extern s32 D_8011E8D4;

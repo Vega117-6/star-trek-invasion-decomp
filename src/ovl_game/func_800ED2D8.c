@@ -1,9 +1,9 @@
+#include "common.h"
 /** Shield_GetColor @ 0x800ED2D8 (GAME.OVL) [confirmed]
  * Blends the full color (rec+8..+a) and the empty color (rec+c..+e) with the current shield weight obj+0x38 over
  * the maximum (short in 8011c2fc + (model+0xc8)*0x44 + 0xc; for obj+0x100&0x2000 the maximum is the shield; for
  * the dome always full); returns 3 RGB bytes, 0 if the model is null; callers Game_Main and Shield_SpawnHit.
  */
-#include "common.h"
 
 typedef struct ShipType {
     u8 pad[0xC];

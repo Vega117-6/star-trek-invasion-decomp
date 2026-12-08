@@ -1,7 +1,7 @@
+#include "common.h"
 /** Trk_LoadByName @ 0x8002B00C (SLUS_009.24) [confirmed]
  * Res_FindByName + Trk_LoadByIndex(idx,1).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,7 +1,7 @@
+#include "common.h"
 /** Ai_FreeCaptureBeam @ 0x800A8400 (GAME.OVL) [confirmed]
  * Closes (obj+0x4C) the capture beam object: Mem_Free(obj+0x5C) and Obj_Destroy.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

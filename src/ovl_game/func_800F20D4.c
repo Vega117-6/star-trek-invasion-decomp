@@ -1,10 +1,10 @@
+#include "common.h"
 /** Hud_DrawWeapons @ 0x800F20D4 (GAME.OVL) [confirmed]
  * Primary icon from table 8011A5E0 (0x1E0 for player, 0x20 for weapon, index 8005BE32) and secondary from
  * 8011AC28 (0x294 for player, 0x2C for weapon, index 8005BE36) with atlas DAT_80056B68, color from
  * Hud_GetWeaponIconColor and fade to white via Hud_StepColorFade, ammo with sprintf (8006CE08) if flag
  * +0xC&1==0, then Hud_DrawWeaponSelectList.
  */
-#include "common.h"
 
 typedef struct HudSprite {
     u8 pad0[4];

@@ -1,8 +1,8 @@
+#include "common.h"
 /** BorgTube_DestroyHazard @ 0x800D1A30 (GAME.OVL) [confirmed]
  * Hazard destructor +0x4c: RemoveActiveElement(+0x94 tube, +0x98 element), Snd_Stop of the loop +0x74,
  * Obj_Destroy; installed by SpawnElementHazard.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

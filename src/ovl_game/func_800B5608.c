@@ -1,8 +1,8 @@
+#include "common.h"
 /** Mission_IsObjectRef @ 0x800B5608 (GAME.OVL) [confirmed]
  * True if the pointer lies in [0x8011c310, 0x8011c310 + count(0x8011c30c)*0x24 - 0x24] (mission object table,
  * alignment not checked); used to tell object/set/group apart in references.
  */
-#include "common.h"
 
 typedef struct { s32 pad[9]; } MissionObject;
 extern u16 D_8011C30C;

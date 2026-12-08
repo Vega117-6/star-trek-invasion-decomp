@@ -1,7 +1,7 @@
+#include "common.h"
 /** Vram_SaveTexturePage @ 0x8008C58C (FRONTEND.OVL) [confirmed]
  * StoreImage of a 64x256 page into a buffer and DrawSync
  */
-#include "common.h"
 
 typedef struct { s16 x, y, w, h; } VramRect;
 

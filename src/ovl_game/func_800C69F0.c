@@ -1,8 +1,8 @@
+#include "common.h"
 /** NamedObj_SetupThoop @ 0x800C69F0 (GAME.OVL) [confirmed]
  * Handler for the name 'THOOP' (0x80116fc0): zeroes the directional shields +0x08..+0x22, changes the flags of
  * +0xfc and calls Obj_ResetSpinSubMeshes.
  */
-#include "common.h"
 
 typedef struct {
     s16 pad0[4];

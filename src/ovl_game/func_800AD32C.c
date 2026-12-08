@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_RaiseShipReached @ 0x800AD32C (GAME.OVL) [confirmed]
  * (ship, point record): if the record has no ship or is active, raises event 4 (ShipReached, docs/missions.md
  * 3.3) on node *record with one argument = arrived ship. Callers: Ai_FollowPath, Ai_UpdateFollowPathOrder,
  * Ai_UpdateMoveTo, Ship_EndWarpIn.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Gfx_SetSpriteFromAtlas @ 0x800D76A4 (GAME.OVL) [confirmed]
  * From a 16-byte atlas entry (DAT_80056B68: x,y,w,h,clutx,cluty) writes into a POLY_FT4 u/v (x*4, y, w*4-1,
  * h-1), clut (cluty<<6 | clutx>>4) and tpage (|0x20), with horizontal mirroring if param_3 != 0; only caller
  * Trail_Init.
  */
-#include "common.h"
 
 typedef struct {
     u16 x;

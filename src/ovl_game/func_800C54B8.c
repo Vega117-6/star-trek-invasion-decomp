@@ -1,8 +1,8 @@
+#include "common.h"
 /** Asteroid_FreeNode @ 0x800C54B8 (GAME.OVL) [confirmed]
  * Decrements da84 and the counter of the type (+0x54 = 0 -> da88, 1 -> da8a), detaches the node from the active
  * list (next +0x60 prev +0x64) and puts it back at the head of free list da38.
  */
-#include "common.h"
 
 #define FIELD(p, t, off) (*(t *)((u8 *)(p) + (off)))
 

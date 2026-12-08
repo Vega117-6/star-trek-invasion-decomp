@@ -1,8 +1,8 @@
+#include "common.h"
 /** Versus_AddKill @ 0x800CB148 (GAME.OVL) [confirmed]
  * Read: assigns +1 to the opposing player (or -1 to the player itself if positive), updates
  * 0x8011DB08/0x8011DAEA and the faster tag (0x8005BE54), bit 0x100 to avoid double counting.
  */
-#include "common.h"
 
 typedef struct VersusStats {
     s16 kills;

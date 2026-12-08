@@ -1,7 +1,7 @@
+#include "common.h"
 /** MargePrim @ 0x80010C54 (SLUS_009.24) [confirmed]
  * PsyQ signature (ghidra_psx_ldr)
  */
-#include "common.h"
 
 typedef struct { unsigned addr: 24; unsigned len: 8; unsigned char r0, g0, b0, code; } P_TAG_;
 int MargePrim(void *p0, void *p1)

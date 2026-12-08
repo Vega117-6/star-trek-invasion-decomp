@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_SetShipHidden @ 0x800A4C3C (GAME.OVL) [confirmed]
  * Cmd: 2 args (target, on/off): Script_ApplyToTargetReset(arg0,&arg1,Script_SetShipHidden); returns 1. 18 uses
  * in 8 files (obj 11, grp 7), values 1 x10 / 0 x8; used for scripted Cloak/Uncloak in MISS12.
  */
-#include "common.h"
 
 /* identical to Script_Cmd_WarpIn (matched), with its names changed by decomp.wtf */
 void Script_SetShipHidden();

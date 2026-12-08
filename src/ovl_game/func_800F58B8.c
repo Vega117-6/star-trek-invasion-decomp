@@ -1,9 +1,9 @@
+#include "common.h"
 /** Reticle_DrawCrosshair @ 0x800F58B8 (GAME.OVL) [confirmed]
  * Draws the reticle sprite (0x80056B68+0x11C0) with color faded blue(100,100,250)/red(255,0,0) via
  * Hud_StepColorFade if Reticle_IsTargetInRange, then the state machine +0x64 (0 free, 1 closing, 2 locked, 3/4
  * returning) with 3 calls to Reticle_DrawLockTriangle at +0x74, +0x58E, +0xA71.
  */
-#include "common.h"
 
 #define ABS(x) ((x) < 0 ? -(x) : (x))
 typedef struct Pt { s16 x; s16 y; } Pt;

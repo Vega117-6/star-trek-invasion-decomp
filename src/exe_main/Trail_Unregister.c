@@ -1,8 +1,8 @@
+#include "common.h"
 /** Trail_Unregister @ 0x800254FC (SLUS_009.24) [confirmed]
  * compacts the table 0x8005B708 (stride 12), removing the entries whose trail field (+4) equals param_1, and
  * recalculates the counter 0x80058DE6; only caller Trail_FreeAll.
  */
-#include "common.h"
 
 typedef struct TrailSlot {
     s32 a;

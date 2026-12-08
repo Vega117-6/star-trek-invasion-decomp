@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_PadQueryStep @ 0x8004BDEC (SLUS_009.24) [confirmed]
  * Read: depending on step +0x46 (2,3,4) calls Lib_PadCmd45, Lib_PadCmd4C or Lib_PadCmd47; called by
  * Lib_PadPrepareCmd.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

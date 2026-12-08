@@ -1,9 +1,9 @@
+#include "common.h"
 /** Anim_InterpolateKeyframe @ 0x80019E18 (SLUS_009.24) [confirmed]
  * 16-byte keys at (skeleton+0x2c)+animIdx*8: shorts 0..2 translation, shorts 3..5 rotation (Euler), int time in
  * percent; interpolates in 4.12 between two keys and writes node+0x40..44 (translation) and +0x46..4A
  * (rotation); the old note had the order inverted.
  */
-#include "common.h"
 
 typedef struct AnimKey {
     s16 a[3];

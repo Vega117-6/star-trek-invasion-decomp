@@ -1,8 +1,8 @@
+#include "common.h"
 /** Weapon_FireChargedGraviticMines @ 0x800FB250 (GAME.OVL) [confirmed]
  * Read: WeaponCharge_Stop, loaded mine (param_7=1 -> +0x100|=0x80000) at pos - Z axis*0x7D>>7 with velocity -Z
  * axis*0x55F>>10, model 8011A188, life table +0x18*30, 80116A24/A28=1, sounds 0x94 and 0xD4.
  */
-#include "common.h"
 
 typedef struct Ship {
     u8 pad0[0x14];

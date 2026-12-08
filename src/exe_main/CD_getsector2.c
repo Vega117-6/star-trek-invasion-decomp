@@ -1,7 +1,7 @@
+#include "common.h"
 /** CD_getsector2 @ 0x80045FB0 (SLUS_009.24) [confirmed]
  * like CD_getsector but CHCR=0x11400100 without waiting
  */
-#include "common.h"
 
 extern volatile u8 *D_8004FEAC;
 extern u8 *D_8004FEB8;

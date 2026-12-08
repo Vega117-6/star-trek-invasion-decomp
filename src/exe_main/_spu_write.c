@@ -1,7 +1,7 @@
+#include "common.h"
 /** _spu_write @ 0x8004E104 (SLUS_009.24) [confirmed]
  * Read: if 0x8005644C==0 uses _spu_t(2)/(1)/(3) (DMA), otherwise _spu_writeByIO; sole caller SpuWrite.
  */
-#include "common.h"
 
 extern u16 D_80056448;
 extern s32 D_8005644C;

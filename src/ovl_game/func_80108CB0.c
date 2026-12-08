@@ -1,9 +1,9 @@
+#include "common.h"
 /** Borg_UpdateCoreRemnant @ 0x80108CB0 (GAME.OVL) [confirmed]
  * Object created by OnCoreDestroyed (+0xFC|=0x20002000, tractorable): rotates +0xE and waits for +0xFC&0x1000
  * (caught by tractor beam); then creates controller 80108A78, Ship_StartVanish, BorgTube_OpenDoor, event 0x3C,
  * 80058DE4=2; no wait timer.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

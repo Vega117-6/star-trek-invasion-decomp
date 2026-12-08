@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_PostButtonEvents @ 0x800A41F8 (GAME.OVL) [hot]
  * Reads new presses from *(0x80058C9C+8) and uses the masks of the scheme 0x8005BDE8..BDFE. Posts a single event
  * to the player's ship, determined by the last positive test. In MISS1 all events 0x34–0x3B were observed with
  * the original listener and scheme 0. Scheme 4 can produce 0x3B when 0x8005C2F2 is non-zero.
  */
-#include "common.h"
 
 typedef struct { u8 pad[8]; s32 buttons; } PadState;
 extern PadState *D_80058C9C;

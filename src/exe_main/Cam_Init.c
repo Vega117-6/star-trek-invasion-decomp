@@ -1,8 +1,8 @@
+#include "common.h"
 /** Cam_Init @ 0x8001EEF4 (SLUS_009.24) [confirmed]
  * Cam_Init(target, cam): +0=+4=target, +0x9A=0, identity matrix, mode +0x98=1, +0xA0=0x5A, +0xA2=0x14, zoom
  * +0xAA=+0xAC=0x1000, H +0xA8=*0x8005C370; then Cam_SnapToTarget, Cam_Update, Cam_StorePrevious.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

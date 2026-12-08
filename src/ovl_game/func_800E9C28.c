@@ -1,10 +1,10 @@
+#include "common.h"
 /** Beam_UpdateHeldBeams @ 0x800E9C28 (GAME.OVL) [confirmed]
  * Updates list type 2 (0x8011E51C): the beam dies (Beam_Kill) when the key bit *(+0xA8) & +0xAC is released, or
  * when paused/in cutscene, and the duration +0x9C is 0 (for players always 0; it only decrements with 0x80058DCC
  * == 0); extends +0x94 by +0xB4 up to +0xB0, sparks 0x800E7FFC, GT4 plus two G4 with 0x800E8EC8. Verified in
  * F044 (auto mode of the phaser lock-on mod).
  */
-#include "common.h"
 
 typedef struct V2 { s8 x; s8 y; } V2;
 typedef struct Sub { s32 limit; s32 step; V2 pos[4]; V2 vel[4]; } Sub;

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ship_UpdateHotspotTurrets @ 0x800C799C (GAME.OVL) [confirmed]
  * Brings the player into ship local space: z<-999 (behind) saves at 64 frames with Ship_FireRearHotspotSalvo,
  * otherwise every 2 frames chooses among the type 0 hotspots (short +0x12) the nearest at random 1/4 and fires
  * Projectile_SpawnWithVelocity type 0x898 with lead velocity*8; muzzle flash Fx_SpawnMuzzleFlash.
  */
-#include "common.h"
 
 #define FIELD(p, t, o) (*(t *)((u8 *)(p) + (o)))
 

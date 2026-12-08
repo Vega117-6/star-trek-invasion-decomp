@@ -1,7 +1,7 @@
+#include "common.h"
 /** Borg_StopBeamSound @ 0x801052E4 (GAME.OVL) [confirmed]
  * Snd_Stop(801206D8) and zeroes handle and flag 801206DC; only caller Borg_DestroySweepBeams 80106250.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

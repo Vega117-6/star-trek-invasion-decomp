@@ -1,7 +1,7 @@
+#include "common.h"
 /** Fx_ShutdownSparkPool @ 0x800ADF74 (GAME.OVL) [confirmed]
  * Verified: only Mem_Free(0x8011D61C); called by Game_Main at shutdown.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

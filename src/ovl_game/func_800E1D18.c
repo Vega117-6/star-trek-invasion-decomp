@@ -1,9 +1,9 @@
+#include "common.h"
 /** Gfx_DrawWorldQuadSubdivided @ 0x800E1D18 (GAME.OVL) [confirmed]
  * Camera-relative (DAT_80058C98+8) of two edges param_1/param_2 with increments per step derived from
  * param_3/param_4 and param_5 steps, RotTransPers of each pair and appends semi-transparent POLY_F4 (tag 0x2A)
  * or POLY_G4 (0x3A) with Gfx_AddPrimByDepth; callers Tractor_DrawBeam and Tractor_DrawBeamStrip.
  */
-#include "common.h"
 
 typedef struct { s32 vx, vy, vz, pad; } VECTOR;
 typedef struct { s16 vx, vy, vz, pad; } SVECTOR;

@@ -1,7 +1,7 @@
+#include "common.h"
 /** Lib_PadClearCmd @ 0x8004CFDC (SLUS_009.24) [confirmed]
  * Read: moves +0x36 to +0x37 and zeroes +0x36.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

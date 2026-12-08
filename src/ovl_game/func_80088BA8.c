@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ship_UpdateBreakApartController @ 0x80088BA8 (GAME.OVL) [confirmed]
  * Read: at +0xb8==0 generates seams Fx_AddWreckSeam from the sides 8005ca10; then checks that the pieces (flag 4
  * node +0x34) are in state 3 and launches them with random speed*600 and Debris_UpdateDrift; uses
  * Ship_UpdateMotion.
  */
-#include "common.h"
 
 #define FIELD(p, t, o) (*(t *)((u8 *)(p) + (o)))
 

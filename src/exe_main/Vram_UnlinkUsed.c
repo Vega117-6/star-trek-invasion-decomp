@@ -1,8 +1,8 @@
+#include "common.h"
 /** Vram_UnlinkUsed @ 0x8003CFB0 (SLUS_009.24) [confirmed]
  * Decrements the used counter (byte 0 of 0x80069748+page*2) and unlinks the node from the used list with head
  * 0x80056C20; returns the counter.
  */
-#include "common.h"
 
 void *D_80056C20;
 extern u8 D_80069748[];

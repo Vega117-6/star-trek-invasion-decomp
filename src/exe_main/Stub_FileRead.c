@@ -1,8 +1,8 @@
+#include "common.h"
 /** Stub_FileRead @ 0x8002E264 (SLUS_009.24) [confirmed]
  * The body only returns 0 (one-instruction decompile). Only caller: Text_ParseMissionTextFile. Host file read
  * disabled (hypothesis).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

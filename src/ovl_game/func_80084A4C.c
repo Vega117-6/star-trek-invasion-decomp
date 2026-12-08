@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_GetAvoidRadius @ 0x80084A4C (GAME.OVL) [confirmed]
  * Avoidance radius: for small ships the other's radius obj+0xF8 (+10000 if max turn tipo+0x18 < 0x7D1), for
  * capitals 4*own obj+0xF8. Callers Ai_FindObstacle and Ship_CollectNearbyWithDistance.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

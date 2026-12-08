@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_CheckRollTarget @ 0x8007F8FC (GAME.OVL) [confirmed]
  * Compares ratan2(+0x112,+0x114) of the target with ext+0x13E; if it differs by more than 0x31 calls
  * Ai_StartRollMatch again. Sole caller Ai_UpdateRollManeuver.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

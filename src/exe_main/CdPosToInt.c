@@ -1,7 +1,7 @@
+#include "common.h"
 /** CdPosToInt @ 0x800449A0 (SLUS_009.24) [confirmed]
  * BCD MSF into LBA - 150, inverse of CdIntToPos
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

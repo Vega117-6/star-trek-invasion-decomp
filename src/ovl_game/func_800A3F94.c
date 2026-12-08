@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_MoveShipLocal @ 0x800A3F94 (GAME.OVL) [confirmed]
  * Cmd 95, 4 args: if ship a0 is alive, adds to Obj+0x14/18/1c a1*column0 + a2*column1 + a3*column2 (>>12) of the
  * matrix +0x10c: movement in the ship's local frame. 0 uses in the DSMs.
  */
-#include "common.h"
 
 typedef struct Ship {
     u8 pad0[0x14];

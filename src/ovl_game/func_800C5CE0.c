@@ -1,9 +1,9 @@
+#include "common.h"
 /** Asteroid_SpawnFragments @ 0x800C5CE0 (GAME.OVL) [confirmed]
  * If da84+N+10<201 creates N type 2 nodes (+0x54=2) with speed param_3 +-25 percent, scale -4 or -3, life
  * +0x56=param_4, fast rotation +0x40..44 in 1000..3000 and +0x48=300; callers Asteroid_OnDestroyed,
  * Asteroid_OnHit and Proj_DefaultImpact.
  */
-#include "common.h"
 
 typedef struct Frag {
     u8 pad0[0x40];

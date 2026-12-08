@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_InitParticles @ 0x80033284 (SLUS_009.24) [confirmed]
  * Verified: zeroes 0x80056B78 ('to draw' flag) and 0x80056B7C (circular cursor); Mem_Alloc(0x8005905E*0x1C) into
  * 0x80056B70 (default 0x55=85 particles = 2380 bytes, reduced to 0x33=51 by Script_Cmd_ReduceFxPools) and zeroes
@@ -6,7 +7,6 @@
  * additive), u0/v0 0x800665FC/FD, u1/v1 0x80066600/01, u2/v2 0x80066604/05, u3/v3 0x80066606/07, and at
  * 0x800665F8 the width scale factor*800. Called from Game_Main.
  */
-#include "common.h"
 
 void *Mem_Alloc(s32);
 extern u8 *D_80056B68;

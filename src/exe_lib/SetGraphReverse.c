@@ -1,7 +1,7 @@
+#include "common.h"
 /** SetGraphReverse @ 0x8001103C (SLUS_009.24) [confirmed]
  * PsyQ signature (ghidra_psx_ldr)
  */
-#include "common.h"
 
 typedef struct { int (*f0)(); int (*f4)(); int (*f8)(); int (*fc)(); int (*ctl)(); int (*f14)(); int (*f18)(); int (*f1c)(); int (*f20)(); int (*f24)(); int (*getctl)(); } GPUFN_;
 extern char D_80010138[];

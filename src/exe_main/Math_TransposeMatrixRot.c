@@ -1,7 +1,7 @@
+#include "common.h"
 /** Math_TransposeMatrixRot @ 0x8001C3CC (SLUS_009.24) [confirmed]
  * copies the 9 rotation shorts, transposing rows and columns.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

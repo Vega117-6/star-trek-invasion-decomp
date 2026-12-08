@@ -1,10 +1,10 @@
+#include "common.h"
 /** Borg_CollidePlayerShip @ 0x800CF1D8 (GAME.OVL) [confirmed]
  * For 14 probe points and nearby nodes calls 800cea70, accumulates contacts (80117144+0x1a0, normals +0x1a4,
  * points +0x284, weights +0x364), jet spark 800ae58c, reflects the velocity (Math_ReflectVector) and reduces the
  * ship's 0x2c; for tube 8011de08 node 0 with +0x5d8 pushes back beyond local z -4000; called by
  * Borg_UpdateLevel.
  */
-#include "common.h"
 
 typedef struct { s32 x, y, z, pad; } VECTOR;
 typedef struct { s16 m[3][3]; s16 pad; s32 t[3]; } MATRIX;

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_QueueTransfer @ 0x8003E18C (SLUS_009.24) [confirmed]
  * Read: marks the transfer (state 1), queues it in a critical section and, if the queue was empty, calls
  * Snd_StartTransfer. Called from Snd_UploadSamples.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

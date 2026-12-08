@@ -1,3 +1,4 @@
+#include "common.h"
 /** Backdrop_CreateRingPrims @ 0x80032DB8 (SLUS_009.24) [confirmed]
  * Verified: calls Backdrop_InitRingTables, then Mem_Alloc(0x2800) = 2 sets x 128 POLY_FT4 of 0x28 bytes (tag len
  * 9) with code 0x2E (FT4 0x2C + semi-transparent), RGB colour = param_2; sprite = *0x80056B68 +
@@ -6,7 +7,6 @@
  * shifted; each quad maps the whole sprite rectangle (same UVs in all 128 quads), 4-bit texture. Called from
  * Mission_SpawnBackdropObject (GAME 0x8008A524) if param_5!=0, once per viewport (obj+0x7C/+0x80).
  */
-#include "common.h"
 
 typedef struct RingDef {
     s16 x;

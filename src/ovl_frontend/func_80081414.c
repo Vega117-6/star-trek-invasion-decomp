@@ -1,9 +1,9 @@
+#include "common.h"
 /** DualAiMenu_StepForward1 @ 0x80081414 (FRONTEND.OVL) [guessed]
  * RENAMED from StepAnimA: Screen_DualAi_Handler calls it forward to state 2 (state 0x800AAAE0), moves the frame
  * of the chosen row and widgets 0x10D-0x10F by 0x200000 (0x20 px); B/D/F are the reverse steps. What option
  * +0x36 (state-2, 0..2) counts remains a guess.
  */
-#include "common.h"
 
 #define FIELD(T, p, off) (*(T *)((u8 *)(p) + (off)))
 

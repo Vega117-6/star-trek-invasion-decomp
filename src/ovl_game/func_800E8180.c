@@ -1,10 +1,10 @@
+#include "common.h"
 /** Gfx_ClipSegmentToView @ 0x800E8180 (GAME.OVL) [confirmed]
  * Scales the segment below 0x3FFF (saved shift in *param_3), brings it into camera space with the transpose of
  * DAT_80058C98+0x58 and clips it against the near plane z=10>>shift and the four side planes |x|<=z, |y|<=z
  * (90-degree frustum), also interpolating the pad field; returns 0 if outside, bit 4 visible and bits 0/1
  * clipped endpoints; callers Beam_ProjectQuad/ChargeQuad/Bolt.
  */
-#include "common.h"
 
 void ApplyTransposeMatrixLV(void *m, s32 *v, s32 *out);
 void ApplyMatrixLV(void *m, s32 *v, s32 *out);

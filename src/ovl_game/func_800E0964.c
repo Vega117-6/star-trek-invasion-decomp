@@ -1,8 +1,8 @@
+#include "common.h"
 /** Tractor_Reset @ 0x800E0964 (GAME.OVL) [confirmed]
  * Called from Weapon_ClearSlots: zeroes +0x14 (sound), +0x5c (active), sets +0x58=0x14 and +0x5e=1000 in the
  * player's tractor structure.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

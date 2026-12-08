@@ -1,9 +1,9 @@
+#include "common.h"
 /** Borg_ComputeContactPoint @ 0x800CE91C (GAME.OVL) [confirmed]
  * Brings the contact point 8011d7b8 (local to the node) into world coordinates (matrix 80117144+0x59c, node
  * offset, scale shift obj+0xD, object matrix and position) and rotates the normal 8011d880 with MulMatrix0; sole
  * caller 800cea70.
  */
-#include "common.h"
 
 typedef struct { s32 x, y, z, pad; } BVec;
 

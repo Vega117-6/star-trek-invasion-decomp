@@ -1,8 +1,8 @@
+#include "common.h"
 /** Model_FreeMesh @ 0x8002AA64 (SLUS_009.24) [confirmed]
  * Frees a mesh (element of 0x30 in the slot): block +0x28 (with its sub-block at +4) and collision +0x2C
  * (Trk_FreeColl), zeroing the pointers. Only caller: Model_FreeSlot.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

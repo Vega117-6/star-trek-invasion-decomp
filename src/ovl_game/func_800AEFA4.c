@@ -1,8 +1,8 @@
+#include "common.h"
 /** Weapon_GetBlastDistanceToShip @ 0x800AEFA4 (GAME.OVL) [confirmed]
  * Read: param_1 projectile (pos +0x2C..0x34), param_2 ship: Math_ApproxDistance3 distance from the centre
  * (+0x14..) or, if +0xFC&0x100, from the hull point from Ship_GetHullPointToward; sole caller 800af078.
  */
-#include "common.h"
 
 #define FIELD(p, t, off) (*(t *)((u8 *)(p) + (off)))
 

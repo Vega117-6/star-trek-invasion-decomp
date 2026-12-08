@@ -1,9 +1,9 @@
+#include "common.h"
 /** Player_CancelManeuvers @ 0x8007D33C (GAME.OVL) [confirmed]
  * RENAMED: zeroes active+value of the four maneuver slots (state+0xCC/+0xD0, +0xE0/+0xE4, +0xF4/+0xF8,
  * +0x108/+0x10C) and the angular speeds +0x6E/+0x78; these are not thrust; called by Collision_BounceOffHull,
  * Asteroid_CollideShip, Arena_HandleShipAtBoundary, Cutscene_Start, Versus_ResetPlayerShip.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

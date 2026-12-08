@@ -1,9 +1,9 @@
+#include "common.h"
 /** YesNoPrompt_Apply @ 0x8008A138 (FRONTEND.OVL) [confirmed]
  * Writes option +0 to 0x800937E8: 0 for widget 499 (YES), 1 for widget 500 (NO). Both choices were observed by
  * opening the screen via debug. Frontend_SelectStartScreen skips the selector if the field is -1; initial value
  * verified in NTSC-U.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

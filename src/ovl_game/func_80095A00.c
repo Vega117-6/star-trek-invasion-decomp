@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_AverageDamagePercent @ 0x80095A00 (GAME.OVL) [confirmed]
  * Callback +0x14 of event descriptor 0 (pointer to 0x801199F8): divides 0x8011C2B4 and 0x8011C266 by the number
  * of members (*a2) and writes the averages into args[1]/args[2] (a1+4, a1+8), returns 1; so the group and
  * composite 'ShotAt' triggers always fire. Not a function in Ghidra.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

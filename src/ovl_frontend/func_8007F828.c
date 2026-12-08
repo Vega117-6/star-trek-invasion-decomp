@@ -1,8 +1,8 @@
+#include "common.h"
 /** Screen_DualRounds_Handler @ 0x8007F828 (FRONTEND.OVL) [confirmed]
  * Handler of the versus round-count screen (option +0x24, see DualRounds_*; checked in Versus_EndRound). Aligned
  * by the coordinator to the frontend batch.
  */
-#include "common.h"
 
 #define FIELD(p, t, off) (*(t *)((u8 *)(p) + (off)))
 

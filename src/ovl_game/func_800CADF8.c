@@ -1,9 +1,9 @@
+#include "common.h"
 /** Hud_DrawOtherPlayerMarker @ 0x800CADF8 (GAME.OVL) [confirmed]
  * With 80059042!=0: target param_1 or the other player's ship (80115ed4/80115ed8 for 80058dcc), relative vector
  * to 80058c98 scaled, RotTransPers with matrix 8005b400 and Hud_DrawSprite 800f1b60 of entry
  * 80056b68+0x1240/0x1250; callers Game_Main and Decoy_Draw.
  */
-#include "common.h"
 
 typedef struct Ship {
     u8 pad0[0x14];

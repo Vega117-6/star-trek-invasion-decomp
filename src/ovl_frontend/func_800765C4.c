@@ -1,8 +1,8 @@
+#include "common.h"
 /** Frontend_SelectStartScreen @ 0x800765C4 (FRONTEND.OVL) [confirmed]
  * Selects the first screen into ctx+0x1C from the mission exit code 0x8005BD10 (1-6 -> 24 debriefing, 9/10 ->
  * 0x8005BD5E, 0xB/0xF -> 22, 7 -> 0) and from 0x8005BD24 (first boot -> 0 or 27); loads the music (0x80041960)
  */
-#include "common.h"
 
 typedef struct {
     u8 pad0[0x10];

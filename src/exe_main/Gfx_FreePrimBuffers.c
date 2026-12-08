@@ -1,8 +1,8 @@
+#include "common.h"
 /** Gfx_FreePrimBuffers @ 0x800299D8 (SLUS_009.24) [confirmed]
  * calls 0x8002A180 and frees with Mem_Free the two primitive buffers 0x8005C3EC/0x8005C464, zeroing the
  * pointers.
  */
-#include "common.h"
 
 extern void Gfx_FreeOrderingTables(void);
 extern void Mem_Free(void *ptr);

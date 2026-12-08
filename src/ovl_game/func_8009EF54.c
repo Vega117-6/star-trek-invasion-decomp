@@ -1,10 +1,10 @@
+#include "common.h"
 /** Script_Init @ 0x8009EF54 (GAME.OVL) [confirmed]
  * Called by Mission_LoadData: 80115fa4=801199e4 (event descriptors), 8011c274=0x3d, allocates
  * 8011614c=nodes*0x28, clears timer table 80116140 (0xff, 0x100 bytes), Script_ResetThreads, enables all
  * triggers (+0x14=1), clears +0x20 of the objects, starts the functions with bit0 of +0xc
  * (Script_StartAutoThread).
  */
-#include "common.h"
 
 struct AutoEnt { u8 pad0[0xA]; u16 id; u8 flags; u8 pad1[0x1C - 0xD]; };
 struct GrpEnt { u8 pad0; u8 count; u16 first; u8 pad1[4]; };

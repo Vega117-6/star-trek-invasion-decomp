@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Cmd_CancelTimer @ 0x8009F760 (GAME.OVL) [confirmed]
  * Command 2 (1 arg = timer id): frees the slots of 80116140 with +0xa==id and the threads with byte +0x8c==id
  * (+0x10=0, decrements 8011d594). Not about node triggers: it is the complement of command 1. Also called by
  * Script_FireTimer 800970a4 and Cutscene_FastForwardTimers. 86 uses/16 files.
  */
-#include "common.h"
 
 typedef struct {
     s32 state;

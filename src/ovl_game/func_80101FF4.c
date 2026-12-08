@@ -1,8 +1,8 @@
+#include "common.h"
 /** Boss_UpdateBeamFlicker @ 0x80101FF4 (GAME.OVL) [confirmed]
  * If the beam radius is non-zero and timer data+0x38 >= threshold1: amplitude +0xD4=0x8000, random colors
  * RandRange(2,0xE) in +0xC8/+0xD0; beyond threshold2 Beam_Kill and returns 1; called in state 5 of Boss_Update.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_InitPathFollow @ 0x80080630 (GAME.OVL) [confirmed]
  * If Ai_IsOrderTargetAlive: allocates ext+0x7C (0xF4), obj+0x60 = type+0x10*param_4/100 (path speed), obj+0x54 =
  * first marker (Path_FindNextMarker), flag +0x64, state +0x65 = param_6, obj+0x68 = order, turn limits from
  * type+0x18/0x1A, Path_InitSegment, ext+0x54 = node. Returns obj or 0.
  */
-#include "common.h"
 
 typedef struct {
     u8 pad0[0x28];

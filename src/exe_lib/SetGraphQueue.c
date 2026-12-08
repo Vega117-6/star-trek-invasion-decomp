@@ -1,7 +1,7 @@
+#include "common.h"
 /** SetGraphQueue @ 0x800111B4 (SLUS_009.24) [confirmed]
  * PsyQ signature (ghidra_psx_ldr)
  */
-#include "common.h"
 
 typedef struct { char pad[0x34]; int (*f34)(); } GPUFN_;
 extern char D_8001017C[];

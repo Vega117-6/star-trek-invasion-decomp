@@ -1,7 +1,7 @@
+#include "common.h"
 /** MDEC_out @ 0x800910E8 (FRONTEND.OVL) [confirmed]
  * PsyQ libpress: MDEC_out_sync and starts the MDEC out DMA channel
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

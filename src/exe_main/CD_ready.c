@@ -1,7 +1,7 @@
+#include "common.h"
 /** CD_ready @ 0x800451FC (SLUS_009.24) [confirmed]
  * string 'CD_ready' in the timeout message
  */
-#include "common.h"
 
 s32 CD_flush();
 s32 CheckCallback();

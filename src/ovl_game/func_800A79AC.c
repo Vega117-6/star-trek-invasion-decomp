@@ -1,10 +1,10 @@
+#include "common.h"
 /** Ai_OrderFollowPath @ 0x800A79AC (GAME.OVL) [confirmed]
  * Order 9: slot+8 = path node, slot+0xC = % speed (Ai_InitPathFollow(ship,0,node,pct,0,state 2)), slot+0x10 =
  * object from which to take the offset (entity - placed) into obj+0x6C (-1 = none); installs
  * Ai_UpdateFollowPathOrder, Ai_PlanPathBraking, Ai_UpdatePathAimPoint. Corrects the previous note (arg2 is the
  * speed, not a second path).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

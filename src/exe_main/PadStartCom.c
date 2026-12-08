@@ -1,7 +1,7 @@
+#include "common.h"
 /** PadStartCom @ 0x8004AC40 (SLUS_009.24) [guessed]
  * Called right after PadInitDirect in Pad_Init (canonical libpad sequence).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

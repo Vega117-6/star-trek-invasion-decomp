@@ -1,9 +1,9 @@
+#include "common.h"
 /** Snd_UpdateSfxDucking @ 0x800716AC (GAME.OVL) [confirmed]
  * RENAMED: not about music; when a movie (0x80056C90) or a priority XA request (+0xB==1) is active, lowers with
  * Snd_SetMasterVolume (effects volume, now Snd_SetSfxVolume) to a third of volume 0x8005BD18, then restores it;
  * also sends event 0x30 at movie end.
  */
-#include "common.h"
 
 extern void *D_80056C48;
 extern s32 D_80056C90;

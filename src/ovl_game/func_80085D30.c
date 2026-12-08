@@ -1,7 +1,7 @@
+#include "common.h"
 /** Game_EmptyShutdownHook @ 0x80085D30 (GAME.OVL) [confirmed]
  * Empty body, called only by Game_Main in shutdown (jal to 8006ddc0).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

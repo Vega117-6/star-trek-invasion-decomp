@@ -1,8 +1,8 @@
+#include "common.h"
 /** Mission_CountRefAlive @ 0x800B624C (GAME.OVL) [confirmed]
  * Dispatches the reference: object (Ai_IsOrderTargetAlive -> 0/1), set (CountSetAlive) or group
  * (CountGroupAlive); sole caller Script_UpdateReinforcementTrigger.
  */
-#include "common.h"
 
 s32 Ai_IsPlacedObjectAlive(s32 ref);
 s32 Mission_CountGroupAlive(s32 ref);

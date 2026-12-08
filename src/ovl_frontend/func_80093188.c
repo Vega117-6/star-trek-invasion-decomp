@@ -1,7 +1,7 @@
+#include "common.h"
 /** Lib_McrdLatchHwEvent04 @ 0x80093188 (FRONTEND.OVL) [confirmed]
  * Registered by Lib_McrdOpenEvents for class 0xF0000011 and spec 0x04. Writes 1 to 0x800AFCA0.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

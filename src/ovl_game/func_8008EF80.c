@@ -1,8 +1,8 @@
+#include "common.h"
 /** Pad_StartVibrationRamp @ 0x8008EF80 (GAME.OVL) [confirmed]
  * Read: creates an object (Obj_Create) with duration param_1*3 frames, initial intensity param_2<<8 and step
  * (param_2-param_3)*256/duration, callback Pad_UpdateVibrationRamp; called only by Script_Cmd_VibratePad.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Borg_QueueRandomVoiceLine @ 0x800D43B0 (GAME.OVL) [confirmed]
  * If DAT_800569bc-80117144+0x684 > 0x2ed picks 0..7 (in state 2 half the time 4), avoids repeating the last one
  * (+0x680) and passes the short from table 0x80118780[2*i] to Voice_Queue: it is a spoken line, not a text
  * message; callers 800d2030 80102198 80104560.
  */
-#include "common.h"
 
 typedef struct BorgVoiceState {
     u8 pad0[0x678];

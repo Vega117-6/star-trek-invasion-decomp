@@ -1,9 +1,9 @@
+#include "common.h"
 /** Collision_UpdateKnockback @ 0x800B4B4C (GAME.OVL) [confirmed]
  * No direct caller (callback +0x48): adds +0x58 to +0x5C and every 256 subtracts from +0x54; while +0x54>0 moves
  * ship +0xD0 (+0x14..0x1C) along +0xAC*+0x54>>12 and increments angles +0xE/+0x10/+0x12 by +0x54>>5; then calls
  * callback +0x4C.
  */
-#include "common.h"
 
 /* Collision body state: velocity and position (offsets 0xC..0x1C) */
 struct ActorBody {

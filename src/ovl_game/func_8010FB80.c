@@ -1,7 +1,7 @@
+#include "common.h"
 /** Fx_FreeHitBursts @ 0x8010FB80 (GAME.OVL) [confirmed]
  * Sole caller Fx_FreeAll: Mem_Free(*0x8012116C).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

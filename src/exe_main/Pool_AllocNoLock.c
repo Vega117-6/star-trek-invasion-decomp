@@ -1,7 +1,7 @@
+#include "common.h"
 /** Pool_AllocNoLock @ 0x8003C378 (SLUS_009.24) [confirmed]
  * Same as Pool_Alloc without EnterCriticalSection. Only caller: Snd_StreamOnSector (interrupt context).
  */
-#include "common.h"
 
 typedef struct PoolNode { s16 unk0; s16 tag; struct PoolNode *next; } PoolNode;
 PoolNode *D_80056C00;

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Tween_InitSlideFromTop @ 0x80079300 (FRONTEND.OVL) [confirmed]
  * Copies widget w,h into tween+0x1C/0x1E; y (+0xC) from -h to 0 (<<16) with step h/param_3, delay +0x18; callers
  * AudioMenu_InitRowLabelWidget and DualScoreLimit_AnimateIn
  */
-#include "common.h"
 
 typedef struct Tween {
     s32 value;      /* 0x00 */

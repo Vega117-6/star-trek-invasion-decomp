@@ -1,8 +1,8 @@
+#include "common.h"
 /** Mission_FreeRuntime @ 0x800977AC (GAME.OVL) [confirmed]
  * Game_Main shutdown (line 386): Mem_Free of 80058cb0 and 80058cb4 if non-null (allocated by the paths, Path_*)
  * and of 80115f94 (group member lists from Mission_BuildGroupMemberLists), clearing only the last one.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

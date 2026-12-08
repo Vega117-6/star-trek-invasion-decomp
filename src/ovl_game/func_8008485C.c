@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_FindObjectByShipTypeName @ 0x8008485C (GAME.OVL) [confirmed]
  * Returns the OBJECT record (table 8011c310, stride 0x24) whose byte +0x1a indicates the ship type found by name
  * (a0) with Mission_FindShipTypeByName, or 0; does not return a model. Sole caller BorgTube_SpawnNodeShip
  * 80104ed4.
  */
-#include "common.h"
 
 s32 Mission_FindShipTypeByName();
 extern u16 D_8011C30C;

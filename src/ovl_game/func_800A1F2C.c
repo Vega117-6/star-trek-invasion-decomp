@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Cmd_EndCutscene @ 0x800A1F2C (GAME.OVL) [confirmed]
  * Command 28: only if there is a cutscene; 0 = with a non-empty queue sets 8011C544 (cuts the shot, raises
  * CameraReached, starts the next), otherwise Cutscene_Abort; 2 = Cutscene_Abort; other = nothing. In the files
  * 98 of 148 are inside triggers 0x28 (useless: the skip has already aborted).
  */
-#include "common.h"
 
 extern s16 D_8011C36C;
 extern s16 D_8011C36E;

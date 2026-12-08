@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_DrawFlareSprite @ 0x800EB498 (GAME.OVL) [confirmed]
  * Args: (xy short[2], depth, color+code word for quad 1, color for quad 2, [optional object, scale]);
  * Trail_DrawAll passes 0x2e000000|color and 0x2e808080 with object 0 and scale 0x1ae. Random angle from xorshift
@@ -7,7 +8,6 @@
  * flag 0x60000 brings the depth closer by 15000. All CPU (point already projected). Callers: Trail_DrawAll,
  * Beam_DrawFlares.
  */
-#include "common.h"
 
 typedef struct { u16 x; u16 y; } Pt;
 typedef struct { s32 pad[0x3F]; u32 flags; } FlareOwner;

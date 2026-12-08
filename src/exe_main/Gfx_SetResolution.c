@@ -1,7 +1,7 @@
+#include "common.h"
 /** Gfx_SetResolution @ 0x80029EF0 (SLUS_009.24) [confirmed]
  * writes width/height into 0x8005C368/0x8005C36C and calls Gfx_Init with the current H 0x8005C370.
  */
-#include "common.h"
 
 extern s16 D_8005C368;
 extern s16 D_8005C36C;

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ship_ExplodeSimple @ 0x8008970C (GAME.OVL) [confirmed]
  * Read: Obj_Create(+pos), matrix copied, +0x48=Ship_UpdateDelayedFlash, Fx_AddScreenFlash(0xa0 x3),
  * Fx_SpawnWhiteFlash(pos,300), Ship_SpawnDebrisPieces; called by Ship_SpawnWreck for type 'h'.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

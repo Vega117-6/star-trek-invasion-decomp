@@ -1,8 +1,8 @@
+#include "common.h"
 /** Frontend_RunScreens @ 0x800763C4 (FRONTEND.OVL) [confirmed]
  * State machine loop: Frontend_GetScreen(ctx), then per frame calls handler+0xC(ctx,scr,1) while ctx+0x14!=0,
  * then handler(...,2); exits when ctx+0x1C == -1
  */
-#include "common.h"
 
 typedef struct Screen {
     s32 pad0[3];

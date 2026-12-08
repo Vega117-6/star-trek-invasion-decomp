@@ -1,9 +1,9 @@
+#include "common.h"
 /** Collision_AllocProbeDirections @ 0x800B6710 (GAME.OVL) [confirmed]
  * If 80058DD2==0: 8011D808 = 6 (14 if 8005BCF8==0xD9), allocates 3 tables of n*16 (8011D770 directions, 8011D8A4
  * and 8011D8A8 probe points of the two players), fills 6 axes +-0x1000 and the 8 average vectors of the
  * normalized octants; called by Game_Main.
  */
-#include "common.h"
 
 void Math_NormalizeVector(s32 *a, s32 *b);
 s32 *Mem_Alloc(s32 size);

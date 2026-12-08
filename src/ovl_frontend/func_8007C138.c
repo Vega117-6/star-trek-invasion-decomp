@@ -1,8 +1,8 @@
+#include "common.h"
 /** Databank_UpdateFadeColors @ 0x8007C138 (FRONTEND.OVL) [confirmed]
  * Read: scales the three colors 0x808080/0x605068/0x325A78 with Gfx_ScaleColor by 0x80093BF8*16 (cap 0xFFF) and
  * saves them to 0x80093BEC/F0/F4.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

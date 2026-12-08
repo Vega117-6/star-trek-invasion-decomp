@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_DrawPartLabel @ 0x800ACEE0 (GAME.OVL) [confirmed]
  * Draw: if the part obj+0x5C is active (ship obj+0x144 + part*0x10 bit 0) and the ship is visible, projects
  * (RotTransPers) the part's point and writes the text obj+0x58 with Text_Draw (font 0x72, colour obj+0x60),
  * fading between 230000 and 250000.
  */
-#include "common.h"
 
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;
 typedef struct { s32 vx, vy, vz, pad; } VECTOR;

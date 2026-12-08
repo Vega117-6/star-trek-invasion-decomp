@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_DrawVortexRings @ 0x8008FEA4 (GAME.OVL) [confirmed]
  * Verified: three rings of 33 SVECTOR (alloc 0x108 each in Mission_SpawnVortexObject, radii 0x80115F6C/70/74,
  * angle step 0x80) at +0x60/+0x64/+0x68, projected 3 at a time with gte_ldv3/rtpt/stsxy3/stszotz (32 segments);
@@ -7,7 +8,6 @@
  * (+0x98..+0xBA) over +0x96 frames. The caller does not appear in the decompilation (draw installed by
  * Mission_SpawnVortexObject via an undecompiled label LAB_8008F6C8, hypothesis).
  */
-#include "common.h"
 
 typedef struct { s16 vx, vy, vz, pad; } SVECTOR;
 typedef struct { s16 x, y; } DVECTOR;

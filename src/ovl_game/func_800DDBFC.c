@@ -1,9 +1,9 @@
+#include "common.h"
 /** EnergyBarrier_SetActive @ 0x800DDBFC (GAME.OVL) [confirmed]
  * Walks Obj_GetListHead(5) (next +0x138) and for barriers with +0x58 or +0x5c == param_1 writes +0x56 =
  * (param_2!=0) and, only if it changes, Fx_AddScreenFlash(200,200,200); only caller
  * Script_Cmd_SetEnergyBarrierActive 800a2140 (command 87).
  */
-#include "common.h"
 
 extern s32 Fx_AddScreenFlash(s32, s32, s32);
 extern void *Obj_GetListHead(s32);

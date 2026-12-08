@@ -1,7 +1,7 @@
+#include "common.h"
 /** Weapon_FireQuantumTorpedo @ 0x800B1E18 (GAME.OVL) [confirmed]
  * Fire handler assigned to slot 'QUANTUM TORPEDOES' by Weapon_BuildSecondaryList.
  */
-#include "common.h"
 
 typedef struct { s32 x, y, z, w; } Vec4;
 typedef struct { s32 flags; s32 pad[3]; } HardpointDef;

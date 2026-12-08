@@ -1,8 +1,8 @@
+#include "common.h"
 /** Mission_ResolveNodes @ 0x80095B54 (GAME.OVL) [confirmed]
  * Called by Mission_ResolveReferences: for each node of 8011c29c (step 8, count 8011c292) stores in 80116134[i]
  * the record found by Mission_FindNodeRecord (object/group/composite).
  */
-#include "common.h"
 
 extern void *Mission_FindNodeRecord(void *node);
 

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Cd_AbortCurrent @ 0x8003FF04 (SLUS_009.24) [confirmed]
  * Read: if the CD is busy (0x80056C74) sets flag 0x10 on the head request, waits for idle and calls the abort
  * callback 0x80056C7C. Only caller: Cd_Pause.
  */
-#include "common.h"
 
 extern void EnterCriticalSection(void);
 extern void ExitCriticalSection(void);

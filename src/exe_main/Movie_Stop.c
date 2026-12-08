@@ -1,8 +1,8 @@
+#include "common.h"
 /** Movie_Stop @ 0x80041F84 (SLUS_009.24) [confirmed]
  * Read: clears the queue; with a movie in progress (state 1) sets bit 1 in params+0x12, otherwise frees the
  * nodes; then Movie_FreeFinished. Called from Game_Main and Game_StopMovie.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

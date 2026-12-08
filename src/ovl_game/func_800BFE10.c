@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_SetEvadeWaypoint @ 0x800BFE10 (GAME.OVL) [confirmed]
  * Ai_StartAvoidance(.,0,0), direction = normalized param_2 with random jitter param_4 (and in turret mode
  * 8011E164 != 0 relative to the player's orientation), point = position + Z*param_3 written to ext+0x128..0x130
  * and state ext+0x80 = 0xF. Callers Ai_StartEvade and Ai_UpdateCombat.
  */
-#include "common.h"
 
 extern s16 D_8011E164;
 extern u8 *D_80115ED4;

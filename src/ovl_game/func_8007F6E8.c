@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_UpdateRollManeuver @ 0x8007F6E8 (GAME.OVL) [confirmed]
  * Called by Ai_MoveShip with flag 0x80: states ext+0xD9 0 accelerate, 1/3 decelerate, 2 accelerate halfway, 4
  * constant roll, 5 clears 0x80 and Ai_CheckRollTarget; writes obj+0x12 (roll) and accumulates ext+0x13C toward
  * ext+0x138.
  */
-#include "common.h"
 
 typedef struct RollBody {
     u8 pad00[0xD9];

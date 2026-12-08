@@ -1,7 +1,7 @@
+#include "common.h"
 /** Game_EmptyUpdateHook @ 0x80085D48 (GAME.OVL) [confirmed]
  * Empty body, called only by Game_Main in the per-frame loop (jal to 8006dac8).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_ApplyToTargetReset @ 0x8009FAF0 (GAME.OVL) [confirmed]
  * Zeroes 8011d598 (first object touched) and 8011d590 (count) and calls Script_ApplyToTarget; entry point of 14
  * callers (commands 7,8,15,16,26,76,... and Script_QueueOrderOnTarget). The two counters have no reader in
  * GAME.OVL: dead state.
  */
-#include "common.h"
 
 extern s32 D_8011D598;
 extern u8 D_8011D590;

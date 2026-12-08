@@ -1,8 +1,8 @@
+#include "common.h"
 /** Debrief_LoadMedalModel @ 0x80076784 (FRONTEND.OVL) [confirmed]
  * Read: if bit (mission-0xD9) is set in 0x8005BD7C, for missions 0xDE/0xE2/0xE7/0xEF/0xF5 picks model
  * 0xC1/0xC2/0xC4/0xC3/0xC0, Cd_Pause, Trk_LoadByIndex, Cd_Resume; debriefing medal.
  */
-#include "common.h"
 
 extern s32 D_8005BCF4;
 extern s32 D_8005BD68;

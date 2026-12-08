@@ -1,8 +1,8 @@
+#include "common.h"
 /** Obj_UpdateCountdownDestroy @ 0x80030BC4 (SLUS_009.24) [confirmed]
  * Update installed (+0x48) by Obj_Destroy for live objects with +0xB8=1: decrements +0xB8 and at <1 calls
  * Obj_Destroy, which queues the object for release. Two-phase destruction. No direct caller.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

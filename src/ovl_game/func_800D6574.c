@@ -1,9 +1,9 @@
+#include "common.h"
 /** Math_MatrixFromDirection @ 0x800D6574 (GAME.OVL) [confirmed]
  * Chooses the reference axis (8011879C or 801187AC) according to the smaller component of |dir|, two
  * OuterProduct12 with Math_NormalizeVector and writes the 3x3 short matrix with the direction in column 2
  * (m[0][2],m[1][2],m[2][2]) and the other two orthogonal; 13 callers of projectiles/weapons/effects.
  */
-#include "common.h"
 
 extern s32 D_8011879C[];
 extern s32 D_801187AC[];

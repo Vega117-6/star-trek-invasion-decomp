@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_SetWarpGateParams @ 0x800A34E4 (GAME.OVL) [confirmed]
  * Cmd 67, 6 args: warp gate globals 0x8011e860 (a0<<8), e868 (a1), e86c (a2<<8), e870 (a3), e864/e86e copy the
  * value if a1/a3==0; block 0x8011e800: +0xc8=a5, +0xc0=a4<<8, +0xc4 copies if a5==0. 15 uses in 3 DSMs (MISS12).
  */
-#include "common.h"
 
 typedef struct { u8 pad0[0xC0]; s32 c0; s32 c4; volatile s32 c8; } Warp;
 extern Warp *volatile D_8011E800;

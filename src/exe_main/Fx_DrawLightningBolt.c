@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_DrawLightningBolt @ 0x80028030 (SLUS_009.24) [confirmed]
  * lightning: splits the world segment p1-p2 (camera-relative, reduced with shift) into param_3 pieces with a
  * random walk Math_RandRange(-j,j) per axis (last point forced to the end); amplitude j=param_4, reduced by
@@ -5,7 +6,6 @@
  * LINE_G2 of 5 words (code 0x52, tag 4) in colour param_5 on both ends; Gfx_AddPrimByDepth(mean z, or param_6 if
  * != 0); callers Fx_UpdateShipArcs, Boss_DrawPartArc, Fx_EmitWreckEdgeSparks, Model_DrawNode.
  */
-#include "common.h"
 
 typedef struct { s16 vx, vy, vz, pad; } SVECTOR;
 typedef struct { s16 vx, vy; } DVECTOR;

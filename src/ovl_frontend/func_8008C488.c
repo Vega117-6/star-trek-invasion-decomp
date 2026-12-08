@@ -1,7 +1,7 @@
+#include "common.h"
 /** Campaign_CountCompleted @ 0x8008C488 (FRONTEND.OVL) [confirmed]
  * Counts bits 0-29 of 0x8005BD6C (completed missions)
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

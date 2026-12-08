@@ -1,9 +1,9 @@
+#include "common.h"
 /** Obj_UpdateTextureAnims @ 0x80019C3C (SLUS_009.24) [guessed]
  * verified: array at obj+0x148 {n, 8-byte elements: flag, short value +4, short step +6}; flag 1 up (stop at
  * 0x700), 2 down, 8 bounce, 0x20 = rewrite: value>>8 (0..7) selects one of 8 words in a 36-byte entry of table
  * 0x8005C9FC+idx*100 and writes it to the entry's target address; that it is texture UV/CLUT is a hypothesis.
  */
-#include "common.h"
 
 typedef struct TexSlot {
     s32 *dst;

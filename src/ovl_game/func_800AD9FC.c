@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_OrderHideHealthBars @ 0x800AD9FC (GAME.OVL) [confirmed]
  * Order 65: obj+0xFC |= 0x10000000; Hud_DrawTargetHealthBars 800F4FC8 (line 18) does not draw the health bars of
  * a ship with the bit set.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

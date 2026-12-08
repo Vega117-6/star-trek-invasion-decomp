@@ -1,9 +1,9 @@
+#include "common.h"
 /** Beam_DrawFlares @ 0x800EB7D0 (GAME.OVL) [confirmed]
  * For each active node: impact glow at the end +0x80 if +0x90 and zero delays, muzzle glow at +0x70 if flag 1
  * and type (+0xC) != 3, trail Fx_DrawScreenLineQuad with colors +0xC8/+0xD0 tag 0x2E, and 4 pulses along the
  * beam (phases 80118948) if flag 0x60 and 0x8000; only caller Beam_UpdateAll.
  */
-#include "common.h"
 
 typedef struct { s32 vx, vy, vz, pad; } VECTOR;
 typedef struct { s16 vx, vy, vz, pad; } SVECTOR;

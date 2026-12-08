@@ -1,9 +1,9 @@
+#include "common.h"
 /** Obj_FlushPendingFrees @ 0x80030320 (SLUS_009.24) [confirmed]
  * For each object in the pending queue 0x80065E30 (short count 0x80065FA6, max 0x46): +0xC=0, Obj_UnlinkActive,
  * Obj_PushFree, removes from the class list if +0x16A!=0, decrements the total 0x80065FA4. Called every frame
  * from Obj_RenderAll.
  */
-#include "common.h"
 
 struct PendingFreeList {
     void *entries[93];

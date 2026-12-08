@@ -1,8 +1,8 @@
+#include "common.h"
 /** Hud_UpdateIncomingWarning @ 0x8006DF10 (GAME.OVL) [confirmed]
  * For each player reads distance 0x8011a178[i] in 1..99999, sets 0x8011e62c[i] and queues voice
  * Voice_Queue(0x8f6) once (state flag +0x1B4); keeps the Snd_Play(0xf,0xf) loop in 0x80059024; caller Game_Main
  */
-#include "common.h"
 
 typedef struct WarnSlot {
     s16 warned;

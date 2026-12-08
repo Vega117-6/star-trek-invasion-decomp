@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_Op_PushObject16 @ 0x8009E5F4 (GAME.OVL) [confirmed]
  * Opcode 82: like opcode 44 with a big-endian u16 index.
  */
-#include "common.h"
 
 extern s32 *D_8011D558;
 typedef struct { u8 pad[36]; } Obj36;

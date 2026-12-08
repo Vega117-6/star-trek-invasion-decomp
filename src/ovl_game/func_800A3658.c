@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_GivePlayerTorpedoes @ 0x800A3658 (GAME.OVL) [confirmed]
  * Cmd 71, 1 arg: 0x80058e02=a0 (ammo of the TORPEDO slot 0x40000000, read by Weapon_BuildSecondaryList line
  * 236), rebuilds the player's slots and loads Trk_LoadByIndex(0xd6). 1 use (MISS10B, 5).
  */
-#include "common.h"
 
 extern s16 Trk_LoadByIndex(s32, s32);
 extern s32 Weapon_BuildSecondaryList(s32, void *, s32, s32 *);

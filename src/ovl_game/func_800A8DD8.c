@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_FindShipInCone @ 0x800A8DD8 (GAME.OVL) [confirmed]
  * Among the ships (obj+0xC != 0, (+0xFC&0x3010) == 0x2000 = capturable) within param_3, selects the nearest with
  * dot(direction, unit vector to ship) > 0xE42 (about 15 degrees). Sole caller Ai_UpdateCaptureBeam.
  */
-#include "common.h"
 
 typedef struct ConeObject {
     u8 unk00[0xC];

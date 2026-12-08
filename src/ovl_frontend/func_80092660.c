@@ -1,7 +1,7 @@
+#include "common.h"
 /** MemCardGetDirentry @ 0x80092660 (FRONTEND.OVL) [confirmed]
  * PsyQ libmcrd: lists files with firstfile/nextfile (0x80042BE0); string 'Access Denied. : system busy'
  */
-#include "common.h"
 
 /* libmcrd MemCardGetDirentry. Byte-identical only with a cc1 that uses naturally aligned spill slots
  * (alter_reg with align 0 instead of -1, like GCC 2.8): with the stock cc1, count and the copy end pointer

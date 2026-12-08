@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_BuildProximityWatches @ 0x800AD5C8 (GAME.OVL) [confirmed]
  * Scans triggers 0x8011c2a0 (0x30 bytes) with code 5 or 6 and counts them; if param_1!=0 fills an entry: A =
  * trigger node, B from condition 0x400, threshold from condition 0x80 (type 6, default -1) or 10 (type 5),
  * active=1. Returns the number of pairs; Game_Main with 0 (count) and Init.
  */
-#include "common.h"
 
 typedef struct { u8 type; u8 pad1[0x1B]; s32 handle[5]; } WatchSrc;
 typedef struct { s32 node; s32 h0; s32 h1; u8 pad[2]; u8 f6; u8 f7; } WatchOut;

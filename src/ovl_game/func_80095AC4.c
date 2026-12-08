@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_EventAllCloakedMember @ 0x80095AC4 (GAME.OVL) [confirmed]
  * Callback +0x10 of event descriptor 0x10 (pointer to 0x80119B74): 0x8011C2D8 &= (entity+0xFC & 0x10), the ship-
  * hidden flag. The group 'cloaked' trigger fires only when all members are cloaked.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

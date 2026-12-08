@@ -1,7 +1,7 @@
+#include "common.h"
 /** Fx_FreeImpactFlashes @ 0x8010DF98 (GAME.OVL) [confirmed]
  * Sole caller Fx_FreeAll: Mem_Free(*0x80120978).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

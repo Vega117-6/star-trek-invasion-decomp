@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_CreateSun @ 0x800244C8 (SLUS_009.24) [confirmed]
  * creates a sun (max 3: if 0x800569A4<3), Mem_Alloc(0x374) into 0x8005BBC0[n]: normalised direction at +0x298
  * (shorts); 4 rings of 17 points of 8 bytes (offsets 0, 0x88, 0x110, 0x198; radii size/2*0x28, 0x50, 0x7d, 0xb9
@@ -7,7 +8,6 @@
  * (+0x224=0xDFCA74, +0x234=0x933B05, +0x230=0xFFAAAA); then Light_SetDirection/Light_SetColor on light n
  * (param_4 = light colour); only caller Script_Cmd_SetLight; the old note 'white/blue or pinkish' is imprecise.
  */
-#include "common.h"
 
 typedef struct {
     s16 x, y, z, pad;

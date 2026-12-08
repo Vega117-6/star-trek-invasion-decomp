@@ -1,8 +1,8 @@
+#include "common.h"
 /** BorgTube_DrawVisibleNodes @ 0x800D5218 (GAME.OVL) [confirmed]
  * If tube+0x5a != -1 collects the nodes at depth from table 8005c9d0 and for each calls Model_DrawNode, with
  * door offset (GetNodeDoorOffset) if node flag 0x10; caller Borg_DrawInterior.
  */
-#include "common.h"
 
 typedef struct { s32 x, y, z; } Vec3;
 

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_MoveShip @ 0x8007E40C (GAME.OVL) [confirmed]
  * Throttle: ext+0x2C toward ext+0x28 by +0x14 (rising) or -0x1C (falling) per type; then Ai_TurnTowardsBearing
  * and advances obj+0x14..0x1C along the Z column of the matrix (obj+0x110/0x116/0x11C) by vel>>8; flag +0x100&4
  * handles avoidance (ends at distance <0x5DC or after 0x1C2 frames), flag &0x80 roll. 15 callers.
  */
-#include "common.h"
 
 typedef struct ShipType {
     u8 pad0[0x14];

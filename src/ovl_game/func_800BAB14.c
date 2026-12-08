@@ -1,8 +1,8 @@
+#include "common.h"
 /** Beam_MarkPlayerHit @ 0x800BAB14 (GAME.OVL) [confirmed]
  * If the owner +0x14 is player 1 (80115ED4) or player 2 (80115ED8 with 80058DCA==2) sets flag +8 |= 0x2000 and
  * on the second hit sets 80116DA0=1; sole caller Beam_HitTestObjects, twin of Projectile_MarkPlayerHit.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

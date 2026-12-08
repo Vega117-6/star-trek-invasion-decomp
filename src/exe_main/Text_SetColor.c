@@ -1,8 +1,8 @@
+#include "common.h"
 /** Text_SetColor @ 0x80032250 (SLUS_009.24) [confirmed]
  * Builds RGB24 colour with code byte 0x64 (SPRT) if flag 0x80065FBC is 0, or 0x66 (semi-transparent SPRT)
  * otherwise, into 0x80065FB4. Many callers.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

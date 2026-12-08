@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_SetDustParams @ 0x800A3BAC (GAME.OVL) [confirmed]
  * Cmd 88, 2 args: 0x80066f10=1, 0x80066f0c=a0, 0x80066f0e=a1, read by Stars_DrawDust (0x8003b254). 1 use
  * (MISS13A: -350, 200).
  */
-#include "common.h"
 
 extern s16 D_80066F0C;
 extern s16 D_80066F0E;

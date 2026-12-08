@@ -1,9 +1,9 @@
+#include "common.h"
 /** Beam_UpdateAll @ 0x800EC624 (GAME.OVL) [confirmed]
  * Beam_UpdateEndpoints only if 80058DCC==0 or 80118884!=0 (flag set by Beam_Alloc), then UpdateHeldBeams(type
  * 2), UpdateBolts(3), UpdateShipBeams(4), UpdatePressorBeams(1), Beam_DrawFlares and Beam_FlushDeadList; called
  * from Game_Main.
  */
-#include "common.h"
 
 extern void Beam_UpdateEndpoints(void);
 extern void Beam_UpdateHeldBeams(s32);

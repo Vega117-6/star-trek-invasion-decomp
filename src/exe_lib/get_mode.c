@@ -1,7 +1,7 @@
+#include "common.h"
 /** get_mode @ 0x80012784 (SLUS_009.24) [confirmed]
  * PsyQ signature (ghidra_psx_ldr)
  */
-#include "common.h"
 
 extern unsigned char D_80013F9C;
 unsigned long get_mode(int dfe, int dtd, int tpage)

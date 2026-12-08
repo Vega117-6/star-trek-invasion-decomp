@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_DrawRift @ 0x800F9930 (GAME.OVL) [confirmed]
  * Callback +0x40 (draw and logic) of the rift: if +0x160 !=0 places the model at camera position +
  * (g8011e880..88 + e8fc..e900)*400 (anchored to the camera), matrix from Math_LookAtMatrix + RotateMatrixYXZ/X/Y
@@ -11,7 +12,6 @@
  * frame) == g8011e8ee (and !=0) calls Mission_Fail(4). Misleading name but kept: it is the +0x40 callback and it
  * also handles the attack and mission timeout.
  */
-#include "common.h"
 
 typedef struct { s32 vx, vy, vz, pad; } VECTOR;
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;

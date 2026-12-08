@@ -1,7 +1,7 @@
+#include "common.h"
 /** Widget_InitBlinkSelectable @ 0x80079B5C (FRONTEND.OVL) [confirmed]
  * Read: like Widget_InitBlink and also installs WidgetAnim_DimOrHighlight in widget+0x14.
  */
-#include "common.h"
 
 typedef struct {
     s32 value;          /* 0x0 */
@@ -44,60 +44,13 @@ void Tween_FadeToDim(Prim *p, Fade *f);
 void Tween_PingPongBrightness(Prim *p, Fade *f);
 void WidgetAnim_DimOrHighlight(Screen *screen, Menu *menu, Widget *w);
 
-void WidgetAnim_Dim(Screen *screen, Menu *menu, Widget *w) {
-    Tween_FadeToDim(w->prim[screen->buffer], w->fade);
-}
+void WidgetAnim_Dim(Screen *screen, Menu *menu, Widget *w);
 
-void Widget_InitBlink(void *screen, Menu *menu, MenuItem *item) {
-    Fade *f;
+void Widget_InitBlink(void *screen, Menu *menu, MenuItem *item);
 
-    f = item->widget->fade;
-    f->value = 0x800000;
-    f->target = 0xF80000;
-    f->step = 0x60000;
-}
+void WidgetAnim_FadeToMin(Screen *screen, Menu *menu, Widget *w);
 
-void WidgetAnim_FadeToMin(Screen *screen, Menu *menu, Widget *w) {
-    Fade *f;
-    Prim *p;
-    u32 c;
-
-    f = w->fade;
-    f->target = 0xF80000;
-    if (f->value != 0x200000) {
-        f->value -= f->step;
-        if (f->value < 0x200000) {
-            f->value = 0x200000;
-        }
-    }
-    p = w->prim[screen->buffer];
-    c = (u32)(f->value + 0x8000) >> 16;
-    p->b = c;
-    p->g = c;
-    p->r = c;
-}
-
-void Tween_PingPongBrightness(Prim *p, Fade *f) {
-    u32 c;
-
-    if (f->value < f->target) {
-        f->value += f->step;
-        if (f->value >= f->target) {
-            f->value = f->target;
-            f->target = 0x800000;
-        }
-    } else if (f->value > f->target) {
-        f->value -= f->step;
-        if (f->value <= f->target) {
-            f->value = f->target;
-            f->target = 0xF80000;
-        }
-    }
-    c = (u32)(f->value + 0x8000) >> 16;
-    p->b = c;
-    p->g = c;
-    p->r = c;
-}
+void Tween_PingPongBrightness(Prim *p, Fade *f);
 
 void Widget_InitBlinkSelectable(void *screen, Menu *menu, MenuItem *item) {
     Widget *w;
@@ -111,10 +64,4 @@ void Widget_InitBlinkSelectable(void *screen, Menu *menu, MenuItem *item) {
     w->anim = WidgetAnim_DimOrHighlight;
 }
 
-void WidgetAnim_DimOrHighlight(Screen *screen, Menu *menu, Widget *w) {
-    if (w == screen->items[menu->selected].widget) {
-        Tween_PingPongBrightness(w->prim[screen->buffer], w->fade);
-    } else {
-        Tween_FadeToDim(w->prim[screen->buffer], w->fade);
-    }
-}
+void WidgetAnim_DimOrHighlight(Screen *screen, Menu *menu, Widget *w);

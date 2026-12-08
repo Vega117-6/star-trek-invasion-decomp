@@ -1,10 +1,10 @@
+#include "common.h"
 /** Hud_DrawWeaponSelectList @ 0x800F2494 (GAME.OVL) [confirmed]
  * Column of weapon icons (same tables as Hud_DrawWeapons) with per-entry colors at 8011E570 that fade out via
  * Hud_StepColorFade, name of the selected weapon (index in 8011E5xx+0xF) centered with strlen and
  * Hud_DrawTextBackdrop; on selection change updates player+0x8A/+0x8E and calls Pad_SetRepeatA/B with cooldown
  * +0x10 and period +6 of entry 8011C308+id*0x34 (does not set the weapon).
  */
-#include "common.h"
 
 #define FIELD(p, type, off) (*(type *)((u8 *)(p) + (off)))
 

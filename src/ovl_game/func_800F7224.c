@@ -1,9 +1,9 @@
+#include "common.h"
 /** Fx_CreateWormhole @ 0x800F7224 (GAME.OVL) [confirmed]
  * Creates an effect object (callback 0x800F7CF8/0x800F7CC0), loads with Res_Load and Tim_Upload
  * GRAPHICS\WORMHOLE.TIM (resource 300) or RIFTHOLE.TIM (301, type 5) and builds a 16x16 tunnel mesh with
  * rsin/rcos in two buffers of 0x6800 and 0x800 bytes.
  */
-#include "common.h"
 
 typedef struct {
     s16 x, y, z, pad;

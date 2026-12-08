@@ -1,7 +1,7 @@
+#include "common.h"
 /** Lib_StDataCallback @ 0x800482DC (SLUS_009.24) [confirmed]
  * Read: DMACallback(3, func), i.e. the DMA 3 (CD-ROM) callback; called by StUnSetRing.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_StartShipSquash @ 0x800913EC (GAME.OVL) [confirmed]
  * Verified: if the ship has a buffer at *(ship)+0x168 calls Ship_ApplySpawnFlags and frees it; disables ship
  * drawing (+0x40 = LAB_80030514); Obj_Create with the same model (ship+0x160), +0xD0=ship,
@@ -6,7 +7,6 @@
  * 0xFF00, 15 frames); ship flag +0xFC|=0x10. The only caller in the decompilation is
  * Script_Cmd_ShipOverlayEffect (800A39B4); Obj_CloneShip does not appear among the callers.
  */
-#include "common.h"
 
 typedef struct ShipData {
     u8 pad000[0x168];

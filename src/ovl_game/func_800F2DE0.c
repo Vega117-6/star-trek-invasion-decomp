@@ -1,9 +1,9 @@
+#include "common.h"
 /** Hud_StepAlertPulse @ 0x800F2DE0 (GAME.OVL) [confirmed]
  * Makes the global color 8011E5F8/E5F0/E5EC pulse in steps of 1/16 between the base color read from
  * param_1+0x4E..0x50 (in the caller, the HUD color table 80119360, not the ship) and 0xFF, direction in
  * 8011E604; only caller Hud_DrawShipDamage with hull below 1/4.
  */
-#include "common.h"
 
 extern s32 D_8011E5EC;
 extern s32 D_8011E5F0;

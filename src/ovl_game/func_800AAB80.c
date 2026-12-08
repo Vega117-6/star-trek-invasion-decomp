@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_OrderAddHullEmitter @ 0x800AAB80 (GAME.OVL) [confirmed]
  * Order 33: registers in the ext+0x9C list (entries of 0x4C, key = object arg1) an emitter on the hull point
  * facing arg1 (Ship_GetHullPointToward), with direction, type, colour and rate from the arguments (arg5 default
  * 10); the list is read by Player_Update.
  */
-#include "common.h"
 
 struct Ship;
 struct Target;

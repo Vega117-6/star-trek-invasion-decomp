@@ -1,8 +1,8 @@
+#include "common.h"
 /** BorgTube_UpdateDoors @ 0x800D47C4 (GAME.OVL) [confirmed]
  * Scans the doors of tube+4 (step 0x38) up to flag 0x10 (terminator) and calls the callback at +0x34 of each;
  * caller Borg_DrawInterior
  */
-#include "common.h"
 
 typedef void (*BorgDoorUpdateFn)(void *);
 

@@ -1,7 +1,7 @@
+#include "common.h"
 /** _otc @ 0x80012B04 (SLUS_009.24) [confirmed]
  * PsyQ signature (ghidra_psx_ldr)
  */
-#include "common.h"
 
 extern void set_alarm(void);
 extern int get_alarm(void);

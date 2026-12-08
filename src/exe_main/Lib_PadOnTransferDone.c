@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_PadOnTransferDone @ 0x8004CEE8 (SLUS_009.24) [confirmed]
  * Read: per port closes the exchange (Lib_PadEndFrame+ClearCmd on error), increments 0x800563C8 and re-runs
  * Lib_PadTransfer; installed as callback by PadInitDirect.
  */
-#include "common.h"
 
 typedef struct { u8 pad[0xF0]; } PadPort;
 extern s32 D_800563C8;

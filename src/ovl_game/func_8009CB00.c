@@ -1,9 +1,9 @@
+#include "common.h"
 /** Cutscene_End @ 0x8009CB00 (GAME.OVL) [confirmed]
  * For each player: Cam_SaveState, flag 8005B470=1 with target and mode saved by Cutscene_Start (or mode from
  * 8011ABBE+i*0x3C if it was in a special mode), current position, ship matrix, clears ext+0xDC..0xF0;
  * Cutscene_LetterboxOffCountdown=2; Snd_SetEngineVoiceCount(3). Raises no events.
  */
-#include "common.h"
 
 typedef struct Q { u8 pad0[0x3C]; s32 f3C; u8 pad1[0x9C]; s32 fDC, fE0, fE4, fE8, fEC, fF0; } Q;
 typedef struct P { Q *q; u8 pad[0x108]; u8 mat[1]; } P;

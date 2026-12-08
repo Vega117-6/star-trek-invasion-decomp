@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_Op_PushGlobalVarRef @ 0x8009EA94 (GAME.OVL) [confirmed]
  * Opcode 64: like opcode 39 but also saves the address of the value in 0x8011d57c (lvalue for assignments).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Asteroid_AllocNode @ 0x800C4E28 (GAME.OVL) [confirmed]
  * Takes the head of free list da38, inserts it at the head of active list da34, assigns random +0x50/+0x52 0..15
  * (LOD timer) with xorshift 8005695C and increments da84; returns 0 if empty.
  */
-#include "common.h"
 
 extern s32 g_RandomSeed;
 extern u8 *D_8011DA34;

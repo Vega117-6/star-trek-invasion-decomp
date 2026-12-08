@@ -1,9 +1,9 @@
+#include "common.h"
 /** Trk_ReadArray @ 0x8002B854 (SLUS_009.24) [confirmed]
  * Trk_ReadArray(cursor, destination, count, element size): if count!=0 allocates count*size with Mem_Alloc,
  * memcpy from the cursor and advances it. Used by Trk_Parse for many slot tables (elements of 4, 8, 0x14, 0x2C,
  * 0xC, 0x10 bytes), not only LODC.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

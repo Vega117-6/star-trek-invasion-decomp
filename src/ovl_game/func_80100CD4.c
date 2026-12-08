@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_DrawLightningLine @ 0x80100CD4 (GAME.OVL) [confirmed]
  * Args: (world point A, world point B, displacement amplitude, color). Points relative to the camera
  * (DAT_80058c98+8..), rescaled to 16 bits, projected with 2 RotTransPers (GTE), average depth; emits 4
@@ -6,7 +7,6 @@
  * split into 4 segments with random displacement (xorshift 0x8005695C, masked with an amplitude that halves
  * until <= segment length) on the 3 intermediate points. Only caller Fx_DrawEnergyNet.
  */
-#include "common.h"
 
 typedef struct { s32 vx, vy, vz, pad; } VECTOR;
 typedef struct { s16 vx, vy, vz, pad; } SVECTOR;

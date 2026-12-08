@@ -1,7 +1,7 @@
+#include "common.h"
 /** NamedObj_SetupHColC @ 0x800C80B0 (GAME.OVL) [confirmed]
  * Handler for the name 'HCOLC' (0x80116f58): attaches the entity to HCOLA with Obj_AttachTo, like HCOLB.
  */
-#include "common.h"
 
 #define OBJ_S32(p, off) (*(s32 *)((u8 *)(p) + (off)))
 #define OBJ_PTR(p, off) (*(void **)((u8 *)(p) + (off)))

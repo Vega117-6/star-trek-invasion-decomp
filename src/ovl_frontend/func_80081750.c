@@ -1,7 +1,7 @@
+#include "common.h"
 /** DualAiMenu_StepBack2 @ 0x80081750 (FRONTEND.OVL) [guessed]
  * RENAMED from StepAnimD: reverse step of StepForward2 (state 3 going down).
  */
-#include "common.h"
 
 typedef struct Sub {
     s32 base;

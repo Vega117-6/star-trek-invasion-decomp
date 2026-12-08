@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_UpdateAttackLargeShip @ 0x800C02FC (GAME.OVL) [confirmed]
  * States obj+0x166: 0 choose, 1 approach a hull point of the target at max speed (fire at 120000), 2 lateral
  * pass with a point at 62000-110000 (cross product), 3 wait 120-270 frames and repeat; if the target dies it
  * retargets (Ship_FindNearestEnemy filter 2 or Ai_TryRetargetFromOrder) or Ai_FinishOrder.
  */
-#include "common.h"
 
 extern s32 Ai_TryRetargetFromOrder(void *);
 extern void *Ship_FindNearestEnemy(void *, s32);

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Hud_GetWeaponListColor @ 0x800F2078 (GAME.OVL) [confirmed]
  * Same triplets as Hud_GetWeaponIconColor without the state==2 case and without pulsing: (0x96,0x5F,0xB4) /
  * (0x50,0x50,0xA6) / (0x2E,0x8A,0x87); only caller Hud_DrawWeaponSelectList.
  */
-#include "common.h"
 
 void Hud_GetWeaponListColor(s32 *arg0, s32 *arg1, s32 *arg2, s32 arg3, s32 arg4) {
     if (arg3 == 0) {

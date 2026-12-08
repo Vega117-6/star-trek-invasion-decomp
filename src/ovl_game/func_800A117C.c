@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Cmd_SetLight @ 0x800A117C (GAME.OVL) [confirmed]
  * Command 12 (6 args): first time (object without +0x20 bit 4) Fx_CreateSun(type arg5<=1, object position, size
  * arg1, color 0xBBGGRR arg2, arg3, flag 2 if arg4, object); then updates +0x364/+0x366 and Light_SetColor on
  * lights 0..2 (0x8005bbc0). 107 uses/42 files.
  */
-#include "common.h"
 
 extern s32 Light_SetColor(s32, s32, s32, s32);
 extern s32 Fx_CreateSun(u32, void *, s32, u32, s32, s32, void *);

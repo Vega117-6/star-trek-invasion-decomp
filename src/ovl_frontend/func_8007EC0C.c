@@ -1,8 +1,8 @@
+#include "common.h"
 /** DifficultyMenu_Close @ 0x8007EC0C (FRONTEND.OVL) [confirmed]
  * Read: scans list 0x80093C00 with exit animation, then widgets 0x8F-0x91; called from
  * Screen_Difficulty_Handler.
  */
-#include "common.h"
 
 typedef struct UiData {
     u8 pad0[4];

@@ -1,7 +1,7 @@
+#include "common.h"
 /** DifficultyMenu_InitTitleWidget @ 0x8007ED1C (FRONTEND.OVL) [confirmed]
  * Read: Tween_InitSlideFromLeft + highlight + WidgetAnim_Position; title (widget 145).
  */
-#include "common.h"
 
 /* identical to AudioMenu_InitTitleWidget (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

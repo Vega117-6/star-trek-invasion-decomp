@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_IsObjectInGroup @ 0x8009EE28 (GAME.OVL) [confirmed]
  * True if obj!=0 and Mission_GetObjectGroup (800957a4: 8011c2e4+obj[+0x1b]*0x14, 0 if 0xff) matches the given
  * group record; called by Script_Op_InGroup 8009d9fc, Script_Op_NotInGroup 8009da54 and Mission_IsInComposite
  * 800957d8.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

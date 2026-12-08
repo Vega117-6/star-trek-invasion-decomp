@@ -1,8 +1,8 @@
+#include "common.h"
 /** Player_DrawDestroyedMessage @ 0x80076AE4 (GAME.OVL) [confirmed]
  * Draw callback of Player_UpdateDeathSequence. With the mission still active, centers Player Craft Destroyed at
  * y=55 with font 2 and color 0xA0A0A0, only in the viewport of the destroyed ship.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

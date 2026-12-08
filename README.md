@@ -12,7 +12,7 @@ from it on your machine.
 
 ## Progress
 
-![Code in C](docs/progress/badge-code.svg) ![Functions](docs/progress/badge-functions.svg) ![Annotated](docs/progress/badge-named.svg)
+![Rebuild](docs/progress/badge-rebuild.svg) ![Code in C](docs/progress/badge-code.svg) ![Functions](docs/progress/badge-functions.svg) ![Annotated](docs/progress/badge-named.svg)
 
 [![Progress treemap](docs/progress/treemap.svg)](docs/progress/treemap.svg)
 
@@ -24,9 +24,9 @@ chart on its own to see every function's name on hover.
 | :-- | :-- | --: | --: |
 | PSY-Q libraries | `SLUS_009.24` | 101 / 102 | 98.4% |
 | Main executable | `SLUS_009.24` | 652 / 833 | 78.5% |
-| Frontend | `FRONTEND.OVL` | 371 / 379 | 99.2% |
+| Frontend | `FRONTEND.OVL` | 370 / 379 | 99.0% |
 | Game | `GAME.OVL` | 1,602 / 1,606 | 99.6% |
-| **Total** | | **2,726 / 2,920** | **95.1%** |
+| **Total** | | **2,725 / 2,920** | **95.1%** |
 
 Byte counts are in [PROGRESS.md](docs/progress/PROGRESS.md). Everything on this page comes from
 `python tools/progress.py`.
@@ -36,10 +36,14 @@ Byte counts are in [PROGRESS.md](docs/progress/PROGRESS.md). Everything on this 
 - **Annotated:** functions with a real name and a note on what they do, in
   [`symbols.tsv`](symbols.tsv).
 
-**Full rebuild: not yet.** Every C function matches on its own, but linking the whole image still
-fails: about 100 symbols are defined twice (C files that also carry a copy of a neighbouring
-function) and one section of the main executable is placed out of order by the linker script.
-Fixing the link is the next milestone.
+**Full rebuild: identical.** `python build.py` links the C and the remaining assembly into the
+whole image (executable and both overlays, 1,399,264 bytes) and it matches the original byte for
+byte.
+
+What is left in assembly is mostly code that was never C: Sony's hand-written GTE library
+(`RotTransPers`, `NormalClip`, `SetRotMatrix`…), the PSY-Q `memcpy`/`strcpy`, and Warthog's own
+hand-written renderers (`Model_DrawList*`, `Fx_*`, `Sky_*`). Those stay as assembly, as in every
+PlayStation decompilation; the few compiled functions still in assembly are the next target.
 
 ## Annotations
 

@@ -1,7 +1,7 @@
+#include "common.h"
 /** CdLastPos @ 0x800442C0 (SLUS_009.24) [guessed]
  * returns &0x8004FC00, the 4 bytes copied by CD_cw when com==2 (CdlSetloc); used by CdRead for retry
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

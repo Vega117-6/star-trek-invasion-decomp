@@ -1,3 +1,4 @@
+#include "common.h"
 /** Sky_Draw @ 0x8002E998 (SLUS_009.24) [confirmed]
  * Verified: full sky draw, called from Game_Main and Game_PauseMenu. Cull threshold 0x80056B3C =
  * cam[0xAC]*0x4AB>>11. Exits if 0x80056A9C==0 and 0x80058E0C==0. Mode A (0x8005FA54==0): if 0x8005FA4A==1
@@ -13,7 +14,6 @@
  * TILE (w/h 0x8005C368/36C, via SetTile) to OT+0x3068 and randomly rotates matrix 0x8005FA58, without drawing
  * strips; otherwise Sky_DrawStripsColored. Strips go into slot OT+0x3068 (the farthest).
  */
-#include "common.h"
 
 typedef struct {
     s16 m[3][3];

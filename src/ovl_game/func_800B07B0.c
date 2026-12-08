@@ -1,9 +1,9 @@
+#include "common.h"
 /** Weapon_TryFire @ 0x800B07B0 (GAME.OVL) [confirmed]
  * Read: sole caller Ai_FireWeaponWithSpread; if the list 8011A4C0 (link +0x60) already has a shot with id +1 ==
  * weapon id and owner +0xC == ship+0x50, it increments +0x10 of the slot and does not fire, otherwise
  * Weapon_FireAllHardpoints; then player flags 80116A1C/A20.
  */
-#include "common.h"
 
 #define FIELD(p, t, off) (*(t *)((u8 *)(p) + (off)))
 

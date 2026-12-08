@@ -1,8 +1,8 @@
+#include "common.h"
 /** PauseMenu_DrawBackground @ 0x800C3F34 (GAME.OVL) [confirmed]
  * Read in part: SetDefDrawEnv/SetDrawEnv, animated gradient grid (0x8011D8F8) with Gfx_DrawLineG2/RectF4 and a
  * frame with Gfx_DrawSpriteFT4; called by Game_PauseMenu.
  */
-#include "common.h"
 
 typedef struct ViewDef {
     u16 w;

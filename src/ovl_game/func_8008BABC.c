@@ -1,9 +1,9 @@
+#include "common.h"
 /** Tractor_UpdateShipBeamTrigger @ 0x8008BABC (GAME.OVL) [confirmed]
  * Called by Player_Update: target from ext+0xB0 (Mission_IsObjectRef/Mission_CollectRefAlive), not hidden
  * (+0xfc&0x10), within ext+0xB4 (Ship_GetDistance): ext+0xBA=1, Tractor_ReleasePlayerHoldOn and
  * Tractor_CreateShipLink with the distance.
  */
-#include "common.h"
 
 struct Link {
     u8 pad0[0xC];

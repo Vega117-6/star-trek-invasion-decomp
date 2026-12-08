@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_StartRangePathLeg @ 0x8007EED4 (GAME.OVL) [confirmed]
  * Allocates ext+0x7C (0xF4) if missing, Path_InitSegment on node param_3, node direction in ship coordinates,
  * point at distance param_6 (or range - current distance) from the target, Ai_StartPathFlight with flag 5.
  * Callers: Ai_UpdateAttack and Ai_UpdateStrafeTargetOrder.
  */
-#include "common.h"
 
 typedef struct Vec4 {
     s32 v[4];

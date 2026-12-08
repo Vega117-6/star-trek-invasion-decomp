@@ -1,8 +1,8 @@
+#include "common.h"
 /** Player_OnShipDestroyed @ 0x80076340 (GAME.OVL) [confirmed]
  * String 'Player Craft Destroyed' (Msg_Push); installed by Mission_SpawnPlayer and Versus_ResetPlayerShip; stops
  * weapons and vibration, sets the death camera and callback 0x80076564 (in versus calls 0x800C94FC).
  */
-#include "common.h"
 
 typedef struct DeathCam {
     s16 active;

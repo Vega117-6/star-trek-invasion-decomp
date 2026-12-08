@@ -1,7 +1,7 @@
+#include "common.h"
 /** MotionLockMenu_InitPanelWidget @ 0x8007B978 (FRONTEND.OVL) [confirmed]
  * Read: Tween_InitGrow, Widget_SetAnchor(0,2), WidgetAnim_Size; panel (widget 150).
  */
-#include "common.h"
 
 /* identical to DualBlastUnits_InitPanelWidget (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

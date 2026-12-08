@@ -1,10 +1,10 @@
+#include "common.h"
 /** Debris_UpdateFlyingChunk @ 0x80089130 (GAME.OVL) [confirmed]
  * Verified: timer +0xB8 (set by Ship_BreakApart to Math_RandRange(900,3000) frames); each frame adds
  * +0x60/+0x64/+0x68 to angles +0xE/+0x10/+0x12 and +0x54/+0x58/+0x5C to position +0x14..+0x1C; at timer<=0
  * explodes: 2 x (Snd_PickExplosionLarge+Snd_PlayAtPosition), Fx_SpawnShipExplosion, then +0x4C. Installed in
  * +0x48 by Ship_BreakApart (r.293)
  */
-#include "common.h"
 
 typedef struct DebrisChunk {
     s32 unk00[3];

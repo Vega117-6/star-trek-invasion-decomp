@@ -1,8 +1,8 @@
+#include "common.h"
 /** Msg_WrapLine @ 0x80033AD4 (SLUS_009.24) [confirmed]
  * Accumulates words (buffer 0x8005AB70, width via Text_GetWidth) while the sum stays below param_2; returns the
  * number of characters that fit. Only caller: Msg_Update.
  */
-#include "common.h"
 
 extern u8 D_8005AB70[];
 s32 strlen(u8 *s);

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Weapon_UpdateMineEntity @ 0x800AFD9C (GAME.OVL) [confirmed]
  * Update of mines: state +0x166 0 moving (stopped if |vel|<0x14 on all three axes), 1 armed (countdown +0x60
  * then +0x50), 2 detonation (+0x58-=+0x5C); at <=0 Ship_CollectInRange (radius +0x0E, or +0x26 if 0x80000) and
  * Ship_ApplyDamage with +2/+0 (or +0x1E/+0x1C), id 0x14 with 0x80000 fires Weapon_FireOmniBurst.
  */
-#include "common.h"
 
 typedef struct Ent Ent;
 struct Ent {

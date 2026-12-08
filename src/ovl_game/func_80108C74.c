@@ -1,8 +1,8 @@
+#include "common.h"
 /** Borg_UpdateLifetime @ 0x80108C74 (GAME.OVL) [confirmed]
  * Simple +0x48 callback: decrements +0xB8 and at zero calls destructor +0x4C; assigned to CoreRemnant (timer
  * 0x5A) by 80108CB0.
  */
-#include "common.h"
 
 /* identical to Pickup_UpdateDespawnCountdown (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

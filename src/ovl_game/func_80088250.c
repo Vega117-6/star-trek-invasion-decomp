@@ -1,3 +1,4 @@
+#include "common.h"
 /** Debris_UpdateDrift @ 0x80088250 (GAME.OVL) [confirmed]
  * Verified: counter +0xB8; after 300 frames (0x12D), if the debris is out of range of player 0 (80115ED4) and,
  * with DAT_80058dca==1, also of player 1 (80115ED8), calls +0x50 (Debris_ExplodeChunk); otherwise integrates
@@ -5,7 +6,6 @@
  * rotation with +0x74/+0x78 on angles +0xE and +0x12. Assigned by Ship_UpdateBreakApartController (r.95) and by
  * Ship_SpawnDebrisPieces (80089250 r.89)
  */
-#include "common.h"
 
 typedef struct Debris {
     u8 pad0[0xE];

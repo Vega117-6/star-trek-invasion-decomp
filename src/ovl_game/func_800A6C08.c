@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_AttackTargetInGroup @ 0x800A6C08 (GAME.OVL) [confirmed]
  * Collects the ships of the target set with Script_ApplyToTargetNoGroup + Ai_CollectAttackCandidate
  * (8011D5CC..8011D610): the nearest one, or with param_3 != 0 a random one; if capital (+0xFC&0x100000)
  * Ai_AssignLargeTarget, otherwise Ai_AssignTarget; returns 1 if assigned.
  */
-#include "common.h"
 
 s32 Ai_IsPlacedObjectAlive(void *);
 s32 Math_RandRange(s32, s32);

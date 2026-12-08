@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_UpdateShipArcs @ 0x8002858C (SLUS_009.24) [confirmed]
  * updates the arcs: only in viewport 0 it decrements duration +0x15E (if !=0) and at 0 returns 1 (otherwise the
  * return value is undefined in the decompile); for each arc with an expired timer, picks two random vertices of
@@ -7,7 +8,6 @@
  * (obj+0x20 if flag +0xFC&0x60000, unless cam+0x98==1) and calls Fx_DrawLightningBolt(segments, amplitude,
  * colour, depth 0); callers Player_Update, Borg_UpdateSpinPhase, Borg_UpdateDyingCore.
  */
-#include "common.h"
 
 typedef struct {
     u8 pad00[8];

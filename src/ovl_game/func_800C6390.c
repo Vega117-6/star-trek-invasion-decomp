@@ -1,8 +1,8 @@
+#include "common.h"
 /** Collision_PlayBumpFeedback @ 0x800C6390 (GAME.OVL) [confirmed]
  * Snd_PlayAtPosition id 0x86 at most every 10 frames (80116EEC) and Cam_StartShake(3,10); callers
  * Asteroid_CollideShip and Collision_ResolveShipImpact 800B94C0, so not only asteroids.
  */
-#include "common.h"
 
 void Cam_StartShake(s32, s32);
 void Snd_PlayAtPosition(void *, s32);

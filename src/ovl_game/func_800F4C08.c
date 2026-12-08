@@ -1,9 +1,9 @@
+#include "common.h"
 /** Reticle_IsTargetVisible @ 0x800F4C08 (GAME.OVL) [confirmed]
  * Returns 0 if (obj+0xFC&0x8000000)==0 and 8005BE3A==0, if flag 0x10, if hull obj+0x3C<1 or if the projected
  * depth exceeds 549999; without obj+0xD bit7 checks the box param_3/4 and on first exit from view 1 calls
  * Voice_Queue(0x772).
  */
-#include "common.h"
 
 typedef struct Slot {
     u8 pad0[0xC];

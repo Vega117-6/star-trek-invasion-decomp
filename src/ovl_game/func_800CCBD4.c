@@ -1,7 +1,7 @@
+#include "common.h"
 /** Snd_PickRandomBlast @ 0x800CCBD4 (GAME.OVL) [confirmed]
  * Read: LFSR, index %5 in the table 0x801170C0; sole caller Script_Cmd_PlaySoundAt.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

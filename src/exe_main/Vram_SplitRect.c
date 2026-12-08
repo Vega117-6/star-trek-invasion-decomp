@@ -1,8 +1,8 @@
+#include "common.h"
 /** Vram_SplitRect @ 0x8003CB3C (SLUS_009.24) [confirmed]
  * From the remaining free rectangle removes the allocated part: if identical, frees it (Pool_Free); otherwise
  * cuts a second one with Pool_Alloc(2) and reinserts both with Vram_InsertFree.
  */
-#include "common.h"
 
 typedef struct VramRect {
     s16 id;         /* 0x00 */

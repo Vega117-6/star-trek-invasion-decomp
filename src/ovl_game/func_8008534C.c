@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ship_FindAttachedByModel @ 0x8008534C (GAME.OVL) [confirmed]
  * Read: scans ship+0x144 nodes (stride 0x10, count 8005c9c0[type*100]) and returns the attached entity (+4) with
  * +0xc == param_2; caller Boss_Update.
  */
-#include "common.h"
 
 extern s16 D_8005C9C0;
 

@@ -1,3 +1,4 @@
+#include "common.h"
 /** Trail_AddPoint @ 0x800D82B0 (GAME.OVL) [confirmed]
  * Writes at the head of the 15-point ring (stride 12 bytes from trail+0x34: 3 shorts of position relative to
  * origin +8/+0xc/+0x10 and 3 shorts of velocity from param_3) at index +0x1a (then incremented modulo 15); if a
@@ -5,7 +6,6 @@
  * +0x18 up to 15 and recomputes color +0x20 = step(+0x24 = target color +0x1c / length)*length with code byte
  * +0x23=0x3e (semi-transparent POLY_GT4: 0x3c|2). Only caller Proj_UpdateClass9 (80073fc0).
  */
-#include "common.h"
 
 typedef struct TrailPoint {
     s16 x, y, z;

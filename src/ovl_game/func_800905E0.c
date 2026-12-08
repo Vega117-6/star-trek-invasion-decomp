@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_UpdateSpaceDebris @ 0x800905E0 (GAME.OVL) [confirmed]
  * Verified: for each element (n from 0x8011B7E4, 0x4C bytes) orients the matrix toward camera
  * (Math_LookAtMatrix), adds velocity, distance d from camera: d<30000 not drawn, 30000..75000 fade-in (factor
@@ -7,7 +8,6 @@
  * variant +0x48,0,1,0) with DAT_80056994=0x125, DAT_8005697C=1, DAT_80056AF4=DAT_800569BC<<6,
  * DAT_80056964=color. Called by Game_Main every frame.
  */
-#include "common.h"
 
 typedef struct Camera {
     s32 pad[2];

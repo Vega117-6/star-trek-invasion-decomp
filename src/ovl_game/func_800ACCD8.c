@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_OrderAddPartLabel @ 0x800ACCD8 (GAME.OVL) [confirmed]
  * Order 60: creates an object with draw Ai_DrawPartLabel: text arg1 (obj+0x58), part arg2-1 of the model
  * (position from table 8005C9C4 + part*0x3c, scaled by obj+0xD), colour arg3 (obj+0x60); Ai_FinishOrder.
  */
-#include "common.h"
 
 typedef struct Ship { u8 pad0[0xD]; s8 scale; u8 pad1[0x152]; s16 type; } Ship;
 typedef struct Placed { u8 pad[0x1C]; Ship *ship; } Placed;

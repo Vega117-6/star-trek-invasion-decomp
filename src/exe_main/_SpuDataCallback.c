@@ -1,7 +1,7 @@
+#include "common.h"
 /** _SpuDataCallback @ 0x8004E5A0 (SLUS_009.24) [confirmed]
  * PsyQ signature (ghidra_psx_ldr)
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

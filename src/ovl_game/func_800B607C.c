@@ -1,8 +1,8 @@
+#include "common.h"
 /** Mission_CountGroupAlive @ 0x800B607C (GAME.OVL) [confirmed]
  * Counts the group members (+9 count, +0xc first index in 0x80115f94) with ship +0x1c non-null and active
  * (+0xc). Callers Mission_CountRefAlive and Mission_CountSetAlive.
  */
-#include "common.h"
 
 typedef struct Sub { u8 pad[0xC]; s8 alive; } Sub;
 typedef struct Obj { u8 pad[0x1C]; Sub *sub; } Obj;

@@ -1,9 +1,9 @@
+#include "common.h"
 /** AiGroup_Destroy @ 0x80101114 (GAME.OVL) [confirmed]
  * Zeroes and Mem_Free each of the obj+0x7F slots from obj+0x7E in 8011FCE8, then AiGroup_FreeGuide on the guide
  * +0x54 and Obj_Destroy of the group; installed as +0x4C by AiGroup_Create with param_2==0 and called from
  * AiGroup_Update with +0x94 set.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

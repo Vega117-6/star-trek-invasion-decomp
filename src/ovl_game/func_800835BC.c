@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_UpdateCollisionAvoidance @ 0x800835BC (GAME.OVL) [confirmed]
  * Per frame: scans ship list 80065F4C (next obj+0x130) with cursor 8011B424 and budget DAT_80056B48>>1 ships;
  * for ships (+0xFC&0x804)==4 with non-zero speed and ext+0xDA == 0 searches Ai_FindObstacle and, if found,
  * Ai_StartAvoidance(0x3C frames) + Ai_ComputeAvoidPoint (point in ext+0x128).
  */
-#include "common.h"
 
 typedef struct Target {
     struct Ship *ship;

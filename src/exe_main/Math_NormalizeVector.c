@@ -1,8 +1,8 @@
+#include "common.h"
 /** Math_NormalizeVector @ 0x800196D8 (SLUS_009.24) [confirmed]
  * scales the VECTOR to avoid overflow, divides each component <<12 by the square root (0x8003322C) of the sum of
  * squares: unit vector in 4.12.
  */
-#include "common.h"
 
 s32 Math_Sqrt(s32 value);
 

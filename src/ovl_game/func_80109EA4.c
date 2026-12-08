@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_SpawnShipExplosion @ 0x80109EA4 (GAME.OVL) [confirmed]
  * Param = object (int* obj: position +0x14, matrix +0x10C, model index short +0x160, scale char +0xD). Fills
  * DAT_8011A088 explosions (default 2; halved if >=1 when 0x8011E104/0x8011E0E0 != 0; reset to 2 at function
@@ -13,7 +14,6 @@
  * BorgTube_OnElementShipDestroyed, Debris_ExplodeChunk, Debris_UpdateFlyingChunk, Fx_SpawnDetonationFlash,
  * Fx_SpawnShipBreakup.
  */
-#include "common.h"
 
 typedef struct Vec4 {
     s32 a[4];

@@ -1,9 +1,9 @@
+#include "common.h"
 /** AiGroup_AllocMemberSlots @ 0x800FFFD4 (GAME.OVL) [confirmed]
  * Searches table 8011FCE8 (40 entries, max index 0x27) for a run of n+1 empty slots and writes the starting
  * index into param_1+0x2A and 0 into +0x2B, i.e. obj+0x7E start and obj+0x7F group count; callers AiGroup_Create
  * and Boss_LaunchParasites.
  */
-#include "common.h"
 
 extern s32 D_8011FCE8[];
 

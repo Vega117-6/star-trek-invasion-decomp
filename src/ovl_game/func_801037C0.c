@@ -1,8 +1,8 @@
+#include "common.h"
 /** Obj_ComposePartMatrix @ 0x801037C0 (GAME.OVL) [confirmed]
  * Euler angles of part param_3 (model table 0x8005C9C8[type+0x160 *0x19]+part*0x30, shorts at +0x18/+0x1A/+0x1C)
  * into Math_EulerToMatrix then MulMatrix0 with the object matrix +0x10C, output at param_1+4; no direct caller.
  */
-#include "common.h"
 
 extern s32 D_8005C9C8;
 void Math_EulerToMatrix(void *, s16, s16, s16);

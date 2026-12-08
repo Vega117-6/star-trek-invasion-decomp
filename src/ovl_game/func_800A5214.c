@@ -1,8 +1,8 @@
+#include "common.h"
 /** Gfx_AddLineG2 @ 0x800A5214 (GAME.OVL) [confirmed]
  * Takes 0x14 bytes from the primitive buffer 80056b18, writes code 0x50 (setLineG2) with the same colour on both
  * vertices and adds it with AddPrim to the ordering table 80056b1c[param_6].
  */
-#include "common.h"
 
 s32 AddPrim(s32 ot, void *prim);
 extern void *D_80056B18;

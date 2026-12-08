@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_GetListenerDistance @ 0x800CC1C8 (GAME.OVL) [confirmed]
  * Read: minimum distance of the point from the viewport cameras (0x8005B540, 0x8005B5F0 in two-player),
  * difference vector in param_2; 0x249F1 (150001) if beyond; called by Snd_PlayAtPosition and Snd_SetVoice3D.
  */
-#include "common.h"
 
 #define abs(v) ((v) < 0 ? -(v) : (v))
 typedef struct { s32 x, y, z; } Vec3;

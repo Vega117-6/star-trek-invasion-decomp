@@ -1,8 +1,8 @@
+#include "common.h"
 /** Text_CmdLsStr @ 0x800AEE74 (GAME.OVL) [confirmed]
  * Entry 73 of the keyword table 0x80116a0c, next to the string 'ls_str' (0x8006c8bc): concatenates the arguments
  * into text slot 0x8011d938 + n*0x30 (maximum 5, counter 0x80058e10).
  */
-#include "common.h"
 
 extern char *strcpy(char *dst, const char *src);
 extern char *strcat(char *dst, const char *src);

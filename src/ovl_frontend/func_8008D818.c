@@ -1,8 +1,8 @@
+#include "common.h"
 /** Briefing_CheckSecretCode2 @ 0x8008D818 (FRONTEND.OVL) [confirmed]
  * Read: copies 25 masks from 0x80074CD8 and compares with 0x800AF62C like Briefing_CheckSecretCode1; at end of
  * sequence Movie_Play of the movies 0x800938F0.
  */
-#include "common.h"
 
 typedef struct Table {
     u32 w[25];

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Shield_InitHits @ 0x800ED588 (GAME.OVL) [confirmed]
  * Mem_Alloc(2000) in 8011e54c = 20 slots of 100 bytes with +0 zeroed, 8011e544=0 (no dome), reciprocals
  * 0x1000000/x of the half-axes 80118fb4/6/8 in 8011e550/2/4; called from Game_Main.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

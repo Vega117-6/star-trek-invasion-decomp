@@ -1,10 +1,10 @@
+#include "common.h"
 /** Ship_UpdateFighterDeathDrift @ 0x8010DCCC (GAME.OVL) [confirmed]
  * Disassembled (absent from the index): steers velocity +0x2c..0x34 with average (13*v+dir*obj+0x54)/15 toward
  * the player (0x80115ed4) or the camera, renormalizes, counts frames in +0xb8 (-1) and +0x58 (at 16 arms +0x50 =
  * 0x800c0fd8); at +0xb8<=0 calls that destruction callback. Callback +0x48 of fighter death (alternative to
  * Ship_OnDestroyed).
  */
-#include "common.h"
 
 typedef struct Ship {
     u8 pad0[0x14];

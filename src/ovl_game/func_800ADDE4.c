@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ship_ForceHidden @ 0x800ADDE4 (GAME.OVL) [confirmed]
  * Read: closes the effects, if not hidden saves +0x40 into +0x44, sets rest 80030514, flag +0xfc|=0x10 and
  * clears 0x400000; caller Script_SetShipHidden.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

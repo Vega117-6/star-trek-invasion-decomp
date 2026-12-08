@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Cmd_SpawnGroupAtGroup @ 0x800A1884 (GAME.OVL) [confirmed]
  * Command 21 (3 args): randomly picks (xorshift 8005695c) min(arg2, not yet created) uncreated members of group
  * arg0, creates them with Mission_SpawnShip at the poses (live entity or placed position) of the members of
  * group arg1 in shuffled order; event 0x23 for each. Max 20 members. 11 uses/9 files.
  */
-#include "common.h"
 
 typedef struct Owner {
     u8 pad00[0x50];

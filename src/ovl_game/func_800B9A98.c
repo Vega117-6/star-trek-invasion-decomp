@@ -1,8 +1,8 @@
+#include "common.h"
 /** Pad_RumbleOnImpact @ 0x800B9A98 (GAME.OVL) [confirmed]
  * Read: at most every 16 frames per player calls Pad_SetVibration with intensity speed*255/max speed of the
  * class (cap 0xFF), duration 15.
  */
-#include "common.h"
 
 typedef struct { u8 pad[0x1A]; u8 type; } ObjInfo;
 typedef struct { u8 pad[0x10]; s32 power; u8 rest[0x30]; } Weapon;

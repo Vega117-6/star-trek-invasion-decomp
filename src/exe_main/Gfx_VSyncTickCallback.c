@@ -1,8 +1,8 @@
+#include "common.h"
 /** Gfx_VSyncTickCallback @ 0x8003DD4C (SLUS_009.24) [confirmed]
  * Vsync handler, mode 1 (Gfx_SetSyncMode): decrements +0x14 and on expiry forces ResetGraph(1), state +8=2,
  * VSync(1) in record +0x20; calls function +4, then Gfx_ApplyFrameEnv and Snd_ServiceUpdates.
  */
-#include "common.h"
 
 typedef struct VSyncTimer {
     u16 lastCount;          /* 0x00 */

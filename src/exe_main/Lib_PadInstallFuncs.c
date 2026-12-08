@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_PadInstallFuncs @ 0x8004D390 (SLUS_009.24) [confirmed]
  * Read: assigns Lib_PadPrepareCmd, Lib_PadIsBusy and Lib_PadParseResponse to 0x800563A0/A4/A8; only caller
  * PadInitDirect.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

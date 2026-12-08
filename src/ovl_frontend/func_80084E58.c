@@ -1,9 +1,9 @@
+#include "common.h"
 /** Debrief_DrawMedal @ 0x80084E58 (FRONTEND.OVL) [confirmed]
  * Partly read: if 0x800AAA8C is a loaded model it sets lights/matrix (Math_SetIdentityMatrix,
  * Light_SetColor/Direction, Math_RotateMatrixX/Z) and draws it with Model_DrawAt, rotating it by 10 units per
  * frame; called from Screen_Debrief_Handler.
  */
-#include "common.h"
 
 typedef struct { s32 v[4]; } Vec4;
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;

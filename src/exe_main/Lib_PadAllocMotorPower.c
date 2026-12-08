@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_PadAllocMotorPower @ 0x8004D0A8 (SLUS_009.24) [confirmed]
  * Read: zeroes the 6 bytes at +0x57 and re-enables them according to table +0x5D and buffer +0x28, with a power
  * budget (+10 per motor, cap 0x3C) at 0x800563D0.
  */
-#include "common.h"
 
 typedef struct PadActInfo {
     u8 pad0[2];

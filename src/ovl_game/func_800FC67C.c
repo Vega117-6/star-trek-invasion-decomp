@@ -1,9 +1,9 @@
+#include "common.h"
 /** Vortex_SwirlParticle @ 0x800FC67C (GAME.OVL) [confirmed]
  * Adds to the velocity (2 shorts) the tangential component (-y,x)>>(s-1) and a term from the 32x32 table of
  * short pairs at DAT_80056BF4 indexed by |x|,|y| reduced below 32 with signs; only caller Vortex_UpdateParticles
  * (s=4).
  */
-#include "common.h"
 
 extern s16 *D_80056BF4;
 

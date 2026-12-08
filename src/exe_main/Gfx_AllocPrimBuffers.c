@@ -1,8 +1,8 @@
+#include "common.h"
 /** Gfx_AllocPrimBuffers @ 0x8002992C (SLUS_009.24) [confirmed]
  * allocates with Mem_Alloc two primitive buffers (0x8005C3EC and 0x8005C464, one per video buffer) of the given
  * size rounded to 8, and writes the sentinel 0x06031769 in the last word; then 0x8002A0F0.
  */
-#include "common.h"
 
 extern s32 *Mem_Alloc(s32);
 extern void Gfx_AllocOrderingTables(void);

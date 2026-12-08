@@ -1,9 +1,9 @@
+#include "common.h"
 /** Trail_FreeAll @ 0x80024E98 (SLUS_009.24) [confirmed]
  * calls Trail_Unregister only on the first trail of obj_dati+0x4C, then Mem_Free of all trails in the chain
  * (+0x28) and zeroes the pointer; no null check; 6 callers (Obj_Destroy, Ship_EndWarpIn,
  * Ship_UpdateWarpJump/Out, Cutscene_FastForwardTimers, Ai_OrderSetTrail).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

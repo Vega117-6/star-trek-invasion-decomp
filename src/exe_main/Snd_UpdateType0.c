@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_UpdateType0 @ 0x8003F7EC (SLUS_009.24) [confirmed]
  * Read: callback +0x18 for type 0 sounds: flag 0x10 stops, flag 8 Snd_AllocVoice+Snd_StartVoice, flag 0x20
  * updates the volume.
  */
-#include "common.h"
 
 typedef struct Owner { u8 pad[0xE]; volatile u16 flags; u8 pad2[0xC];  u8 *slot; } Owner;
 typedef struct Entry { u16 a; volatile u16 b; u32 c; } Entry;

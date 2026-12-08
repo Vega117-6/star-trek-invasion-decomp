@@ -1,7 +1,7 @@
+#include "common.h"
 /** DrawOTagEnv @ 0x80011AF0 (SLUS_009.24) [confirmed]
  * PsyQ signature (ghidra_psx_ldr)
  */
-#include "common.h"
 
 typedef struct { short x, y, w, h; } RECT_;
 typedef struct { unsigned long tag; unsigned long code[15]; } DR_ENV_;

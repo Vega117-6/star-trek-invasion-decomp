@@ -1,9 +1,9 @@
+#include "common.h"
 /** Score_CheckRecords @ 0x8009A604 (GAME.OVL) [confirmed]
  * Read in part: compares the player's stats (param_3, 0x8005BE54, 0x8011DB08, param_2) with the records
  * 0x8005C304/30C/31C/324 and the ranking, and sets the record bits; if one is beaten, creates the initials entry
  * object with Obj_Create.
  */
-#include "common.h"
 
 typedef struct ScoreEntry {
     u8 pad0[0xA8];

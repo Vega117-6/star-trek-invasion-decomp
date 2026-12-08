@@ -1,7 +1,7 @@
+#include "common.h"
 /** ScreenAdjust_InitTitleWidget2 @ 0x8007E4F4 (FRONTEND.OVL) [confirmed]
  * Read: like ScreenAdjust_InitTitleWidget with delay 8 (widget 99).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

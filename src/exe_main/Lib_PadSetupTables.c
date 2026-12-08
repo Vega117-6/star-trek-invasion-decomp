@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_PadSetupTables @ 0x8004BFF4 (SLUS_009.24) [confirmed]
  * Read: checks that the buffer is not already assigned, sets pointers +0, +4, +8 and callback
  * Lib_PadIssueActCmd; called by Lib_PadQueryResult.
  */
-#include "common.h"
 
 extern s32 (*D_800563A4)(void);
 extern void Lib_PadIssueActCmd();

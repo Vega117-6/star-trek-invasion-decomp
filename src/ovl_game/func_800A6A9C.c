@@ -1,7 +1,7 @@
+#include "common.h"
 /** Ai_OrderFollowObject @ 0x800A6A9C (GAME.OVL) [confirmed]
  * Order 63: Ai_OrderMoveTo, then obj+0x48 = Ai_UpdateFollowObject.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,7 +1,7 @@
+#include "common.h"
 /** SetGraphDebug @ 0x80011150 (SLUS_009.24) [confirmed]
  * PsyQ signature (ghidra_psx_ldr)
  */
-#include "common.h"
 
 extern char D_80010150[];
 extern int (*D_80013F98)();

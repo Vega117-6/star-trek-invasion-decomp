@@ -1,7 +1,7 @@
+#include "common.h"
 /** Vec3_ApplyMatrixInPlace @ 0x80085C20 (GAME.OVL) [confirmed]
  * One-liner: ApplyMatrixLV(m,v,v), no direct caller in the decompile; sits among the Vec3_* helpers.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

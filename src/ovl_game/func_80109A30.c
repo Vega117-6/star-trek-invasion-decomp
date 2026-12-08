@@ -1,9 +1,9 @@
+#include "common.h"
 /** Model_GetRandomVertex @ 0x80109A30 (GAME.OVL) [confirmed]
  * Called by Player_Update (not by Obj_CloneShip): with xorshift DAT_8005695C picks a part (short count at
  * 0x8005C9C0+type*100, nodes at 0x8005C9C4 stride 0x3C, mesh via +0x2C) and a vertex (short xyz stride 8); zeros
  * if obj+0x160==0.
  */
-#include "common.h"
 
 typedef struct VtxBlock {
     s16 x;

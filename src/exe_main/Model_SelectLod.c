@@ -1,8 +1,8 @@
+#include "common.h"
 /** Model_SelectLod @ 0x8001BF18 (SLUS_009.24) [confirmed]
  * distance Math_ApproxDistance3 from the camera (saved at 0x80056AD0), int thresholds at model+0xC with short
  * count +0x44, shifted by the scale; returns the first index with distance<=threshold, otherwise count-1.
  */
-#include "common.h"
 
 int abs(int);
 s32 Math_ApproxDistance3(s32, s32, s32);

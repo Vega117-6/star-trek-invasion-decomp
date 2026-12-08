@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_PadExchangeData @ 0x8004C99C (SLUS_009.24) [confirmed]
  * Read partly: exchange of the packet body with Lib_PadSendByte/RecvByte/WaitAck, multitap handling with step
  * 0xF0 and callback 0x80056388.
  */
-#include "common.h"
 
 typedef struct PadPort {
     u8 pad0[0xC];

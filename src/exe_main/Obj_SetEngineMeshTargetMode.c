@@ -1,8 +1,8 @@
+#include "common.h"
 /** Obj_SetEngineMeshTargetMode @ 0x8003920C (SLUS_009.24) [confirmed]
  * Sets obj+0x100 |= 0x4000000 (Obj_DrawEngineMeshes follows the targets +0x18 instead of speed) and copies the
  * mesh pointer part+0x38 into obj+0x54. Called from Mission_SpawnPlayer and Mission_SpawnPlayerSpecial.
  */
-#include "common.h"
 
 extern u8 D_8005C9B0[];void Obj_SetEngineMeshTargetMode(void *arg0) {
     u8 *entry;

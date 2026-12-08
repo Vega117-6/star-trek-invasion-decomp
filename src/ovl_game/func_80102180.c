@@ -1,7 +1,7 @@
+#include "common.h"
 /** BorgTube_ResetPickup @ 0x80102180 (GAME.OVL) [confirmed]
  * Zeroes the DAT 8011fd90, the only pickup ship created by SpawnPickup (80104ed4); called from Borg_InitLevel.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

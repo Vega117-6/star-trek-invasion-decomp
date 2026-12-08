@@ -1,7 +1,7 @@
+#include "common.h"
 /** BorgTube_Init @ 0x800D35C0 (GAME.OVL) [confirmed]
  * One-line wrapper: calls CreateElements; called by Borg_InitLevel (800d3690).
  */
-#include "common.h"
 
 /* identical to CdFlush (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

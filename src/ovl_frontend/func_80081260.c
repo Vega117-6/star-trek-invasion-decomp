@@ -1,7 +1,7 @@
+#include "common.h"
 /** DualAiMenu_OpenRow @ 0x80081260 (FRONTEND.OVL) [confirmed]
  * Partly read: brings in panel 0x108 and the 3 rows of list 0x80093C94 with increasing delays.
  */
-#include "common.h"
 
 typedef struct Child {
     u8 pad0[4];

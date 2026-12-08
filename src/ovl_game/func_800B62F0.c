@@ -1,7 +1,7 @@
+#include "common.h"
 /** Ship_CountAliveWithFlag4000 @ 0x800B62F0 (GAME.OVL) [confirmed]
  * Read: counts the ships in list 1 with +0xc !=0 and bit 0x4000 of +0xfc; no caller in the decompiled code.
  */
-#include "common.h"
 
 u8 *Obj_GetListHead(s32);
 s32 Ship_CountAliveWithFlag4000(void) {

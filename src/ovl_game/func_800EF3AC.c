@@ -1,8 +1,8 @@
+#include "common.h"
 /** Hud_Init @ 0x800EF3AC (GAME.OVL) [confirmed]
  * Writes the initial HUD values (alarm colors 8011E5F8=0x9B,E5FC=0xA2,E600=0x49, 8011E604=1, 8011E645=100, color
  * 8011E5F4=0x923850), calls Hud_ResetWeaponListFade and sets 8011E56A=1; only caller Game_Main.
  */
-#include "common.h"
 
 extern u8 D_8011E645;
 extern s32 D_8011E5F8;

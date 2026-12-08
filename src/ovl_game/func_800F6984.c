@@ -1,9 +1,9 @@
+#include "common.h"
 /** Pickup_SpawnRandom @ 0x800F6984 (GAME.OVL) [confirmed]
  * Math_RandRange(0,e7f0) and the cumulative sum of weights (+2 per entry from 0x14) pick the entry; center =
  * ship 80115ED4 (+0x14) if 8011DAF6==0, otherwise point 8011DAC0, three RandRange(-e7e8..) offsets,
  * Pickup_Create 800F6AF0 and e7ec++.
  */
-#include "common.h"
 
 typedef struct PickupSpawnEntry {
     s16 unk0;

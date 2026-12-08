@@ -1,3 +1,4 @@
+#include "common.h"
 /** Borg_SpawnEscapeExplosion @ 0x80107F50 (GAME.OVL) [confirmed]
  * Only caller Borg_UpdateEscapeExplosions (80108550). Position = object(+0x14..) + 52500 (0xcd14) * third column
  * of matrix +0x10C (local Z axis: +0x110/+0x116/+0x11c) + Math_RandomSignedRange(5000,20000) * each component of
@@ -6,7 +7,6 @@
  * Fx_SpawnDebrisPieces(object,2,pos,7). Renamed: the Fx_ prefix and 'Near' do not say it belongs to the Borg
  * escape explosion and that the offset is fixed along Z; no other caller.
  */
-#include "common.h"
 
 typedef struct Vec3 { s32 x, y, z; } Vec3;
 typedef struct Borg {

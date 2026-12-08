@@ -1,8 +1,8 @@
+#include "common.h"
 /** Settings_StoreToGlobals @ 0x80076C74 (FRONTEND.OVL) [confirmed]
  * Inverse of Settings_LoadFromGlobals: rewrites the globals and rebuilds the button map 0x8004F4F4-0x8004F52C
  * from table 0x8004F420 (step 0x1E) for each pad's chosen layout
  */
-#include "common.h"
 
 typedef struct { u8 b[28]; s16 h; } Rec;
 typedef struct {

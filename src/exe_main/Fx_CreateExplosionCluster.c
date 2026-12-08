@@ -1,10 +1,10 @@
+#include "common.h"
 /** Fx_CreateExplosionCluster @ 0x80026238 (SLUS_009.24) [confirmed]
  * Obj_Create at the given position, update callback +0x48 = Fx_UpdateExplosionCluster (not +0x40), duration
  * +0xB8 (param_2), radius +0x54 (param_3), percentage probability +0x58 (param_4); only caller Borg_UpdateSphere
  * with (30 frames, radius 3000, 25%), together with Fx_AddScreenFlash(0x70), Fx_SpawnExplosionAtPoint and
  * Fx_SpawnExplosionFlash.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

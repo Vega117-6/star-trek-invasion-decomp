@@ -1,7 +1,7 @@
+#include "common.h"
 /** Math_ShiftMatrixRot @ 0x8001995C (SLUS_009.24) [confirmed]
  * copies the 9 rotation shorts of a MATRIX, shifted right by param_3 bits.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_DrawCapturedShip @ 0x800A8D5C (GAME.OVL) [confirmed]
  * Draw of the captured ship: copies the rotation matrix, scales it with Math_ScaleMatrixRot (scale
  * obj_capture+0x54+0x1A = +0x6E of the beam) and Obj_DrawModel, then restores.
  */
-#include "common.h"
 
 extern void Math_CopyMatrixRot(void *src, void *dst);
 extern void Math_ScaleMatrixRot(void *src, void *dst, s16 scale);

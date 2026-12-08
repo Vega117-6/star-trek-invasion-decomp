@@ -1,3 +1,4 @@
+#include "common.h"
 /** Proj_FireFromShip @ 0x800723EC (GAME.OVL) [confirmed]
  * Proj_Alloc(*(ship)+0x50, class param_4, type param_8); pos = ship pos (obj+0x14, or average with prev if flag
  * +0xfc&0x60000 and DAT_80058c98+0x98==0) + short offset param_6 rotated with ApplyMatrix and scaled by byte
@@ -5,7 +6,6 @@
  * dispersion via LCG 8005695c if +0x104&0x8000); lifetime +6 = weapon table +0x14 * 0x1e; flag +8 |0x200 or
  * |0x400 for the player.
  */
-#include "common.h"
 
 typedef struct Ship Ship;
 typedef struct Camera { u8 pad[0x98]; s16 mode; } Camera;

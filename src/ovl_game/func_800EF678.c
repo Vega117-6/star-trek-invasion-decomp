@@ -1,8 +1,8 @@
+#include "common.h"
 /** Hud_ResetWeaponListFade @ 0x800EF678 (GAME.OVL) [confirmed]
  * memset of 0x2D bytes at 8011E570 (15 RGB colors of the weapon list), 8011E56B=0, 8011E5E0=-1 and
  * 8011E64C=DAT_800569BC (reference frame); callers Hud_Init and Player_UpdateWeapons.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** BorgTube_UpdateSweepBeams @ 0x800D03D4 (GAME.OVL) [confirmed]
  * Two beams (Beam_FireFromShip 0x18) rotated around the drone's axis: length +0x5dc/-0xfa in element+0x5c within
  * 200000 of the player, returns 1 if the player is in the sector between the two beams; sole caller UpdateDrone.
  */
-#include "common.h"
 
 typedef struct Vec4 {
     s32 x;

@@ -1,7 +1,7 @@
+#include "common.h"
 /** CD_sync @ 0x80044F7C (SLUS_009.24) [confirmed]
  * string 'CD_sync' in the timeout message
  */
-#include "common.h"
 
 s32 VSync(s32 mode);
 s32 CD_flush(void);

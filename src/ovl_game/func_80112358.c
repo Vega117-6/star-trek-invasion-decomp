@@ -1,9 +1,9 @@
+#include "common.h"
 /** Carrier_UpdateBayBeam @ 0x80112358 (GAME.OVL) [confirmed]
  * If beam handle *param_2 is active: hardpoint destroyed -> Beam_Kill and handle = 0; otherwise returns 1 and
  * after 0x1D frames of the controller timer +0x74 calls Beam_SetTargetPoint; called 4 times by Carrier_Update
  * (state 10) on handles +0x78..+0x84.
  */
-#include "common.h"
 
 s32 Ship_HasHardpointAmmo(void *, s32, s32);
 void Beam_SetTargetPoint(s32, s32);

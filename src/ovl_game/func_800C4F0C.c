@@ -1,9 +1,9 @@
+#include "common.h"
 /** Asteroid_SetFieldCounts @ 0x800C4F0C (GAME.OVL) [confirmed]
  * Brings the type 0 nodes (da88; +0x54=0, at 90000 from camera, scale 12..14) and type 1 (da8a; +0x54=1, in a
  * cube of 330000<<scale around the camera, beyond 15000) to the requested count with Asteroid_Spawn or
  * Asteroid_FreeNode; param_4 = direction object (-1 none).
  */
-#include "common.h"
 
 typedef struct { s32 x, y, z; } Vec3;
 typedef struct Rock Rock;

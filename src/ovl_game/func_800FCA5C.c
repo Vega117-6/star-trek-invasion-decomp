@@ -1,10 +1,10 @@
+#include "common.h"
 /** Vortex_Draw @ 0x800FCA5C (GAME.OVL) [confirmed]
  * If visible (Model_IsInView 15000): disc of 16 sectors with SetPolyG3+SetPolyG4 color 0xC09020 with radius
  * 250000/depth (only for state +0x166 values other than 1 and 3), then 6 triangles of 3 particles (brightness
  * rsin(phase)>>6) and 15 groups of 8 vertices color 0x2E601060 scaled; draw pointer +0x40 of
  * Hazard_CreateGravityWell, called from Vortex_UpdateAndDraw.
  */
-#include "common.h"
 
 typedef struct { s16 vx, vy, vz, pad; } SVECTOR;
 typedef struct { s32 vx, vy, vz, pad; } VECTOR;

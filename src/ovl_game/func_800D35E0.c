@@ -1,8 +1,8 @@
+#include "common.h"
 /** Borg_Shutdown @ 0x800D35E0 (GAME.OVL) [confirmed]
  * Calls BorgTube_FreeElements on tubes 8011de08 and 8011dd58, zeroes DAT_80058de4 and Mem_Free of 80117144
  * (without zeroing the pointer); called by Game_Main at shutdown.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

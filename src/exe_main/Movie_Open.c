@@ -1,8 +1,8 @@
+#include "common.h"
 /** Movie_Open @ 0x800420EC (SLUS_009.24) [confirmed]
  * Read: checks free nodes and memory (>0x8000), Mem_Alloc(0x8000), Cd_AllocRequest(1 = MOVIE), two frames with
  * Movie_InitFrame, position from Res_GetSector, Cd_QueueRequest.
  */
-#include "common.h"
 
 void CdIntToPos(s32, void *);
 void *Cd_AllocRequest(s32);

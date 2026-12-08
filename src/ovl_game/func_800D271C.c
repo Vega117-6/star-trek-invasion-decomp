@@ -1,8 +1,8 @@
+#include "common.h"
 /** Borg_UpdateCoreExplosions @ 0x800D271C (GAME.OVL) [confirmed]
  * Callback +0x48 installed by 800d283c on ship +0x5c4: with probability 1/4 takes a random vertex of the model,
  * transforms it with ApplyMatrix and shift of scale +0xD, and calls Fx_SpawnExplosionAt(0,pos,2).
  */
-#include "common.h"
 
 typedef struct CoreExplosionTable {
     u8 *vertices;

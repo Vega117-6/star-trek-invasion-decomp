@@ -1,8 +1,8 @@
+#include "common.h"
 /** Gfx_WaitIdle @ 0x8003DA4C (SLUS_009.24) [confirmed]
  * Like Gfx_WaitPending but waits for state 2 (idle) of 0x80069790, with timeout and ResetGraph(1). Called from
  * Gfx_SetSyncMode, Tim_Upload, Gfx_ClearAllVram and the frontend.
  */
-#include "common.h"
 
 s32 EnterCriticalSection(void);
 s32 ExitCriticalSection(void);

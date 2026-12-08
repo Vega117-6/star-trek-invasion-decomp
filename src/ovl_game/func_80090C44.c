@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_UpdateSpriteBurst @ 0x80090C44 (GAME.OVL) [confirmed]
  * Verified: for each block, while +0x24>0 and live < 35, with 75% probability (Rand(0,100)<=0x4A) activates one
  * particle per frame (life Rand(10,45), growth Rand(50,500), brightness Rand(0x30,0x70), speed
@@ -10,7 +11,6 @@
  * every frame). Frees the block when timer is 0 and none alive. Note: the decompilation adds the same velocity
  * [+0x20] to Y and Z, possibly an artifact.
  */
-#include "common.h"
 
 typedef struct {
     s16 vx, vy, vz, pad;

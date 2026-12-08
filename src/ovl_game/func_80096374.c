@@ -1,8 +1,8 @@
+#include "common.h"
 /** Debug_Print @ 0x80096374 (GAME.OVL) [guessed]
  * Empty body (return), called by Mission_MapHandleType 80096154 and Script_ForEachCompositeMember 80096638 in
  * the error branches; the debug printf name was removed, not verifiable from the code.
  */
-#include "common.h"
 
 /* identical to func_80023524 (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

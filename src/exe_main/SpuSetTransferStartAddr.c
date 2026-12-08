@@ -1,7 +1,7 @@
+#include "common.h"
 /** SpuSetTransferStartAddr @ 0x8004E800 (SLUS_009.24) [confirmed]
  * Range check 0x1010..0x7FFFF, stores the address >>3
  */
-#include "common.h"
 
 u16 _spu_FsetRXXa(s32, u32);
 extern volatile u16 D_80056448;

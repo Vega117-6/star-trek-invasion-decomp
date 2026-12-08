@@ -1,8 +1,8 @@
+#include "common.h"
 /** Obj_SaveTransform @ 0x8010394C (GAME.OVL) [confirmed]
  * memcpy, then saves to param_2 the position obj+0x14..0x1C into +0x3C..0x44 and the matrix obj+0x10C into +4
  * (Math_CopyMatrixRot); called from Borg_DetachPart, mirror of 801038E0.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

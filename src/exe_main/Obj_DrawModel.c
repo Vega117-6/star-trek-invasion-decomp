@@ -1,10 +1,10 @@
+#include "common.h"
 /** Obj_DrawModel @ 0x8001AE08 (SLUS_009.24) [confirmed]
  * object drawing, 13 GAME callers (Player_DrawShip, Decoy_Draw, Debris_DrawChunk...): position obj+0x14 minus
  * camera (*0x80058C98+8), scale obj+0xD, matrix obj+0x10C, per-viewport LOD at obj+0x158/0x15A, Model_IsInView
  * per part, Obj_DrawSubMesh, then Obj_DrawLightPoints and SetGeomScreen(cam+0xA8); the old 'no callers' note was
  * false.
  */
-#include "common.h"
 
 #define ABS(x) ((x) < 0 ? -(x) : (x))
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;

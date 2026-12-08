@@ -1,7 +1,7 @@
+#include "common.h"
 /** SpuRead @ 0x8004E5D0 (SLUS_009.24) [confirmed]
  * Clamps the size to 0x7EFF0 and calls _spu_read
  */
-#include "common.h"
 
 void _spu_read(u8 *addr, u32 size);
 

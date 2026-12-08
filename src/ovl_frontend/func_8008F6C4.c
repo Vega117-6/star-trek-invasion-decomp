@@ -1,8 +1,8 @@
+#include "common.h"
 /** Databank_SetFade @ 0x8008F6C4 (FRONTEND.OVL) [confirmed]
  * Scales GTE lights, background color and CLUT 0x800AF678 (16 colors, loaded at 0x2C0,0x1FF) by factor
  * param_1/256
  */
-#include "common.h"
 
 void Light_InitDefaults(void);
 void VectorNormal(s32 *src, s32 *dst);

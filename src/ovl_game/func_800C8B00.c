@@ -1,9 +1,9 @@
+#include "common.h"
 /** Versus_Init @ 0x800C8B00 (GAME.OVL) [confirmed]
  * Read: 0x8011DAF6=1 (versus flag read by Mission_ActivateObject, Versus_AddKill etc.), round 1, timer
  * 0x8011DAEC = time option (0x8005BD3C)*30, zeroes the statistics of the two players (step 0x1C0); called by
  * Game_Main.
  */
-#include "common.h"
 
 extern void *Obj_Create(s32, s32, s32, s32, s32);
 extern s32 D_8005BD3C;

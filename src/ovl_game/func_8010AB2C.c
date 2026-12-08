@@ -1,8 +1,8 @@
+#include "common.h"
 /** Fx_UpdateExplosions @ 0x8010AB2C (GAME.OVL) [confirmed]
  * Called by Fx_DrawAll (0x800D6728): for each of the 7 explosions of 0x80121174 with life != 0 calls
  * Fx_InsertSortGroup(group +0x5C, pos +4) and Fx_UpdateDrawExplosion.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

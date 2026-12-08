@@ -1,8 +1,8 @@
+#include "common.h"
 /** MemCardMenu_DrawSaveInfo @ 0x80086D2C (FRONTEND.OVL) [confirmed]
  * Read: up to 6 Text_DrawCentered calls with strings from table 0x80098460 indicated by param_1[0..5] at the
  * lines y 0x4B, 0x5F, 0x73, 0x87, 0x9B...
  */
-#include "common.h"
 
 void Text_DrawCentered(char *text, s32 y);
 extern char *D_80098460[];

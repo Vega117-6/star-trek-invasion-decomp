@@ -1,9 +1,9 @@
+#include "common.h"
 /** Weapon_UpdateDeployedTorpedo @ 0x800B24F8 (GAME.OVL) [confirmed]
  * Read and verified: installed as +0x48 by Weapon_DeployTorpedo (800b22a4); initial thrust +0x54 (decreases by
  * +0x58) along the Z column, acceleration +0x64 (+0x60 up to +0x62) along column +0x10E/+0x114/+0x11A, at
  * +0x5C<=0 calls +0x50.
  */
-#include "common.h"
 
 typedef struct TorpedoThrust {
     s32 boost;

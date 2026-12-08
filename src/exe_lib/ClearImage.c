@@ -1,7 +1,7 @@
+#include "common.h"
 /** ClearImage @ 0x8001150C (SLUS_009.24) [confirmed]
  * PsyQ signature (ghidra_psx_ldr)
  */
-#include "common.h"
 
 typedef struct { short x, y, w, h; } RECT_;
 typedef struct { char pad[8]; int (*f8)(); int fC; } GPUFN_;

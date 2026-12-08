@@ -1,10 +1,10 @@
+#include "common.h"
 /** Vortex_UpdateAndDraw @ 0x800FDB4C (GAME.OVL) [confirmed]
  * Disasm: callback +0x40 of the weapon's vortex; if 80058DCC != 0 only Vortex_Draw, otherwise timer +0xB8-- and
  * at 0 transition (0->1 with timer weapon[2]+0x18*30 and Vortex_StunShipsInRange, 1->2, 2->Vortex_Detonate,
  * 3->destructor +0x4C), otherwise states 1-2 PullShips/TriggerCollapse/UpdateParticles and state 3
  * ExpandParticles; finally Vortex_Draw.
  */
-#include "common.h"
 
 extern void Vortex_Detonate(void *);
 extern void Vortex_Draw(void *);

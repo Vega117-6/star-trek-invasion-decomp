@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Cmd_ShowProgressCounter @ 0x800A4564 (GAME.OVL) [confirmed]
  * Cmd: 4 args (total, x, y, mode): closes the counter 0x8005903c and, if total!=0, starts
  * Hud_StartProgressCounter which draws 'current/total' (Hud_DrawProgressCounter 0x80092d68); mode 1 reads global
  * variable 0 (0x8011c294+4), 0 reads the counter 0x80059040. 16 uses in MISS1 with x=440 y=18.
  */
-#include "common.h"
 
 typedef struct ProgObj {
     u8 pad[0x4C];

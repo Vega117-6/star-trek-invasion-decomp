@@ -1,8 +1,8 @@
+#include "common.h"
 /** Screen_DualArena_Handler @ 0x80081CE8 (FRONTEND.OVL) [confirmed]
  * Handler of screen 21 (descriptor 0x80098064): DualArenaMenu_AnimateIn, entry from 0x80093CAA[option +0x30],
  * Menu_CycleItem on 0x80093CA8, DualArenaMenu_Apply/Close, returns to 14.
  */
-#include "common.h"
 
 #define FIELD(p, t, off) (*(t *)((u8 *)(p) + (off)))
 

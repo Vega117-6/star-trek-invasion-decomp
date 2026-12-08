@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_OrderSetPathDirectSteering @ 0x800ACE58 (GAME.OVL) [confirmed]
  * Order 61: sets or clears bit 0x20000 of obj+0x104 on the receiver and closes the order; reading of the bit
  * documented in docs/ai.md par.6 (direct steering in Ai_FollowPath).
  */
-#include "common.h"
 
 #define FIELD(p, t, off) (*(t *)((u8 *)(p) + (off)))
 

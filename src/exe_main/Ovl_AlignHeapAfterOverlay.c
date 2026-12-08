@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ovl_AlignHeapAfterOverlay @ 0x80019344 (SLUS_009.24) [confirmed]
  * called from main: checked arithmetically that 0x8004F95C becomes ceil((p-0x8006C268)/0x800)*0x800+0x8006C268
  * and 0x8004F960 (remaining size) drops by the same difference.
  */
-#include "common.h"
 
 extern s32 D_8004F95C;
 extern s32 D_8004F960;

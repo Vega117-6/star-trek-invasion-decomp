@@ -1,7 +1,7 @@
+#include "common.h"
 /** ScreenAdjust_InitArrowFromLeft @ 0x8007E9B8 (FRONTEND.OVL) [confirmed]
  * Read: Tween_InitSlideFromLeft(8,0x28) + highlight with horizontal step = width/8 (widget 104).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

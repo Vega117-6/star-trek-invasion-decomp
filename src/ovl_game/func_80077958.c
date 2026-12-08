@@ -1,9 +1,9 @@
+#include "common.h"
 /** Player_UpdateEnergy @ 0x80077958 (GAME.OVL) [confirmed]
  * Three reserves (+0x120 reserve, +0x124 maneuver, +0x128 weapons, 0xff00=100%): recharges maneuver if
  * 8005bd58!=2 (+0x15e, reserve -0x57) and weapons if !=1 (+0x15e, reserve -0x15e); voices 0x2f6 at zero reserve
  * and 0x7ee; in cutscene (8011daf6) +0x30 to maneuver. These are not shields.
  */
-#include "common.h"
 
 typedef struct PlayerEnergy {
     u8 pad0[0x11C];

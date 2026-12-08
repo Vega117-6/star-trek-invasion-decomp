@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Cmd_ClearMessages @ 0x800A4658 (GAME.OVL) [confirmed]
  * Cmd: 1 arg: Msg_Dismiss(arg) (0 = Msg_Reset empties the message queue, !=0 closes only the active message:
  * 0x800667e8=1 if 0x800667ea), then closes with +0x4c the active objects of list 7. 31 uses in 14 files (0 x17,
  * 1 x14).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,9 +1,9 @@
+#include "common.h"
 /** BorgTube_SpawnElementShip @ 0x800D1618 (GAME.OVL) [confirmed]
  * Creates with Ship_Create the model bgdrne (0x40, g80117144+0x5dc), bgsphr (0x80, +0x5e8) or bgtutu (0x800,
  * +0x5f4) at the node position (Model_NodeToWorld), hull 1000 and shields 3000 on 6 sides, installs Update and
  * callback; caller ActivateElement.
  */
-#include "common.h"
 
 #define FLD(t, p, o) (*(t *)((u8 *)(p) + (o)))
 

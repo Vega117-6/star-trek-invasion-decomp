@@ -1,9 +1,9 @@
+#include "common.h"
 /** Model_FreeAll @ 0x8002AAC4 (SLUS_009.24) [confirmed]
  * Model_FreeSlot for the first 0x800569EC slots (counter in RAM, not scratchpad), then Trk_FreeMeshTable (now
  * Model_FreeMeshTable) and Model_FreeTextureTables (0x8002E350). Called from Game_Main, Databank_FreeModels,
  * MissionSelect_Close and others.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

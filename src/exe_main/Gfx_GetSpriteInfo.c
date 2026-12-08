@@ -1,8 +1,8 @@
+#include "common.h"
 /** Gfx_GetSpriteInfo @ 0x80025C48 (SLUS_009.24) [confirmed]
  * from the 16-byte descriptor of the image table *0x80056B68 [param_2] derives tpage (getTPage), clut (getClut,
  * layout y<<6|x>>4) and the four UV coordinates into param_1[0..5].
  */
-#include "common.h"
 
 typedef struct {
     u16 x;

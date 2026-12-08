@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_CountPairList @ 0x8009693C (GAME.OVL) [confirmed]
  * Counts 8-byte pairs until the first null field, handling a null pointer. Only caller
  * Script_BuildProximityWatches, on the list at +4 of the event descriptor (801199e4+ev*0x18+4). Like
  * Script_CountHandlerEntries but with a null check.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

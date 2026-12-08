@@ -1,7 +1,7 @@
+#include "common.h"
 /** Lib_PadTakeFlag @ 0x8004B3E8 (SLUS_009.24) [confirmed]
  * Read: returns 0x800563F0 and zeroes it (flag set to 1 by Lib_PadVSyncHandler).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

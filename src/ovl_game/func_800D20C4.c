@@ -1,8 +1,8 @@
+#include "common.h"
 /** Borg_UpdateStateOutsideTubes @ 0x800D20C4 (GAME.OVL) [confirmed]
  * State 1 of Borg_UpdateLevel: while 8011de62 and 8011ddb2 are -1 it updates the node of tube 8011de08 and stays
  * at 1; ->3 if it enters tube 8011de08, ->6 if it enters only tube 8011dd58; arrival state of 800d25bc.
  */
-#include "common.h"
 
 extern s16 D_8011DE62[];
 extern s16 D_8011DDB2;

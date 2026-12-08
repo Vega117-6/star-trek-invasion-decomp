@@ -1,9 +1,9 @@
+#include "common.h"
 /** Path_FindLinkedNode @ 0x8009CD7C (GAME.OVL) [confirmed]
  * Scans the table in order and returns the first segment != param_1 with start_obj == param_2, or (param_3==0)
  * with end_obj == param_2: a 'sibling' segment that precedes the real successor wins. Cutscene_Start/Update use
  * it with flag 0, Path_GetLastNode with flag 1.
  */
-#include "common.h"
 
 typedef struct PathRec { u16 id; u16 pad2; u16 link; u8 rest[0x3E]; } PathRec;
 u8 Path_IsAttackPathRecord(PathRec *rec);

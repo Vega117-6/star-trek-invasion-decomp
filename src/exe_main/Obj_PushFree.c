@@ -1,7 +1,7 @@
+#include "common.h"
 /** Obj_PushFree @ 0x8003042C (SLUS_009.24) [confirmed]
  * Puts the object back at the head of the free list 0x80065F48.
  */
-#include "common.h"
 
 extern void *D_80065F48[];
 

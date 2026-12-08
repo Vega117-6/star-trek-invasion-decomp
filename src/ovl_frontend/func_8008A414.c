@@ -1,8 +1,8 @@
+#include "common.h"
 /** MissionSelect_Init @ 0x8008A414 (FRONTEND.OVL) [confirmed]
  * Called from Frontend_Init: prepares the sphere (StarMap_BuildSphere res 0x13E), Res_Load of models 399, 400,
  * 401, 0x19D and stores in 0x800ABF4C the index of mission 0x8005BCF8-0xD9 (0xD9 if 0)
  */
-#include "common.h"
 
 typedef struct { s16 x, y, w, h; } Rect;
 typedef struct {

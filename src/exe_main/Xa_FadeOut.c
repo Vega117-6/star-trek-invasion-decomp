@@ -1,8 +1,8 @@
+#include "common.h"
 /** Xa_FadeOut @ 0x800414A4 (SLUS_009.24) [confirmed]
  * Read: on the current request in state 1 with type>1 sets callback +0xC (0x800415E0), step +7 and target +5=0;
  * returns 1 if applied.
  */
-#include "common.h"
 
 typedef struct XaFadeTask {
     u8 pad00[5];

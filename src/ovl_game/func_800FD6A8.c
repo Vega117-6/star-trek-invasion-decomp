@@ -1,8 +1,8 @@
+#include "common.h"
 /** Vortex_ExpandParticles @ 0x800FD6A8 (GAME.OVL) [confirmed]
  * For particles with phase != 0: x,y,z += value>>4 and phase += 100 (zeroed above 0x800); called from 800FDB4C
  * in state 3 (after detonation).
  */
-#include "common.h"
 
 typedef struct { u16 x,y,z; s16 age; } ExpandParticle;
 /* machine draft (m2c), tried by autopilot */

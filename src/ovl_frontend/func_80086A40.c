@@ -1,8 +1,8 @@
+#include "common.h"
 /** MissionSelect_CheckReset @ 0x80086A40 (FRONTEND.OVL) [confirmed]
  * Read: if (pad & 9)==9 (Select+Start) for 60 frames: 0x8005BD5C=0, Game_ResetSession, Settings_LoadFromGlobals;
  * called from Screen_MissionSelect_Handler.
  */
-#include "common.h"
 
 extern s32 D_80056BC0;
 extern u16 D_80059074[];

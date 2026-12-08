@@ -1,8 +1,8 @@
+#include "common.h"
 /** Fx_EmptyHitDebrisHook @ 0x8010EA70 (GAME.OVL) [confirmed]
  * Empty body (jr ra, no useful instruction). Sole caller Fx_TrySpawnHitDebris, in the branch where
  * Borg_IsAdaptedToWeapon is nonzero. The decompiler comment 'SsUtVibrateOff' is spurious.
  */
-#include "common.h"
 
 /* identical to func_80023524 (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

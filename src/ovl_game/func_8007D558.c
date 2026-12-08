@@ -1,8 +1,8 @@
+#include "common.h"
 /** Weapon_DeployDecoy @ 0x8007D558 (GAME.OVL) [confirmed]
  * Fire handler of the slot 'DECOY CRAFT' (Weapon_BuildSecondaryList, id 0x1A): Ship_Create, Color_InitFade,
  * Reticle_ReleaseTarget; installs Decoy_Update/Decoy_Draw (already named as callbacks loaded from 0x8007D558).
  */
-#include "common.h"
 
 typedef struct Fade Fade;
 typedef struct Ship Ship;

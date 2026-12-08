@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_Op_PushComposite @ 0x8009EB4C (GAME.OVL) [confirmed]
  * Opcode 68: pushes the reference to the composite at the byte index of table 0x8011c288 (step 0xC).
  */
-#include "common.h"
 
 extern s32 *D_8011D558;
 extern u8 *D_8011D578;

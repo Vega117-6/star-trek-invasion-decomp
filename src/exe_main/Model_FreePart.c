@@ -1,9 +1,9 @@
+#include "common.h"
 /** Model_FreePart @ 0x8002A968 (SLUS_009.24) [confirmed]
  * Frees a part (element of 0x3C in the slot): table at +0x20 (count +0x28, array of 8-byte entries at +0x2C with
  * pointer in +4), 8-byte array at +0x2C (count +0x28) and collision at +0x30 via Trk_FreeColl. Only caller:
  * Model_FreeSlot. Meaning of the blocks not verified.
  */
-#include "common.h"
 
 void Mem_Free(void *);
 void Trk_FreeColl(s32);

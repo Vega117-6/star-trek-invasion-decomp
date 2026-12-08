@@ -1,3 +1,4 @@
+#include "common.h"
 /** Ship_OnFighterDestroyed @ 0x8010D734 (GAME.OVL) [confirmed]
  * Function absent from the index (starts right after Obj_CloneShip, ends at 0x8010DCC8). Mission_SpawnShip
  * installs it in Obj+0x50 (lui/addiu at 0x80097B6C) when scaleShift (Obj+0x0D) < 2, as an alternative to
@@ -6,7 +7,6 @@
  * release of the original via +0x4C, then Snd_PlayExplosion, Fx_SpawnShipExplosion and drift callback 0x8010DCCC
  * on +0x48.
  */
-#include "common.h"
 
 #define FIELD(p, t, o) (*(t *)((u8 *)(p) + (o)))
 

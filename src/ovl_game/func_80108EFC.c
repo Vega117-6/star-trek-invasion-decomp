@@ -1,8 +1,8 @@
+#include "common.h"
 /** Borg_OnCoreDestroyed @ 0x80108EFC (GAME.OVL) [confirmed]
  * Core callback +0x50 (StartCoreBattle): creates at +0x5C8 an object (model 8011A19A) with CoreRemnant update
  * and shield +0x3C=0x40000000, Fx_InitShipArcs on the core, installs DyingCore with +0xB8=0xB4.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

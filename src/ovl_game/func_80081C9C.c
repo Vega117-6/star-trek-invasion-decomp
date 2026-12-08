@@ -1,3 +1,4 @@
+#include "common.h"
 /** Ai_StartAttack @ 0x80081C9C (GAME.OVL) [confirmed]
  * Read: saves target in ext+0x134, obj+0xBC/0xC4 and pct in obj+0xC4, target speed ext+0x28 = type+0x10*pct/100,
  * obj+0xC3 = mode (0 = random choice among the allowed modes, 1 hardpoint, 2 subobject, 3 node, 4/5 passes),
@@ -5,7 +6,6 @@
  * Ai_StartCapitalAttack; installs Ai_UpdateAttack in obj+0x48. Callers Ai_OrderAttackMode (order 32) and
  * Ai_UpdateAttack.
  */
-#include "common.h"
 
 extern s32 Ai_StartCapitalAttack(void *, void *, void *);
 extern s32 Ship_CountSubobjects(void *);

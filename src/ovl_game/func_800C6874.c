@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mother_OnDestroyed @ 0x800C6874 (GAME.OVL) [confirmed]
  * Installed in +0x50 by the handler 800C68A4 of the MOTHER object (table 80116EF0, disasm: sw 0x6874 in +0x50
  * and +0x104|=8): zeroes 8011FC98 and 80058E00, the same flags that Boss_UpdateEnergyNet 80101844 zeroes at
  * state 5, then Ship_OnDestroyed.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

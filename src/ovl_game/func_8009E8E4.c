@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_Op_PushResult @ 0x8009E8E4 (GAME.OVL) [confirmed]
  * Opcode 76: pushes the last command result (thread+0x90).
  */
-#include "common.h"
 
 extern s32 *D_8011D558;
 extern u8 *D_8011D578;

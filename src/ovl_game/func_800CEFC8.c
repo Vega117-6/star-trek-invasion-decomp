@@ -1,8 +1,8 @@
+#include "common.h"
 /** Borg_ComputePlayerProbePoints @ 0x800CEFC8 (GAME.OVL) [confirmed]
  * 14 local points from 80117144+0x3d4 rotated with the player matrix 80115ed4+0x10c, scaled 7000/4096 and added
  * to the position, written to 80117144+0x4b4 (stride 0x10); sole caller Borg_CollidePlayerShip.
  */
-#include "common.h"
 
 typedef struct PlayerShip {
     u8 pad0[0x14];

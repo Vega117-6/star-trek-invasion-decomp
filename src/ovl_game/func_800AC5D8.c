@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_UpdateWanderAndPulse @ 0x800AC5D8 (GAME.OVL) [confirmed]
  * Read: states obj+0x60: 0/1 wander like order 8 (random target 5000..60000, return toward the anchor beyond the
  * radius); 3 rest; 2 spins (Obj_SetNodeSpin) and emits rings (Fx_SpawnShockwaveRing) 2-4 times, sending event
  * 0x2D to the nearest non-capital enemy (Ship_FindNearestEnemy filter 1) within range.
  */
-#include "common.h"
 
 typedef struct Tail { u8 pad[0x2C]; s16 *sizes; } Tail;
 typedef struct Info { u8 pad[0x20]; Tail *tail; } Info;

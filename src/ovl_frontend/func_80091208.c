@@ -1,7 +1,7 @@
+#include "common.h"
 /** MDEC_out_sync @ 0x80091208 (FRONTEND.OVL) [confirmed]
  * PsyQ libpress: wait with timeout on the DMA out channel; string 'MDEC_out_sync'
  */
-#include "common.h"
 
 extern volatile u32 *D_800998D0;
 extern char D_80075D50[];

@@ -1,7 +1,7 @@
+#include "common.h"
 /** Fx_FreeDebris @ 0x8010B5EC (GAME.OVL) [confirmed]
  * Sole caller Fx_FreeAll: Mem_Free(*0x80121178), the pool of 18 debris.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

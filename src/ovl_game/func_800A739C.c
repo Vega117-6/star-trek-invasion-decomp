@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_UpdateStopMotion @ 0x800A739C (GAME.OVL) [confirmed]
  * Reduces the rotation speeds obj+0x60..0x68 by obj+0x94 per frame and the speed ext+0x2C by obj+0x98, moves the
  * ship along the stored direction; when all are zero clears obj+0xFC 0x800 and calls Ai_FinishOrder.
  */
-#include "common.h"
 
 typedef struct Body {
     u8 pad0[0x2C];

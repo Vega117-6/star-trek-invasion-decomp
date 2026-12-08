@@ -1,10 +1,10 @@
+#include "common.h"
 /** Collision_BounceOffHull @ 0x800B9BB4 (GAME.OVL) [confirmed]
  * Ship speed (+0x2c..0x34) = (zeroed if opposite to normal g8011d880 with dot<-3000) +
  * normal*(g80116d94*1.5)>>12, extra *0x200 if the other has flag +0x104&0x200000, corrects the position with the
  * other's rotation, sets +0xf4=6000 and inverts angular velocities +0xe0..0xee, zeroes thrust and calls
  * Player_ResetThrust.
  */
-#include "common.h"
 
 typedef struct ShipDef {
     u8 pad0[0x2C];

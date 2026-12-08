@@ -1,8 +1,8 @@
+#include "common.h"
 /** Game_QuitSession @ 0x80029554 (SLUS_009.24) [confirmed]
  * sets the mission exit code 0x8005BD10=7, clears 0x8005BD2C/2E and calls Game_ResetSession; only caller
  * Pad_CheckQuitCombo (GAME 0x80071C3C).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

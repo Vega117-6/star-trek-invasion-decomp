@@ -1,9 +1,9 @@
+#include "common.h"
 /** Weapon_InitFactionShotTemplates @ 0x800B2814 (GAME.OVL) [confirmed]
  * From Fx_InitAll: for factions 1..10 (skips 8 and 9) allocates 13x16 bytes (0xD0) copying template 80116B88,
  * sound Snd_NextWeaponSound, colour Color_ScaleByIntensity with 80116B30[f], copies the extra blocks for class 5
  * (0x40), 6 (0x5C), 8 (0x20); pointers into 80116B60.
  */
-#include "common.h"
 
 typedef struct Shot {
     u8 type;

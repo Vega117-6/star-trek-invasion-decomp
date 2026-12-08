@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_PadQueryResult @ 0x8004BE70 (SLUS_009.24) [confirmed]
  * Read: for steps 3 and 4 reads the response (bytes 4,5 -> +0xE6, count -> +0xEC) and computes the buffer;
  * called by Lib_PadParseResponse.
  */
-#include "common.h"
 
 typedef struct {
     u8 pad0[0x3C];

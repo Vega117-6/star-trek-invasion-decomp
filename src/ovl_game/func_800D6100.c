@@ -1,9 +1,9 @@
+#include "common.h"
 /** Model_DrawMeshDepthCued @ 0x800D6100 (GAME.OVL) [confirmed]
  * SetFarColor(0,0,0), SetRotMatrix(8005B430), Gte_TransformVertices; then for triangles (0x28 bytes, tag 0x34
  * GT3) and quads (0x34 bytes, tag 0x3C GT4) computes the average depth, discards if outside 1..599999 and colors
  * with NormalColorDpq3/NormalColorDpq (depth cue from 150000 on, (z-150000)>>6); sole caller Model_DrawNode.
  */
-#include "common.h"
 
 typedef struct {
     s16 vx, vy, vz, pad;

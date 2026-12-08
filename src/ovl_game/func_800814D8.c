@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_GetPathPoint @ 0x800814D8 (GAME.OVL) [confirmed]
  * Path_EvalPoint(buffer ext+0x7C, out, index) and adds the Vec3 offset obj+0x54+0x18 (= obj+0x6C, zeroed in
  * Ai_InitPathFollow and written by order 9 with arg3). Called by Ai_FollowPath, Ai_PlanPathBraking,
  * Ai_ComputeBrakeIndex, Ai_UpdatePathAimPoint, Path_InitSegment. That it is a formation offset is a hypothesis.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

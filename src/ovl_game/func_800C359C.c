@@ -1,8 +1,8 @@
+#include "common.h"
 /** PauseMenu_OnMusicVolume @ 0x800C359C (GAME.OVL) [confirmed]
  * Entry 'Music Volume' (index 0x23) of the audio menu 0x80116e28: bar with Menu_DrawSliderBar and
  * Snd_SetCdVolume, tries Xa_Play.
  */
-#include "common.h"
 
 s32 Xa_Play(s32 id, u16 volume, s32 a, s32 b, s32 c);
 void Cd_Cancel(s32 handle);

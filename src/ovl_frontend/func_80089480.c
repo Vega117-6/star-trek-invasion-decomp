@@ -1,9 +1,9 @@
+#include "common.h"
 /** Screen_HiScoreSave_Handler @ 0x80089480 (FRONTEND.OVL) [confirmed]
  * Handler of screen 28 (descriptor 0x80097C00): string Saved Hi Scores OK!, libmcrd
  * (MemCardInit/Exist/Accept/WriteData, MemCard_CreateSaveFile), switch in 0x800747A0; always returns to 22
  * according to fe.md.
  */
-#include "common.h"
 
 typedef struct { u8 b[104]; } Blob;
 

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Light_SetDirection @ 0x8002A48C (SLUS_009.24) [confirmed]
  * ReadLightMatrix, normalises the vector and writes it to row param_1 of light matrix 0x8005B450, then
  * SetLightMatrix; stores the vector and active flag in the light table 0x8005C490+i*0x18.
  */
-#include "common.h"
 
 typedef struct { s32 x, y, z; } Vec3;
 typedef struct { s16 m[3][3]; s16 pad; s32 t[3]; } LMatrix;

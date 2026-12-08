@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_UpdateProximityWatches @ 0x800AD3F8 (GAME.OVL) [confirmed]
  * Per frame (Game_Main): for each active pair decrements timer +0xc; at <=0 reloads it with 15+(rand&7) frames
  * (RNG 0x8005695c) and calls Script_CheckProximity.
  */
-#include "common.h"
 
 typedef struct { u8 pad[0xC]; u16 timer; u8 enabled; u8 pad2; } Rec;
 typedef struct { Rec *recs; u8 pad[0x114]; s16 count; } Watch;

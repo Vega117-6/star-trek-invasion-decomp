@@ -1,8 +1,8 @@
+#include "common.h"
 /** Path_GetChainLength @ 0x8009378C (GAME.OVL) [confirmed]
  * Follows Path_FindLinkedNode from node param_1, adding length 80058cb4[index*0xf4+0xf0] to *param_3 and
  * counting nodes in *param_2; only caller Cutscene_Start 8009b6b8.
  */
-#include "common.h"
 
 typedef struct PathNode {
     u8 pad00[4];

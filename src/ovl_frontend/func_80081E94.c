@@ -1,7 +1,7 @@
+#include "common.h"
 /** DualArenaMenu_Close @ 0x80081E94 (FRONTEND.OVL) [confirmed]
  * Read: exit animation of the 5 widget pairs (list 0x80093CB4) and of widgets 0xF8/0xF9.
  */
-#include "common.h"
 
 extern s16 D_80093CC8[];
 

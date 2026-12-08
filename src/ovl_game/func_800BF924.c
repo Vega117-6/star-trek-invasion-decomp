@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_FireRandomWeapon @ 0x800BF924 (GAME.OVL) [confirmed]
  * Picks at random a weapon from the primary list of the type (8011D8B0 + type*0xC) and, if Weapon_FindHandlerA
  * does not find the handler, tries them all in order until one works, then calls it.
  */
-#include "common.h"
 
 typedef struct WeaponSlot { void (*fire)(void *ctx, void *self); } WeaponSlot;
 typedef struct WeaponSet { u16 count; u16 pad; WeaponSlot **list; u32 pad2; } WeaponSet;

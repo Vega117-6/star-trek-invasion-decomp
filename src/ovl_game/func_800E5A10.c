@@ -1,10 +1,10 @@
+#include "common.h"
 /** Beam_UpdateEndpoints @ 0x800E5A10 (GAME.OVL) [confirmed]
  * For each beam in list 0x8011E464 (next +0xF4): with flag +8 bit 0 origin +0x70 = M(+0x18) * +0x1C plus the
  * owner position (+0x14, or +0x20 if cam+0x98 == 0); with bit 1 direction = M * +0x40, otherwise +0x40 is
  * already in world space; with bits 2/3 direction toward the target +0x2C/+0x50; endpoints +0x60/+0x80 at length
  * +0x94/+0x98. Hook for the phaser lock-on mod (F044): writing +0x40 before this function orients the beam.
  */
-#include "common.h"
 
 typedef struct V4 { s32 x, y, z, w; } V4;
 

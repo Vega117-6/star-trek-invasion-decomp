@@ -1,10 +1,10 @@
+#include "common.h"
 /** Ai_UpdateStrafeTargetOrder @ 0x8007EAA0 (GAME.OVL) [confirmed]
  * Read: state machine on obj+0x65 (0 halves speed and points 12000 ahead, 1 turns, 2 Ai_FollowPath +
  * Ai_TryFireAtTarget(range 100000 from 80115F0C, 300), 3 Ai_FireAtTargetAnyRange, 4 new leg
  * Ai_StartRangePathLeg, 5 follows and counts passes (+0xBD, 5 passes), 6 replans, 7 Ai_FinishOrder). Repeated
  * attack passes on the order's target.
  */
-#include "common.h"
 
 struct Ai;
 typedef struct Params { s32 rangeFar; s32 rangeNear; u16 leg; u16 pad; } Params;

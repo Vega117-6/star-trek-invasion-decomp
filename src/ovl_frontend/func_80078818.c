@@ -1,8 +1,8 @@
+#include "common.h"
 /** Widget_AddHighlight @ 0x80078818 (FRONTEND.OVL) [confirmed]
  * Read: Widget_AllocGfx, sets depth 16000 on the widget, position and size in the child tween,
  * WidgetAnim_HighlightClip; frame/highlight used by dozens of menu inits.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

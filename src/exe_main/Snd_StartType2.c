@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_StartType2 @ 0x8003FA78 (SLUS_009.24) [confirmed]
  * Entry 2 of table 0x8004FA50: data node with up to 4 samples (offsets +8/+0xA/+0xC/+0xE of the bank entry) and
  * delays +0x14..+0x17, flag 2 or 4, callback +0x18 = 0x8003FBBC.
  */
-#include "common.h"
 
 struct SndBank {
     u8 pad00[0x14];

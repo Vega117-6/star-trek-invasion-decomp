@@ -1,9 +1,9 @@
+#include "common.h"
 /** Reticle_DrawWeaponCharge @ 0x800F3A58 (GAME.OVL) [confirmed]
  * Charge ratio (0x80058C9C+0x28/+0x2A over weapon time 0x8011A5F4 or 0x8011AC44) in 0..0x1000: ratio>>10 full
  * quadrants plus one partial around the reticle +0x44, semi-transparent textured polygons (codes 0x2E quad, 0x26
  * triangle), brightness +0xB0 rises by 0x88 and falls by 0x111, pulses on 4 quadrants.
  */
-#include "common.h"
 
 typedef struct Pt { s16 x; s16 y; } Pt;
 

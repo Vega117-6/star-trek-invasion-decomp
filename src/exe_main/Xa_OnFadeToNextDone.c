@@ -1,8 +1,8 @@
+#include "common.h"
 /** Xa_OnFadeToNextDone @ 0x800415F8 (SLUS_009.24) [confirmed]
  * Read: calls slot +0x18 of the driver (saves position), resets the level to 0x7F and sets flag 0x40 if there is
  * a next request.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

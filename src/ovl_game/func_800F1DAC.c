@@ -1,8 +1,8 @@
+#include "common.h"
 /** Hud_DrawQuadF4 @ 0x800F1DAC (GAME.OVL) [confirmed]
  * Writes a POLY_F4 (code 0x28, 0x2A if semi-transparent) with a base vertex and three offsets into the primitive
  * buffer 0x80056B18 and calls AddPrim on 0x80056B1C.
  */
-#include "common.h"
 
 typedef struct {
     u8 pad0[3];

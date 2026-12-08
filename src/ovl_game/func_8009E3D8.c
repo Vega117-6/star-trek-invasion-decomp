@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_Op_Jump @ 0x8009E3D8 (GAME.OVL) [confirmed]
  * Opcode 66: unconditional relative big-endian s16 jump.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

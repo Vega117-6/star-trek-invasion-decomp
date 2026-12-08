@@ -1,8 +1,8 @@
+#include "common.h"
 /** Borg_InitAdaptation @ 0x8009D0A8 (GAME.OVL) [confirmed]
  * Allocates 0x80 bytes in 0x80058dc4 (32 states + 32 timers) and creates an update entity 0x8009d138 that prints
  * 'Borg Adapted to Weapon' / 'Recalibrated'.
  */
-#include "common.h"
 
 extern void *Mem_Alloc(s32); extern void *Obj_Create(s32,s32,s32,s32,s32); extern void func_8009D138(void);
 typedef struct { s16 h[32]; } Borg;

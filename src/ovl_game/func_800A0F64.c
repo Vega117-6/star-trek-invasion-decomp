@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Cmd_SpawnBackdropObject @ 0x800A0F64 (GAME.OVL) [confirmed]
  * Command 10 (8 args), only if the object has no entity: class 9 -> Mission_SpawnBackdropObjectClass9(arg1..3),
  * otherwise Mission_SpawnBackdropObject(arg1..7, arg5 clamped to 0..3); then +0x20 |= 4 and clears bit 1.
  * Creates background planets/suns (Normal Planet..). 21 uses/16 files.
  */
-#include "common.h"
 
 typedef struct ShipType { u8 pad0[0xA]; s16 kind; u8 pad1[0x38]; } ShipType;
 typedef struct Obj { u8 pad0[0x1A]; u8 typeIndex; u8 pad1; s32 state; u8 flags; } Obj;

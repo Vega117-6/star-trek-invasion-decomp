@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_TrySpawnHitDebris @ 0x8010E768 (GAME.OVL) [confirmed]
  * Param (ship, pos*, ?, weapon). Sole caller Ship_ApplyDamage (0x800BB148, race branch 3 = local_58 == 3 with
  * 0x8011E164 == 0, after Borg_TryAdaptToWeapon). If Borg_IsAdaptedToWeapon(|weapon|) == 0: calls
@@ -5,7 +6,6 @@
  * 0x8012117C = DAT_800569BC); if adapted calls the empty stub Fx_EmptyHitDebrisHook. Returns the result of
  * Borg_IsAdaptedToWeapon (!= 0 = adapted, in which case the caller zeroes param_5), 0 in other cases.
  */
-#include "common.h"
 
 s32 Borg_IsAdaptedToWeapon(s32);
 s32 Fx_EmptyHitDebrisHook(s32, s32, s32);

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_GetAdjacentWeapon @ 0x800BF8CC (GAME.OVL) [confirmed]
  * Given the index in the weapon list returns the next entry (index < 1) or the previous one; zero if beyond the
  * end. Used only by Ai_FireWeapon (weapons 0x11 and 0x14). The index parameter arrives in $a3, which Ghidra does
  * not show in the caller.
  */
-#include "common.h"
 
 typedef struct WeaponList {
     s16 unk0;

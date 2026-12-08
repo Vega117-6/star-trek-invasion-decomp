@@ -1,8 +1,8 @@
+#include "common.h"
 /** Borg_DestroyObject @ 0x800D3670 (GAME.OVL) [confirmed]
  * Wrapper of Obj_Destroy; installed by Borg_InitLevel 800d3690 (line 325) as callback +0x4c (destruction) of the
  * Borg ship +0x5c4; no direct call.
  */
-#include "common.h"
 
 /* identical to CdFlush (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

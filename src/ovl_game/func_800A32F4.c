@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Cmd_FadeScreen @ 0x800A32F4 (GAME.OVL) [confirmed]
  * Cmd 63, 5 args: Color_InitFade(0x80058d78 from the current colour to R,G,B=a0..a2, a3 frames (not *30), 1);
  * 0x80058d90=1 if black, otherwise 2; 0x80058d92=a4. 86 uses in 19 DSMs (a3: 15 x21, 1 x17, 30 x14; a4: 0 x47, 1
  * x39).
  */
-#include "common.h"
 
 /* Script command: starts a screen fade towards the given colour. */
 extern void Color_InitFade(void *, s32, s32, s32, s32);

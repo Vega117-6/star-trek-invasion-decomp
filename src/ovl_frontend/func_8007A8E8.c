@@ -1,8 +1,8 @@
+#include "common.h"
 /** AudioMenu_Apply @ 0x8007A8E8 (FRONTEND.OVL) [confirmed]
  * Read: copies the three context volumes (+0x10/12/14) into the options block (+0xA effects, +0xC music, +0xE
  * voice).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

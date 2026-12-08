@@ -1,9 +1,9 @@
+#include "common.h"
 /** Fx_InitSortGroups @ 0x80109B7C (GAME.OVL) [confirmed]
  * Sole caller Fx_InitAll (0x800D6690): Mem_Alloc(0x1D0) = 29 slots of 0x10 bytes at 0x80121180, zeroes counter
  * +2 of all 29 slots and global 0x801206E8. Slot layout (from Insert/Acquire/Update): +0 flag 'placed this
  * frame', +2 counter, +4 OT pointer, +8 object key, +0xC timer.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_StopWarbleLoop @ 0x800CD160 (GAME.OVL) [confirmed]
  * Read: if active: Snd_KeyOffWarbleVoices, null callback (0x80030514), Obj_Destroy, Snd_ResetWarbleLoop; called
  * by Borg_EndCoreBattle.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

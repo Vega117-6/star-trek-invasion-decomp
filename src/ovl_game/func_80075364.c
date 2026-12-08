@@ -1,8 +1,8 @@
+#include "common.h"
 /** Proj_FireClass11 @ 0x80075364 (GAME.OVL) [confirmed]
  * Read: Proj_FireFromShip with class 0xb (arg6), +0x54=Proj_OnImpactClass11, +0x74 random rotation 0..0xfff,
  * lifetime +6=0xb4, then Proj_CreateTargetProxy; sole caller AiGroup_Update 800fdf1c.
  */
-#include "common.h"
 
 s32 Math_CopyMatrixRot(s32 *, s32 *);
 s32 Math_MatrixFromDirection(s32 *, s32);

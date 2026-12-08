@@ -1,9 +1,9 @@
+#include "common.h"
 /** Shield_GetParams @ 0x800ED234 (GAME.OVL) [confirmed]
  * Returns the record from 0x1c: 80119240 if obj==dome 8011e544; 80119080 if obj+0x100 & 0x2000; otherwise
  * 80118fbc + (model type +0x6e *2, +1 if scale +0xd<=0)*0x1c, or 80118fbc if the model is null; 6 callers (Draw,
  * Color, SpawnHit, TestPoint, IntersectSegment, Coll_SegmentVsObjectShield).
  */
-#include "common.h"
 
 extern s32 D_8011E544;
 extern u8 D_80118FBC[];

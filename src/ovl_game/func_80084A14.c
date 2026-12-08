@@ -1,7 +1,7 @@
+#include "common.h"
 /** Math_CountSetBits @ 0x80084A14 (GAME.OVL) [confirmed]
  * Counts the set bits of the 32 bits of param_1
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

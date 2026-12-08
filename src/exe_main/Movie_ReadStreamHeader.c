@@ -1,9 +1,9 @@
+#include "common.h"
 /** Movie_ReadStreamHeader @ 0x80042888 (SLUS_009.24) [confirmed]
  * CdDataCallback installed by Movie_DrvCallback (0x800424EC) at the first sector. Copies u16 +4 (frame count)
  * and u8 +6/+7 (width/height) of the 'FMMW' header of the .MMF into the stream descriptor, then
  * CdDataCallback(0). Example: RO_M2_1.MMF = 841 frames, 88x44.
  */
-#include "common.h"
 
 extern void *D_80056C6C;
 void CdDataCallback(s32 mode, u8 value);

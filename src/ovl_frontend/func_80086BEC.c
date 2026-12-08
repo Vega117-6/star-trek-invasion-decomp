@@ -1,8 +1,8 @@
+#include "common.h"
 /** MemCard_AsciiToSjis @ 0x80086BEC (FRONTEND.OVL) [confirmed]
  * Converts an ASCII character to its Shift-JIS code (tables 0x80094F14/0x80094F20) for the save title; string
  * 'bad ASCII code 0x%x'
  */
-#include "common.h"
 
 extern s32 printf(const char *, ...);
 extern char D_8007434C[];

@@ -1,7 +1,7 @@
+#include "common.h"
 /** Snd_UpdateType1 @ 0x8003F95C (SLUS_009.24) [confirmed]
  * Read: like type 0, but the sample comes from node +0x1C+4 and handles pitch (Snd_UpdateVoicePitch).
  */
-#include "common.h"
 
 typedef struct Owner { u8 pad[0xE]; volatile u16 flags; u8 pad2[0xC]; u8 *base; } Owner;
 typedef struct Entry { u16 a; volatile u16 b; u32 c; } Entry;

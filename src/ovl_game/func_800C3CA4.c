@@ -1,8 +1,8 @@
+#include "common.h"
 /** PauseMenu_DrawYesNoConfirm @ 0x800C3CA4 (GAME.OVL) [confirmed]
  * Read: left/right (0xA0) toggles the choice (0x8011D8FE) with sound 0x30, X confirms (sound 10) and returns 1
  * on 'Yes'; called by OnAbortMission, OnQuitGame, OnRestartMission.
  */
-#include "common.h"
 
 s32 Snd_Play(s32 id, s32 vol);
 s32 Text_Draw(void *text, s32 x, s32 y);

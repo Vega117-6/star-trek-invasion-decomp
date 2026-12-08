@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_CdReadRetry @ 0x80046E6C (SLUS_009.24) [confirmed]
  * Read: strings 'CdRead: Shell open...' and 'CdRead: retry...', uses CdStatus/VSync/CdControlF; body of
  * CdRead/CdReadSync.
  */
-#include "common.h"
 
 int CdControl(int, unsigned char *, unsigned char *);
 int CdControlF(int, unsigned char *);

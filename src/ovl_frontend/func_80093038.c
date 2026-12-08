@@ -1,7 +1,7 @@
+#include "common.h"
 /** Lib_McrdPushEvent @ 0x80093038 (FRONTEND.OVL) [confirmed]
  * libmcrd internal: pushes a state function onto the stack (max 4); string 'libmcrd: event overflow'
  */
-#include "common.h"
 
 extern s32 D_800AA94C;
 extern s32 D_800AFC20[4][4];

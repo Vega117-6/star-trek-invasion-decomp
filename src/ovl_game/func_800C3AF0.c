@@ -1,8 +1,8 @@
+#include "common.h"
 /** PauseMenu_ToggleAudioOptions @ 0x800C3AF0 (GAME.OVL) [confirmed]
  * Entry 'Audio Options' (index 0x83, 0x80116e08) and 'Main Menu' (index 0x86, 0x80116e40): switches from the
  * main menu to the audio submenu (0x80116e24, 4 entries) and back.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

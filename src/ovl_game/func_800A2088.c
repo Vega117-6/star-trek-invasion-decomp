@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_IsCurrentOrder @ 0x800A2088 (GAME.OVL) [confirmed]
  * Called by Script_Cmd_IsCurrentOrder 800A2060: compares the type of the current slot (ext+0x5C +
  * (ext+0x60)*0x24) with param_2; 1 if equal, -1 otherwise (and if the object is not alive).
  */
-#include "common.h"
 
 typedef struct OrderTable { u8 pad[0x5C]; u8 *entries; u8 index; } OrderTable;
 typedef struct OrderOwner { OrderTable *table; } OrderOwner;

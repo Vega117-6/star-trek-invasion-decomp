@@ -1,8 +1,8 @@
+#include "common.h"
 /** MDEC_timeout @ 0x800912B4 (FRONTEND.OVL) [confirmed]
  * Read: printf('%s timeout:'), then MDEC_REG1 = 0x80000000 (reset), clears the DMA MDEC in/out CHCRs, MDEC_REG1
  * = 0x60000000; static function of libpress, called by MDEC_in_sync/MDEC_out_sync.
  */
-#include "common.h"
 
 extern s32 printf(char *, ...);
 extern char D_80075D60[];

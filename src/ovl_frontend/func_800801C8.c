@@ -1,8 +1,8 @@
+#include "common.h"
 /** SplitScreenMenu_Apply @ 0x800801C8 (FRONTEND.OVL) [confirmed]
  * Read: entry 0xF5 -> option +0x1C = 0, otherwise 1 (0x8005BD64); in GAME it changes the screen split for 2
  * players.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

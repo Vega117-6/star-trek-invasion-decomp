@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Cmd_AnimateRiftWormhole @ 0x800A3894 (GAME.OVL) [confirmed]
  * Cmd 75, 5 args: as cmd 58 on the rift's wormhole (a0 -> 0x8011e8ec: 0 hides the rift in Fx_DrawRift), and
  * 0x8011e8ee = time + a3*30 (0 = none): deadline Mission_Fail(4) of the rift, not a start delay. a4*30 duration.
  * 3 uses in 2 DSMs.
  */
-#include "common.h"
 
 /* Script command: animates the slit wormhole (arguments: start frame, positions, duration). */
 extern s32 g_FrameCounter;

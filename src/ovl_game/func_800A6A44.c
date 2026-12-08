@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_OrderUseWaypointNav @ 0x800A6A44 (GAME.OVL) [confirmed]
  * Order 64: obj+0x104 |= 0x8000000 (Ai_UpdateMoveTo will use Ai_MoveToWaypoint instead of Ai_SteerTowards) and
  * Ai_FinishOrder.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

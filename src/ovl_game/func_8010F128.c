@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_SpawnDetonationFlash @ 0x8010F128 (GAME.OVL) [confirmed]
  * Param (target or NULL, pos*, size, weapon type, flag). Callers: Weapon_UpdateProjectileEntity,
  * Weapon_ApplyAreaDamage, Vortex_Detonate. Creates with Obj_Create(0,x,y,z,1) an object with callback +0x40 =
@@ -6,7 +7,6 @@
  * (0xFFFF00/0xFF0000), type 0x14 sound 0x93 (0xFF00/0xFF0000); plays with Snd_PlayAtPosition. If the target is
  * not NULL clears 0x8011A084 (no shockwave) and calls Fx_SpawnShipExplosion. Returns the object.
  */
-#include "common.h"
 
 typedef struct Owner {
     u8 pad0[0xD];

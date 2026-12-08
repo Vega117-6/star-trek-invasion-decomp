@@ -1,9 +1,9 @@
+#include "common.h"
 /** Snd_StreamOnSector @ 0x80040B44 (SLUS_009.24) [confirmed]
  * Read: CdGetSector of 0x200 words into the circular buffer from 0x8000, queues blocks (max 0x180) with
  * Snd_QueueTransferNoLock to the SPU, frees the request at the end of the bank. Uses Cd_IncBcdPos and
  * Cd_ReadDrvStart.
  */
-#include "common.h"
 
 typedef struct SndNode {
     u8 pad0[4];

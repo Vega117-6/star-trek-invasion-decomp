@@ -1,8 +1,8 @@
+#include "common.h"
 /** Screen_DualBlastUnits_Handler @ 0x8007FD30 (FRONTEND.OVL) [guessed]
  * Handler of the versus option +0x28 (DualBlastUnits_*: with 0 Mission_ActivateObject skips the ships of type
  * 0x14-0x16); name is a guess, on-screen label not seen. Aligned by the coordinator.
  */
-#include "common.h"
 
 #define FIELD(p, t, off) (*(t *)((u8 *)(p) + (off)))
 

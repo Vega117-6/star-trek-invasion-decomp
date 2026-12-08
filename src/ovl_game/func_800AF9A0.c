@@ -1,9 +1,9 @@
+#include "common.h"
 /** Weapon_UpdateMineHoming @ 0x800AF9A0 (GAME.OVL) [confirmed]
  * Only id 0x14 (TRILITHIUM MINES) stopped and not loaded (from Weapon_UpdateProjectileEntity):
  * Ship_CollectInRange radius +0x0E<<3 and adds to velocity +0xAC.. a push TOWARD ships of another owner (weight
  * (R/8-dist)), friction 200/256, cap on the module from table +4 (the homing mines' cap).
  */
-#include "common.h"
 
 typedef struct MineDef {
     u8 pad0[4];

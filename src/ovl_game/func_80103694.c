@@ -1,8 +1,8 @@
+#include "common.h"
 /** BorgTube_InitElementMotion @ 0x80103694 (GAME.OVL) [confirmed]
  * Saves node (+0x24) offset relative to the part origin (Obj_GetPartOriginWorld, Vec3_Sub into +0x10), position
  * in +0, random duration from *(params) in +0x20; callers InitSphereMotion and UpdateDrone state 0
  */
-#include "common.h"
 
 extern s32 g_RandomSeed;
 typedef struct { s32 a, b, c, d; } Q4;

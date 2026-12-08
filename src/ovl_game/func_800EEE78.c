@@ -1,9 +1,9 @@
+#include "common.h"
 /** Shield_CheckDomeHit @ 0x800EEE78 (GAME.OVL) [confirmed]
  * If dome active (8011e544 and 8011e540) and Shield_TestPoint(point,dome,thickness) != 0 adds 50 to 8011e548 and
  * above 100 posts event 0x29 with Mission_PostShipEvent(dome model +0x50) resetting the counter; only caller
  * Weapon_UpdateProjectileEntity.
  */
-#include "common.h"
 
 typedef struct { u8 pad[0x50]; s32 id; } ShipInfo;
 typedef struct { ShipInfo *info; } Ship;

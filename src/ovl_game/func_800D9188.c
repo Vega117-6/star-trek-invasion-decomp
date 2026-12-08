@@ -1,7 +1,7 @@
+#include "common.h"
 /** Flash_Free @ 0x800D9188 (GAME.OVL) [confirmed]
  * Mem_Free(g8011de6c); called from Fx_FreeAll.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

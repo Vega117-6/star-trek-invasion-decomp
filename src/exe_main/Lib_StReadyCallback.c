@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_StReadyCallback @ 0x800477B0 (SLUS_009.24) [confirmed]
  * Read partly: streaming callback (reads CdReady, CDROM registers, DMA MDEC_OUT_CHCR, ring with step 0x10/0x20)
  * using Lib_StClearSlots/StDmaCallback/StDmaStart; only root Lib_StReadyThunk.
  */
-#include "common.h"
 
 typedef struct { unsigned char b[4]; } StTime;
 typedef struct { unsigned short state, type, part, count, id; unsigned char pad[18]; StTime time; } StSlot;

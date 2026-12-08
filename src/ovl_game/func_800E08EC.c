@@ -1,8 +1,8 @@
+#include "common.h"
 /** Proj_DrawModelShots @ 0x800E08EC (GAME.OVL) [guessed]
  * Iterates list 8011A4C4 (link +0x60) and draws Model_DrawAt(8011E152) but has no callers: probably dead code,
  * role unclear.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

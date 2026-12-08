@@ -1,7 +1,7 @@
+#include "common.h"
 /** Lib_StReadyThunk @ 0x80047354 (SLUS_009.24) [confirmed]
  * Read: its only body is a call to Lib_StReadyCallback; thunk installed as the ready callback of CdRead2.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

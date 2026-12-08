@@ -1,8 +1,8 @@
+#include "common.h"
 /** Weapon_DropMineBehind @ 0x80094DFC (GAME.OVL) [confirmed]
  * Read: spawns weapon id 0x11 (GRAVITIC MINES) with Weapon_SpawnProjectileEntity at pos - Z axis*0x7D>>8, with
  * velocity -Z axis*0xAF0>>12 (Z axis = column +0x110/+0x116/+0x11C); only caller Ai_UpdateMineLayer.
  */
-#include "common.h"
 
 void D_800AF644(void *, s32 *, s32 *, s32, s32, s32, s32); /* extern, unnamed symbol in the project */
 

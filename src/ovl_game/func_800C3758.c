@@ -1,8 +1,8 @@
+#include "common.h"
 /** PauseMenu_OnSpeechVolume @ 0x800C3758 (GAME.OVL) [confirmed]
  * Entry 'Speech Volume' (index 0x24) of the audio menu 0x80116e30: bar with Menu_DrawSliderBar and
  * Snd_SetCdVolume, tries Xa_Play.
  */
-#include "common.h"
 
 s32 Xa_Play(s32 id, u16 volume, s32 a, s32 b, s32 c);
 void Cd_Cancel(s32 handle);

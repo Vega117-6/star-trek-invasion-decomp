@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_OrderPatrolAround @ 0x800A75D0 (GAME.OVL) [confirmed]
  * Handler for type 8: anchor = slot+8 (none if equal to the ship) in ext+0x54, radius slot+0xC in obj+0x54,
  * speed = current limited to the type's maximum, installs Ai_UpdatePatrolAround.
  */
-#include "common.h"
 
 typedef struct ShipType {
     u8 pad0[0x10];

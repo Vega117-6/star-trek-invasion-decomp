@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_DrawDebrisModels @ 0x8010C8B0 (GAME.OVL) [confirmed]
  * Called by Game_Main (0x8006CFEC) for each viewport. For each slot of 0x80121178 with life != 0 and model +0x1C
  * != 0: camera-relative position shifted >>2 until |max| <= 0x2000, Math_DotProduct with camera forward axis
@@ -5,7 +6,6 @@
  * +0x1E..0x22), scaled by life/8 when life < 8, then Model_DrawAt(model, pos+4, matrix, min(-1, short +0xFE), 1,
  * 0, 1). Draws the debris models; the trails are in Fx_UpdateDebris.
  */
-#include "common.h"
 
 typedef struct { s32 vx, vy, vz, pad; } VECTOR;
 typedef struct { s16 m[3][3]; s32 t[3]; } MATRIX;

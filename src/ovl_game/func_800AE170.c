@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_SpawnSparkBurst @ 0x800AE170 (GAME.OVL) [confirmed]
  * Verified: param_2 particles from Fx_AllocSpark at point param_1 (+0..+8), random short velocities
  * +0xC/+0xE/+0x10 +-param_3 (default 0x40), colour +0x1C..+0x1E from param_4 (special values: -1 = R Rand 80..FF
@@ -5,7 +6,6 @@
  * channel/param_5 (minimum 1; in 25% of cases halved, 25% divided by 4, longer life). 24 callers in the
  * decompiled code (previous note: Proj_DefaultImpact + 21 others, actually 23).
  */
-#include "common.h"
 
 typedef struct {
     s32 x, y, z;

@@ -1,10 +1,10 @@
+#include "common.h"
 /** Player_UpdateDeathSequence @ 0x80076564 (GAME.OVL) [confirmed]
  * Callback obj+0x48 installed on destruction: damps player velocities, rotates the camera around the wreck
  * (Math_RotateMatrixY, obj+0x54 += 10) for obj+0xB8 (counter) frames, with
  * Fx_SpawnExplosionAt/Fx_SpawnDebrisPieces/Snd_PlayExplosion on random model vertices and flashing of draw
  * obj+0x40, then Mission_Fail(6) if 1 player.
  */
-#include "common.h"
 
 typedef struct DeathEntry {
     u8 pad0[8];

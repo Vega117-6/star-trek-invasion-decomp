@@ -1,8 +1,8 @@
+#include "common.h"
 /** Fx_InitDebris @ 0x8010B59C (GAME.OVL) [confirmed]
  * Sole caller Fx_InitAll: Mem_Alloc(0x1368) = 18 slots of 0x114 bytes at 0x80121178 (0x1368 = 18*0x114); zeroes
  * life +0 and attached object +0x100 of each slot and the ring index 0x80121170.
  */
-#include "common.h"
 
 typedef struct { s16 unk0; u8 pad[0xFE]; s32 unk100; u8 pad2[0x10]; } Debris;
 void *Mem_Alloc(s32 size);

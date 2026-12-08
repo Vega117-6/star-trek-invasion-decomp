@@ -1,7 +1,7 @@
+#include "common.h"
 /** StartCARD @ 0x8004398C (SLUS_009.24) [confirmed]
  * EnterCriticalSection, StartCARD2, ChangeClearPAD(0), ExitCriticalSection
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

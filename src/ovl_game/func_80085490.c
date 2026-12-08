@@ -1,10 +1,10 @@
+#include "common.h"
 /** Cutscene_FastForwardTimers @ 0x80085490 (GAME.OVL) [confirmed]
  * With param_1: time = remaining of the shot + duration (seconds*30) of the queued voices; advances the mission
  * clocks (80058CA0, 800569BC, 80116148), consumes the periods of StartTimer timers (clears finished ones without
  * running the function), kills threads in Delay with residual delay < skipped time (others shortened), removes
  * ship trails and orders. Read, not tested.
  */
-#include "common.h"
 
 typedef struct ObjDef ObjDef;
 typedef struct Obj Obj;

@@ -1,7 +1,7 @@
+#include "common.h"
 /** MemCardClose @ 0x80091DF4 (FRONTEND.OVL) [confirmed]
  * PsyQ libmcrd: closes the open file
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

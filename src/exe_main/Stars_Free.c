@@ -1,8 +1,8 @@
+#include "common.h"
 /** Stars_Free @ 0x8003B11C (SLUS_009.24) [confirmed]
  * Verified: if 0x80056BE0!=0 Mem_Free and zeroes it. Callers: Game_Main and MissionSelect_Close (OVL_FE
  * 0x8008A9E0).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Path_FindNextMarker @ 0x8009CF08 (GAME.OVL) [confirmed]
  * Searches among the PLACED OBJECTS (8011C310) for those whose ship type has category 6, with +0x21 == segment
  * index and +0x22 = fraction 0..0x1000: returns the first past the current fraction and in *param_4 the previous
  * one. In the 42 files no type has category 6: always returns 0, so no intermediate CameraReached.
  */
-#include "common.h"
 
 typedef struct ShipType {
     u8 pad0[0xA];

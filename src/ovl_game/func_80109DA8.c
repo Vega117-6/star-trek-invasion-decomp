@@ -1,9 +1,9 @@
+#include "common.h"
 /** Fx_InitExplosions @ 0x80109DA8 (GAME.OVL) [confirmed]
  * Sole caller Fx_InitAll: Mem_Alloc(0x2A0) = 7 explosions of 0x60 bytes at 0x80121174; for each +0 life = 0, +2
  * sprite count = 5, +0x48 = Mem_Alloc(0x50) (5 sprites of 0x10 bytes); then Fx_ResetShipChunks (static debris
  * pool).
  */
-#include "common.h"
 
 s32 Mem_Alloc(s32);
 void Fx_ResetBreakupChunks(void);

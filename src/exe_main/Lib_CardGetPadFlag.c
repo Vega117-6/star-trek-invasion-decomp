@@ -1,7 +1,7 @@
+#include "common.h"
 /** Lib_CardGetPadFlag @ 0x80043A0C (SLUS_009.24) [confirmed]
  * Returns the global 0x8004FB30 (pad_enable flag read by InitCARD).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

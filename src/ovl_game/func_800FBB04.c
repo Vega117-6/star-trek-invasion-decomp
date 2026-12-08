@@ -1,9 +1,9 @@
+#include "common.h"
 /** Weapon_CollectSwarmTargets @ 0x800FBB04 (GAME.OVL) [confirmed]
  * Read: list 1 (link +0x130), excludes param_4, alive +0x3C>0, +0xFC&0x2004 or +0x100&0x2000, side filter
  * param_3 (0/1/2), writes pairs (ship, sum of squares of (delta>>10)) into param_2; only caller
  * Weapon_SplitClusterMissile.
  */
-#include "common.h"
 
 typedef struct SwarmPos {
     s32 x;

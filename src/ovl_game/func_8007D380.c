@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ship_GetHardpointPos @ 0x8007D380 (GAME.OVL) [confirmed]
  * Read: table 8005c9ec[ship+0x160] stride 0x14 (x,y,z shorts; node at +0x10), transformed by node
  * +0x144[node*0x10+4] (matrix +0x10, pos +0x30) or table 8005c9c4 stride 0x3c; scaled with shift ship+0xd; no
  * ship matrix.
  */
-#include "common.h"
 
 void ApplyMatrixLV(void *m, s32 *in, s32 *out);
 

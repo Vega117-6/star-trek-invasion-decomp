@@ -1,8 +1,8 @@
+#include "common.h"
 /** _SpuInit @ 0x8004E440 (SLUS_009.24) [confirmed]
  * ResetCallback, _spu_init, clears 24 entries, SpuStart; called by the SpuInit wrapper (today named
  * 'SsUtReverbOff')
  */
-#include "common.h"
 
 typedef struct {
     s32 mode;

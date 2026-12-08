@@ -1,10 +1,10 @@
+#include "common.h"
 /** Obj_DrawLightPoints @ 0x8001A960 (SLUS_009.24) [confirmed]
  * model light-point list at *(0x8005CA00+idx*100), 12 bytes (xyz shorts, +6 part index, +8 colour), count
  * 0x8005C9F2; rotates them with the part/object matrix, scales by obj+0xD, RotTransPers; if z is between 0x19
  * and 1<<(scale+15) and intensity (obj+0x150) is positive, draws Gfx_DrawStarCross(0xAAAAAA) and
  * Gfx_DrawSprite(0x8005B6D0).
  */
-#include "common.h"
 
 typedef struct {
     s16 x;

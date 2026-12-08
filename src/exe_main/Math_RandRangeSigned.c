@@ -1,8 +1,8 @@
+#include "common.h"
 /** Math_RandRangeSigned @ 0x8001940C (SLUS_009.24) [confirmed]
  * advances the generator at 0x8005695C (x=(-x>>3)^(x<<5), same as Math_RandRange 80019390; NOT the scratchpad);
  * with the low bit set swaps (a,b) into (-b,-a) before calling Math_RandRange; 100+ callers.
  */
-#include "common.h"
 
 s32 g_RandomSeed;
 void Math_RandRange(s32 min, s32 max, s32 origin);

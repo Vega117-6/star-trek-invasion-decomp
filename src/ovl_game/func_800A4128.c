@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_FadeSkyBrightness @ 0x800A4128 (GAME.OVL) [confirmed]
  * Cmd 96, 3 args: 0x8005fa80=1, level 0x8005fa7c=(0x1000-a0*16)<<8, step 0x8005fa78=(a0-a1)*16*256/(a2*30),
  * duration 0x8005fa82=a2*30; Sky_Draw (0x8002e998) uses brightness >>8. 1 use (MISS13A: 255,120,400).
  */
-#include "common.h"
 
 extern s32 D_8005FA78;
 extern s32 D_8005FA7C;

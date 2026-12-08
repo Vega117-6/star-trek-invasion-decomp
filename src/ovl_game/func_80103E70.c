@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_DrawBeamFan @ 0x80103E70 (GAME.OVL) [confirmed]
  * Called from BorgTube_UpdateSweepBeams (800d03d4) with (ctx, emitter, end A, end B) of the two beams. Builds 7
  * points: emitter, A, B, point on segment AB at t=tri(frame&0x3f)/32 (pulses 0..1..0 over 64 frames), and three
@@ -8,7 +9,6 @@
  * averaged colors); Gfx_AddPolyG3 emits POLY_G3 with code byte 0x30 (0x32 if semi-transparent). The effective
  * semi-transparency was not followed through to the end.
  */
-#include "common.h"
 
 typedef struct {
     s32 x, y, z, pad;

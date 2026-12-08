@@ -1,8 +1,8 @@
+#include "common.h"
 /** WidgetAnim_FadeToMin @ 0x80079AF0 (FRONTEND.OVL) [confirmed]
  * Read: moves the tween brightness toward the minimum 0x200000 with step +8 and writes it to r/g/b (+4/+5/+6) of
  * the primitive; installed on confirm by the Screen_Options/Dual handlers.
  */
-#include "common.h"
 
 typedef struct Tween { s32 value; s32 target; s32 step; } Tween;
 typedef struct Sprite { u8 pad[4]; u8 r; u8 g; u8 b; } Sprite;

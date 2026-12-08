@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_CreateSpaceDebrisField @ 0x80090290 (GAME.OVL) [confirmed]
  * Verified: on first call loads 6 models Trk_LoadByIndex(0xD0..0xD5,1) into 0x8011B7E8 (6 shorts), otherwise
  * frees the previous field; Mem_Alloc(n*0x4C), DAT_80058E04=1; per element: position = camera (DAT_80058C98+8..)
@@ -7,7 +8,6 @@
  * +0x48, random model of the 6 at +0x4A. Called by Script_Cmd_CreateDebrisField (800A37E0). Note: drift is
  * toward the object's absolute direction, not relative to the element.
  */
-#include "common.h"
 
 typedef struct Particle {
     s32 pos[3];

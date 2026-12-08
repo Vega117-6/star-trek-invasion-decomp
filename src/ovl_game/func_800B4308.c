@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ship_TransformHullPoint @ 0x800B4308 (GAME.OVL) [confirmed]
  * Read: reads the grid vertex 8011d750 + (row*0x11+col)*4, ApplyMatrix with ship matrix +0x10c on table
  * 8005c4d8, scale with shift +0xd; callers Ship_GetHullPointToward, Tractor_UpdateShipLink,
  * Tractor_DrawShipLink.
  */
-#include "common.h"
 
 typedef struct Ship {
     u8 pad0[0xD];

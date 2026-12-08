@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_ComputeBrakeIndex @ 0x80080468 (GAME.OVL) [confirmed]
  * Sums distances backwards between samples (Ai_GetPathPoint) until they exceed the braking distance
  * ((dv/2+vmin)*(dv/decel_type+0x1C))>>9; writes path+6 = index from which to brake, path+8 = target speed.
  */
-#include "common.h"
 
 typedef struct { s32 x, y, z; } BrkVec;
 typedef struct { u8 pad[0x1C]; s32 decel; u8 pad2[0x44 - 0x20]; } BrkShipType;

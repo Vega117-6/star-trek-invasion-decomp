@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_SetShipAmbientColor @ 0x800A22AC (GAME.OVL) [confirmed]
  * Native command 35 (4 args): sets model+0xC0=1 and +0xC2/C4/C6 = R,G,B, which Obj_RenderAll 0x8003138c passes
  * to SetBackColor before drawing the ship.
  */
-#include "common.h"
 
 extern s32 Ai_IsPlacedObjectAlive(void *, s32 *);
 

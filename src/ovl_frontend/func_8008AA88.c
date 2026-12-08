@@ -1,9 +1,9 @@
+#include "common.h"
 /** StarMap_DrawBackground @ 0x8008AA88 (FRONTEND.OVL) [confirmed]
  * Read: MulMatrix0 between the camera 0x8005B400 and the received matrix, clears the translation,
  * SetRotMatrix/SetTransMatrix and Fx_DrawStarfield on OT +0x3064 (the map's starfield background); called from
  * MissionSelect_Update.
  */
-#include "common.h"
 
 typedef struct { s16 m[3][3]; s16 pad; s32 t[3]; } Mat;
 s32 MulMatrix0(Mat *, Mat *, Mat *);

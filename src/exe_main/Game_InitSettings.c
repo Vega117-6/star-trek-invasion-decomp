@@ -1,10 +1,10 @@
+#include "common.h"
 /** Game_InitSettings @ 0x800292E8 (SLUS_009.24) [confirmed]
  * called only from main: Game_ResetSession, then sets default values of options and scores (0x8005BD18=0x2EFC,
  * 0x8005BD1C=0x7FFF, 0x8005BD20=0x4A87, PAL 0x8005C372=0, 0x8005BD50/52 screen position, table 0x8005C300.. with
  * thresholds 10000/2000/1500/1000/10 and value 0x1C) and Game_ResetSessionFlags; the meaning of the individual
  * fields is not verified.
  */
-#include "common.h"
 
 void Game_ResetSession(void);
 void Game_ResetSessionFlags(void);

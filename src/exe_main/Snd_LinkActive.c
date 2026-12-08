@@ -1,7 +1,7 @@
+#include "common.h"
 /** Snd_LinkActive @ 0x8003F14C (SLUS_009.24) [confirmed]
  * Read: appends a sound to the active list in a critical section. Only caller: Snd_Play.
  */
-#include "common.h"
 
 extern void EnterCriticalSection(void);
 extern void ExitCriticalSection(void);

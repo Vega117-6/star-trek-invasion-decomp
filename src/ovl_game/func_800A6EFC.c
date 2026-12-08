@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_OrderSetMotion @ 0x800A6EFC (GAME.OVL) [confirmed]
  * Handler for type 6: installs Ship_UpdateMotion; if the previous opcode (ext+0x76) differs from the current one
  * it freezes direction/speed and sets obj+0xFC|=0x800 (free motion); ext+0x28 = arg1<<8, target rotations
  * obj+0x54/58/5C = arg2..arg4, arg5 (1..10) acceleration time (10 = immediate).
  */
-#include "common.h"
 
 typedef struct Body { u8 pad0[0x28]; s32 speed; s32 speedTarget; u8 pad30[0x46]; s16 mode; s16 modeOld; } Body;
 typedef struct Ship {

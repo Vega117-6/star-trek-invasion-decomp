@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_WarpInObject @ 0x800A0A20 (GAME.OVL) [confirmed]
  * Command 7 callback on (ship, args[nav,stop,flash]): creates the ship if missing (Mission_SpawnShip), zeroes
  * thrust if it is the player, Ship_StartWarpIn(entity, nav, speed = ship type +0x10 if args[1]==0 otherwise 0,
  * args[2]); Ship_StartWarpIn 800a0b18 uses args[2]!=0 for Fx_AddScreenFlash(0x50).
  */
-#include "common.h"
 
 void Mission_NopPreSpawnHook(void *, s32);
 void *Mission_SpawnShip(void *);

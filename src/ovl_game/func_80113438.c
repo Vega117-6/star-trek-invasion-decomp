@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_EmitHardpointGlows @ 0x80113438 (GAME.OVL) [confirmed]
  * Param (ship, group/index param_2, base size). Sole caller Ai_UpdateCloakAttack (0x80112E5C, 0x80112F38).
  * Direction = -2 * ship Z axis of the matrix (short +0x110, +0x116, +0x11C), color = Rand(0xAA,0xFF), size +=
@@ -5,7 +6,6 @@
  * position with Ship_LocalToWorldScaled, + direction, and Fx_AddHardpointGlow(pos, dir, color, size). What point
  * type 9 is is not verified (elsewhere: fighter launch points).
  */
-#include "common.h"
 
 typedef struct { s32 x, y, z; } Vec3;
 

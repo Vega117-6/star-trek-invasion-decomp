@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_OrderSetRadarShape @ 0x800AC0E4 (GAME.OVL) [confirmed]
  * Order 51: obj+0x167 = arg1; Radar_Draw (lines 110-116) compares it with 0 and 1 to choose the symbol
  * shape/size.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

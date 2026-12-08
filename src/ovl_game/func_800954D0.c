@@ -1,8 +1,8 @@
+#include "common.h"
 /** Pickup_UpdateDespawnCountdown @ 0x800954D0 (GAME.OVL) [confirmed]
  * Installed in +0x48 by Weapon_OnPickup 8009525C right after Ship_StartVanish: decrements +0xB8 and at zero
  * calls destructor +0x4C; it is only the countdown after pickup, not the object's lifetime.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

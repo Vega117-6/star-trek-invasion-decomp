@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_PadSendByte @ 0x8004B908 (SLUS_009.24) [confirmed]
  * Read: writes one byte to JOY_MCD_DATA (offset 0), waits for JOY_STAT bit 0 and the timer; only caller
  * Lib_PadExchangeData.
  */
-#include "common.h"
 
 typedef struct {
     volatile u8 data;     /* 0x0 */

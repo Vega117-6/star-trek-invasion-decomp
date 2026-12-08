@@ -1,9 +1,9 @@
+#include "common.h"
 /** Turret_ComputeLeadAim @ 0x801028F8 (GAME.OVL) [confirmed]
  * Renamed: only caller Turret_FireLeadShotAtPlayer 800D0AEC; predicted position = pos + (pos - previous pos
  * +0x20) normalized * distance * 10 (20 if the speed is below 3/4 of 8011FD98), direction with +-0x40 noise per
  * axis, returns distance/factor. This is not ship AI.
  */
-#include "common.h"
 
 typedef struct Vec3 { s32 x, y, z; } Vec3;
 typedef struct Vec4 { s32 x, y, z, w; } Vec4;

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ship_UpdateComponentDestruction @ 0x80110C34 (GAME.OVL) [confirmed]
  * Counts +0x60: flashing of bit 1 of the part (every 3 frames <20, every 2 frames 20..39, then 2 out of 3), on
  * every even frame an explosion at a random vertex of the shape with size from max extent (thresholds
  * 8000/0x3a99/0x7531) and sound once in 4; at 0 calls Ship_OnPartDestroyed.
  */
-#include "common.h"
 
 typedef struct Vtx {
     s16 x;

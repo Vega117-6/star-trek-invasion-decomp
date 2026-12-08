@@ -1,8 +1,8 @@
+#include "common.h"
 /** Borg_ClearBeamSound @ 0x8010531C (GAME.OVL) [confirmed]
  * Zeroes 801206D8/801206DC without stopping the sound; only caller Snd_InitGameAudio 800CB3A4 (reset at audio
  * init).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

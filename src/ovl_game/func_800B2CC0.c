@@ -1,7 +1,7 @@
+#include "common.h"
 /** Weapon_FreeFactionShotTemplates @ 0x800B2CC0 (GAME.OVL) [confirmed]
  * From Fx_FreeAll: for each pointer 80116B60[f] frees the 13 blocks +0xC and the table, clears.
  */
-#include "common.h"
 
 extern void Mem_Free(void *);
 extern u8 D_80116B5C[];

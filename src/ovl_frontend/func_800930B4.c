@@ -1,7 +1,7 @@
+#include "common.h"
 /** Lib_McrdPollEvent @ 0x800930B4 (FRONTEND.OVL) [confirmed]
  * libmcrd internal: calls the function at the top of the stack and pops it when it returns !=0
  */
-#include "common.h"
 
 extern s32 D_800AA94C;
 extern u8 D_800AFC20[];

@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_DrawSuns @ 0x80023994 (SLUS_009.24) [confirmed]
  * for each sun (list 0x8005BBC0, max 3, count 0x800569A4 in main RAM, not scratchpad) with +0x364!=0:
  * RotTransPers of +0x298; if SZ>0x19 and flags clear, calls Fx_DrawLensFlare; then, with one player
@@ -9,7 +10,6 @@
  * position for the next frame (x+0x100 for viewport 1); called from Game_Main per viewport if 0x8011A164==0;
  * guard 0x80058DDA==0 and 0x80056A9C!=0.
  */
-#include "common.h"
 
 typedef struct {
     s16 vx, vy, vz, pad;

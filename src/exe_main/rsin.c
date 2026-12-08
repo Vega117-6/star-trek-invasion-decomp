@@ -1,7 +1,7 @@
+#include "common.h"
 /** rsin @ 0x80049030 (SLUS_009.24) [confirmed]
  * PsyQ signature (ghidra_psx_ldr)
  */
-#include "common.h"
 
 s32 sin_1(s32);
 s32 rsin(s32 arg0) {

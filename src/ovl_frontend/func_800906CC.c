@@ -1,7 +1,7 @@
+#include "common.h"
 /** Movie_SaveCallbacks @ 0x800906CC (FRONTEND.OVL) [confirmed]
  * Saves the current callbacks (VSync, DrawSync, CD) in +0x68..+0x7C, replacing them, and installs param_2
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

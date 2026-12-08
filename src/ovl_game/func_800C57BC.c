@@ -1,9 +1,9 @@
+#include "common.h"
 /** Asteroid_UpdateAll @ 0x800C57BC (GAME.OVL) [confirmed]
  * For each node with scale +0x46 <= 9 adds speed +0x34..0x38 to position; type 1 wraps by 2R if it leaves the
  * cube R=330000<<scale around the camera; type 2 shrinks the matrix (Math_ScaleMatrixRot 0xF8), decrements +0x56
  * and at zero calls Asteroid_FreeNode; called by Game_Main.
  */
-#include "common.h"
 
 typedef struct Asteroid {
     s32 x, y, z;

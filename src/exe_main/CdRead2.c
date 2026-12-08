@@ -1,7 +1,7 @@
+#include "common.h"
 /** CdRead2 @ 0x800472D0 (SLUS_009.24) [guessed]
  * CdControl(CdlSetmode,mode); if mode&0x100 installs the streaming callbacks; then CdControl(0x1B = CdlReadS)
  */
-#include "common.h"
 
 extern s32 CdControl(u8 com, u8 *param, u8 *result);
 extern void *CdDataCallback(void (*func)());

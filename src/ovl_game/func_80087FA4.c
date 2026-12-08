@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_AddWreckSeam @ 0x80087FA4 (GAME.OVL) [confirmed]
  * Verified: finds a free entry (state 5) among the 10 of pool 0x8011B438 (if full does nothing),
  * Fx_InitSeamCrawler on +4 (forward) and +0x28 (backward), allocates widths n*2 (memset 0) in +0x4C, colors n*4
@@ -5,7 +6,6 @@
  * obj+0x54, link seam+0x58); param_2/param_3 unused. Called by Ship_UpdateBreakApartController (80088ba8) on the
  * first iteration, once for each break line of table 0x8005CA10
  */
-#include "common.h"
 
 typedef struct Seam {
     s16 state;

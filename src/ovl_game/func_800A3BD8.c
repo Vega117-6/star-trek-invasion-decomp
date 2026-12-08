@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_UnlockBonus @ 0x800A3BD8 (GAME.OVL) [confirmed]
  * Cmd 89, 1 arg: a0=0 -> 0x8005bd60=1, otherwise 0x8005bd62=1; Campaign_ApplyUnlocks/Game_ResetGlobals copy
  * them. 3 uses in MISS5 (a0: 0 x2, 1 x1).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

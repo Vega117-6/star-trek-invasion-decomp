@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_QueueGlowDisc @ 0x80033878 (SLUS_009.24) [confirmed]
  * Verified: if param_2 (size) != 0 and 0x80056B84 < 0x80059060, copies into 0x80056B80+n*0x18: +0..8 position (3
  * ints from param_1), +0xC=param_3 (centre colour), +0x10=param_4 (edge colour), +0x14=param_2 (size);
@@ -5,7 +6,6 @@
  * Boss_UpdateEnergyNet, Carrier_Update, Fx_AddHardpointGlow, Fx_DrawAttachedGlowPair, Fx_DrawShockwave,
  * Proj_UpdateGlowingShots (GAME), and Fx_UpdateAttachedSparkJets (0x80027744).
  */
-#include "common.h"
 
 typedef struct {
     s32 vx;

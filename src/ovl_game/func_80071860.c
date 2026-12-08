@@ -1,8 +1,8 @@
+#include "common.h"
 /** Pad_StopVibration @ 0x80071860 (GAME.OVL) [confirmed]
  * Read: for each player Pad_SetVibration(i,1,0,1) and Pad_UpdateVibration(i); called by Game_Main, pause and
  * ship destruction.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

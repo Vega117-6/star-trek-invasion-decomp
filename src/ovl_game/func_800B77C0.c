@@ -1,3 +1,4 @@
+#include "common.h"
 /** Collision_ProjectilesVsShip @ 0x800B77C0 (GAME.OVL) [confirmed]
  * Projectile list 8011A1E4 against the ship: box prefilter, shield with Shield_IntersectSegment (ship+0x38
  * shield, +0xF6 shield down), damage Ship_ApplyDamage(ship,proj+0xC,proj pos+0x2C,dir,proj+0x50
@@ -5,7 +6,6 @@
  * Weapon_StunHit (flag 0x10), Proj_Bounce (flag 2), Versus_ScoreKill at hull +0x3C<=0; then goes on via
  * Collision_ProjectilesVsShipPart.
  */
-#include "common.h"
 
 typedef struct ShipType {
     u8 pad0[0xA];

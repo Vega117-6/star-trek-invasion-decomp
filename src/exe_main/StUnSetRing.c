@@ -1,7 +1,7 @@
+#include "common.h"
 /** StUnSetRing @ 0x800473E0 (SLUS_009.24) [guessed]
  * removes the streaming data/ready callbacks in a critical section and zeroes the CD registers
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

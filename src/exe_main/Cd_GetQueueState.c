@@ -1,8 +1,8 @@
+#include "common.h"
 /** Cd_GetQueueState @ 0x800400CC (SLUS_009.24) [confirmed]
  * Read: 0 queue empty, 1 CD busy (0x80056C74), 2/3 according to Cd_ReadStatus of the head. Only caller:
  * Cd_CancelAllAndWait.
  */
-#include "common.h"
 
 s32 D_80056C74;
 s32 D_80056C48;

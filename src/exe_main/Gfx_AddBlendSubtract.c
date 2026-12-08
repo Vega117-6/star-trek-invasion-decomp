@@ -1,8 +1,8 @@
+#include "common.h"
 /** Gfx_AddBlendSubtract @ 0x8002A2EC (SLUS_009.24) [confirmed]
  * Appends a DR_MODE to OT[param_1] with GetTPage(0,2,0,0): semi-transparency mode 2 (subtractive) for the
  * following primitives.
  */
-#include "common.h"
 
 void AddPrim(s32 ot, void *prim);
 s32 GetTPage(s32 mode, s32 tp, s32 x, s32 y);

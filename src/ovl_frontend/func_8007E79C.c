@@ -1,8 +1,8 @@
+#include "common.h"
 /** ScreenAdjust_InitArrowFromBottom @ 0x8007E79C (FRONTEND.OVL) [confirmed]
  * Read: Tween_InitSlideFromBottom(8,0x28) + highlight with vertical step = height/8; direction indicator (widget
  * 101).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

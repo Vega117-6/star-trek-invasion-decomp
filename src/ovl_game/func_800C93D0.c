@@ -1,8 +1,8 @@
+#include "common.h"
 /** Versus_ResetRound @ 0x800C93D0 (GAME.OVL) [confirmed]
  * Read: zeroes the score and statistics of the two players (0x8005BE50.., step 0x1C0), timer 0x8011DAE6 =
  * 0x8011DAEC and the first time creates bot 0x8005BD32 with Versus_SpawnBotShip.
  */
-#include "common.h"
 
 extern u8 D_8005BD30;
 extern u8 D_8005BD32;

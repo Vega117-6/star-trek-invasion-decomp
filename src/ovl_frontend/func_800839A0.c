@@ -1,8 +1,8 @@
+#include "common.h"
 /** PadConfig_InitTitleWidget @ 0x800839A0 (FRONTEND.OVL) [confirmed]
  * Read: Tween_InitSlideFromLeft on the widget, Widget_AddHighlight, sets WidgetAnim_Position and increments
  * counter +0x12; init of the PadConfig title.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

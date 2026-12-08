@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_ResetCloakAttackState @ 0x80113404 (GAME.OVL) [confirmed]
  * Resets the state fields obj+0x54+0xC..0x14 and inverts flag 0x2000 of obj+0x104; called by
  * Ai_UpdateCloakAttack.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

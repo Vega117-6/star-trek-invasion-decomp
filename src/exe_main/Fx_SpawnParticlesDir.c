@@ -1,10 +1,10 @@
+#include "common.h"
 /** Fx_SpawnParticlesDir @ 0x80033590 (SLUS_009.24) [confirmed]
  * Verified: like Fx_SpawnParticlesRandom (same pool and 0x1C records, life 10..60, size
  * 0x8005C370+(rand&99)-0x20), but the velocity is param_2 (3-int direction, 12-bit) * (param_5 +
  * Math_RandRange(100,400)) >> 12 plus noise -0x20+(rand&0x3F) per axis; param_3=colour, param_4=count. Callers:
  * BorgTube_UpdateDisabledSpinner, Ship_UpdateHullEmitters, Tractor_PlayContactEffect.
  */
-#include "common.h"
 
 typedef struct Particle {
     s32 pos[3];

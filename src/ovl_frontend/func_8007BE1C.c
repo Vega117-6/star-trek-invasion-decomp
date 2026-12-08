@@ -1,7 +1,7 @@
+#include "common.h"
 /** EnergyMenu_InitTitleWidget @ 0x8007BE1C (FRONTEND.OVL) [confirmed]
  * Read: Tween_InitSlideFromLeft + highlight + WidgetAnim_Position; title (widget 133).
  */
-#include "common.h"
 
 /* identical to AudioMenu_InitTitleWidget (matched), with its names changed by decomp.wtf */
 /* machine draft (m2c), tried by autopilot */

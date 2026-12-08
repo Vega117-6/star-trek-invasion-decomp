@@ -1,9 +1,9 @@
+#include "common.h"
 /** Script_Cmd_CreateRift @ 0x800A3818 (GAME.OVL) [confirmed]
  * Cmd 74, 8 args: Fx_CreateRift(a0 object, a1..a3 offset, a4 -> frames if >0 (a4*30), a5..a7); a4 is the
  * deadline: Fx_DrawRift (0x800f9930 l.152) calls Mission_Fail(4) when the mission time 0x800569bc reaches it;
  * -666 = without model 0x93. 2 uses.
  */
-#include "common.h"
 
 extern void Fx_CreateRift(s32, s32, s32, s32, s32, s32, s32, s32);
 

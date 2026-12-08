@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_StartEvade @ 0x800BFD18 (GAME.OVL) [confirmed]
  * For capitals sets obj+0x104|0x2000; if param_4 != 0 and a capital is nearby (Ai_FindNearbyCapitalShip) flies
  * toward an avoidance point around it (Ai_ComputeAvoidPoint), otherwise Ai_SetEvadeWaypoint far from the threat
  * at distance radius<<param_3. Callers Ai_ChooseEvasion and Ai_UpdateCombat.
  */
-#include "common.h"
 
 #define FIELD(p, t, off) (*(t *)((u8 *)(p) + (off)))
 

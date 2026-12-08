@@ -1,8 +1,8 @@
+#include "common.h"
 /** Tractor_PlayContactEffect @ 0x8008C950 (GAME.OVL) [confirmed]
  * Snd_PlayAtPosition(p3,0), light Fx_SpawnExplosionAtPoint(p2,0,0x808080) and jet Fx_SpawnParticlesDir color
  * 0x114181 along p2->p3; called by Tractor_UpdateShipLink and Tractor_UpdateLink after killing a projectile.
  */
-#include "common.h"
 
 extern void Snd_PlayAtPosition(void *, s32);
 extern void Fx_SpawnExplosionAtPoint(void *, s32, s32);

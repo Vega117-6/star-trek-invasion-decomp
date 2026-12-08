@@ -1,7 +1,7 @@
+#include "common.h"
 /** Lib_StartIntrDMA @ 0x80048D60 (SLUS_009.24) [confirmed]
  * Read: DICR=0, InterruptCallback(3,...), returns the DMA handler; called by Lib_StartIntr.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

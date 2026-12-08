@@ -1,7 +1,7 @@
+#include "common.h"
 /** Math_ReflectVector @ 0x8001C874 (SLUS_009.24) [confirmed]
  * computes v - 2*(v.n)*n in 4.12 (reflection about normal n) and passes the result to 0x80049330.
  */
-#include "common.h"
 
 void VectorNormal(s32 *, void *);
 

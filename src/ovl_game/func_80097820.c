@@ -1,8 +1,8 @@
+#include "common.h"
 /** Mission_FindModel @ 0x80097820 (GAME.OVL) [confirmed]
  * Searches the name in the model cache 0x8011c570 (name/model pairs, count 0x80115fa8); if missing formats
  * 'Model not found: %s'.
  */
-#include "common.h"
 
 s32 sprintf();
 extern u8 D_8005BBE8[];

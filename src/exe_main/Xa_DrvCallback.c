@@ -1,9 +1,9 @@
+#include "common.h"
 /** Xa_DrvCallback @ 0x80041AD8 (SLUS_009.24) [confirmed]
  * Pointer to +0x10 of the ADPCM driver struct 0x8004FAA8: CdlGetlocL to check the channel, SetMode, CdlSetfilter
  * (0xD) with channel +0x10, ReadS (0x1B), Snd_SetCdVolume/Xa_SetCdMix; repeats or frees the request at the end
  * of the track.
  */
-#include "common.h"
 
 typedef struct Xa {
     u8 pad0[4];

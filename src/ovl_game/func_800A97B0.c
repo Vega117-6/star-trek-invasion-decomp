@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_OrderFlyStraight @ 0x800A97B0 (GAME.OVL) [confirmed]
  * Order 14: ext+0x2C = type+0x10*arg1/100 (also for the player, bit mask 0); for other ships obj+0x54 = duration
  * arg2*30 (0 = infinite 9999999), obj+0x58 = deceleration arg3, obj+0x48 = Ai_UpdateFlyStraight (no
  * Ai_FinishOrder: the order stays active).
  */
-#include "common.h"
 
 typedef struct ShipType { u8 pad0[0x10]; s32 hp; u8 pad1[0x44-0x14]; } ShipType;
 typedef struct Inst { u8 pad0[0x2C]; s32 hp; u8 pad1[0xC8-0x30]; s16 type; } Inst;

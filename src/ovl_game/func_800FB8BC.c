@@ -1,9 +1,9 @@
+#include "common.h"
 /** Weapon_FireChargedPolaronBeam @ 0x800FB8BC (GAME.OVL) [confirmed]
  * Read: WeaponCharge_Stop, for the hardpoints of the type with the weapon id bit (only the nearest ones if IA
  * 0x100) Projectile_SpawnFromHardpoint(...,id,9,1) = loaded class 9 missile; player +4 to ammo counters
  * 8005BE48/8005C008.
  */
-#include "common.h"
 
 typedef struct { s32 v[4]; } Vec4;
 typedef struct { s32 x, y, z; } Vec3;

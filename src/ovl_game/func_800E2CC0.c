@@ -1,8 +1,8 @@
+#include "common.h"
 /** Tractor_Release @ 0x800E2CC0 (GAME.OVL) [confirmed]
  * Closes object +0x10 of the structure, clears 0x1000 from +0xfc of object +0x18, restores +0x40 from +0x30, if
  * alive posts event 0x1b with Script_RaiseEventWithPair, zeroes +0x18 and sets state +0x60=2.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

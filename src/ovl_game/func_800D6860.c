@@ -1,9 +1,9 @@
+#include "common.h"
 /** Fx_FreeAll @ 0x800D6860 (GAME.OVL) [confirmed]
  * Called at shutdown by Game_Main: 13 frees in order Weapon_FreeRaceTemplates, Trail_Free, Flash_Free,
  * WeaponCharge_Free, ShieldBubble_Free, MuzzleFlash_Free, Fx_FreeExplosions, Fx_FreeDebris, Fx_FreeShockwaves,
  * Fx_FreeSortGroups, Fx_FreeImpactFlashes, Fx_ShutdownFlares, Fx_FreeHitBursts; no free for Vortex_InitPool.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

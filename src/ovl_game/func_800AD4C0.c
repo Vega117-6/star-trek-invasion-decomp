@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_SetProximityWatchEnabled @ 0x800AD4C0 (GAME.OVL) [confirmed]
  * (node, event type, ordinal, value): finds the ordinal-th pair with object==node and +0xf==type in 0x80058cb0
  * and writes the active flag +0xe; sole caller Script_CmdSetNodeTriggerEnabled (command 4) for triggers 5/6.
  */
-#include "common.h"
 
 typedef struct { s32 id; u8 pad[10]; u8 flag; u8 key; } Rec;
 typedef struct { Rec *recs; u8 pad[0x114]; s16 count; } Watch;

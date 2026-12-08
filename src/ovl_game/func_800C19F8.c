@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_ExecuteAction @ 0x800C19F8 (GAME.OVL) [confirmed]
  * Looks up the handler of weapon param_2 first in Weapon_FindHandlerA, then Weapon_FindHandlerB, and calls its
  * fire function on the ship. Callers Ai_UpdateScriptedFireObject (mode -1) and Ai_UpdateCloakAttack.
  */
-#include "common.h"
 
 typedef struct Slot { void (*fn)(void *, struct Slot *); } Slot;
 extern Slot *Weapon_FindAiPrimarySlot(void *);

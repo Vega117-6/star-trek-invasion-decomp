@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_SteerAndCheckAligned @ 0x800C00BC (GAME.OVL) [confirmed]
  * Ai_SteerTowards toward the point passing the target's matrix (updates 8011B414/18), then compares errors with
  * 0x78 and with ratan2(15000,dist) and updates the counter ext+0x82 (+-150) by how much the target is aiming at
  * the ship; returns alignment (0/1). Sole caller Ai_UpdateCombat.
  */
-#include "common.h"
 
 typedef struct ShipData {
     u8 pad[0x82];

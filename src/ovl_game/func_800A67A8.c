@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ship_EndWarpIn @ 0x800A67A8 (GAME.OVL) [confirmed]
  * Read: clears 0x40000 of +0x104, 0x2000000 of +0xfc, 0x400000 of +0x100, Trail_FreeAll, Ai_DispatchOrders or
  * rest 80030514, Script_RaiseEventType4; callers Ship_UpdateWarpIn, Script_ForceSpawnNow.
  */
-#include "common.h"
 
 struct ShipDesc {
     u8 pad0[0x4C];

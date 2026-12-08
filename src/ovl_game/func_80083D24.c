@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ai_StopAvoidance @ 0x80083D24 (GAME.OVL) [confirmed]
  * obj+0x100 &= ~0x404, ext+0xDA = 0 and ext+0x150 = 0: exact inverse of Ai_StartAvoidance. Callers Ai_MoveShip
  * (timeout), Ai_UpdateCombat, Ai_UpdateCloakAttack.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Borg_FlipShipAndRequestMovie @ 0x800D1F9C (GAME.OVL) [confirmed]
  * Only once (flag 80117144+0x5d4, then zeroed): Math_SubVec3 on ship pos +0x5c4 with 8011872c,
  * Math_RotateMatrixY by 0x800 (180 degrees), DAT_80058dfc=0x1c, dfe=0x13, 80116d94=0x9c4 (2500) and
  * Movie_Request(0x1e2); called only from state 800d2030.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

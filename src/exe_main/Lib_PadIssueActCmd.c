@@ -1,8 +1,8 @@
+#include "common.h"
 /** Lib_PadIssueActCmd @ 0x8004C0C8 (SLUS_009.24) [confirmed]
  * Read: depending on +0x46 (2,3,4) sends Lib_PadCmd4C, 46, 47 or 4B (DualShock configuration commands);
  * referenced by Lib_PadSetupTables.
  */
-#include "common.h"
 
 void Lib_PadCmd4C(void *, u8);
 void Lib_PadCmd46(void *, u8);

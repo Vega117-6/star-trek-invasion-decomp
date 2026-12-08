@@ -1,8 +1,8 @@
+#include "common.h"
 /** Versus_SetArenaRadius @ 0x800CB014 (GAME.OVL) [confirmed]
  * Read: spawn radius 0x8011DAE0 = half of param_2 (min 100000), repositions the players and
  * Arena_CreateBoundary; called by Script_Cmd_SetArenaBoundary.
  */
-#include "common.h"
 
 extern s32 D_8011DAE0[];
 extern s32 D_80115ED4;

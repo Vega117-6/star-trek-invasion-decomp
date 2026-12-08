@@ -1,8 +1,8 @@
+#include "common.h"
 /** Movie_GetNextFrame @ 0x800909C0 (FRONTEND.OVL) [confirmed]
  * Waits for a frame from the ring (StGetNext 0x800476D0), marks the end at the last frame and, on the first one,
  * computes size/centering and clears VRAM
  */
-#include "common.h"
 
 typedef struct URect {
     u16 x;

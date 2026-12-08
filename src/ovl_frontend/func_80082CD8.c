@@ -1,8 +1,8 @@
+#include "common.h"
 /** DualVessel_InitStatBarWidget @ 0x80082CD8 (FRONTEND.OVL) [confirmed]
  * Init of widgets 327..342, which are exactly the bar table 0x80093CD8 used by DualVessel_ShowStatBars: slide
  * from the left waiting (0x80000000), WidgetAnim_Position.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,8 +1,8 @@
+#include "common.h"
 /** Weapon_ToggleCloak @ 0x8007D8A8 (GAME.OVL) [confirmed]
  * Fire handler of the slot 'CLOAKING DEVICE' (id 0x1B): if player state+0x130 is null calls Cloak_Start and
  * Mission_PostShipEvent(0x10), otherwise starts the closing with Fx_ReverseScaleEffect.
  */
-#include "common.h"
 
 struct CloakObj { u8 pad0[0x5C]; s32 state; };
 struct ShipSlot { u8 pad[0x130]; u8 *cloak; };

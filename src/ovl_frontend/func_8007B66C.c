@@ -1,8 +1,8 @@
+#include "common.h"
 /** Screen_MotionLock_Handler @ 0x8007B66C (FRONTEND.OVL) [confirmed]
  * Handler of the Motion Lock screen (0x80097908). Widgets 0x97, 0x98 and 0x99 show DEFAULT, OFF and LOCK 3RD
  * PERSON. Uses option +6, corresponding to 0x8005BD54 in GAME.
  */
-#include "common.h"
 
 s32 Frontend_ReadMenuInput(void);
 void MotionLockMenu_Apply(void *, void *);

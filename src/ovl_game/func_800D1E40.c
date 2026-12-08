@@ -1,8 +1,8 @@
+#include "common.h"
 /** BorgTube_DeactivateElementsOutsideNodes @ 0x800D1E40 (GAME.OVL) [confirmed]
  * For each active slot (15) whose element has node +0x58 outside the passed list calls Borg_DetachPart(tube,
  * slot, 1); caller UpdateActiveElements.
  */
-#include "common.h"
 
 void BorgTube_DeactivateElement(void *, s32, s32);
 

@@ -1,9 +1,9 @@
+#include "common.h"
 /** Mission_ActivateObject @ 0x800A0D48 (GAME.OVL) [confirmed]
  * Creates the object's ship: class with type +0xa==0xd -> Mission_SpawnPlayerSpecial; node with bit0 (player) ->
  * Mission_SpawnPlayer; otherwise Mission_SpawnShip. Skips classes 0x14/0x15/0x16 if 8011daf6!=0 and 8005bd44==0.
  * For classes 2 and 4 adjusts entity flags +0xfc (clears 4/0x10000/0x8000; class 2 adds 0x80000000).
  */
-#include "common.h"
 
 typedef struct ShipType {
     u8 pad0[0xA];

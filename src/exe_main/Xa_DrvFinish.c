@@ -1,8 +1,8 @@
+#include "common.h"
 /** Xa_DrvFinish @ 0x80041C88 (SLUS_009.24) [confirmed]
  * Pointer to +0x14 of the ADPCM driver struct 0x8004FAA8: zeroes +0xA and 0x80056C5C, Xa_UpdateFade and
  * Xa_OnEnd.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

@@ -1,7 +1,7 @@
+#include "common.h"
 /** Databank_InitPanelWidget @ 0x8007DBC8 (FRONTEND.OVL) [confirmed]
  * Read: Tween_InitGrow(10,10), Widget_SetAnchor(0,1), WidgetAnim_Size; panel (widget 147).
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

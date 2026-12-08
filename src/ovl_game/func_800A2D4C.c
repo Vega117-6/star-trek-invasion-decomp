@@ -1,8 +1,8 @@
+#include "common.h"
 /** Script_Cmd_SpawnDerelict @ 0x800A2D4C (GAME.OVL) [confirmed]
  * Cmd 55, 1 arg: Mission_SpawnDerelict(a0). All 5 uses (5 DSMs) are on PICKUP objects (e.g. 'PICKUP Laser 3'),
  * often in the Destroyed trigger: leaves a spinning wreck/bonus.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

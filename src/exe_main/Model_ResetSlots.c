@@ -1,9 +1,9 @@
+#include "common.h"
 /** Model_ResetSlots @ 0x8002A73C (SLUS_009.24) [confirmed]
  * Sets 0x800569EC=1 and 0x80056B20=0; for the 36 (0x24) slots of 100 bytes at 0x8005C9B0 calls Model_ClearSlot
  * (memset 0) and writes 2000 into the four shorts +0x24..+0x2A (LOD thresholds); then Mem_AllocTop(0xA30) into
  * 0x800569E0 (texture table, +0 is 0xFFFF) and Mem_AllocTop(0xC) into 0x800569E4 (CLUT allocator).
  */
-#include "common.h"
 
 void *Mem_AllocTop(s32);
 void Model_ClearSlot(void *);

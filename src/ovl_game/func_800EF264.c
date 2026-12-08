@@ -1,9 +1,9 @@
+#include "common.h"
 /** Player_ApplyDamageTick @ 0x800EF264 (GAME.OVL) [confirmed]
  * Param = player index: if 80058DCE!=0 or flag 80058E14[i]!=0 flashes (+0xCC..+0xCF, +0x100|=0x100000) and,
  * without cheats 80058DEE/DF0, subtracts 3 from ext+0x38 (shield) then from ext+0x3C (hull) of ship
  * 80115ED4/ED8; at hull 0 calls callback +0x50; callers EnergyBarrier_Update and Cam_UpdateViewTarget.
  */
-#include "common.h"
 
 typedef struct PlayerActor {
     u8 unk00[0x38];

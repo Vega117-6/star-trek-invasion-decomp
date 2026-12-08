@@ -1,8 +1,8 @@
+#include "common.h"
 /** PadConfig_SetLayout @ 0x8008357C (FRONTEND.OVL) [confirmed]
  * Read: hides the previous pad drawing (widgets 0x77/0x79 according to bit 4), saves the layout in +0x10,
  * PadConfig_LoadPadImages and animates widgets 0x70/0x71.
  */
-#include "common.h"
 
 typedef struct {
     u8 pad0[4];

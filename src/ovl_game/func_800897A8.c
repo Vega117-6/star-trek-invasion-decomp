@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ship_CopyStateToWreck @ 0x800897A8 (GAME.OVL) [confirmed]
  * Read: copies onto the wreck flag +0xfc|=0x800, +0x54..68 velocities, angles +0xe/+0x10/+0x12, +0x8c,
  * +0x94/+0x98, pos +0x14, +0xac, +0xc4 and matrix +0x10c; called by Ship_BreakApart.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

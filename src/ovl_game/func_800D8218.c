@@ -1,9 +1,9 @@
+#include "common.h"
 /** Trail_Detach @ 0x800D8218 (GAME.OVL) [confirmed]
  * If the owner (+4) exists, zeroes owner+0x58 (trail pointer) and clears flag 0x2000 from owner+8; then +4=0 and
  * flag +0x28=0 (trail vanishes immediately). Callers: Trail_DrawAll, Trail_Spawn,
  * Weapon_FireChargedPhotonicMissile.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

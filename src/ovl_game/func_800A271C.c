@@ -1,8 +1,8 @@
+#include "common.h"
 /** Ship_SetFloatingText @ 0x800A271C (GAME.OVL) [confirmed]
  * Read: sprintf '%s %d' (8006c890) into a Mem_Alloc buffer, width Text_GetWidth in ext+0xaa, duration ext+0xa8 =
  * seconds*30, ext+0xa4 = text, ext+0xac = param; callers Script_Cmd_SetFloatingText/Ex.
  */
-#include "common.h"
 
 extern s32 Ai_IsPlacedObjectAlive(void *obj);
 extern void *Mem_Alloc(s32 size);

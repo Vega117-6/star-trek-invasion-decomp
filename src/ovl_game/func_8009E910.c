@@ -1,7 +1,7 @@
+#include "common.h"
 /** Script_Op_PushArg @ 0x8009E910 (GAME.OVL) [confirmed]
  * Opcode 49: pushes the argument at the byte index of the current frame (thread+8).
  */
-#include "common.h"
 
 extern s32 *D_8011D558;
 extern u8 *D_8011D578;

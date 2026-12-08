@@ -1,3 +1,4 @@
+#include "common.h"
 /** Gate_UpdateGlowAndCrossing @ 0x800DDE74 (GAME.OVL) [confirmed]
  * Callback +0x48 installed by Gate_SetCurrent (disasm): counter +0x58 rises to 30 if it is the current gate,
  * otherwise falls; when ext+8..+0x12 are all 0 it uninstalls (Callback_Nop 80030514), calls Obj_SpinSubMeshes
@@ -5,7 +6,6 @@
  * passage of player 0 (or of 8011E1E8 if 8011E0F8==1): side 1->2 increments 0x80059040 and posts event 0x1E with
  * sound 0xAC, side 2->1 event 0x1F.
  */
-#include "common.h"
 
 typedef struct GateMesh {
     u8 pad0[8];

@@ -1,3 +1,4 @@
+#include "common.h"
 /** Fx_SpawnSpriteBurst @ 0x80090A30 (GAME.OVL) [confirmed]
  * Verified; previous note corrected on callers (Paras_OnDestroyed 800c6b2c and Proj_OnImpactClass11 80075018,
  * not Proj_UpdateMissile): creates once the singleton manager in DAT_8005904C (Obj_Create,
@@ -7,7 +8,6 @@
  * particles of 0x30 bytes from +0x28, live counter +0x22=0, emission duration +0x24=param_2, identity matrix at
  * +0x6B8.
  */
-#include "common.h"
 
 typedef struct Tex {
     u16 w0;

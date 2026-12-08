@@ -1,8 +1,8 @@
+#include "common.h"
 /** Snd_StartType1 @ 0x8003F8C8 (SLUS_009.24) [confirmed]
  * Entry 1 of the start table 0x8004FA50 used by Snd_Play: Pool_Alloc(5) for the data (copies 8 bytes of the
  * sample voice) in +0x1C and callback +0x18 = 0x8003F95C.
  */
-#include "common.h"
 
 void *Pool_Alloc(s32 size);
 extern s32 Snd_UpdateType1;

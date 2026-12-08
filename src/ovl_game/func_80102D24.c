@@ -1,8 +1,8 @@
+#include "common.h"
 /** BorgTube_UpdateSphere @ 0x80102D24 (GAME.OVL) [confirmed]
  * Update (+0x48) of the sphere: state machine on +0xb3 (0 init, 1 motion, 2 wait, 3 aim and fire
  * Ai_TryFireAtPlayer), UpdateElementNode, Mine_CheckPlayerProximity; threshold 0x9c41.
  */
-#include "common.h"
 
 typedef struct B8 { u8 b[8]; } B8;
 

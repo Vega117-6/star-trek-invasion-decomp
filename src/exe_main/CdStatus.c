@@ -1,7 +1,7 @@
+#include "common.h"
 /** CdStatus @ 0x80044290 (SLUS_009.24) [guessed]
  * returns the byte 0x8004FBF4 (CD state; CdRead checks bits 0x10 shell open and 0xE0)
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES

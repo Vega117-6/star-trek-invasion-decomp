@@ -1,10 +1,10 @@
+#include "common.h"
 /** Ai_PushOrder @ 0x800982B4 (GAME.OVL) [confirmed]
  * Read: if the object is alive, copies type (+0), priority (+3), object (+4) and 7 arguments (+8..+0x20) into
  * the slot; the index queue is ext+0x60..0x6D: if ext+0x74 != current frame (DAT_800569BC) ext+0x72 = 0, and the
  * index is inserted at position ext+0x72 shifting older ones forward (orders of the same frame stay in order and
  * precede older ones); ext+0x70++; sets obj+0xFC|=0x200000.
  */
-#include "common.h"
 
 typedef struct OrderList {
     u8 pad0[0x5C];

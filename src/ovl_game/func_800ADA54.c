@@ -1,9 +1,9 @@
+#include "common.h"
 /** Ai_OrderAddScaledClone @ 0x800ADA54 (GAME.OVL) [confirmed]
  * Order 66: clones the model with Ship_Create (class 0x6A, obj+0xD0 unused), tint ext+0xC0..0xC6 copied, scale
  * from arg1 to arg2 over arg3 frames (8.8 step in obj+0x58, counter obj+0x5C), draw Ai_DrawScaledClone; the
  * original ship goes to rest (0x80030514).
  */
-#include "common.h"
 
 typedef struct Sub { u8 pad[0xC0]; u16 w0; u16 w1; u16 w2; u16 w3; } Sub;
 typedef struct Ship { Sub *sub; u8 pad0[8]; s8 kind; u8 scale; u8 pad1[0x32]; void *draw; u8 pad2[0x10]; s32 start; s32 step; s32 count; void *saved; u8 pad3[0x6C]; struct Ship *src; u8 pad4[0x8C]; s16 type; } Ship;

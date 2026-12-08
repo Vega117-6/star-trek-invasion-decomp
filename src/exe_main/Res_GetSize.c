@@ -1,8 +1,8 @@
+#include "common.h"
 /** Res_GetSize @ 0x80040E74 (SLUS_009.24) [confirmed]
  * Returns *(Res_GetEntry()+4): second field of the TOC entry (size). Callers: Mission_LoadModels and
  * Mission_LoadExtraResource.
  */
-#include "common.h"
 
 /* machine draft (m2c), tried by autopilot */
 #ifndef M2C_DEFINES
